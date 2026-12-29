@@ -1,4 +1,4 @@
-# wiki/alocacao: 40 artigos, ~133146 tokens
+# wiki/alocacao: 40 artigos, ~133114 tokens
 
 artigo | uso no Brasil | tokens | sobre o que é
 
@@ -19,7 +19,7 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [How to build a lazy portfolio](how-to-build-a-lazy-portfolio.md) | conceito | ~6325 | This article discusses how you can use the investment options in employer retirement plans to create a lazy portfolio
 - [Investing with a medium-term timeline](investing-with-a-medium-term-timeline.md) | direto | ~2525 | Investing with a medium-term timeline has some specific challenges
 - [Investment risk management](investment-risk-management.md) | direto | ~1760 | Investment risk management discusses management of risk in a portfolio
-- [Lazy portfolios](lazy-portfolios.md) | conceito | ~5757 | Lazy portfolios are widely used by investors who want a simple, low-cost, and diversified investment plan
+- [Lazy portfolios](lazy-portfolios.md) | conceito | ~5725 | Lazy portfolios are widely used by investors who want a simple, low-cost, and diversified investment plan
 - [Leverage](leverage.md) | direto | ~2992 | Leverage (sometimes referred to as gearing) is borrowing someone else's money to increase your returns
 - [Lump-sum investing](lump-sum-investing.md) | direto | ~1243 | Lump-sum investing looks at your options when you receive a windfall, such as an inheritance, bonus payment, or sale of a small business
 - [Matching strategy](matching-strategy.md) | conceito | ~1330 | Matching strategies help someone saving for retirement meet specific financial goals with a high level of certainty

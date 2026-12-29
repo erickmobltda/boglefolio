@@ -3,7 +3,7 @@
 | Pasta | Artigos | Tokens |
 |---|---|---|
 | [acoes](acoes/INDICE.md) | 23 | ~51737 |
-| [alocacao](alocacao/INDICE.md) | 40 | ~133146 |
+| [alocacao](alocacao/INDICE.md) | 40 | ~133114 |
 | [alternativos](alternativos/INDICE.md) | 18 | ~34502 |
 | [aposentadoria](aposentadoria/INDICE.md) | 36 | ~156302 |
 | [comportamento](comportamento/INDICE.md) | 6 | ~18994 |

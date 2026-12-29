@@ -149,7 +149,7 @@ def tabelas(s):
     for l in s.split("\n"):
         x = l.lstrip(" :")
         if x.startswith("{|"):
-            prof += 1; out += ["", "{|"] if prof == 1 else ["{|"]; continue
+            prof += 1; out += ["", "{|"] if prof == 1 or not out[-1].startswith("|") else ["{|"]; continue
         if prof and x.startswith("|}"):
             prof -= 1; out.append("|}")
             if x[2:].strip(): out += ["", x[2:]] if prof == 0 else [x[2:]]

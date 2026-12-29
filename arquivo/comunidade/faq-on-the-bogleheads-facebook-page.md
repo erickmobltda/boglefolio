@@ -12,7 +12,12 @@ categorias: ["the bogleheads"]
 > **Arquivo:** conteúdo específico de outro país ou sem uso direto no Brasil. Não aplique a residente no Brasil.
 
 [Bogleheads^(®)](https://www.bogleheads.org/wiki/The_Bogleheads%26reg%3B) are investing enthusiasts inspired by [John Bogle](../../wiki/referencia/john-bogle.md). The Bogleheads forum regular posters discuss financial news and theory, while also helping less experienced investors develop their portfolio. Visit the [Forum](http://www.bogleheads.org/) today to join the discussion.\
-{\| \|\| \|\|[Bogleheads.org on Facebook](http://www.facebook.com/Bogleheads) \|} *Founded October 23, 2010*
+
+| | |
+|---|---|
+| \| | \|[Bogleheads.org on Facebook](http://www.facebook.com/Bogleheads) |
+
+*Founded October 23, 2010*
 
 ## Goal
 

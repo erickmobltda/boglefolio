@@ -1,4 +1,4 @@
-# arquivo/comunidade: 50 artigos, ~118579 tokens
+# arquivo/comunidade: 50 artigos, ~118582 tokens
 
 Conteúdo arquivado: não aplicar a residente no Brasil.
 
@@ -25,7 +25,7 @@ Conteúdo arquivado: não aplicar a residente no Brasil.
 - [ChatGPT in the Bogleheads forum](chatgpt-in-the-bogleheads-forum.md) | nao | ~3441
 - [Check register](check-register.md) | nao | ~374
 - [Cowles Commission](cowles-commission.md) | nao | ~707
-- [FAQ on The Bogleheads® Facebook page](faq-on-the-bogleheads-facebook-page.md) | nao | ~1467
+- [FAQ on The Bogleheads® Facebook page](faq-on-the-bogleheads-facebook-page.md) | nao | ~1470
 - [Gummy-stuff](gummy-stuff.md) | nao | ~270
 - [Household budget](household-budget.md) | nao | ~218
 - [How to use Morningstar growth charts](how-to-use-morningstar-growth-charts.md) | nao | ~636
