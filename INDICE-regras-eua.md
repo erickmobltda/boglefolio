@@ -1,0 +1,184 @@
+# regras-eua: 180 artigos, ~686842 tokens
+
+artigo | ultima revisao | tokens estimados
+
+- [401(k)](regras-eua/401-k-00ac.md) | 2026-02-11 | ~57
+- [403(b)](regras-eua/403-b-b6ff.md) | 2026-02-11 | ~57
+- [403b plans for K-12 public school district employees](regras-eua/403b-plans-for-k-12-public-school-district-employees-5bc5.md) | 2026-01-27 | ~1848
+- [457(b)](regras-eua/457-b-95c8.md) | 2026-12-25 | ~2639
+- [529 plan account transfers](regras-eua/529-plan-account-transfers-78de.md) | 2026-11-28 | ~4440
+- [529 plan recapture tax on rollovers](regras-eua/529-plan-recapture-tax-on-rollovers-bb1b.md) | 2025-07-15 | ~225
+- [529 plan](regras-eua/529-plan-599e.md) | 2026-05-07 | ~10397
+- [529 plans by state](regras-eua/529-plans-by-state-e946.md) | 2026-01-04 | ~433
+- [529-ABLE plan](regras-eua/529-able-plan-ab73.md) | 2026-11-26 | ~6450
+- [ACA net investment income tax](regras-eua/aca-net-investment-income-tax-da5c.md) | 2026-04-08 | ~1628
+- [Accidental death and dismemberment insurance](regras-eua/accidental-death-and-dismemberment-insurance-c337.md) | 2026-03-06 | ~468
+- [After-tax 401(k)](regras-eua/after-tax-401-k-bb03.md) | 2026-12-25 | ~1699
+- [Allan Roth](regras-eua/allan-roth-2c42.md) | 2026-04-16 | ~420
+- [Asset protection](regras-eua/asset-protection-91d9.md) | 2026-07-23 | ~8429
+- [Asset titling in the United States](regras-eua/asset-titling-in-the-united-states-5ec5.md) | 2026-04-28 | ~5145
+- [ATRA phaseout taxes](regras-eua/atra-phaseout-taxes-35d4.md) | 2025-08-19 | ~1345
+- [Backdoor American Opportunity Tax Credit (AOTC)](regras-eua/backdoor-american-opportunity-tax-credit-aotc-bb16.md) | 2026-03-20 | ~2769
+- [Backdoor Roth](regras-eua/backdoor-roth-6d5a.md) | 2026-10-08 | ~7598
+- [Capital gains distribution](regras-eua/capital-gains-distribution-166c.md) | 2026-11-26 | ~735
+- [Charitable gift annuity](regras-eua/charitable-gift-annuity-5667.md) | 2026-08-21 | ~3944
+- [Charitable lead trust](regras-eua/charitable-lead-trust-9a01.md) | 2022-08-10 | ~250
+- [Charitable pooled income fund](regras-eua/charitable-pooled-income-fund-1d33.md) | 2026-01-24 | ~508
+- [Charitable remainder trust](regras-eua/charitable-remainder-trust-9320.md) | 2026-05-25 | ~1671
+- [Charity selection links](regras-eua/charity-selection-links-ce8b.md) | 2025-10-24 | ~1243
+- [Checklist of important retirement dates](regras-eua/checklist-of-important-retirement-dates-4032.md) | 2026-10-08 | ~862
+- [Collective Investment Trusts](regras-eua/collective-investment-trusts-a22e.md) | 2026-11-27 | ~2030
+- [Cost basis methods](regras-eua/cost-basis-methods-a0d9.md) | 2026-04-07 | ~2703
+- [Coverdell Education Savings Accounts](regras-eua/coverdell-education-savings-accounts-86e1.md) | 2025-10-22 | ~2213
+- [Credit insurance](regras-eua/credit-insurance-c906.md) | 2025-07-06 | ~158
+- [Deferred compensation](regras-eua/deferred-compensation-7c84.md) | 2026-02-26 | ~279
+- [Defined benefit pension plan](regras-eua/defined-benefit-pension-plan-1f26.md) | 2025-07-09 | ~369
+- [Delaying reinvestment of dividends](regras-eua/delaying-reinvestment-of-dividends-f95c.md) | 2025-10-31 | ~459
+- [Dental insurance](regras-eua/dental-insurance-22cc.md) | 2025-07-06 | ~162
+- [Disability insurance](regras-eua/disability-insurance-26b0.md) | 2026-04-24 | ~3827
+- [Donating appreciated securities](regras-eua/donating-appreciated-securities-b7d1.md) | 2026-10-13 | ~1048
+- [Donor advised fund](regras-eua/donor-advised-fund-6c6b.md) | 2026-11-29 | ~5224
+- [Early withdrawal](regras-eua/early-withdrawal-ec3e.md) | 2026-07-19 | ~4071
+- [Earthquake insurance](regras-eua/earthquake-insurance-f508.md) | 2025-07-06 | ~160
+- [EE savings bonds](regras-eua/ee-savings-bonds-7219.md) | 2026-03-27 | ~2591
+- [Employee Retirement Income Security Act](regras-eua/employee-retirement-income-security-act-4dd0.md) | 2025-07-09 | ~527
+- [Employee stock purchase plan](regras-eua/employee-stock-purchase-plan-9f09.md) | 2026-11-25 | ~3724
+- [Employer matching contributions](regras-eua/employer-matching-contributions-09a7.md) | 2026-03-06 | ~2383
+- [Employer retirement plans overview](regras-eua/employer-retirement-plans-overview-6d72.md) | 2026-12-25 | ~5966
+- [Estate and inheritance tax](regras-eua/estate-and-inheritance-tax-951b.md) | 2026-12-25 | ~10626
+- [Estate planning](regras-eua/estate-planning-ac13.md) | 2026-09-18 | ~16065
+- [Estimated tax](regras-eua/estimated-tax-dbbd.md) | 2026-05-29 | ~2816
+- [Expected Family Contribution](regras-eua/expected-family-contribution-98ae.md) | 2026-11-29 | ~2192
+- [Facing end of life](regras-eua/facing-end-of-life-784f.md) | 2026-03-23 | ~5998
+- [Family strategic planning](regras-eua/family-strategic-planning-719f.md) | 2026-11-26 | ~5287
+- [Federal tax credits for individuals](regras-eua/federal-tax-credits-for-individuals-6326.md) | 2023-10-01 | ~1682
+- [Fiduciary transfers](regras-eua/fiduciary-transfers-3c5d.md) | 2026-02-18 | ~2217
+- [Flexible spending arrangement](regras-eua/flexible-spending-arrangement-546a.md) | 2026-12-26 | ~2465
+- [Flood insurance](regras-eua/flood-insurance-aec4.md) | 2025-07-06 | ~146
+- [Foreign tax credit](regras-eua/foreign-tax-credit-c2b8.md) | 2026-11-26 | ~2576
+- [G Fund](regras-eua/g-fund-d204.md) | 2026-08-08 | ~1370
+- [Generation-skipping transfer tax](regras-eua/generation-skipping-transfer-tax-e972.md) | 2026-12-25 | ~360
+- [Gift tax](regras-eua/gift-tax-b930.md) | 2026-12-25 | ~4979
+- [Glide paths](regras-eua/glide-paths-2a1b.md) | 2026-11-29 | ~5457
+- [Health savings account](regras-eua/health-savings-account-d48c.md) | 2026-12-26 | ~23006
+- [High deductible health plan](regras-eua/high-deductible-health-plan-d74b.md) | 2026-12-25 | ~3347
+- [Highly compensated employee](regras-eua/highly-compensated-employee-506d.md) | 2026-12-26 | ~874
+- [Homeowner's insurance](regras-eua/homeowner-s-insurance-9862.md) | 2025-07-08 | ~2433
+- [How to campaign for a better 401(k) plan](regras-eua/how-to-campaign-for-a-better-401-k-plan-a878.md) | 2026-12-02 | ~2912
+- [How to campaign for a better 403(b) plan](regras-eua/how-to-campaign-for-a-better-403-b-plan-3e0b.md) | 2026-11-29 | ~2391
+- [HSA veterans benefits](regras-eua/hsa-veterans-benefits-79aa.md) | 2025-12-17 | ~1779
+- [I Fund](regras-eua/i-fund-1b46.md) | 2026-11-02 | ~1325
+- [I savings bonds](regras-eua/i-savings-bonds-38b9.md) | 2026-06-17 | ~6185
+- [Income in respect of a decedent](regras-eua/income-in-respect-of-a-decedent-e675.md) | 2024-05-14 | ~819
+- [Income-Related Monthly Adjustment Amount (IRMAA)](regras-eua/income-related-monthly-adjustment-amount-irmaa-0593.md) | 2026-02-26 | ~5989
+- [Individual Retirement Annuity](regras-eua/individual-retirement-annuity-1192.md) | 2026-01-05 | ~2290
+- [Individual Retirement Arrangement](regras-eua/individual-retirement-arrangement-ac05.md) | 2026-12-26 | ~11915
+- [Inheriting a Roth IRA](regras-eua/inheriting-a-roth-ira-b373.md) | 2026-11-03 | ~5875
+- [Inheriting an IRA](regras-eua/inheriting-an-ira-162b.md) | 2026-11-03 | ~7507
+- [Investing FAQ for the Bogleheads® forum](regras-eua/investing-faq-for-the-bogleheads-forum-7f5e.md) | 2026-12-26 | ~8195
+- [IRA recharacterization](regras-eua/ira-recharacterization-472e.md) | 2026-01-25 | ~1176
+- [IRA rollovers and transfers](regras-eua/ira-rollovers-and-transfers-29ae.md) | 2026-01-07 | ~3058
+- [IRS tax statistics](regras-eua/irs-tax-statistics-9fd6.md) | 2021-02-21 | ~386
+- [Keogh plan](regras-eua/keogh-plan-e1b7.md) | 2026-03-05 | ~635
+- [Kiddie tax](regras-eua/kiddie-tax-c6e3.md) | 2026-12-26 | ~2300
+- [Landlords' insurance](regras-eua/landlords-insurance-7435.md) | 2025-07-06 | ~284
+- [Letter of instruction](regras-eua/letter-of-instruction-bb33.md) | 2026-11-08 | ~5195
+- [Liability insurance](regras-eua/liability-insurance-1981.md) | 2025-07-06 | ~138
+- [List of estate planning terms](regras-eua/list-of-estate-planning-terms-5af2.md) | 2025-08-16 | ~1467
+- [List of state departments of revenue](regras-eua/list-of-state-departments-of-revenue-770e.md) | 2024-08-20 | ~568
+- [Long-term care insurance](regras-eua/long-term-care-insurance-d5f1.md) | 2026-11-29 | ~4762
+- [Lump sum vs pension](regras-eua/lump-sum-vs-pension-1cb8.md) | 2026-11-26 | ~3551
+- [Managing a windfall](regras-eua/managing-a-windfall-7f20.md) | 2026-12-26 | ~10977
+- [Marginal tax rate](regras-eua/marginal-tax-rate-0d27.md) | 2026-12-26 | ~6796
+- [Master limited partnership](regras-eua/master-limited-partnership-d6ab.md) | 2026-05-08 | ~1461
+- [Medical spending in retirement](regras-eua/medical-spending-in-retirement-5830.md) | 2026-11-26 | ~7477
+- [Medicare](regras-eua/medicare-7d4a.md) | 2026-11-29 | ~6672
+- [Mega-backdoor Roth](regras-eua/mega-backdoor-roth-271e.md) | 2026-12-26 | ~8686
+- [Military finances](regras-eua/military-finances-f10a.md) | 2026-12-26 | ~4987
+- [Net unrealized appreciation](regras-eua/net-unrealized-appreciation-c84b.md) | 2026-05-12 | ~994
+- [Non-deductible traditional IRA](regras-eua/non-deductible-traditional-ira-3e77.md) | 2026-12-26 | ~10739
+- [Non-qualified dividends](regras-eua/non-qualified-dividends-18a5.md) | 2026-02-13 | ~745
+- [Non-qualified retirement plan](regras-eua/non-qualified-retirement-plan-7820.md) | 2025-07-09 | ~396
+- [Outline of state 529 plans](regras-eua/outline-of-state-529-plans-5d61.md) | 2026-02-26 | ~179
+- [Outline of tax law changes](regras-eua/outline-of-tax-law-changes-3b09.md) | 2026-05-25 | ~750
+- [Passive foreign investment company](regras-eua/passive-foreign-investment-company-be77.md) | 2026-08-26 | ~4960
+- [Passively managing individual stocks](regras-eua/passively-managing-individual-stocks-a8ce.md) | 2026-09-17 | ~9259
+- [Paying a tax cost to switch funds](regras-eua/paying-a-tax-cost-to-switch-funds-2227.md) | 2022-03-13 | ~1865
+- [Payroll - cafeteria plan deductions](regras-eua/payroll-cafeteria-plan-deductions-7daf.md) | 2026-12-26 | ~3366
+- [Payroll - FICA tax deductions](regras-eua/payroll-fica-tax-deductions-0b30.md) | 2026-12-26 | ~2912
+- [Payroll deductions](regras-eua/payroll-deductions-a29c.md) | 2023-10-01 | ~1350
+- [Placing cash needs in a tax-advantaged account](regras-eua/placing-cash-needs-in-a-tax-advantaged-account-8006.md) | 2026-09-14 | ~1758
+- [Planning for disabled adult children](regras-eua/planning-for-disabled-adult-children-0d97.md) | 2026-09-14 | ~21610
+- [Power of Attorney](regras-eua/power-of-attorney-3823.md) | 2026-05-19 | ~2412
+- [Private mortgage insurance](regras-eua/private-mortgage-insurance-1f69.md) | 2025-07-06 | ~180
+- [Probate](regras-eua/probate-6c7c.md) | 2026-05-19 | ~6351
+- [Professional insurance](regras-eua/professional-insurance-2683.md) | 2025-07-06 | ~365
+- [Progressive tax](regras-eua/progressive-tax-bfde.md) | 2026-03-24 | ~1798
+- [Qualified charitable distributions](regras-eua/qualified-charitable-distributions-f896.md) | 2026-12-26 | ~3867
+- [Qualified dividend](regras-eua/qualified-dividend-a2f3.md) | 2026-03-21 | ~1749
+- [Qualified retirement plan](regras-eua/qualified-retirement-plan-714e.md) | 2025-07-09 | ~350
+- [Reinvesting dividends in a taxable account](regras-eua/reinvesting-dividends-in-a-taxable-account-e9a6.md) | 2023-12-12 | ~1559
+- [Renters' insurance](regras-eua/renters-insurance-e518.md) | 2025-07-08 | ~227
+- [Required Minimum Distribution](regras-eua/required-minimum-distribution-63e2.md) | 2026-05-25 | ~16542
+- [Retirement account at a former employer](regras-eua/retirement-account-at-a-former-employer-ded5.md) | 2026-05-12 | ~7963
+- [Retirement plan analysis (math)](regras-eua/retirement-plan-analysis-math-6644.md) | 2025-04-16 | ~3975
+- [Return of capital distribution](regras-eua/return-of-capital-distribution-f29f.md) | 2026-05-12 | ~934
+- [Rollover IRA](regras-eua/rollover-ira-3da6.md) | 2026-11-18 | ~956
+- [Roth conversion](regras-eua/roth-conversion-d655.md) | 2026-10-12 | ~10543
+- [Roth IRA as an emergency fund](regras-eua/roth-ira-as-an-emergency-fund-2c50.md) | 2026-12-26 | ~6266
+- [Roth IRA](regras-eua/roth-ira-bcf3.md) | 2026-12-26 | ~8449
+- [Rule of 55](regras-eua/rule-of-55-5c9e.md) | 2026-07-19 | ~1896
+- [Salary Reduction Simplified Employee Pension Plan](regras-eua/salary-reduction-simplified-employee-pension-plan-5fea.md) | 2025-07-09 | ~461
+- [Saver's credit](regras-eua/saver-s-credit-4f7b.md) | 2026-12-26 | ~1656
+- [Saver's match](regras-eua/saver-s-match-fcda.md) | 2026-12-26 | ~1289
+- [Self directed brokerage account](regras-eua/self-directed-brokerage-account-01ca.md) | 2026-03-24 | ~731
+- [SEP](regras-eua/sep-492c.md) | 2026-12-27 | ~2087
+- [Setting up a 401(k) plan](regras-eua/setting-up-a-401-k-plan-245a.md) | 2026-09-25 | ~7889
+- [SIMPLE IRA](regras-eua/simple-ira-e37f.md) | 2026-12-27 | ~2161
+- [Social Security - computing a Primary Insurance Amount](regras-eua/social-security-computing-a-primary-insurance-amount-80f3.md) | 2026-04-09 | ~2006
+- [Social Security as an investment](regras-eua/social-security-as-an-investment-f6a4.md) | 2026-05-11 | ~3799
+- [Social Security payment deductions](regras-eua/social-security-payment-deductions-75f4.md) | 2026-04-09 | ~3442
+- [Social Security: member contributions](regras-eua/social-security-member-contributions-aa4f.md) | 2026-10-03 | ~1055
+- [Social Security](regras-eua/social-security-1bc1.md) | 2026-12-27 | ~8818
+- [Solo 401(k) plan](regras-eua/solo-401-k-plan-f94d.md) | 2026-12-27 | ~5189
+- [Specific identification of shares](regras-eua/specific-identification-of-shares-6ae7.md) | 2026-10-13 | ~2577
+- [Split-interest gifts](regras-eua/split-interest-gifts-f70e.md) | 2026-02-23 | ~663
+- [State income taxes](regras-eua/state-income-taxes-a67a.md) | 2026-12-27 | ~20805
+- [Step-up in basis](regras-eua/step-up-in-basis-797a.md) | 2026-08-26 | ~947
+- [Stretch IRA](regras-eua/stretch-ira-9ec4.md) | 2026-03-30 | ~5349
+- [Substantially equal periodic payments](regras-eua/substantially-equal-periodic-payments-f285.md) | 2026-03-21 | ~2030
+- [Tax analysis (math)](regras-eua/tax-analysis-math-42c2.md) | 2026-12-27 | ~3868
+- [Tax basics](regras-eua/tax-basics-b979.md) | 2026-11-11 | ~5541
+- [Tax estimation tools](regras-eua/tax-estimation-tools-5558.md) | 2026-11-29 | ~4270
+- [Tax gain harvesting](regras-eua/tax-gain-harvesting-4e2e.md) | 2026-11-29 | ~2090
+- [Tax loss harvesting](regras-eua/tax-loss-harvesting-2520.md) | 2026-05-26 | ~6844
+- [Tax news sources](regras-eua/tax-news-sources-30ee.md) | 2025-12-24 | ~345
+- [Tax-adjusted asset allocation](regras-eua/tax-adjusted-asset-allocation-1c31.md) | 2026-05-08 | ~3622
+- [Tax-efficient fund placement](regras-eua/tax-efficient-fund-placement-0d31.md) | 2026-11-26 | ~9246
+- [Tax-managed fund comparison](regras-eua/tax-managed-fund-comparison-7a66.md) | 2025-07-05 | ~2486
+- [Taxable account](regras-eua/taxable-account-ba5f.md) | 2026-10-08 | ~7528
+- [Taxable equivalent yield (math)](regras-eua/taxable-equivalent-yield-math-625e.md) | 2025-04-16 | ~2606
+- [Taxable equivalent yield](regras-eua/taxable-equivalent-yield-3d12.md) | 2023-07-25 | ~1994
+- [Taxation as a US person living abroad](regras-eua/taxation-as-a-us-person-living-abroad-307a.md) | 2026-12-27 | ~10755
+- [Taxation of Social Security benefits](regras-eua/taxation-of-social-security-benefits-2d41.md) | 2026-12-27 | ~4845
+- [Thrift Savings Plan](regras-eua/thrift-savings-plan-f544.md) | 2026-03-03 | ~3962
+- [Timing of transactions to reduce taxes](regras-eua/timing-of-transactions-to-reduce-taxes-cc34.md) | 2026-11-27 | ~2029
+- [Title insurance](regras-eua/title-insurance-e69e.md) | 2025-07-06 | ~255
+- [Traditional IRA](regras-eua/traditional-ira-0468.md) | 2026-12-27 | ~4136
+- [Traditional versus Roth examples](regras-eua/traditional-versus-roth-examples-23ac.md) | 2026-05-25 | ~2951
+- [Traditional versus Roth](regras-eua/traditional-versus-roth-d912.md) | 2026-11-26 | ~19140
+- [Trusts](regras-eua/trusts-e473.md) | 2026-11-29 | ~14984
+- [TSP and 401(k) contrasts](regras-eua/tsp-and-401-k-contrasts-6596.md) | 2026-01-25 | ~1105
+- [TSP estate planning](regras-eua/tsp-estate-planning-436a.md) | 2026-01-24 | ~2511
+- [TSP Lifecycle funds](regras-eua/tsp-lifecycle-funds-db82.md) | 2026-03-05 | ~1717
+- [TSP Modernization Act of 2017](regras-eua/tsp-modernization-act-of-2017-9f9e.md) | 2026-12-27 | ~676
+- [TSP transfers and rollovers](regras-eua/tsp-transfers-and-rollovers-8308.md) | 2024-10-15 | ~1608
+- [TSP withdrawals](regras-eua/tsp-withdrawals-06ec.md) | 2025-08-27 | ~2291
+- [Umbrella insurance](regras-eua/umbrella-insurance-dd27.md) | 2026-03-06 | ~602
+- [US tax pitfalls for a US person living abroad](regras-eua/us-tax-pitfalls-for-a-us-person-living-abroad-beec.md) | 2026-11-20 | ~19625
+- [Vanguard Charitable Endowment Program](regras-eua/vanguard-charitable-endowment-program-d8ae.md) | 2025-06-19 | ~1363
+- [Vanguard Coverdell Education Savings Account](regras-eua/vanguard-coverdell-education-savings-account-7042.md) | 2025-12-27 | ~462
+- [WA Cares Fund](regras-eua/wa-cares-fund-1d73.md) | 2026-02-06 | ~803
+- [Wash sale](regras-eua/wash-sale-6c1d.md) | 2026-08-01 | ~4431
+- [Wealth transfer insurance](regras-eua/wealth-transfer-insurance-4d3c.md) | 2026-12-27 | ~842
+- [Workers' compensation insurance](regras-eua/workers-compensation-insurance-75ad.md) | 2026-02-26 | ~282

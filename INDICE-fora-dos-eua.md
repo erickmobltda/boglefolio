@@ -1,0 +1,61 @@
+# fora-dos-eua: 57 artigos, ~263313 tokens
+
+artigo | ultima revisao | tokens estimados
+
+- [Bogleheads® investing start-up kit for non-US investors](fora-dos-eua/bogleheads-investing-start-up-kit-for-non-us-investors-6686.md) | 2026-09-17 | ~4191
+- [Bogleheads® investment philosophy for non-US investors](fora-dos-eua/bogleheads-investment-philosophy-for-non-us-investors-07e3.md) | 2026-09-17 | ~5762
+- [Bond basics for non-US investors](fora-dos-eua/bond-basics-for-non-us-investors-1412.md) | 2026-09-17 | ~4380
+- [Building a non-US Boglehead portfolio](fora-dos-eua/building-a-non-us-boglehead-portfolio-788b.md) | 2026-10-15 | ~5832
+- [Canadian versions of lazy portfolios](fora-dos-eua/canadian-versions-of-lazy-portfolios-624f.md) | 2026-04-25 | ~1542
+- [Cash equivalents for EU investors](fora-dos-eua/cash-equivalents-for-eu-investors-ea38.md) | 2026-11-02 | ~8356
+- [Comparison of accumulating ETFs and distributing ETFs](fora-dos-eua/comparison-of-accumulating-etfs-and-distributing-etfs-5f68.md) | 2026-03-06 | ~3664
+- [Complex non-US portfolios](fora-dos-eua/complex-non-us-portfolios-1d7f.md) | 2026-08-20 | ~1447
+- [Currency risk for non-US investors](fora-dos-eua/currency-risk-for-non-us-investors-101e.md) | 2026-08-25 | ~2386
+- [Domicile](fora-dos-eua/domicile-1dbe.md) | 2026-09-17 | ~4838
+- [EU investing](fora-dos-eua/eu-investing-4027.md) | 2026-09-17 | ~3311
+- [EU non-habitual residence](fora-dos-eua/eu-non-habitual-residence-bf4f.md) | 2026-02-19 | ~2958
+- [FTSE UK indexes](fora-dos-eua/ftse-uk-indexes-d25e.md) | 2026-05-18 | ~896
+- [Getting started for non-US investors](fora-dos-eua/getting-started-for-non-us-investors-6790.md) | 2026-03-05 | ~1128
+- [Investing from Australia](fora-dos-eua/investing-from-australia-6ce3.md) | 2026-03-31 | ~7332
+- [Investing from Belgium](fora-dos-eua/investing-from-belgium-141f.md) | 2026-08-25 | ~8530
+- [Investing from Brazil](fora-dos-eua/investing-from-brazil-9b93.md) | 2026-11-02 | ~9239
+- [Investing from Bulgaria](fora-dos-eua/investing-from-bulgaria-4ae2.md) | 2025-08-25 | ~1813
+- [Investing from Germany](fora-dos-eua/investing-from-germany-c817.md) | 2026-11-29 | ~1287
+- [Investing from India](fora-dos-eua/investing-from-india-013e.md) | 2026-04-07 | ~4475
+- [Investing from Ireland](fora-dos-eua/investing-from-ireland-871c.md) | 2026-09-17 | ~4425
+- [Investing from Italy](fora-dos-eua/investing-from-italy-601e.md) | 2026-11-26 | ~3477
+- [Investing from Japan for US citizens and US permanent residents](fora-dos-eua/investing-from-japan-for-us-citizens-and-us-permanent-residents-cd48.md) | 2026-03-02 | ~1355
+- [Investing from Japan](fora-dos-eua/investing-from-japan-4105.md) | 2026-11-29 | ~1691
+- [Investing from New Zealand](fora-dos-eua/investing-from-new-zealand-dbfc.md) | 2026-01-14 | ~2858
+- [Investing from outside of the US](fora-dos-eua/investing-from-outside-of-the-us-0fd7.md) | 2026-09-17 | ~2468
+- [Investing from Singapore](fora-dos-eua/investing-from-singapore-357b.md) | 2026-03-31 | ~5505
+- [Investing from Spain](fora-dos-eua/investing-from-spain-3da9.md) | 2026-05-07 | ~1946
+- [Investing from the Netherlands](fora-dos-eua/investing-from-the-netherlands-d3ff.md) | 2026-08-25 | ~4643
+- [Investing from the UK for US citizens and US permanent residents](fora-dos-eua/investing-from-the-uk-for-us-citizens-and-us-permanent-residents-a494.md) | 2026-12-28 | ~15040
+- [Investing from the UK](fora-dos-eua/investing-from-the-uk-48a8.md) | 2026-12-28 | ~16810
+- [Investment trusts](fora-dos-eua/investment-trusts-768a.md) | 2026-03-06 | ~4612
+- [List of non-US domiciled ETFs](fora-dos-eua/list-of-non-us-domiciled-etfs-f4b4.md) | 2026-08-24 | ~1300
+- [List of Taiwan exchange traded funds](fora-dos-eua/list-of-taiwan-exchange-traded-funds-60f4.md) | 2025-06-28 | ~1202
+- [My portfolio: seeking advice](fora-dos-eua/my-portfolio-seeking-advice-f6a6.md) | 2026-03-06 | ~3106
+- [Non-US frequently asked questions](fora-dos-eua/non-us-frequently-asked-questions-f600.md) | 2026-03-21 | ~396
+- [Non-US investor's guide to navigating US tax traps](fora-dos-eua/non-us-investor-s-guide-to-navigating-us-tax-traps-a733.md) | 2026-08-25 | ~5166
+- [Non-US investors and ETF currencies](fora-dos-eua/non-us-investors-and-etf-currencies-5db5.md) | 2026-11-27 | ~4845
+- [Non-US robo-advisors](fora-dos-eua/non-us-robo-advisors-c59f.md) | 2023-10-01 | ~2831
+- [Nonresident alien investors and Ireland domiciled ETFs](fora-dos-eua/nonresident-alien-investors-and-ireland-domiciled-etfs-4d66.md) | 2026-08-28 | ~8867
+- [Nonresident alien taxation](fora-dos-eua/nonresident-alien-taxation-6e54.md) | 2026-11-26 | ~7895
+- [Nonresident alien's ETF domicile decision table](fora-dos-eua/nonresident-alien-s-etf-domicile-decision-table-56f3.md) | 2026-09-17 | ~6309
+- [Outline of non-US domiciles](fora-dos-eua/outline-of-non-us-domiciles-9070.md) | 2026-11-27 | ~518
+- [Pensions in Ireland](fora-dos-eua/pensions-in-ireland-3fe8.md) | 2026-03-06 | ~4389
+- [Real estate investment trusts for non-US investors](fora-dos-eua/real-estate-investment-trusts-for-non-us-investors-9d31.md) | 2026-03-06 | ~3713
+- [Sharia investing for non-US investors](fora-dos-eua/sharia-investing-for-non-us-investors-f2e3.md) | 2026-02-26 | ~1106
+- [Simple non-US portfolios](fora-dos-eua/simple-non-us-portfolios-fb97.md) | 2026-10-15 | ~2509
+- [Stock asset allocation for non-US investors](fora-dos-eua/stock-asset-allocation-for-non-us-investors-d5a3.md) | 2026-03-20 | ~3261
+- [Taiwan Bogleheads 2013 conference](fora-dos-eua/taiwan-bogleheads-2013-conference-79df.md) | 2026-11-29 | ~850
+- [Taiwan Bogleheads 2015 conference](fora-dos-eua/taiwan-bogleheads-2015-conference-af67.md) | 2026-11-27 | ~1918
+- [TOPIX indices](fora-dos-eua/topix-indices-aeec.md) | 2026-03-04 | ~1376
+- [UK abbreviations and acronyms](fora-dos-eua/uk-abbreviations-and-acronyms-1206.md) | 2026-09-16 | ~6635
+- [UK Individual Savings Accounts](fora-dos-eua/uk-individual-savings-accounts-cfc4.md) | 2026-12-28 | ~2425
+- [UK personal pensions](fora-dos-eua/uk-personal-pensions-6106.md) | 2026-12-28 | ~8674
+- [UK-reporting US ETFs not included in the main listing](fora-dos-eua/uk-reporting-us-etfs-not-included-in-the-main-listing-d9f2.md) | 2026-12-14 | ~11683
+- [US domiciled ETFs that are UK HMRC reporting funds](fora-dos-eua/us-domiciled-etfs-that-are-uk-hmrc-reporting-funds-9ca2.md) | 2026-12-07 | ~9022
+- [US tax pitfalls for a non-US person moving to the US](fora-dos-eua/us-tax-pitfalls-for-a-non-us-person-moving-to-the-us-831b.md) | 2026-11-25 | ~15120

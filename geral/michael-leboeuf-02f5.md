@@ -1,0 +1,26 @@
+---
+titulo: "Michael LeBoeuf"
+fonte: "https://www.bogleheads.org/wiki/Michael_LeBoeuf"
+revisado_em: "2026-04-16"
+licenca: "CC BY-SA 4.0"
+categorias: ["bogleheads authors"]
+---
+
+# Michael LeBoeuf
+
+**Michael LeBoeuf** is a bogleheads.org [reading list](../geral/suggested-reading-13d5.md) author.
+
+> Michael LeBoeuf, Ph.D. (Paradise Valley, AZ) is an internationally published author, and professional speaker. His eight books have sold almost two million copies, been translated into more than a dozen languages and adapted to produce 17 audio and video programs. He has been interviewed on hundreds of radio and television talk shows including "The CBS Evening News", "Oprah," and "Good Morning America." For 20 years, Michael was a professor of management at the University of New Orleans, retiring as professor emeritus at age 47 in 1989. His books include: *How to Win Customers and Keep Them for Life*, *The Millionaire in You*, *Working Smart*, *The Perfect Business*, *The Greatest Management Principle in the World*, and *[The Bogleheads' Guide to Investing](../geral/bogleheads-guide-to-investing-6710.md)*.
+
+## Books
+
+- *[Working Smart](https://www.bogleheads.org/wiki/Special%3ABookSources/978-0-446-95273-6)* (1980)
+- *[The Greatest Management Principle in the World](https://www.bogleheads.org/wiki/Special%3ABookSources/978-0-425-11397-4)* (1989)
+- *[The Perfect Business](https://www.bogleheads.org/wiki/Special%3ABookSources/978-0-684-83345-3)* (1997)
+- *[How to Win Customers and Keep Them for Life](https://www.bogleheads.org/wiki/Special%3ABookSources/978-0-425-17501-9)* (2000)
+- *[The Millionaire in You](https://www.bogleheads.org/wiki/Special%3ABookSources/978-0-609-61006-0)* (2002)
+- *[The Bogleheads' Guide to Investing](../geral/bogleheads-guide-to-investing-6710.md)* (2006, second edition 2014)
+
+## External links
+
+- [If I knew then what I know now](https://www.bogleheads.org/blog/2016/12/02/if-i-knew-then-what-i-know-now/), Bogleheads blog guest post, December 2, 2016.

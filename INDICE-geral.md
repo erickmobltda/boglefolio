@@ -1,0 +1,502 @@
+# geral: 498 artigos, ~1004317 tokens
+
+artigo | ultima revisao | tokens estimados
+
+- [7702 private pension](geral/7702-private-pension-5654.md) | 2025-09-12 | ~1011
+- [A Thanksgiving to Remember](geral/a-thanksgiving-to-remember-0676.md) | 2026-01-17 | ~3816
+- [Abbreviations and acronyms](geral/abbreviations-and-acronyms-7db0.md) | 2026-08-20 | ~10064
+- [Accounts for children](geral/accounts-for-children-1d37.md) | 2026-11-29 | ~3547
+- [Accuracy of the CPI](geral/accuracy-of-the-cpi-57e1.md) | 2026-02-21 | ~1981
+- [Acquired fund fees and expenses](geral/acquired-fund-fees-and-expenses-0cd4.md) | 2025-10-06 | ~656
+- [All About Asset Allocation](geral/all-about-asset-allocation-f086.md) | 2026-02-24 | ~1286
+- [Allan G. Timmermann](geral/allan-g-timmermann-134c.md) | 2026-04-15 | ~268
+- [Alok Kumar](geral/alok-kumar-da83.md) | 2026-04-15 | ~207
+- [Alternative asset class](geral/alternative-asset-class-eaa5.md) | 2025-07-08 | ~285
+- [Alternative indices](geral/alternative-indices-17b4.md) | 2026-02-20 | ~1586
+- [Amortization based withdrawal formulas](geral/amortization-based-withdrawal-formulas-6cef.md) | 2026-03-24 | ~1187
+- [Andrew Ang](geral/andrew-ang-9e9f.md) | 2026-04-15 | ~272
+- [Andrew Lo](geral/andrew-lo-4d59.md) | 2026-07-23 | ~409
+- [Annuity](geral/annuity-778f.md) | 2026-03-06 | ~1179
+- [Approximating total international stock market](geral/approximating-total-international-stock-market-0a2b.md) | 2026-03-10 | ~2066
+- [Approximating total stock market](geral/approximating-total-stock-market-f938.md) | 2026-03-10 | ~1351
+- [Approximating Vanguard target date funds](geral/approximating-vanguard-target-date-funds-29bb.md) | 2026-03-10 | ~6009
+- [Asking bond questions](geral/asking-bond-questions-e2e8.md) | 2026-04-16 | ~635
+- [Asking portfolio questions](geral/asking-portfolio-questions-9ff1.md) | 2026-03-17 | ~2133
+- [Assessing risk tolerance](geral/assessing-risk-tolerance-0818.md) | 2026-03-30 | ~4002
+- [Asset allocation in multiple accounts](geral/asset-allocation-in-multiple-accounts-cc4e.md) | 2026-10-13 | ~10342
+- [Asset allocation](geral/asset-allocation-aced.md) | 2026-08-01 | ~8180
+- [Asset class](geral/asset-class-7c4c.md) | 2025-07-08 | ~298
+- [Asset Dedication](geral/asset-dedication-6702.md) | 2026-08-19 | ~1647
+- [Asset-backed securities](geral/asset-backed-securities-9302.md) | 2026-04-24 | ~3326
+- [Aswath Damodaran](geral/aswath-damodaran-e724.md) | 2026-04-25 | ~321
+- [Authorized participants](geral/authorized-participants-895c.md) | 2026-03-06 | ~380
+- [Auto insurance](geral/auto-insurance-e8f2.md) | 2025-07-06 | ~154
+- [Average net assets](geral/average-net-assets-db1d.md) | 2026-03-21 | ~1287
+- [Balanced fund](geral/balanced-fund-18f2.md) | 2026-05-08 | ~3353
+- [Banker's acceptance](geral/banker-s-acceptance-a1bd.md) | 2026-11-26 | ~1097
+- [Barbell strategy](geral/barbell-strategy-15d1.md) | 2026-03-18 | ~409
+- [Bear market](geral/bear-market-e5df.md) | 2025-07-08 | ~773
+- [Behavioral pitfalls](geral/behavioral-pitfalls-5cca.md) | 2026-09-18 | ~4963
+- [Berk A. Sensoy](geral/berk-a-sensoy-d4eb.md) | 2026-04-15 | ~214
+- [Bid/ask spread](geral/bid-ask-spread-c5d3.md) | 2026-03-30 | ~505
+- [Bill Schultheis](geral/bill-schultheis-bb9d.md) | 2026-04-16 | ~413
+- [Bitcoin](geral/bitcoin-42bd.md) | 2026-05-07 | ~3111
+- [BlackRock iShares](geral/blackrock-ishares-0769.md) | 2026-05-08 | ~1361
+- [Block trade](geral/block-trade-441e.md) | 2025-07-08 | ~120
+- [Bloomberg US Aggregate Bond Index](geral/bloomberg-us-aggregate-bond-index-e199.md) | 2026-02-23 | ~894
+- [Bogleheads YouTube channel](geral/bogleheads-youtube-channel-19c1.md) | 2026-11-26 | ~807
+- [Bogleheads' Guide To Investing](geral/bogleheads-guide-to-investing-6710.md) | 2026-08-19 | ~2305
+- [Bogleheads' Guide to Retirement Planning](geral/bogleheads-guide-to-retirement-planning-7064.md) | 2026-09-14 | ~3700
+- [Bogleheads® blog](geral/bogleheads-blog-8f3e.md) | 2025-09-23 | ~128
+- [Bogleheads® Conference history](geral/bogleheads-conference-history-efc1.md) | 2026-08-16 | ~3541
+- [Bogleheads® Conferences](geral/bogleheads-conferences-11cd.md) | 2026-11-29 | ~6342
+- [Bogleheads® contests](geral/bogleheads-contests-472f.md) | 2026-04-25 | ~629
+- [Bogleheads® debates](geral/bogleheads-debates-2c9f.md) | 2026-05-12 | ~2164
+- [Bogleheads® financial literacy project](geral/bogleheads-financial-literacy-project-886c.md) | 2026-11-29 | ~1560
+- [Bogleheads® investing start-up kit](geral/bogleheads-investing-start-up-kit-cadd.md) | 2026-07-22 | ~3582
+- [Bogleheads® investment philosophy](geral/bogleheads-investment-philosophy-87f0.md) | 2026-09-18 | ~8346
+- [Bogleheads® local chapters](geral/bogleheads-local-chapters-c34e.md) | 2023-02-27 | ~740
+- [Bogleheads® personal finance planning start-up kit](geral/bogleheads-personal-finance-planning-start-up-kit-1503.md) | 2026-02-07 | ~1276
+- [Bogleheads® retirement planning start-up kit](geral/bogleheads-retirement-planning-start-up-kit-4c73.md) | 2026-09-18 | ~2255
+- [Bond basics](geral/bond-basics-fe47.md) | 2026-07-17 | ~7142
+- [Bond market indexing](geral/bond-market-indexing-361a.md) | 2025-11-15 | ~774
+- [Bond pricing](geral/bond-pricing-e671.md) | 2026-10-13 | ~5961
+- [Bond yield](geral/bond-yield-abec.md) | 2026-05-26 | ~2910
+- [Bonds: advanced topics](geral/bonds-advanced-topics-e757.md) | 2026-02-27 | ~3089
+- [Book recommendations and reviews](geral/book-recommendations-and-reviews-73d3.md) | 2026-10-17 | ~6999
+- [Brad M. Barber](geral/brad-m-barber-8e70.md) | 2026-04-15 | ~267
+- [Brigitte C. Madrian](geral/brigitte-c-madrian-6f2b.md) | 2026-04-15 | ~274
+- [Broker](geral/broker-a882.md) | 2026-03-27 | ~2494
+- [Bruce N. Lehmann](geral/bruce-n-lehmann-5ea7.md) | 2026-04-15 | ~229
+- [Buckets of Money](geral/buckets-of-money-21ee.md) | 2026-05-25 | ~2455
+- [Budget models of retirement spending](geral/budget-models-of-retirement-spending-4bd5.md) | 2026-08-22 | ~8841
+- [Burton G. Malkiel](geral/burton-g-malkiel-ab53.md) | 2026-04-25 | ~432
+- [Business development company](geral/business-development-company-a4ce.md) | 2026-05-12 | ~2216
+- [Campbell R. Harvey](geral/campbell-r-harvey-3cd5.md) | 2026-04-22 | ~404
+- [Capitulation](geral/capitulation-bd85.md) | 2025-07-09 | ~672
+- [CAPM - Capital Asset Pricing Model](geral/capm-capital-asset-pricing-model-f8d7.md) | 2026-03-06 | ~2630
+- [Cash drag](geral/cash-drag-836d.md) | 2026-04-11 | ~425
+- [Cash equivalent](geral/cash-equivalent-ade7.md) | 2025-07-09 | ~316
+- [CDs vs bonds](geral/cds-vs-bonds-5599.md) | 2026-11-26 | ~1470
+- [Certificate of deposit](geral/certificate-of-deposit-d011.md) | 2026-11-26 | ~3039
+- [Charles Schwab](geral/charles-schwab-a896.md) | 2026-03-30 | ~1260
+- [Christopher R. Blake](geral/christopher-r-blake-b43a.md) | 2026-04-15 | ~268
+- [Classic Bernstein](geral/classic-bernstein-26de.md) | 2026-04-25 | ~522
+- [Clemens Sialm](geral/clemens-sialm-79ee.md) | 2026-04-21 | ~275
+- [Closed-end funds](geral/closed-end-funds-142a.md) | 2026-11-27 | ~3764
+- [Commercial paper](geral/commercial-paper-f49c.md) | 2026-02-21 | ~2208
+- [Commodities](geral/commodities-6abb.md) | 2026-09-13 | ~2905
+- [Common Sense Investing](geral/common-sense-investing-471f.md) | 2026-10-17 | ~1483
+- [Compare Vanguard international funds](geral/compare-vanguard-international-funds-79ba.md) | 2025-06-22 | ~907
+- [Comparing CDs](geral/comparing-cds-cca1.md) | 2026-05-26 | ~2637
+- [Comparing investments](geral/comparing-investments-5b4a.md) | 2026-09-19 | ~9278
+- [Consumer price index](geral/consumer-price-index-134c.md) | 2026-02-13 | ~421
+- [Convertible bonds](geral/convertible-bonds-415c.md) | 2026-11-24 | ~4896
+- [Convertible security](geral/convertible-security-756d.md) | 2026-03-20 | ~2084
+- [Corporate bonds](geral/corporate-bonds-1c5c.md) | 2026-03-30 | ~1566
+- [Cost matters hypothesis](geral/cost-matters-hypothesis-4b04.md) | 2025-07-09 | ~367
+- [Cowles Commission](geral/cowles-commission-1d6c.md) | 2026-04-12 | ~655
+- [Craig Rowland](geral/craig-rowland-fad6.md) | 2026-04-16 | ~587
+- [Credit cards](geral/credit-cards-1677.md) | 2026-10-19 | ~3107
+- [Credit freeze](geral/credit-freeze-7525.md) | 2026-11-29 | ~3780
+- [Credit score](geral/credit-score-b33d.md) | 2026-01-03 | ~3476
+- [Cross trade](geral/cross-trade-95b5.md) | 2025-07-09 | ~503
+- [Custodial account](geral/custodial-account-eabe.md) | 2026-04-14 | ~2665
+- [Daniel Kahneman](geral/daniel-kahneman-fa8a.md) | 2026-07-25 | ~882
+- [Debt security](geral/debt-security-16b7.md) | 2026-05-03 | ~828
+- [Debt](geral/debt-ac14.md) | 2025-07-09 | ~183
+- [Deposit insurance](geral/deposit-insurance-6082.md) | 2025-07-06 | ~139
+- [Depository Trust & Clearing Corporation](geral/depository-trust-clearing-corporation-2b44.md) | 2025-07-09 | ~231
+- [Derivative](geral/derivative-9556.md) | 2025-07-09 | ~208
+- [Developed market bonds](geral/developed-market-bonds-0a37.md) | 2026-08-21 | ~3498
+- [Dimensional Fund Advisors](geral/dimensional-fund-advisors-ac4f.md) | 2026-11-26 | ~1640
+- [Diversification](geral/diversification-9a00.md) | 2025-07-09 | ~431
+- [Dividend discount model](geral/dividend-discount-model-6509.md) | 2025-07-09 | ~347
+- [Dividend weighted indices](geral/dividend-weighted-indices-ea35.md) | 2026-02-20 | ~522
+- [Dividend](geral/dividend-dc53.md) | 2026-11-29 | ~2154
+- [Dollar-cost averaging](geral/dollar-cost-averaging-5a8a.md) | 2026-05-25 | ~2939
+- [Domestic/international](geral/domestic-international-a439.md) | 2026-05-08 | ~3308
+- [Dreyfus](geral/dreyfus-a8c4.md) | 2025-11-14 | ~1100
+- [Duration - math definitions](geral/duration-math-definitions-72b7.md) | 2026-03-20 | ~2001
+- [E*TRADE](geral/e-trade-b08a.md) | 2025-09-15 | ~567
+- [Early retirement](geral/early-retirement-9e0b.md) | 2026-07-21 | ~1507
+- [Earned income](geral/earned-income-10a6.md) | 2025-07-09 | ~215
+- [Edgar Lawrence Smith](geral/edgar-lawrence-smith-8b83.md) | 2026-04-25 | ~1167
+- [EDGAR](geral/edgar-1fc9.md) | 2025-06-19 | ~1189
+- [Edward Tower](geral/edward-tower-226e.md) | 2026-04-15 | ~361
+- [Edwin J. Elton](geral/edwin-j-elton-d7e5.md) | 2026-04-25 | ~240
+- [Elroy Dimson](geral/elroy-dimson-3f7a.md) | 2026-04-15 | ~300
+- [Emergency fund](geral/emergency-fund-ae7d.md) | 2026-09-18 | ~3409
+- [Emerging market bonds](geral/emerging-market-bonds-699a.md) | 2026-02-13 | ~3646
+- [Emerging market stocks](geral/emerging-market-stocks-9e22.md) | 2026-11-20 | ~2085
+- [Employee Stock Ownership Plan](geral/employee-stock-ownership-plan-0eca.md) | 2025-07-09 | ~183
+- [Equal weighted indices](geral/equal-weighted-indices-6e11.md) | 2026-02-20 | ~1301
+- [Equity-indexed annuity](geral/equity-indexed-annuity-af88.md) | 2026-04-26 | ~4571
+- [Eric Zitzewitz](geral/eric-zitzewitz-d5d5.md) | 2026-04-15 | ~237
+- [ETFs for Bogleheads](geral/etfs-for-bogleheads-1293.md) | 2026-03-10 | ~4941
+- [ETFs vs mutual funds](geral/etfs-vs-mutual-funds-10e9.md) | 2026-02-19 | ~3536
+- [Eugene F. Fama](geral/eugene-f-fama-dda5.md) | 2026-04-25 | ~409
+- [Eurobond](geral/eurobond-a644.md) | 2025-10-02 | ~706
+- [Excess kurtosis](geral/excess-kurtosis-8a6b.md) | 2025-06-20 | ~487
+- [Exchange-traded fund](geral/exchange-traded-fund-475b.md) | 2026-05-08 | ~5517
+- [Expense ratios](geral/expense-ratios-51e2.md) | 2026-11-27 | ~2327
+- [Extended market index fund](geral/extended-market-index-fund-7906.md) | 2026-08-01 | ~2785
+- [Factors (finance)](geral/factors-finance-ad54.md) | 2025-07-09 | ~731
+- [Fair value pricing](geral/fair-value-pricing-d09a.md) | 2026-05-08 | ~1113
+- [Fama and French five-factor model](geral/fama-and-french-five-factor-model-7eb5.md) | 2026-05-07 | ~757
+- [Fama and French three-factor model](geral/fama-and-french-three-factor-model-e59c.md) | 2026-05-12 | ~3945
+- [Fama-French three-factor model analysis](geral/fama-french-three-factor-model-analysis-0526.md) | 2026-04-23 | ~4983
+- [Fannie Mae](geral/fannie-mae-29b5.md) | 2026-03-31 | ~629
+- [FAQ on The Bogleheads® Facebook page](geral/faq-on-the-bogleheads-facebook-page-bd99.md) | 2026-02-10 | ~1317
+- [Fidelity: one stop shop](geral/fidelity-one-stop-shop-3c23.md) | 2026-10-12 | ~6135
+- [Fidelity](geral/fidelity-410d.md) | 2026-01-17 | ~743
+- [Financial planner](geral/financial-planner-0714.md) | 2026-11-09 | ~1933
+- [Financial planning](geral/financial-planning-c98d.md) | 2026-09-18 | ~3988
+- [Financial securities](geral/financial-securities-02f5.md) | 2026-04-23 | ~2432
+- [Financial websites and blogs](geral/financial-websites-and-blogs-c51c.md) | 2026-09-15 | ~2898
+- [Fixed annuity](geral/fixed-annuity-1f66.md) | 2026-08-24 | ~2349
+- [Fixed income](geral/fixed-income-7d39.md) | 2026-05-03 | ~511
+- [Floating rate bonds](geral/floating-rate-bonds-cd18.md) | 2026-11-29 | ~2903
+- [Frank J. Fabozzi](geral/frank-j-fabozzi-6e13.md) | 2026-04-25 | ~406
+- [Freddie Mac](geral/freddie-mac-4c15.md) | 2026-03-31 | ~671
+- [Free-float methodology](geral/free-float-methodology-2074.md) | 2025-07-09 | ~316
+- [Frontier market stocks](geral/frontier-market-stocks-0e3c.md) | 2026-11-20 | ~2859
+- [FTSE Group](geral/ftse-group-4e9a.md) | 2026-02-22 | ~188
+- [Fund of funds](geral/fund-of-funds-f1b0.md) | 2026-11-26 | ~1209
+- [Fundamental indices](geral/fundamental-indices-0593.md) | 2026-02-20 | ~891
+- [Futures](geral/futures-965d.md) | 2026-03-31 | ~395
+- [George Comer](geral/george-comer-67c7.md) | 2026-04-15 | ~204
+- [George J. Jiang](geral/george-j-jiang-da77.md) | 2026-04-15 | ~191
+- [George Upham Sauter](geral/george-upham-sauter-90b0.md) | 2026-04-14 | ~1529
+- [Getting started](geral/getting-started-76e7.md) | 2026-09-18 | ~1490
+- [Global fund](geral/global-fund-4192.md) | 2025-07-09 | ~218
+- [GNMA](geral/gnma-8040.md) | 2026-11-26 | ~549
+- [GnuCash](geral/gnucash-6101.md) | 2026-04-23 | ~3798
+- [Gold](geral/gold-c576.md) | 2026-05-07 | ~868
+- [Government agency bonds](geral/government-agency-bonds-be67.md) | 2026-11-02 | ~2652
+- [Graham 75-25 rule](geral/graham-75-25-rule-a259.md) | 2025-07-08 | ~926
+- [Grok's tips](geral/grok-s-tips-d004.md) | 2026-04-25 | ~760
+- [Gummy-stuff](geral/gummy-stuff-8708.md) | 2025-06-19 | ~238
+- [Gur Huberman](geral/gur-huberman-7645.md) | 2026-04-15 | ~218
+- [Harry M. Kat](geral/harry-m-kat-5229.md) | 2026-04-15 | ~126
+- [Harry M. Markowitz](geral/harry-m-markowitz-6668.md) | 2026-04-25 | ~518
+- [Hedge fund](geral/hedge-fund-aefa.md) | 2026-03-21 | ~2879
+- [Henri Servaes](geral/henri-servaes-7cfd.md) | 2026-04-15 | ~264
+- [HIFO](geral/hifo-862e.md) | 2026-03-30 | ~205
+- [High yield bonds](geral/high-yield-bonds-3502.md) | 2026-05-03 | ~1948
+- [Historical and expected returns](geral/historical-and-expected-returns-4127.md) | 2026-11-26 | ~2270
+- [Household budgeting](geral/household-budgeting-6683.md) | 2026-03-06 | ~2197
+- [How much do you lose by missing the best days of the stock market?](geral/how-much-do-you-lose-by-missing-the-best-days-of-the-stock-market-930c.md) | 2022-12-29 | ~5429
+- [How much do you lose to annual fees after many years?](geral/how-much-do-you-lose-to-annual-fees-after-many-years-96da.md) | 2026-02-19 | ~3499
+- [How to build a lazy portfolio](geral/how-to-build-a-lazy-portfolio-cd08.md) | 2026-03-30 | ~7386
+- [How to use Morningstar growth charts](geral/how-to-use-morningstar-growth-charts-9978.md) | 2026-02-26 | ~600
+- [Human capital](geral/human-capital-a7c8.md) | 2026-10-13 | ~895
+- [I Bonds vs TIPS](geral/i-bonds-vs-tips-d194.md) | 2026-07-17 | ~2951
+- [Immediate fixed annuity](geral/immediate-fixed-annuity-4f66.md) | 2026-03-22 | ~7008
+- [Immediate variable annuity](geral/immediate-variable-annuity-1343.md) | 2026-03-30 | ~2550
+- [Importance of saving early](geral/importance-of-saving-early-c340.md) | 2026-11-26 | ~1087
+- [Importance of saving rate](geral/importance-of-saving-rate-a1dc.md) | 2024-11-21 | ~2317
+- [Index fund](geral/index-fund-b222.md) | 2026-09-18 | ~5202
+- [Index funds and ETFs outside of the US](geral/index-funds-and-etfs-outside-of-the-us-aea1.md) | 2026-09-16 | ~7724
+- [Index to important posts on Morningstar](geral/index-to-important-posts-on-morningstar-bfae.md) | 2026-03-05 | ~282
+- [Indexing: theory and history](geral/indexing-theory-and-history-034e.md) | 2026-05-08 | ~776
+- [Indexing](geral/indexing-9951.md) | 2026-05-08 | ~2125
+- [Individual bonds vs a bond fund](geral/individual-bonds-vs-a-bond-fund-162d.md) | 2026-10-29 | ~10318
+- [Inflation and retirement spending](geral/inflation-and-retirement-spending-c77d.md) | 2026-11-26 | ~7788
+- [Inflation: definition](geral/inflation-definition-d913.md) | 2026-02-06 | ~1509
+- [Information ratio](geral/information-ratio-0f60.md) | 2025-07-09 | ~433
+- [Insurance float](geral/insurance-float-cbd0.md) | 2025-07-06 | ~131
+- [Insurance theory](geral/insurance-theory-3131.md) | 2026-09-13 | ~5087
+- [Insurance-based investing](geral/insurance-based-investing-3e96.md) | 2026-09-03 | ~4546
+- [Insurance](geral/insurance-e314.md) | 2026-09-18 | ~8366
+- [Intelligent Asset Allocator](geral/intelligent-asset-allocator-55a4.md) | 2026-02-13 | ~675
+- [Interactive Brokers](geral/interactive-brokers-9d35.md) | 2026-02-19 | ~3074
+- [International REITs](geral/international-reits-9603.md) | 2026-11-26 | ~1426
+- [International small cap](geral/international-small-cap-9477.md) | 2026-11-02 | ~1408
+- [Introduction to retirement spending models](geral/introduction-to-retirement-spending-models-312b.md) | 2026-10-13 | ~8788
+- [Investing with a medium-term timeline](geral/investing-with-a-medium-term-timeline-f52d.md) | 2026-09-14 | ~2558
+- [Investment adviser](geral/investment-adviser-43bc.md) | 2026-11-26 | ~3526
+- [Investment management company](geral/investment-management-company-6f76.md) | 2025-06-21 | ~357
+- [Investment policy statement](geral/investment-policy-statement-0741.md) | 2026-09-18 | ~2224
+- [Investment risk management](geral/investment-risk-management-7b9f.md) | 2026-11-27 | ~1801
+- [J. M. Lawson](geral/j-m-lawson-39fa.md) | 2026-04-16 | ~414
+- [Jack L. Treynor](geral/jack-l-treynor-67dc.md) | 2026-04-25 | ~243
+- [James M. Poterba](geral/james-m-poterba-2527.md) | 2026-04-25 | ~270
+- [Jeffrey A. Busse](geral/jeffrey-a-busse-f08d.md) | 2026-04-15 | ~193
+- [Jennifer Huang](geral/jennifer-huang-78f8.md) | 2026-04-15 | ~278
+- [Jim Dahle](geral/jim-dahle-95fe.md) | 2026-09-15 | ~623
+- [John A. Haslem](geral/john-a-haslem-f351.md) | 2026-04-15 | ~186
+- [John Ameriks](geral/john-ameriks-0485.md) | 2026-04-15 | ~264
+- [John B. Shoven](geral/john-b-shoven-885a.md) | 2026-04-25 | ~248
+- [John Bogle biographical information](geral/john-bogle-biographical-information-5740.md) | 2026-04-29 | ~365
+- [John Bogle](geral/john-bogle-f1fb.md) | 2026-09-26 | ~2034
+- [John C. Bogle articles and speeches](geral/john-c-bogle-articles-and-speeches-c6c6.md) | 2024-08-22 | ~502
+- [John Hancock Funds](geral/john-hancock-funds-e255.md) | 2026-08-01 | ~2284
+- [John J. Brennan](geral/john-j-brennan-a783.md) | 2026-04-16 | ~1266
+- [John P. Freeman](geral/john-p-freeman-d3cc.md) | 2026-04-15 | ~176
+- [John Y. Campbell](geral/john-y-campbell-2c23.md) | 2026-04-25 | ~352
+- [Joshua D. Coval](geral/joshua-d-coval-18a4.md) | 2026-04-17 | ~172
+- [Julie R. Agnew](geral/julie-r-agnew-53ba.md) | 2026-04-15 | ~221
+- [K. Geert Rouwenhorst](geral/k-geert-rouwenhorst-821f.md) | 2026-04-15 | ~377
+- [Kenneth R. French](geral/kenneth-r-french-b0ec.md) | 2026-04-25 | ~274
+- [Kent Daniel](geral/kent-daniel-a7c7.md) | 2026-04-15 | ~227
+- [Laddering bonds or CDs](geral/laddering-bonds-or-cds-e29e.md) | 2026-03-01 | ~2691
+- [Larry Swedroe](geral/larry-swedroe-ac61.md) | 2026-07-23 | ~1168
+- [Laura Dogu](geral/laura-dogu-479e.md) | 2026-04-25 | ~588
+- [Lazy portfolios](geral/lazy-portfolios-fdaf.md) | 2026-04-25 | ~3767
+- [Leverage](geral/leverage-b5cb.md) | 2026-04-11 | ~2874
+- [Leveraged and inverse ETFs](geral/leveraged-and-inverse-etfs-6d3c.md) | 2026-11-26 | ~4717
+- [Life insurance](geral/life-insurance-9605.md) | 2026-11-29 | ~6815
+- [Life-cycle finance further reading](geral/life-cycle-finance-further-reading-7331.md) | 2026-05-07 | ~3216
+- [Life-cycle finance](geral/life-cycle-finance-48bb.md) | 2026-05-12 | ~4669
+- [Linear smoothing](geral/linear-smoothing-8981.md) | 2025-12-30 | ~1222
+- [List of John C. Bogle academic papers and articles](geral/list-of-john-c-bogle-academic-papers-and-articles-f03e.md) | 2026-05-28 | ~1784
+- [List of John C. Bogle books](geral/list-of-john-c-bogle-books-859b.md) | 2026-07-24 | ~641
+- [List of John C. Bogle forum posts](geral/list-of-john-c-bogle-forum-posts-1590.md) | 2026-05-27 | ~1500
+- [List of John C. Bogle op-eds](geral/list-of-john-c-bogle-op-eds-30c6.md) | 2026-05-27 | ~1603
+- [List of John C. Bogle speeches](geral/list-of-john-c-bogle-speeches-43ee.md) | 2026-05-27 | ~19306
+- [List of US ETFs](geral/list-of-us-etfs-861d.md) | 2025-11-15 | ~14455
+- [Live It Up Without Outliving Your Money](geral/live-it-up-without-outliving-your-money-0cc9.md) | 2026-02-19 | ~1926
+- [Living below your means](geral/living-below-your-means-5353.md) | 2023-08-15 | ~1061
+- [Long/short investment strategies](geral/long-short-investment-strategies-ab3a.md) | 2026-04-16 | ~363
+- [Lubos Pastor](geral/lubos-pastor-d4bb.md) | 2026-04-15 | ~286
+- [Lucian A. Bebchuk](geral/lucian-a-bebchuk-63de.md) | 2026-04-25 | ~306
+- [Lump-sum investing](geral/lump-sum-investing-e9f4.md) | 2026-03-30 | ~1251
+- [Madsinger monthly reports](geral/madsinger-monthly-reports-1c48.md) | 2026-11-29 | ~945
+- [Main Page](geral/main-page-29b0.md) | 2026-05-19 | ~1583
+- [Management fees and fund distributions](geral/management-fees-and-fund-distributions-e03e.md) | 2026-11-29 | ~1441
+- [Margin](geral/margin-792f.md) | 2026-03-30 | ~901
+- [Mark Grinblatt](geral/mark-grinblatt-0a96.md) | 2026-04-15 | ~222
+- [Market capitalization](geral/market-capitalization-3494.md) | 2025-10-14 | ~528
+- [Market timing](geral/market-timing-6c68.md) | 2025-07-09 | ~620
+- [Market-linked CD](geral/market-linked-cd-a101.md) | 2026-05-07 | ~4219
+- [Martin J. Gruber](geral/martin-j-gruber-c19a.md) | 2026-04-25 | ~278
+- [Massimo Massa](geral/massimo-massa-66f4.md) | 2026-04-15 | ~207
+- [Matching strategy](geral/matching-strategy-12fc.md) | 2026-03-18 | ~1552
+- [Mean reversion](geral/mean-reversion-6317.md) | 2025-06-20 | ~918
+- [Meir Statman](geral/meir-statman-d756.md) | 2026-04-15 | ~317
+- [Mel Lindauer](geral/mel-lindauer-6b6e.md) | 2026-04-16 | ~901
+- [Merrill Edge](geral/merrill-edge-7062.md) | 2026-05-24 | ~832
+- [Michael C. Jensen](geral/michael-c-jensen-cb92.md) | 2026-04-25 | ~291
+- [Michael J. Schill](geral/michael-j-schill-49e0.md) | 2026-04-15 | ~208
+- [Michael LeBoeuf](geral/michael-leboeuf-02f5.md) | 2026-04-16 | ~500
+- [Mid caps](geral/mid-caps-602d.md) | 2025-12-18 | ~470
+- [Mike Piper](geral/mike-piper-d0d8.md) | 2026-09-04 | ~682
+- [Models of spending as retirement progresses](geral/models-of-spending-as-retirement-progresses-465d.md) | 2026-11-20 | ~11617
+- [Modified Adjusted Gross Income](geral/modified-adjusted-gross-income-2c75.md) | 2025-08-21 | ~1612
+- [Momentum investing](geral/momentum-investing-3508.md) | 2025-07-09 | ~307
+- [Money markets](geral/money-markets-6547.md) | 2026-03-05 | ~3694
+- [Morningstar Market Indexes](geral/morningstar-market-indexes-0ef9.md) | 2026-08-17 | ~2813
+- [Mortgage-backed security](geral/mortgage-backed-security-704f.md) | 2026-05-03 | ~1769
+- [Moshe Milevsky](geral/moshe-milevsky-2f04.md) | 2026-07-21 | ~520
+- [MSCI EAFE index](geral/msci-eafe-index-694c.md) | 2026-11-27 | ~443
+- [MSCI](geral/msci-4608.md) | 2025-07-09 | ~216
+- [Municipal bond fund regulation](geral/municipal-bond-fund-regulation-63ef.md) | 2026-01-24 | ~607
+- [Municipal bonds](geral/municipal-bonds-d53c.md) | 2026-05-12 | ~2890
+- [Mutual fund history](geral/mutual-fund-history-1757.md) | 2026-03-09 | ~4571
+- [Mutual fund share split](geral/mutual-fund-share-split-5d3a.md) | 2026-06-25 | ~1773
+- [Mutual fund structure](geral/mutual-fund-structure-cab2.md) | 2024-05-17 | ~1842
+- [Mutual fund turnover ratio](geral/mutual-fund-turnover-ratio-ca65.md) | 2025-08-21 | ~541
+- [Mutual fund](geral/mutual-fund-49ea.md) | 2026-09-18 | ~8356
+- [Mutual funds and fees](geral/mutual-funds-and-fees-1235.md) | 2026-11-27 | ~3661
+- [Mutual funds for Bogleheads](geral/mutual-funds-for-bogleheads-cfdb.md) | 2026-03-20 | ~610
+- [Mutual funds: additional costs](geral/mutual-funds-additional-costs-e8b6.md) | 2026-11-26 | ~2450
+- [Nathan Most](geral/nathan-most-16d7.md) | 2026-07-21 | ~1108
+- [Nellie Liang](geral/nellie-liang-4d4d.md) | 2026-04-25 | ~251
+- [Net asset value](geral/net-asset-value-86c3.md) | 2023-01-08 | ~1900
+- [Net worth](geral/net-worth-0ec2.md) | 2026-03-22 | ~962
+- [News and blogs](geral/news-and-blogs-2cad.md) | 2026-09-15 | ~509
+- [Nicholas C. Barberis](geral/nicholas-c-barberis-1538.md) | 2026-04-25 | ~329
+- [Nicolas P. B. Bollen](geral/nicolas-p-b-bollen-687d.md) | 2026-04-15 | ~214
+- [Noisy market hypothesis](geral/noisy-market-hypothesis-7b20.md) | 2026-03-27 | ~386
+- [Nominal bond](geral/nominal-bond-2d6f.md) | 2026-10-13 | ~328
+- [Northern Funds](geral/northern-funds-d0bf.md) | 2026-11-29 | ~1256
+- [Only Investment Guide](geral/only-investment-guide-7d70.md) | 2026-02-13 | ~915
+- [Option](geral/option-e31d.md) | 2025-07-09 | ~282
+- [Order](geral/order-1d75.md) | 2026-04-11 | ~4236
+- [Ordinary dividend](geral/ordinary-dividend-86fa.md) | 2026-03-22 | ~330
+- [Outline for retired life stage](geral/outline-for-retired-life-stage-6b05.md) | 2026-02-26 | ~312
+- [Outline for starting out life stage](geral/outline-for-starting-out-life-stage-7c97.md) | 2026-02-26 | ~742
+- [Outline of academics](geral/outline-of-academics-2614.md) | 2026-04-11 | ~1337
+- [Outline of asset classes](geral/outline-of-asset-classes-2195.md) | 2026-02-26 | ~1776
+- [Outline of bonds](geral/outline-of-bonds-d58c.md) | 2026-02-26 | ~791
+- [Outline of employer provided retirement plans](geral/outline-of-employer-provided-retirement-plans-5da3.md) | 2026-03-22 | ~745
+- [Outline of ETFs and mutual funds](geral/outline-of-etfs-and-mutual-funds-b75f.md) | 2026-02-26 | ~1222
+- [Outline of financial planning](geral/outline-of-financial-planning-b667.md) | 2026-02-26 | ~1320
+- [Outline of indexing](geral/outline-of-indexing-319e.md) | 2026-02-26 | ~604
+- [Outline of investing](geral/outline-of-investing-ee9a.md) | 2026-02-26 | ~897
+- [Outline of personal retirement plans](geral/outline-of-personal-retirement-plans-5e6b.md) | 2026-02-26 | ~1339
+- [Outline of reference material](geral/outline-of-reference-material-bfe4.md) | 2026-02-26 | ~609
+- [Outline of retirement planning](geral/outline-of-retirement-planning-4f64.md) | 2026-02-28 | ~2568
+- [Outline of stocks](geral/outline-of-stocks-417a.md) | 2026-02-26 | ~597
+- [Outline of tax considerations for investors](geral/outline-of-tax-considerations-for-investors-d94c.md) | 2026-02-26 | ~1103
+- [Owning vs renting](geral/owning-vs-renting-053a.md) | 2026-03-17 | ~5015
+- [P/B](geral/p-b-352f.md) | 2025-07-09 | ~321
+- [P/E](geral/p-e-02d2.md) | 2026-04-11 | ~1947
+- [Passive management](geral/passive-management-4502.md) | 2025-07-09 | ~438
+- [Paul J. Irvine](geral/paul-j-irvine-1b68.md) | 2026-04-15 | ~199
+- [Paying down loans versus investing](geral/paying-down-loans-versus-investing-3a72.md) | 2026-03-06 | ~4580
+- [Peer-to-peer lending](geral/peer-to-peer-lending-f3ad.md) | 2026-04-20 | ~1965
+- [Pentagon Federal Credit Union](geral/pentagon-federal-credit-union-bcee.md) | 2026-03-27 | ~995
+- [Percentage gain and loss](geral/percentage-gain-and-loss-754e.md) | 2026-10-19 | ~2594
+- [Philippe Jorion](geral/philippe-jorion-8a0a.md) | 2026-04-25 | ~268
+- [Pierluigi Balduzzi](geral/pierluigi-balduzzi-daa5.md) | 2026-04-15 | ~307
+- [Portfolio](geral/portfolio-036b.md) | 2025-07-09 | ~301
+- [Posting FAQ for the Bogleheads® forum](geral/posting-faq-for-the-bogleheads-forum-d328.md) | 2026-11-26 | ~1954
+- [Precious metals equity](geral/precious-metals-equity-666e.md) | 2026-02-23 | ~2882
+- [Preferred stock](geral/preferred-stock-c758.md) | 2026-11-02 | ~2772
+- [Preparing for retirement](geral/preparing-for-retirement-e596.md) | 2026-09-18 | ~1661
+- [Prioritizing investments](geral/prioritizing-investments-40c0.md) | 2026-05-07 | ~1728
+- [Prospectus](geral/prospectus-55b3.md) | 2025-06-21 | ~452
+- [Purchase fee](geral/purchase-fee-f394.md) | 2026-01-24 | ~1102
+- [Qualified Longevity Annuity Contract](geral/qualified-longevity-annuity-contract-cded.md) | 2025-12-23 | ~494
+- [Randolph B. Cohen](geral/randolph-b-cohen-40c2.md) | 2026-05-07 | ~196
+- [Real estate investment trust](geral/real-estate-investment-trust-515e.md) | 2026-05-07 | ~4456
+- [Rebalancing](geral/rebalancing-43c9.md) | 2026-05-25 | ~2697
+- [Record retention](geral/record-retention-e055.md) | 2026-03-26 | ~2810
+- [Redemption fee](geral/redemption-fee-9ecc.md) | 2026-11-26 | ~1130
+- [Regression to the mean](geral/regression-to-the-mean-55f4.md) | 2026-02-27 | ~777
+- [Reinsurance](geral/reinsurance-3cf8.md) | 2026-04-14 | ~693
+- [Replacement rate models of retirement spending](geral/replacement-rate-models-of-retirement-spending-6eb3.md) | 2026-05-25 | ~10505
+- [Retirement calculators and spending](geral/retirement-calculators-and-spending-3912.md) | 2026-03-05 | ~1285
+- [Retirement draw-down priority](geral/retirement-draw-down-priority-4861.md) | 2026-10-08 | ~2001
+- [Retirement Income Redesigned](geral/retirement-income-redesigned-f4cb.md) | 2026-08-19 | ~1112
+- [Retirement policy statement](geral/retirement-policy-statement-9b0d.md) | 2026-09-18 | ~822
+- [Retirement risk](geral/retirement-risk-7234.md) | 2026-03-06 | ~3261
+- [Retirement spending](geral/retirement-spending-60af.md) | 2026-01-24 | ~1188
+- [Reverse mortgages](geral/reverse-mortgages-6bd4.md) | 2026-11-26 | ~5815
+- [Richard B. Evans](geral/richard-b-evans-0746.md) | 2026-04-15 | ~224
+- [Richard H. Thaler](geral/richard-h-thaler-9f33.md) | 2026-04-25 | ~621
+- [Rick Ferri](geral/rick-ferri-0ade.md) | 2026-04-16 | ~721
+- [Rick Van Ness](geral/rick-van-ness-0cf5.md) | 2026-04-16 | ~481
+- [Risk and return: an introduction](geral/risk-and-return-an-introduction-0daf.md) | 2026-09-18 | ~4793
+- [Risk and return: application](geral/risk-and-return-application-ed1d.md) | 2026-02-28 | ~1143
+- [Risk and return](geral/risk-and-return-35c9.md) | 2026-05-12 | ~18939
+- [Risk tolerance](geral/risk-tolerance-88a2.md) | 2026-09-18 | ~2285
+- [Robert F. Stambaugh](geral/robert-f-stambaugh-adba.md) | 2026-04-25 | ~271
+- [Robert Kosowski](geral/robert-kosowski-9e10.md) | 2026-04-15 | ~253
+- [Robert Shiller](geral/robert-shiller-e4b5.md) | 2026-04-25 | ~612
+- [Robo-adviser](geral/robo-adviser-447d.md) | 2026-05-07 | ~4705
+- [Roger Edelen](geral/roger-edelen-78eb.md) | 2026-05-07 | ~184
+- [Roger G. Ibbotson](geral/roger-g-ibbotson-396f.md) | 2026-04-25 | ~239
+- [Rolling ladders versus bond funds](geral/rolling-ladders-versus-bond-funds-b7d2.md) | 2026-11-27 | ~8557
+- [Rollover](geral/rollover-434e.md) | 2021-02-07 | ~108
+- [Russ Wermers](geral/russ-wermers-8e7d.md) | 2026-04-15 | ~230
+- [S&P 500 index](geral/s-p-500-index-8b8b.md) | 2026-02-22 | ~346
+- [S&P Global Broad Market Index](geral/s-p-global-broad-market-index-95ca.md) | 2026-02-22 | ~203
+- [Safe withdrawal rates](geral/safe-withdrawal-rates-4b36.md) | 2026-05-07 | ~5054
+- [Sanjiv Das](geral/sanjiv-das-2e71.md) | 2026-04-15 | ~231
+- [Scott J. Weisbenner](geral/scott-j-weisbenner-7355.md) | 2026-04-25 | ~197
+- [Scottrade](geral/scottrade-ff40.md) | 2026-01-17 | ~300
+- [SEC yield](geral/sec-yield-d8d9.md) | 2026-05-25 | ~3813
+- [Securities lending](geral/securities-lending-530a.md) | 2026-04-23 | ~1421
+- [Security](geral/security-f25c.md) | 2023-02-16 | ~152
+- [Sharia investing for US investors](geral/sharia-investing-for-us-investors-c50b.md) | 2025-09-30 | ~1655
+- [Sheridan D. Titman](geral/sheridan-d-titman-528e.md) | 2026-04-25 | ~294
+- [Shlomo Benartzi](geral/shlomo-benartzi-6d2f.md) | 2026-04-25 | ~472
+- [Short selling stock](geral/short-selling-stock-c00e.md) | 2026-04-23 | ~910
+- [Short-term](geral/short-term-7550.md) | 2021-02-17 | ~310
+- [SIPC protection for mutual funds](geral/sipc-protection-for-mutual-funds-9e65.md) | 2026-02-06 | ~2184
+- [Skewness](geral/skewness-61e6.md) | 2025-08-24 | ~486
+- [Slice and dice international](geral/slice-and-dice-international-1f5f.md) | 2026-02-27 | ~886
+- [Slice and dice](geral/slice-and-dice-27d8.md) | 2026-03-23 | ~3891
+- [Small caps](geral/small-caps-27fa.md) | 2026-01-24 | ~2389
+- [Smartest Investment Book You'll Ever Read](geral/smartest-investment-book-you-ll-ever-read-7528.md) | 2026-07-23 | ~740
+- [Social responsibility indices](geral/social-responsibility-indices-01ca.md) | 2026-02-20 | ~1092
+- [SPIVA scorecards](geral/spiva-scorecards-dec7.md) | 2026-03-20 | ~1061
+- [SRI](geral/sri-ec23.md) | 2025-07-09 | ~148
+- [SSRN blog](geral/ssrn-blog-d1bc.md) | 2023-03-31 | ~97
+- [Stable value fund](geral/stable-value-fund-7f82.md) | 2026-05-08 | ~2882
+- [Standard deviation](geral/standard-deviation-fd74.md) | 2025-06-20 | ~353
+- [State Street SPDR](geral/state-street-spdr-b988.md) | 2026-03-20 | ~435
+- [Statement of additional information](geral/statement-of-additional-information-d265.md) | 2026-03-22 | ~533
+- [Stephen J. Brown](geral/stephen-j-brown-2add.md) | 2026-04-15 | ~282
+- [Stephen P. Zeldes](geral/stephen-p-zeldes-f8e0.md) | 2026-04-15 | ~300
+- [Steve Schullo](geral/steve-schullo-8a29.md) | 2026-04-16 | ~435
+- [Steven N. Kaplan](geral/steven-n-kaplan-0be6.md) | 2026-04-25 | ~318
+- [Stock basics](geral/stock-basics-a237.md) | 2026-05-12 | ~3422
+- [Stock market indexing](geral/stock-market-indexing-a1d6.md) | 2026-05-12 | ~4804
+- [Street name](geral/street-name-af99.md) | 2025-06-28 | ~1020
+- [Structured products](geral/structured-products-86b1.md) | 2026-03-13 | ~2475
+- [Suggested reading](geral/suggested-reading-13d5.md) | 2025-04-20 | ~400
+- [Surveys of retirement spending](geral/surveys-of-retirement-spending-1ab9.md) | 2026-03-05 | ~11572
+- [Survivorship bias](geral/survivorship-bias-f622.md) | 2026-04-23 | ~3734
+- [Swing pricing](geral/swing-pricing-d064.md) | 2025-07-09 | ~670
+- [Synthetic ETF](geral/synthetic-etf-32cb.md) | 2025-10-02 | ~1177
+- [Systematic investing](geral/systematic-investing-10de.md) | 2026-02-18 | ~1908
+- [Systematic withdrawal](geral/systematic-withdrawal-c937.md) | 2026-10-13 | ~378
+- [T. Rowe Price](geral/t-rowe-price-96b2.md) | 2025-11-15 | ~2629
+- [Tactical asset allocation](geral/tactical-asset-allocation-b0c7.md) | 2026-04-04 | ~699
+- [Target date funds](geral/target-date-funds-5d33.md) | 2026-11-02 | ~5503
+- [Taylor Larimore's Investment Gems](geral/taylor-larimore-s-investment-gems-67fd.md) | 2026-09-25 | ~229
+- [Taylor Larimore's market timing quotes](geral/taylor-larimore-s-market-timing-quotes-862f.md) | 2026-12-02 | ~6354
+- [Taylor Larimore](geral/taylor-larimore-7443.md) | 2026-12-25 | ~1806
+- [TD Ameritrade](geral/td-ameritrade-8d6d.md) | 2026-02-19 | ~224
+- [Telltale chart](geral/telltale-chart-4156.md) | 2026-01-31 | ~1901
+- [Terrance Odean](geral/terrance-odean-eb7e.md) | 2026-04-25 | ~264
+- [The 2008 money market crisis](geral/the-2008-money-market-crisis-6f33.md) | 2026-03-20 | ~5176
+- [The Bogleheads® view](geral/the-bogleheads-view-4b20.md) | 2026-04-19 | ~5088
+- [The Bogleheads®](geral/the-bogleheads-bd58.md) | 2026-03-05 | ~3585
+- [The Finance Buff](geral/the-finance-buff-c0ba.md) | 2026-04-19 | ~447
+- [The New Savage Number](geral/the-new-savage-number-78d1.md) | 2026-02-19 | ~1568
+- [The twelve pillars of wisdom](geral/the-twelve-pillars-of-wisdom-44df.md) | 2024-01-01 | ~383
+- [The Vanguard Group](geral/the-vanguard-group-7230.md) | 2026-08-05 | ~7198
+- [The White Coat Investor](geral/the-white-coat-investor-80c5.md) | 2026-09-14 | ~903
+- [Three-fund portfolio](geral/three-fund-portfolio-9646.md) | 2026-09-18 | ~5848
+- [TIAA](geral/tiaa-7c7b.md) | 2026-07-24 | ~7457
+- [Ticker symbol lookup](geral/ticker-symbol-lookup-bb99.md) | 2026-03-18 | ~648
+- [Tong Yao](geral/tong-yao-d872.md) | 2026-04-15 | ~181
+- [Tong Yu](geral/tong-yu-eb29.md) | 2026-04-15 | ~185
+- [Tracking error](geral/tracking-error-4a25.md) | 2026-03-06 | ~831
+- [Transferring funds](geral/transferring-funds-b27f.md) | 2026-03-31 | ~3691
+- [Treasury bill](geral/treasury-bill-b32d.md) | 2026-03-06 | ~1697
+- [Treasury bond](geral/treasury-bond-cd80.md) | 2025-08-01 | ~650
+- [Treasury Inflation Protected Security](geral/treasury-inflation-protected-security-8a7f.md) | 2026-11-26 | ~6306
+- [Trinity study update](geral/trinity-study-update-0600.md) | 2026-10-13 | ~3044
+- [Trump account](geral/trump-account-0cb4.md) | 2026-11-26 | ~5917
+- [Two-fund portfolio](geral/two-fund-portfolio-3429.md) | 2025-08-22 | ~1649
+- [Uniform Transfers to Minors Act](geral/uniform-transfers-to-minors-act-bb70.md) | 2026-11-08 | ~1622
+- [Unit investment trusts](geral/unit-investment-trusts-0d53.md) | 2026-11-29 | ~2730
+- [United States Treasury security](geral/united-states-treasury-security-36c2.md) | 2026-07-17 | ~2137
+- [US small cap value](geral/us-small-cap-value-8c67.md) | 2025-06-27 | ~861
+- [Using mutual funds and ETFs for short-term savings (1 year)](geral/using-mutual-funds-and-etfs-for-short-term-savings-1-year-4bbd.md) | 2026-11-29 | ~6326
+- [Using mutual funds and ETFs for short-term savings (5 years)](geral/using-mutual-funds-and-etfs-for-short-term-savings-5-years-072b.md) | 2026-11-29 | ~5479
+- [Using mutual funds and ETFs for short-term savings (6 months)](geral/using-mutual-funds-and-etfs-for-short-term-savings-6-months-8726.md) | 2026-11-29 | ~6316
+- [Using open source software for portfolio analysis](geral/using-open-source-software-for-portfolio-analysis-67d5.md) | 2026-04-23 | ~4467
+- [Value averaging](geral/value-averaging-a966.md) | 2026-09-25 | ~1707
+- [Value tilting - stock](geral/value-tilting-stock-2c08.md) | 2026-08-01 | ~2047
+- [Vanguard bond ETFs](geral/vanguard-bond-etfs-5d7c.md) | 2026-11-02 | ~607
+- [Vanguard FAQ](geral/vanguard-faq-6e1c.md) | 2026-10-13 | ~1352
+- [Vanguard four fund portfolio](geral/vanguard-four-fund-portfolio-78af.md) | 2026-03-30 | ~776
+- [Vanguard FTSE All-World ex-US Small-Cap Index Fund](geral/vanguard-ftse-all-world-ex-us-small-cap-index-fund-3489.md) | 2025-06-22 | ~320
+- [Vanguard funds: life strategy funds vs target retirement funds](geral/vanguard-funds-life-strategy-funds-vs-target-retirement-funds-761c.md) | 2026-05-12 | ~1463
+- [Vanguard international funds FAQ](geral/vanguard-international-funds-faq-3562.md) | 2026-05-24 | ~2507
+- [Vanguard international stock ETFs](geral/vanguard-international-stock-etfs-88df.md) | 2026-11-02 | ~444
+- [Vanguard LifeStrategy funds](geral/vanguard-lifestrategy-funds-0be0.md) | 2026-03-30 | ~2661
+- [Vanguard Portfolio Watch](geral/vanguard-portfolio-watch-34ce.md) | 2025-07-06 | ~567
+- [Vanguard safety](geral/vanguard-safety-14aa.md) | 2026-02-06 | ~1662
+- [Vanguard small cap funds FAQ](geral/vanguard-small-cap-funds-faq-82b8.md) | 2026-08-01 | ~2045
+- [Vanguard STAR Fund](geral/vanguard-star-fund-ac61.md) | 2025-09-05 | ~749
+- [Vanguard target retirement funds](geral/vanguard-target-retirement-funds-dc0f.md) | 2026-02-13 | ~5244
+- [Vanguard US sector ETFs](geral/vanguard-us-sector-etfs-98b2.md) | 2026-11-02 | ~543
+- [Vanguard US stock ETFs](geral/vanguard-us-stock-etfs-a28d.md) | 2026-11-02 | ~736
+- [Vanguard's investment philosophy](geral/vanguard-s-investment-philosophy-62ab.md) | 2024-01-13 | ~766
+- [Variable annuity](geral/variable-annuity-61e1.md) | 2026-05-07 | ~5797
+- [Variance drain](geral/variance-drain-c747.md) | 2026-11-26 | ~1842
+- [Variations on Bogleheads® investing](geral/variations-on-bogleheads-investing-2f82.md) | 2026-03-11 | ~1708
+- [Wade Pfau](geral/wade-pfau-f180.md) | 2026-04-22 | ~386
+- [Walter L. Morgan](geral/walter-l-morgan-67f6.md) | 2026-05-01 | ~955
+- [Wayne Ferson](geral/wayne-ferson-17ca.md) | 2026-04-15 | ~256
+- [Wei Jiang](geral/wei-jiang-1cdd.md) | 2026-04-15 | ~238
+- [Wellington Management Company](geral/wellington-management-company-6ee1.md) | 2026-01-18 | ~1654
+- [What the experts say about investing](geral/what-the-experts-say-about-investing-ac0d.md) | 2023-07-13 | ~582
+- [Why did my fund unexpectedly drop in value](geral/why-did-my-fund-unexpectedly-drop-in-value-7039.md) | 2026-10-13 | ~1672
+- [William Bernstein](geral/william-bernstein-67f8.md) | 2026-07-23 | ~1203
+- [William F. Sharpe](geral/william-f-sharpe-bf3b.md) | 2026-04-25 | ~382
+- [William N. Goetzmann](geral/william-n-goetzmann-2370.md) | 2026-04-25 | ~511
+- [Withdrawal methods](geral/withdrawal-methods-5856.md) | 2026-01-24 | ~5674
+- [World bond / stock portfolio](geral/world-bond-stock-portfolio-bfa7.md) | 2026-05-25 | ~2933
+- [Yong Chen](geral/yong-chen-63c2.md) | 2026-04-15 | ~217
+- [Your Complete Retirement Planning Road Map](geral/your-complete-retirement-planning-road-map-e243.md) | 2026-08-19 | ~1304
+- [Zero-coupon bond](geral/zero-coupon-bond-534f.md) | 2026-03-31 | ~2194
+- [Zvi Bodie](geral/zvi-bodie-a3a0.md) | 2026-04-25 | ~623

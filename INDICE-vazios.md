@@ -1,0 +1,246 @@
+# vazios: 242 artigos, ~25402 tokens
+
+artigo | ultima revisao | tokens estimados
+
+- [529 cost comparisons](vazios/529-cost-comparisons-84dc.md) | 2025-06-19 | ~71
+- [529 plans indexed options](vazios/529-plans-indexed-options-81c3.md) | 2025-06-19 | ~74
+- [Alabama 529 plan archive](vazios/alabama-529-plan-archive-4b68.md) | 2025-07-03 | ~101
+- [Alaska 529 plan archive](vazios/alaska-529-plan-archive-2cbd.md) | 2025-07-03 | ~101
+- [Archive of current events for 2008](vazios/archive-of-current-events-for-2008-f82f.md) | 2025-06-29 | ~105
+- [Archive of current events for 2009](vazios/archive-of-current-events-for-2009-8fe8.md) | 2025-06-29 | ~105
+- [Archive of current events for 2010](vazios/archive-of-current-events-for-2010-8270.md) | 2025-06-29 | ~105
+- [Arizona 529 plan archive](vazios/arizona-529-plan-archive-9ce5.md) | 2025-07-03 | ~101
+- [Arkansas 529 plan archive](vazios/arkansas-529-plan-archive-056d.md) | 2025-07-03 | ~102
+- [Arkansas ishares 529 plan archive](vazios/arkansas-ishares-529-plan-archive-591b.md) | 2025-07-03 | ~108
+- [Art](vazios/art-308e.md) | 2025-06-25 | ~64
+- [Asset class returns](vazios/asset-class-returns-5f1c.md) | 2026-02-21 | ~102
+- [Benchmarking managed payout funds](vazios/benchmarking-managed-payout-funds-0f86.md) | 2025-06-19 | ~103
+- [Beta index returns](vazios/beta-index-returns-a8df.md) | 2025-06-22 | ~96
+- [California 529 plan archive](vazios/california-529-plan-archive-a513.md) | 2025-07-03 | ~104
+- [Canadian pension fund performance](vazios/canadian-pension-fund-performance-6a8e.md) | 2025-06-28 | ~103
+- [Collegesure 529 Tuition Indexed Programs](vazios/collegesure-529-tuition-indexed-programs-7852.md) | 2025-07-06 | ~106
+- [Colorado 529 plan archive](vazios/colorado-529-plan-archive-5b82.md) | 2025-07-03 | ~102
+- [Connecticut 529 plan archive](vazios/connecticut-529-plan-archive-10fe.md) | 2025-07-03 | ~104
+- [Current events](vazios/current-events-638c.md) | 2025-06-29 | ~90
+- [Delaware 529 plan archive](vazios/delaware-529-plan-archive-1875.md) | 2025-07-03 | ~102
+- [Developed market index returns](vazios/developed-market-index-returns-6e09.md) | 2025-06-22 | ~105
+- [District of Columbia 529 plan archive](vazios/district-of-columbia-529-plan-archive-ff15.md) | 2025-07-03 | ~111
+- [Dutch pension fund performance](vazios/dutch-pension-fund-performance-7445.md) | 2025-06-28 | ~101
+- [Emerging markets index returns](vazios/emerging-markets-index-returns-0edd.md) | 2025-06-22 | ~105
+- [ETF and mutual fund total assets](vazios/etf-and-mutual-fund-total-assets-4b89.md) | 2025-06-27 | ~93
+- [Fidelity Pooled Income Fund](vazios/fidelity-pooled-income-fund-d8b6.md) | 2025-08-26 | ~91
+- [Finnish pension fund performance](vazios/finnish-pension-fund-performance-6829.md) | 2025-06-28 | ~102
+- [Florida 529 plan archive](vazios/florida-529-plan-archive-6ccd.md) | 2025-07-03 | ~101
+- [Frequent trading policy](vazios/frequent-trading-policy-6dcc.md) | 2025-08-27 | ~129
+- [FTSE All World ex US Index](vazios/ftse-all-world-ex-us-index-f900.md) | 2026-02-22 | ~92
+- [FTSE Developed All Cap ex US Index](vazios/ftse-developed-all-cap-ex-us-index-a207.md) | 2026-02-22 | ~98
+- [FTSE Developed Asia Pacific All Cap Index](vazios/ftse-developed-asia-pacific-all-cap-index-0de9.md) | 2026-02-22 | ~103
+- [FTSE Developed Europe All Cap Index](vazios/ftse-developed-europe-all-cap-index-9bcb.md) | 2026-02-22 | ~99
+- [FTSE Emerging Index](vazios/ftse-emerging-index-96be.md) | 2026-02-22 | ~87
+- [FTSE Global All Cap ex US Index](vazios/ftse-global-all-cap-ex-us-index-cc2d.md) | 2026-02-22 | ~96
+- [FTSE Global All Cap Index](vazios/ftse-global-all-cap-index-55e5.md) | 2026-02-22 | ~91
+- [FTSE Global Small Cap ex US Index](vazios/ftse-global-small-cap-ex-us-index-94ce.md) | 2026-02-22 | ~97
+- [Georgia 529 plan archive](vazios/georgia-529-plan-archive-da61.md) | 2025-07-03 | ~101
+- [Global (excluding US) pension fund performance](vazios/global-excluding-us-pension-fund-performance-9174.md) | 2025-06-28 | ~114
+- [Global bond index returns](vazios/global-bond-index-returns-4cae.md) | 2025-06-22 | ~101
+- [Global ex US market index returns](vazios/global-ex-us-market-index-returns-9d8c.md) | 2025-06-22 | ~107
+- [Global market index returns](vazios/global-market-index-returns-2f6c.md) | 2025-06-22 | ~103
+- [Greek pension fund performance](vazios/greek-pension-fund-performance-b791.md) | 2025-06-28 | ~101
+- [Hawaii 529 plan archive](vazios/hawaii-529-plan-archive-b65f.md) | 2025-07-03 | ~101
+- [Hong Kong pension fund performance](vazios/hong-kong-pension-fund-performance-cc2a.md) | 2025-06-28 | ~104
+- [Idaho 529 plan archive](vazios/idaho-529-plan-archive-ed8a.md) | 2025-07-03 | ~100
+- [Illinois 529 plan archive](vazios/illinois-529-plan-archive-bc27.md) | 2025-07-03 | ~102
+- [Incubator funds](vazios/incubator-funds-9bb7.md) | 2025-06-28 | ~90
+- [Indiana 529 plan archive](vazios/indiana-529-plan-archive-abef.md) | 2025-07-03 | ~101
+- [International REIT index returns](vazios/international-reit-index-returns-bfa3.md) | 2025-06-22 | ~107
+- [International small cap index returns](vazios/international-small-cap-index-returns-fa14.md) | 2025-06-22 | ~110
+- [Inverse and leveraged indices](vazios/inverse-and-leveraged-indices-2474.md) | 2025-06-19 | ~75
+- [Iowa 529 plan archive](vazios/iowa-529-plan-archive-766b.md) | 2025-07-03 | ~99
+- [IShares municipal bond fund tracking error](vazios/ishares-municipal-bond-fund-tracking-error-f731.md) | 2025-06-22 | ~110
+- [Kansas 529 plan archive](vazios/kansas-529-plan-archive-40b1.md) | 2025-07-03 | ~101
+- [Kentucky 529 plan archive](vazios/kentucky-529-plan-archive-4c2e.md) | 2025-07-03 | ~102
+- [List of state insurance commissioners websites](vazios/list-of-state-insurance-commissioners-websites-fdf3.md) | 2025-07-01 | ~95
+- [List of US ETF providers](vazios/list-of-us-etf-providers-4efb.md) | 2025-07-01 | ~96
+- [List of US state probate courts](vazios/list-of-us-state-probate-courts-79b3.md) | 2026-01-03 | ~100
+- [List of US state security regulators](vazios/list-of-us-state-security-regulators-c319.md) | 2025-07-01 | ~88
+- [Louisiana 529 plan archive](vazios/louisiana-529-plan-archive-febf.md) | 2025-07-03 | ~103
+- [Low volatility index returns](vazios/low-volatility-index-returns-bbed.md) | 2025-06-22 | ~104
+- [Maine 529 plan archive](vazios/maine-529-plan-archive-0f93.md) | 2025-07-03 | ~100
+- [Maryland 529 plan archive](vazios/maryland-529-plan-archive-5355.md) | 2025-07-03 | ~102
+- [Massachusetts 529 plan archive](vazios/massachusetts-529-plan-archive-6e3d.md) | 2025-07-03 | ~106
+- [Michigan 529 plan archive](vazios/michigan-529-plan-archive-f3f0.md) | 2025-07-03 | ~102
+- [Minnesota 529 plan archive](vazios/minnesota-529-plan-archive-772a.md) | 2025-07-03 | ~103
+- [Mississippi 529 plan archive](vazios/mississippi-529-plan-archive-97f8.md) | 2025-07-03 | ~104
+- [Missouri 529 plan archive](vazios/missouri-529-plan-archive-6dc4.md) | 2025-07-03 | ~102
+- [Momentum index returns](vazios/momentum-index-returns-90b4.md) | 2025-06-22 | ~99
+- [Montana 529 plan archive](vazios/montana-529-plan-archive-d39c.md) | 2025-07-03 | ~101
+- [Mutual fund stewardship grades](vazios/mutual-fund-stewardship-grades-0714.md) | 2025-06-28 | ~101
+- [Nebraska 529 plan archive](vazios/nebraska-529-plan-archive-7499.md) | 2025-07-03 | ~102
+- [Nevada 529 plan archive](vazios/nevada-529-plan-archive-cbee.md) | 2025-07-03 | ~101
+- [New Hampshire 529 plan archive](vazios/new-hampshire-529-plan-archive-285d.md) | 2025-07-03 | ~106
+- [New Jersey 529 plan archive](vazios/new-jersey-529-plan-archive-58ff.md) | 2025-07-03 | ~104
+- [New Mexico 529 plan archive](vazios/new-mexico-529-plan-archive-db51.md) | 2025-07-03 | ~104
+- [New York 529 plan archive](vazios/new-york-529-plan-archive-e304.md) | 2025-07-03 | ~102
+- [North Carolina 529 plan archive](vazios/north-carolina-529-plan-archive-224f.md) | 2025-07-03 | ~107
+- [North Dakota 529 plan archive](vazios/north-dakota-529-plan-archive-1f69.md) | 2025-07-03 | ~105
+- [Norwegian Government Pension Fund Global performance](vazios/norwegian-government-pension-fund-global-performance-121a.md) | 2025-06-28 | ~117
+- [Ohio 529 plan archive](vazios/ohio-529-plan-archive-0c0b.md) | 2025-07-03 | ~99
+- [Oklahoma 529 plan archive](vazios/oklahoma-529-plan-archive-71bd.md) | 2025-07-03 | ~102
+- [Oregon 529 plan archive](vazios/oregon-529-plan-archive-ece8.md) | 2025-07-03 | ~101
+- [Pennsylvania 529 plan archive](vazios/pennsylvania-529-plan-archive-bcb8.md) | 2025-07-03 | ~105
+- [Pennsylvania Prepaid 529 Plan archive](vazios/pennsylvania-prepaid-529-plan-archive-62b7.md) | 2025-07-03 | ~111
+- [Percentages of REITs present in Vanguard index funds](vazios/percentages-of-reits-present-in-vanguard-index-funds-dbec.md) | 2025-06-19 | ~117
+- [Portfolio risk versus returns: the statistics](vazios/portfolio-risk-versus-returns-the-statistics-3057.md) | 2025-07-06 | ~94
+- [Private equity](vazios/private-equity-90be.md) | 2025-06-25 | ~73
+- [Rhode Island 529 plan archive](vazios/rhode-island-529-plan-archive-8e47.md) | 2025-07-03 | ~105
+- [South Carolina 529 plan archive](vazios/south-carolina-529-plan-archive-8873.md) | 2025-07-03 | ~107
+- [South Dakota 529 plan archive](vazios/south-dakota-529-plan-archive-fac4.md) | 2025-07-03 | ~105
+- [SPDR municipal bond fund tracking error](vazios/spdr-municipal-bond-fund-tracking-error-ee5a.md) | 2025-06-22 | ~108
+- [Stock prices are still far too low](vazios/stock-prices-are-still-far-too-low-49d7.md) | 2025-07-02 | ~92
+- [Swiss pension fund performance](vazios/swiss-pension-fund-performance-f931.md) | 2025-06-28 | ~101
+- [Taiwan bond indexes](vazios/taiwan-bond-indexes-e53c.md) | 2025-06-28 | ~93
+- [Taiwan stock indexes](vazios/taiwan-stock-indexes-8458.md) | 2025-06-28 | ~93
+- [Taiwan treasury bill rates](vazios/taiwan-treasury-bill-rates-f6f0.md) | 2025-06-28 | ~98
+- [Tennessee 529 plan archive](vazios/tennessee-529-plan-archive-63ef.md) | 2025-07-03 | ~103
+- [Texas 529 plan archive](vazios/texas-529-plan-archive-4f8f.md) | 2025-07-03 | ~100
+- [This Week on the Wiki 2008](vazios/this-week-on-the-wiki-2008-7695.md) | 2025-08-26 | ~75
+- [This Week on the Wiki 2009](vazios/this-week-on-the-wiki-2009-a09d.md) | 2025-08-26 | ~75
+- [This Week on the Wiki 2010](vazios/this-week-on-the-wiki-2010-d7df.md) | 2025-08-26 | ~75
+- [This Week on the Wiki Statistics](vazios/this-week-on-the-wiki-statistics-fdf4.md) | 2025-08-26 | ~80
+- [Turkish pension fund performance](vazios/turkish-pension-fund-performance-b084.md) | 2025-06-28 | ~102
+- [UK asset class returns](vazios/uk-asset-class-returns-3a9f.md) | 2025-06-21 | ~108
+- [US completion index returns](vazios/us-completion-index-returns-ac83.md) | 2025-06-22 | ~103
+- [US equity REIT index returns](vazios/us-equity-reit-index-returns-8e82.md) | 2025-06-22 | ~104
+- [US index returns - 2010](vazios/us-index-returns-2010-054e.md) | 2025-06-19 | ~93
+- [US index returns - 2011](vazios/us-index-returns-2011-499a.md) | 2025-06-19 | ~93
+- [US index returns - 2012](vazios/us-index-returns-2012-f423.md) | 2025-06-19 | ~93
+- [US index returns - 2013](vazios/us-index-returns-2013-b92c.md) | 2025-06-19 | ~93
+- [US index returns - 2014](vazios/us-index-returns-2014-f3c2.md) | 2025-06-19 | ~93
+- [US index returns - 2015](vazios/us-index-returns-2015-82db.md) | 2025-06-19 | ~93
+- [US index returns - 2016](vazios/us-index-returns-2016-c899.md) | 2025-06-19 | ~93
+- [US large cap index returns](vazios/us-large-cap-index-returns-afbb.md) | 2025-06-22 | ~102
+- [US mega cap index returns](vazios/us-mega-cap-index-returns-8b8e.md) | 2025-06-22 | ~101
+- [US micro cap index returns](vazios/us-micro-cap-index-returns-e9d6.md) | 2025-06-22 | ~102
+- [US mid cap index returns](vazios/us-mid-cap-index-returns-f94b.md) | 2025-06-22 | ~101
+- [US mutual fund performance studies](vazios/us-mutual-fund-performance-studies-5c46.md) | 2025-06-28 | ~104
+- [US pension fund performance](vazios/us-pension-fund-performance-222d.md) | 2025-06-28 | ~99
+- [US small cap index returns](vazios/us-small-cap-index-returns-c40c.md) | 2025-06-22 | ~102
+- [US total market index returns](vazios/us-total-market-index-returns-a4bd.md) | 2025-06-22 | ~104
+- [Utah 529 plan archive](vazios/utah-529-plan-archive-13d9.md) | 2025-07-03 | ~99
+- [Vanguard 2011 brokerage commission expense](vazios/vanguard-2011-brokerage-commission-expense-9966.md) | 2025-06-19 | ~110
+- [Vanguard 2012 brokerage commission expense](vazios/vanguard-2012-brokerage-commission-expense-fb1d.md) | 2025-06-19 | ~110
+- [Vanguard 2013 brokerage commission expense](vazios/vanguard-2013-brokerage-commission-expense-1172.md) | 2025-06-19 | ~110
+- [Vanguard 2014 brokerage commission expense](vazios/vanguard-2014-brokerage-commission-expense-c767.md) | 2025-06-19 | ~110
+- [Vanguard 2015 brokerage commission expense](vazios/vanguard-2015-brokerage-commission-expense-3fac.md) | 2025-06-19 | ~110
+- [Vanguard 500 Index Fund tax distributions](vazios/vanguard-500-index-fund-tax-distributions-118b.md) | 2025-06-23 | ~109
+- [Vanguard active fund investor returns](vazios/vanguard-active-fund-investor-returns-d187.md) | 2025-06-22 | ~107
+- [Vanguard Annuity Access](vazios/vanguard-annuity-access-49cd.md) | 2025-06-26 | ~69
+- [Vanguard Asset Allocation Fund tax distributions](vazios/vanguard-asset-allocation-fund-tax-distributions-2121.md) | 2025-06-23 | ~114
+- [Vanguard Balanced Index Fund tax distributions](vazios/vanguard-balanced-index-fund-tax-distributions-eee5.md) | 2025-06-23 | ~113
+- [Vanguard blog](vazios/vanguard-blog-f886.md) | 2025-06-19 | ~60
+- [Vanguard bond index fund tracking error](vazios/vanguard-bond-index-fund-tracking-error-04b7.md) | 2025-06-22 | ~108
+- [Vanguard Brokerage Services](vazios/vanguard-brokerage-services-53f1.md) | 2025-08-26 | ~79
+- [Vanguard Developed Markets Index Fund (VDMIX) tax distributions](vazios/vanguard-developed-markets-index-fund-vdmix-tax-distributions-cdc8.md) | 2025-06-23 | ~125
+- [Vanguard Developed Markets Index Fund (VDVIX) expenses](vazios/vanguard-developed-markets-index-fund-vdvix-expenses-c3bc.md) | 2025-06-22 | ~120
+- [Vanguard Developed Markets Index Fund (VDVIX) tax distributions](vazios/vanguard-developed-markets-index-fund-vdvix-tax-distributions-148d.md) | 2025-06-23 | ~127
+- [Vanguard Diversified Equity Fund tax distributions](vazios/vanguard-diversified-equity-fund-tax-distributions-a4a4.md) | 2025-06-23 | ~116
+- [Vanguard Dividend Appreciation Index Fund expenses](vazios/vanguard-dividend-appreciation-index-fund-expenses-6c97.md) | 2025-06-22 | ~116
+- [Vanguard Emerging Markets Stock Index Fund expenses](vazios/vanguard-emerging-markets-stock-index-fund-expenses-0bf4.md) | 2025-06-22 | ~117
+- [Vanguard Emerging Markets Stock Index Fund tax distributions](vazios/vanguard-emerging-markets-stock-index-fund-tax-distributions-c270.md) | 2025-06-23 | ~123
+- [Vanguard ETF/fund ratios](vazios/vanguard-etf-fund-ratios-d9d7.md) | 2025-06-21 | ~95
+- [Vanguard European Stock Index Fund expenses](vazios/vanguard-european-stock-index-fund-expenses-6e27.md) | 2025-06-22 | ~111
+- [Vanguard European Stock Index Fund tax distributions](vazios/vanguard-european-stock-index-fund-tax-distributions-6cfc.md) | 2025-06-23 | ~117
+- [Vanguard Explorer Fund tax distributions](vazios/vanguard-explorer-fund-tax-distributions-8d63.md) | 2025-06-23 | ~108
+- [Vanguard Extended Market Index Fund expenses](vazios/vanguard-extended-market-index-fund-expenses-4957.md) | 2025-06-22 | ~111
+- [Vanguard Extended Market Index Fund tax distributions](vazios/vanguard-extended-market-index-fund-tax-distributions-d45a.md) | 2025-06-23 | ~118
+- [Vanguard Financial Planning Services](vazios/vanguard-financial-planning-services-2a0a.md) | 2025-06-19 | ~82
+- [Vanguard FTSE All-World ex-US Index Fund expenses](vazios/vanguard-ftse-all-world-ex-us-index-fund-expenses-e1e2.md) | 2025-06-22 | ~115
+- [Vanguard FTSE All-World ex-US Index Fund tax distributions](vazios/vanguard-ftse-all-world-ex-us-index-fund-tax-distributions-7f0d.md) | 2025-06-23 | ~122
+- [Vanguard FTSE All-World ex-US Small-Cap Index Fund expenses](vazios/vanguard-ftse-all-world-ex-us-small-cap-index-fund-expenses-21d9.md) | 2025-06-22 | ~123
+- [Vanguard FTSE All-World ex-US Small-Cap Index Fund tax distributions](vazios/vanguard-ftse-all-world-ex-us-small-cap-index-fund-tax-distributions-32f7.md) | 2025-06-23 | ~129
+- [Vanguard FTSE Social Index Fund expenses](vazios/vanguard-ftse-social-index-fund-expenses-222c.md) | 2025-06-22 | ~108
+- [Vanguard fund information](vazios/vanguard-fund-information-3bd5.md) | 2025-09-06 | ~112
+- [Vanguard funds: distribution methodology](vazios/vanguard-funds-distribution-methodology-6f81.md) | 2025-06-23 | ~108
+- [Vanguard Global ex-U.S. Real Estate Index Fund expenses](vazios/vanguard-global-ex-u-s-real-estate-index-fund-expenses-4640.md) | 2025-06-22 | ~120
+- [Vanguard Global ex-U.S. Real Estate Index Fund tax distributions](vazios/vanguard-global-ex-u-s-real-estate-index-fund-tax-distributions-c0bb.md) | 2025-06-23 | ~126
+- [Vanguard Growth Index Fund expenses](vazios/vanguard-growth-index-fund-expenses-3c92.md) | 2025-06-22 | ~105
+- [Vanguard Growth Index Fund tax distributions](vazios/vanguard-growth-index-fund-tax-distributions-e4c1.md) | 2025-06-23 | ~111
+- [Vanguard High Dividend Yield Index Fund expenses](vazios/vanguard-high-dividend-yield-index-fund-expenses-a977.md) | 2025-06-22 | ~114
+- [Vanguard index fund investor returns](vazios/vanguard-index-fund-investor-returns-b420.md) | 2025-06-22 | ~106
+- [Vanguard Inflation Protected Securities Fund tax distributions](vazios/vanguard-inflation-protected-securities-fund-tax-distributions-18fe.md) | 2025-06-23 | ~125
+- [Vanguard Intermediate Term Bond Index Fund expenses](vazios/vanguard-intermediate-term-bond-index-fund-expenses-c896.md) | 2025-06-22 | ~117
+- [Vanguard Intermediate Term Bond Index Fund tax distributions](vazios/vanguard-intermediate-term-bond-index-fund-tax-distributions-379f.md) | 2025-06-23 | ~123
+- [Vanguard Intermediate Term Tax Exempt Bond Fund tax distributions](vazios/vanguard-intermediate-term-tax-exempt-bond-fund-tax-distributions-305e.md) | 2025-06-23 | ~127
+- [Vanguard International Explorer Fund tax distributions](vazios/vanguard-international-explorer-fund-tax-distributions-1599.md) | 2025-06-23 | ~119
+- [Vanguard International Growth Fund tax distributions](vazios/vanguard-international-growth-fund-tax-distributions-bbd1.md) | 2025-06-23 | ~117
+- [Vanguard International Value Fund tax distributions](vazios/vanguard-international-value-fund-tax-distributions-c8a1.md) | 2025-06-23 | ~117
+- [Vanguard investment grade bond fund tracking error](vazios/vanguard-investment-grade-bond-fund-tracking-error-d799.md) | 2025-06-22 | ~116
+- [Vanguard investment perspectives](vazios/vanguard-investment-perspectives-61cc.md) | 2025-06-18 | ~88
+- [Vanguard Large Cap Index Fund expenses](vazios/vanguard-large-cap-index-fund-expenses-35f8.md) | 2025-06-22 | ~107
+- [Vanguard Large Cap Index Fund tax distributions](vazios/vanguard-large-cap-index-fund-tax-distributions-a08e.md) | 2025-06-23 | ~114
+- [Vanguard large cap index fund tracking error](vazios/vanguard-large-cap-index-fund-tracking-error-ff4c.md) | 2025-06-22 | ~111
+- [Vanguard LifeStrategy Funds tax distributions](vazios/vanguard-lifestrategy-funds-tax-distributions-ec6a.md) | 2025-06-23 | ~112
+- [Vanguard Lifetime Income Program - SPIA](vazios/vanguard-lifetime-income-program-spia-e782.md) | 2025-07-06 | ~81
+- [Vanguard Limited Term Tax Exempt Bond Fund tax distributions](vazios/vanguard-limited-term-tax-exempt-bond-fund-tax-distributions-0cdc.md) | 2025-06-23 | ~123
+- [Vanguard Long Term Bond Index Fund expenses](vazios/vanguard-long-term-bond-index-fund-expenses-7b66.md) | 2025-06-22 | ~111
+- [Vanguard Long Term Bond Index Fund tax distributions](vazios/vanguard-long-term-bond-index-fund-tax-distributions-599b.md) | 2025-06-23 | ~117
+- [Vanguard Mid Cap Growth Index Fund expenses](vazios/vanguard-mid-cap-growth-index-fund-expenses-a9b3.md) | 2025-06-22 | ~111
+- [Vanguard Mid Cap Growth Index Fund tax distributions](vazios/vanguard-mid-cap-growth-index-fund-tax-distributions-3961.md) | 2025-06-23 | ~117
+- [Vanguard Mid Cap Index Fund expenses](vazios/vanguard-mid-cap-index-fund-expenses-4c8b.md) | 2025-06-22 | ~105
+- [Vanguard Mid Cap Index Fund tax distributions](vazios/vanguard-mid-cap-index-fund-tax-distributions-5850.md) | 2025-06-23 | ~112
+- [Vanguard mid cap index fund tracking error](vazios/vanguard-mid-cap-index-fund-tracking-error-8d71.md) | 2025-06-22 | ~110
+- [Vanguard Mid Cap Value Index Fund expenses](vazios/vanguard-mid-cap-value-index-fund-expenses-4ca3.md) | 2025-06-22 | ~110
+- [Vanguard Mid Cap Value Index Fund tax distributions](vazios/vanguard-mid-cap-value-index-fund-tax-distributions-498a.md) | 2025-06-23 | ~117
+- [Vanguard money market fund asset pricing policy](vazios/vanguard-money-market-fund-asset-pricing-policy-87ac.md) | 2025-06-20 | ~89
+- [Vanguard municipal bond fund tracking error](vazios/vanguard-municipal-bond-fund-tracking-error-8360.md) | 2025-06-22 | ~111
+- [Vanguard news](vazios/vanguard-news-0aa1.md) | 2025-06-19 | ~60
+- [Vanguard Pacific Stock Index Fund expenses](vazios/vanguard-pacific-stock-index-fund-expenses-a16d.md) | 2025-06-22 | ~110
+- [Vanguard Pacific Stock Index Fund tax distributions](vazios/vanguard-pacific-stock-index-fund-tax-distributions-2725.md) | 2025-06-23 | ~117
+- [Vanguard REIT Index Fund expenses](vazios/vanguard-reit-index-fund-expenses-3ca6.md) | 2025-06-22 | ~103
+- [Vanguard REIT Index tax distributions](vazios/vanguard-reit-index-tax-distributions-0c2a.md) | 2025-06-23 | ~106
+- [Vanguard Short Term Bond Index Fund expenses](vazios/vanguard-short-term-bond-index-fund-expenses-8514.md) | 2025-06-22 | ~111
+- [Vanguard Short Term Bond Index Fund tax distributions](vazios/vanguard-short-term-bond-index-fund-tax-distributions-baad.md) | 2025-06-23 | ~118
+- [Vanguard Short Term Inflation Protected Securities Index Fund tax distributions](vazios/vanguard-short-term-inflation-protected-securities-index-fund-tax-dist-b1eb.md) | 2025-06-23 | ~138
+- [Vanguard Small Cap Growth Index Fund expenses](vazios/vanguard-small-cap-growth-index-fund-expenses-13d7.md) | 2025-06-22 | ~112
+- [Vanguard Small Cap Growth Index Fund tax distributions](vazios/vanguard-small-cap-growth-index-fund-tax-distributions-1f9e.md) | 2025-06-23 | ~119
+- [Vanguard Small Cap Index Fund expenses](vazios/vanguard-small-cap-index-fund-expenses-a976.md) | 2025-06-22 | ~107
+- [Vanguard Small Cap Index Fund tax distributions](vazios/vanguard-small-cap-index-fund-tax-distributions-2816.md) | 2025-06-23 | ~114
+- [Vanguard small cap index funds tracking error](vazios/vanguard-small-cap-index-funds-tracking-error-f77c.md) | 2025-06-22 | ~112
+- [Vanguard Small Cap Value Index Fund expenses](vazios/vanguard-small-cap-value-index-fund-expenses-249e.md) | 2025-06-22 | ~111
+- [Vanguard Small Cap Value Index Fund tax distributions](vazios/vanguard-small-cap-value-index-fund-tax-distributions-9df8.md) | 2025-06-23 | ~118
+- [Vanguard STAR Fund tax distributions](vazios/vanguard-star-fund-tax-distributions-a276.md) | 2025-06-23 | ~105
+- [Vanguard Target Retirement Funds (2005-2025) tax distributions](vazios/vanguard-target-retirement-funds-2005-2025-tax-distributions-39dc.md) | 2025-06-23 | ~126
+- [Vanguard Target Retirement Funds (2030-2050) tax distributions](vazios/vanguard-target-retirement-funds-2030-2050-tax-distributions-5a7b.md) | 2025-06-23 | ~126
+- [Vanguard Tax-Managed Balanced Fund tax distributions](vazios/vanguard-tax-managed-balanced-fund-tax-distributions-fdf8.md) | 2025-06-23 | ~117
+- [Vanguard Tax-Managed Capital Appreciation Fund expenses](vazios/vanguard-tax-managed-capital-appreciation-fund-expenses-cce3.md) | 2025-06-22 | ~120
+- [Vanguard Tax-Managed Capital Appreciation Fund tax distributions](vazios/vanguard-tax-managed-capital-appreciation-fund-tax-distributions-1674.md) | 2025-06-23 | ~126
+- [Vanguard tax-managed fund tracking error](vazios/vanguard-tax-managed-fund-tracking-error-a287.md) | 2025-06-22 | ~108
+- [Vanguard Tax-Managed Growth & Income Fund tax distributions](vazios/vanguard-tax-managed-growth-income-fund-tax-distributions-6f25.md) | 2025-06-23 | ~122
+- [Vanguard Tax-Managed Small Cap Fund expenses](vazios/vanguard-tax-managed-small-cap-fund-expenses-e815.md) | 2025-06-22 | ~111
+- [Vanguard Tax-Managed Small Cap Fund tax distributions](vazios/vanguard-tax-managed-small-cap-fund-tax-distributions-e899.md) | 2025-06-23 | ~118
+- [Vanguard Total Bond Market II Index Fund expenses](vazios/vanguard-total-bond-market-ii-index-fund-expenses-5462.md) | 2025-06-22 | ~115
+- [Vanguard Total Bond Market Index Fund tax distributions](vazios/vanguard-total-bond-market-index-fund-tax-distributions-dad3.md) | 2025-06-23 | ~120
+- [Vanguard Total International Bond Index Fund expenses](vazios/vanguard-total-international-bond-index-fund-expenses-0719.md) | 2025-06-22 | ~118
+- [Vanguard Total International Bond Index Fund tax distributions](vazios/vanguard-total-international-bond-index-fund-tax-distributions-2175.md) | 2025-06-23 | ~125
+- [Vanguard Total International Stock Index Fund expenses](vazios/vanguard-total-international-stock-index-fund-expenses-42df.md) | 2025-06-22 | ~119
+- [Vanguard Total International Stock Index Fund tax distributions](vazios/vanguard-total-international-stock-index-fund-tax-distributions-6df9.md) | 2025-06-23 | ~126
+- [Vanguard Total Stock Market Index Fund expenses](vazios/vanguard-total-stock-market-index-fund-expenses-1893.md) | 2025-06-22 | ~114
+- [Vanguard Total Stock Market Index Fund tax distributions](vazios/vanguard-total-stock-market-index-fund-tax-distributions-97e9.md) | 2025-06-23 | ~120
+- [Vanguard Total World Stock Index Fund expenses](vazios/vanguard-total-world-stock-index-fund-expenses-0227.md) | 2025-06-22 | ~113
+- [Vanguard Total World Stock Index Fund tax distributions](vazios/vanguard-total-world-stock-index-fund-tax-distributions-475a.md) | 2025-06-23 | ~120
+- [Vanguard transaction principles (SAI disclosure)](vazios/vanguard-transaction-principles-sai-disclosure-c388.md) | 2025-06-21 | ~94
+- [Vanguard US government bond fund tracking error](vazios/vanguard-us-government-bond-fund-tracking-error-ed71.md) | 2025-06-22 | ~114
+- [Vanguard Value Index Fund expenses](vazios/vanguard-value-index-fund-expenses-5132.md) | 2025-06-22 | ~104
+- [Vanguard Value Index Fund tax distributions](vazios/vanguard-value-index-fund-tax-distributions-495b.md) | 2025-06-23 | ~111
+- [Vanguard variable annuity costs](vazios/vanguard-variable-annuity-costs-5bec.md) | 2025-07-06 | ~85
+- [Vanguard Variable Annuity](vazios/vanguard-variable-annuity-76fc.md) | 2025-07-06 | ~74
+- [Vanguard Variable SPIA: using Vanguard Inflation Indexed Securities Fund for inflation protection](vazios/vanguard-variable-spia-using-vanguard-inflation-indexed-securities-fun-4bf7.md) | 2025-07-06 | ~131
+- [Vermont 529 plan archive](vazios/vermont-529-plan-archive-a344.md) | 2025-07-03 | ~101
+- [Video: Learn Bond Basics in Minutes](vazios/video-learn-bond-basics-in-minutes-f004.md) | 2025-07-06 | ~96
+- [Video: Why bother with bonds?](vazios/video-why-bother-with-bonds-c01c.md) | 2025-07-06 | ~92
+- [Virginia 529 plan archive](vazios/virginia-529-plan-archive-6a63.md) | 2025-07-03 | ~102
+- [Washington 529 plan archive](vazios/washington-529-plan-archive-61f2.md) | 2025-07-03 | ~104
+- [West Virginia Direct 529 plan (SMART 529) archive](vazios/west-virginia-direct-529-plan-smart-529-archive-5229.md) | 2025-07-03 | ~121
+- [West Virginia Smart 529 Select plan archive](vazios/west-virginia-smart-529-select-plan-archive-edfd.md) | 2025-07-03 | ~116
+- [Wisconsin 529 plan archive](vazios/wisconsin-529-plan-archive-ae99.md) | 2025-07-03 | ~103
+- [Wyoming 529 plan archive](vazios/wyoming-529-plan-archive-27f1.md) | 2025-07-03 | ~101

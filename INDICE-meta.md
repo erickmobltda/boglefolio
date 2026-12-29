@@ -1,0 +1,67 @@
+# meta: 63 artigos, ~108113 tokens
+
+artigo | ultima revisao | tokens estimados
+
+- [2011 - 2012 new pages](meta/2011-2012-new-pages-d788.md) | 2026-11-27 | ~54
+- [2012 - 2013 new pages](meta/2012-2013-new-pages-f06c.md) | 2023-03-24 | ~54
+- [2013 - 2014 new pages](meta/2013-2014-new-pages-f67a.md) | 2023-03-24 | ~54
+- [2014 - 2015 new pages](meta/2014-2015-new-pages-a791.md) | 2026-11-27 | ~54
+- [2015 - 2016 new pages](meta/2015-2016-new-pages-e788.md) | 2026-11-27 | ~54
+- [2016 - 2017 new pages](meta/2016-2017-new-pages-9d4a.md) | 2025-09-25 | ~72
+- [2017 - 2018 new pages](meta/2017-2018-new-pages-af8a.md) | 2023-03-22 | ~72
+- [2018 - 2019 new pages](meta/2018-2019-new-pages-2eca.md) | 2023-03-22 | ~72
+- [2019 - 2020 new pages](meta/2019-2020-new-pages-b19f.md) | 2023-03-22 | ~72
+- [2020 - 2021 new pages](meta/2020-2021-new-pages-d62f.md) | 2023-03-22 | ~72
+- [2021 - 2022 new pages](meta/2021-2022-new-pages-e740.md) | 2023-03-22 | ~72
+- [2022 - 2023 new pages](meta/2022-2023-new-pages-87fe.md) | 2023-03-29 | ~72
+- [2023 - 2024 new pages](meta/2023-2024-new-pages-5857.md) | 2024-04-08 | ~72
+- [2024 - 2025 new pages](meta/2024-2025-new-pages-6368.md) | 2025-02-06 | ~72
+- [2025 - 2026 new pages](meta/2025-2026-new-pages-e0c9.md) | 2026-05-06 | ~72
+- [2026 - 2027 new pages](meta/2026-2027-new-pages-2c9d.md) | 2026-12-26 | ~72
+- [Accumulation-dynamic decumulation](meta/accumulation-dynamic-decumulation-b0b9.md) | 2026-10-13 | ~3504
+- [Amortization based withdrawal](meta/amortization-based-withdrawal-9009.md) | 2026-11-29 | ~5365
+- [Bogleheads investing philosophy - video online course](meta/bogleheads-investing-philosophy-video-online-course-3a5b.md) | 2022-12-13 | ~2278
+- [Bogleheads® 10 videos](meta/bogleheads-10-videos-83c3.md) | 2026-03-19 | ~1553
+- [Bogleheads® 11 videos](meta/bogleheads-11-videos-b805.md) | 2026-03-19 | ~1150
+- [Bogleheads® 12 videos](meta/bogleheads-12-videos-2ec8.md) | 2026-03-19 | ~1153
+- [Bogleheads® 13 videos](meta/bogleheads-13-videos-20e6.md) | 2026-03-19 | ~893
+- [Bogleheads® 14 videos](meta/bogleheads-14-videos-7f5f.md) | 2026-03-19 | ~968
+- [Bogleheads® 15 videos](meta/bogleheads-15-videos-b7b5.md) | 2026-03-19 | ~986
+- [Bogleheads® 16 videos](meta/bogleheads-16-videos-75fb.md) | 2026-03-19 | ~756
+- [Bogleheads® 17 videos](meta/bogleheads-17-videos-97a1.md) | 2026-03-19 | ~590
+- [Bogleheads® 7 videos](meta/bogleheads-7-videos-32ed.md) | 2026-04-14 | ~718
+- [Bogleheads® 9 videos](meta/bogleheads-9-videos-2c32.md) | 2026-03-19 | ~1465
+- [Bogleheads® Wiki 2009 annual report](meta/bogleheads-wiki-2009-annual-report-f03f.md) | 2026-03-09 | ~2421
+- [Bogleheads® Wiki 2010 annual report](meta/bogleheads-wiki-2010-annual-report-e20b.md) | 2026-03-09 | ~2003
+- [Bogleheads® Wiki 2011 annual report](meta/bogleheads-wiki-2011-annual-report-fde2.md) | 2026-11-29 | ~1709
+- [Bogleheads® Wiki 2012 annual report](meta/bogleheads-wiki-2012-annual-report-2ee6.md) | 2026-03-09 | ~2133
+- [Bogleheads® Wiki 2013 annual report](meta/bogleheads-wiki-2013-annual-report-d9b6.md) | 2026-03-09 | ~2944
+- [Bogleheads® Wiki 2014 annual report](meta/bogleheads-wiki-2014-annual-report-2f10.md) | 2026-02-23 | ~2355
+- [Bogleheads® Wiki 2015 annual report](meta/bogleheads-wiki-2015-annual-report-4363.md) | 2023-03-22 | ~2022
+- [Bogleheads® Wiki 2016 annual report](meta/bogleheads-wiki-2016-annual-report-b775.md) | 2026-02-18 | ~1813
+- [Bogleheads® Wiki 2017 annual report](meta/bogleheads-wiki-2017-annual-report-3f9a.md) | 2023-03-22 | ~1378
+- [Bogleheads® Wiki 2018 annual report](meta/bogleheads-wiki-2018-annual-report-9b86.md) | 2023-03-22 | ~1369
+- [Bogleheads® Wiki 2019 annual report](meta/bogleheads-wiki-2019-annual-report-0faf.md) | 2023-03-22 | ~1921
+- [Bogleheads® Wiki 2020 annual report](meta/bogleheads-wiki-2020-annual-report-f9c5.md) | 2023-03-22 | ~1324
+- [Bogleheads® Wiki 2021 annual report](meta/bogleheads-wiki-2021-annual-report-ba92.md) | 2023-03-22 | ~1122
+- [Bogleheads® wiki history](meta/bogleheads-wiki-history-509d.md) | 2026-03-16 | ~1637
+- [Bogleheads®:General disclaimer](meta/bogleheads-general-disclaimer-fa0c.md) | 2026-11-03 | ~693
+- [Calculating personal returns](meta/calculating-personal-returns-13bd.md) | 2026-03-01 | ~1804
+- [Callan periodic table of investment returns](meta/callan-periodic-table-of-investment-returns-1fa0.md) | 2026-10-13 | ~2043
+- [Check register](meta/check-register-9d7d.md) | 2025-07-09 | ~341
+- [Effect of expenses on a portfolio](meta/effect-of-expenses-on-a-portfolio-3246.md) | 2026-10-18 | ~227
+- [Household budget](meta/household-budget-89df.md) | 2023-05-18 | ~141
+- [List of historical anniversaries](meta/list-of-historical-anniversaries-0d44.md) | 2026-10-16 | ~7934
+- [Posting images in the Bogleheads forum](meta/posting-images-in-the-bogleheads-forum-fa17.md) | 2026-04-12 | ~2593
+- [Retiree Portfolio Model](meta/retiree-portfolio-model-c75e.md) | 2026-04-28 | ~1500
+- [Simba's backtesting spreadsheet](meta/simba-s-backtesting-spreadsheet-b19d.md) | 2026-03-28 | ~2398
+- [Social Security tax impact calculator](meta/social-security-tax-impact-calculator-9a43.md) | 2026-04-09 | ~4794
+- [Tools and calculators](meta/tools-and-calculators-834e.md) | 2026-11-16 | ~7039
+- [Total portfolio allocation and withdrawal](meta/total-portfolio-allocation-and-withdrawal-0cfd.md) | 2026-02-18 | ~2420
+- [Using a spreadsheet to maintain a portfolio](meta/using-a-spreadsheet-to-maintain-a-portfolio-3fe9.md) | 2026-03-31 | ~4377
+- [Vanguard accounting data spreadsheets](meta/vanguard-accounting-data-spreadsheets-6f0f.md) | 2025-06-27 | ~1095
+- [Vanguard SEC listings](meta/vanguard-sec-listings-bfb0.md) | 2026-02-21 | ~12525
+- [Vanguard statistical data spreadsheets](meta/vanguard-statistical-data-spreadsheets-e986.md) | 2025-06-21 | ~2540
+- [Variable percentage withdrawal](meta/variable-percentage-withdrawal-86a8.md) | 2026-11-29 | ~2991
+- [Video: Start with a Sound Financial Lifestyle](meta/video-start-with-a-sound-financial-lifestyle-f55c.md) | 2025-05-27 | ~380
+- [Video:Bogleheads® investment philosophy](meta/video-bogleheads-investment-philosophy-976b.md) | 2026-09-18 | ~1686
