@@ -1,0 +1,26 @@
+# COMO USAR: copie para perfil/carteira.csv e preencha uma linha por investimento. O git ignora a copia.
+# Linhas que comecam com # sao ignoradas. Nao escreva CPF, senha nem numero de conta.
+# Pode abrir no Excel ou no Google Planilhas. Numeros: 12.345,67 ou 12345.67.
+#
+# OBRIGATORIAS
+#   ativo  nome ou codigo (VWRA11, Tesouro IPCA+ 2040, CDB Banco X)
+#   tipo   tesouro_selic, tesouro_ipca, tesouro_renda (RendA+ e Educa+), tesouro_pre, cdb, lci_lca, lc, lig, cri_cra, debenture,
+#          poupanca, conta, fgts, fundo_rf, multimercado, fundo_acoes, etf, bdr, acao, fii, ouro, cripto, pgbl, vgbl, coe, capitalizacao, outro
+#   valor  quanto vale hoje, na moeda da linha
+#   onde   banco ou corretora
+#
+# OPCIONAIS (cada uma permite uma conta a mais)
+#   moeda        BRL se vazio; USD, EUR...
+#   custo        quanto voce pagou no total             -> imposto se vender
+#   data_compra  AAAA-MM-DD ou DD/MM/AAAA               -> aliquota. Em LCI, LCA, CRI, CRA e LIG, use a data de EMISSAO
+#   taxa_adm     % ao ano do fundo, ETF ou previdencia  -> custo anual
+#   indexador    selic, cdi, ipca ou pre                -> classe da renda fixa
+#   taxa         110 (% do CDI) ou 6,5 (IPCA + 6,5)     -> se o rendimento compensa
+#   vencimento   data                                   -> se casa com o objetivo
+#   emissor      banco ou empresa que deve o dinheiro   -> limite do FGC
+#   liquidez     diaria ou vencimento                   -> se serve de reserva
+#   objetivo     reserva, aposentadoria, "casa 2029"... -> vazio conta como longo prazo
+#   classe       acoes_globais, acoes_eua, acoes_exterior, acoes_brasil, ipca, selic, pre, multimercado, fii, ouro, cripto, outro
+#   domicilio    pais do fundo: BR, IE (Irlanda), US     -> heranca e retencao nos EUA
+#   Nao sabe a classe ou o domicilio? Deixe vazio: a analise descobre e confirma com voce.
+ativo;tipo;valor;onde;moeda;custo;data_compra;taxa_adm;indexador;taxa;vencimento;emissor;liquidez;objetivo;classe;domicilio

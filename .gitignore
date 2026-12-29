@@ -1,3 +1,6 @@
 .DS_Store
-perfil/meu-perfil.md
 __pycache__/
+.claude/settings.local.json
+# Dados pessoais: so os modelos vao para o git
+perfil/*
+!perfil/modelo-*

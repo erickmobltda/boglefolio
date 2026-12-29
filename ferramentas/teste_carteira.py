@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Testes de carteira.py.  python3 ferramentas/teste_carteira.py"""
+import itertools, tempfile, unittest
+from pathlib import Path
+
+import carteira as c
+
+R = Path(__file__).resolve().parent.parent
+CAB = "ativo;tipo;valor;onde;moeda;custo;taxa_adm;indexador;emissor;objetivo;classe;domicilio\n"
+
+
+def ler(texto, codificacao="utf-8", **k):
+    with tempfile.TemporaryDirectory() as d:
+        p = Path(d) / "c.csv"; p.write_bytes(texto.encode(codificacao))
+        return c.ler(p, **k)
+
+
+def resumo(texto, meta="", cambio=None):
+    posicoes, erros, _ = ler(CAB + texto)
+    assert not erros, erros
+    return c.resumo(c.em_reais(posicoes, cambio or {}), c.ler_meta(meta), cambio)
+
+
+class Numeros(unittest.TestCase):
+    def test_formatos_brasileiro_e_americano(self):
+        for texto, v in {"1.234,56": 1234.56, "1,234.56": 1234.56, "R$ 1.234.567": 1234567, "12,5": 12.5, "12.5": 12.5, "0,234": .234, "250000": 250000, "": None}.items():
+            self.assertEqual(c.numero(texto), v, texto)
+
+    def test_ambiguo_nao_e_adivinhado(self):
+        for t in ("1.234", "250.000", "1,234"):
+            with self.assertRaises(c.Erro): c.numero(t)
+        self.assertEqual(c.numero("250.000", milhar="."), 250000)
+
+    def test_invalido(self):
+        for t in ("abc", "1.2.3", "12.34.567", "nan", "inf"):
+            with self.assertRaises(c.Erro, msg=t): c.numero(t)
+
+    def test_taxa_com_tres_casas_e_decimal(self):
+        self.assertEqual(c.percentual("1,234%"), 1.234)
+
+
+class Leitura(unittest.TestCase):
+    def test_outro_numero_do_arquivo_resolve_o_ambiguo(self):
+        p, erros, _ = ler("ativo;tipo;valor;onde\nA;cdb;250.000;X\nB;cdb;1.500,50;X\n")
+        self.assertEqual((erros, [x["valor"] for x in p]), ([], [250000, 1500.5]))
+
+    def test_ambiguo_aponta_a_linha(self):
+        _, erros, _ = ler("# nota\nativo;tipo;valor;onde\nA;cdb;250.000;X\n")
+        self.assertEqual(len(erros), 1); self.assertIn("linha 3", erros[0])
+
+    def test_sinais_contrarios_nao_resolvem(self):
+        _, erros, _ = ler("ativo;tipo;valor;onde\nA;cdb;250.000;X\nB;cdb;10,5;X\nC;cdb;10.5;X\n")
+        self.assertEqual(len(erros), 1)
+
+    def test_excel_windows_com_comentarios_entre_aspas(self):
+        p, erros, _ = ler('"# nota; x";;;\r\nAtivo;Tipo;Valor;Onde\r\nCDB Itaú;cdb;10,50;Itaú\r\n;;;\r\n', "cp1252")
+        self.assertEqual((erros, len(p), p[0]["onde"], p[0]["valor"]), ([], 1, "Itaú", 10.5))
+
+    def test_excel_utf8_com_marca_no_inicio(self):
+        self.assertEqual(ler("ativo;tipo;valor;onde\nA;cdb;1;X\n", "utf-8-sig")[1], [])
+
+    def test_virgula_como_separador(self):
+        p, erros, _ = ler('ativo,tipo,valor,onde\nA,cdb,"1.234,56",X\nB,cdb,1234.56,X\n')
+        self.assertEqual((erros, [x["valor"] for x in p]), ([], [1234.56, 1234.56]))
+
+    def test_centavos_que_quebram_a_coluna(self):
+        _, erros, _ = ler("ativo,tipo,valor,onde\nA,cdb,1234,56,X\n")
+        self.assertIn("mais celulas que colunas", erros[0])
+
+    def test_erros_do_arquivo(self):
+        for linha, parte in (("A;cbd;1;X", "tipo"), ("A;cdb;;X", "falta o valor"), ("A;cdb;-5;X", "negativo"), (";cdb;1;X", "falta o ativo")):
+            self.assertIn(parte, ler("ativo;tipo;valor;onde\n" + linha)[1][0])
+        with self.assertRaises(c.Erro): ler("ativo;valor\nA;1\n")
+
+    def test_modelo_tem_todas_as_colunas_e_nenhuma_posicao(self):
+        modelo = R / "perfil/modelo-carteira.csv"
+        self.assertEqual(c.ler(modelo), ([], [], []))
+        self.assertEqual(modelo.read_text().splitlines()[-1].split(";"), list(c.OBRIGATORIAS + c.OPCIONAIS))
+
+
+class Resumo(unittest.TestCase):
+    def test_classe_reserva_e_objetivo_ficam_separados(self):
+        r = resumo("T;tesouro_selic;30000;X;;;;;;reserva;;\nI;tesouro_ipca;40000;X;;;;;;;;\nV;etf;60000;X;;;0,44;;;;acoes_globais;BR\nK;cdb;20000;X;;;;pre;;Casa 2029;;\n")
+        self.assertEqual((r["total"], r["longo_prazo"]), (150000, 100000))
+        self.assertEqual({k: v["pct"] for k, v in r["classes"].items()}, {"acoes_globais": 60, "ipca": 40})
+        self.assertEqual(r["por_objetivo"], {"longo prazo": 100000, "reserva": 30000, "casa 2029": 20000})
+        self.assertAlmostEqual(r["custo_anual"], 264)
+
+    def test_fgc_soma_por_emissor_em_corretoras_diferentes(self):
+        r = resumo("A;cdb;200000;XP;;;;cdi;Banco Z;;;\nB;lci_lca;100000;Rico;;;;cdi;banco z;;;\nC;cri_cra;50000;XP;;;;ipca;Cia W;;;\nD;tesouro_selic;900000;XP;;;;;;;;\n")
+        self.assertEqual([(g["valor"], g["acima_do_limite"]) for g in r["fgc"]], [(300000, 50000)])
+        self.assertEqual(r["credito_privado"], {"Cia W": 50000})
+
+    def test_cambio_e_ativos_dos_eua(self):
+        r = resumo("VOO;etf;100000;Avenue;USD;;0,03;;;;acoes_eua;US\nVWRA;etf;50000;IBKR;USD;;0,14;;;;acoes_globais;IE\n", cambio={"USD": 5.0})
+        self.assertEqual((r["domicilio_eua"]["valor_usd"], r["domicilio_eua"]["ativos"], r["total"]), (100000, ["VOO"], 750000))
+        with self.assertRaises(c.Erro): resumo("VOO;etf;1;Avenue;USD;;;;;;;\n")
+
+    def test_diz_o_que_falta(self):
+        r = resumo("XPTO11;etf;1000;X;;;;;;;;\nL;lci_lca;1000;X;;;;;;;;\nQ;etf;10;I;USD;;0,1;;;;acoes_globais;\n", cambio={"USD": 5})
+        self.assertEqual((r["falta_classificar"], r["sem_taxa_informada"], r["falta_domicilio"]), (["XPTO11", "L"], ["XPTO11"], ["Q"]))
+        self.assertFalse(r["fgc"][0]["emissor_informado"])
+
+    def test_meta_junta_acoes_de_fora(self):
+        r = resumo("A;etf;30000;X;;;;;;;acoes_globais;\nB;etf;30000;X;;;;;;;acoes_eua;\nC;tesouro_ipca;40000;X;;;;;;;;\n", "acoes_globais=60,ipca=40")
+        self.assertEqual([(l["classe"], l["distancia"], l["fora_da_faixa"]) for l in r["meta"]], [("acoes_globais", 0, False), ("ipca", 0, False)])
+
+    def test_faixa_menor_em_fatia_pequena(self):
+        fora = {l["classe"]: l["fora_da_faixa"] for l in c.distancias({"acoes_globais": 53, "acoes_brasil": 7, "ipca": 40}, {"acoes_globais": 50, "acoes_brasil": 10, "ipca": 40})}
+        self.assertEqual(fora, {"acoes_globais": False, "acoes_brasil": True, "ipca": False})
+
+    def test_meta_tem_de_somar_100(self):
+        with self.assertRaises(c.Erro): c.ler_meta("ipca=50")
+
+
+class Aporte(unittest.TestCase):
+    META = {"acoes_globais": 50, "acoes_brasil": 10, "ipca": 40}
+
+    def test_melhor_divisao_segundo_forca_bruta(self):
+        for atual in ({"acoes_globais": 70, "acoes_brasil": 5, "ipca": 25}, {"acoes_globais": 10, "acoes_brasil": 0, "ipca": 90}, {"acoes_globais": 50, "acoes_brasil": 10, "ipca": 40}, {"cripto": 100}):
+            for aporte in (6, 40, 400):
+                d = c.dividir_aporte(aporte, atual, self.META)
+                self.assertAlmostEqual(sum(d.values()), aporte, 1); self.assertTrue(all(v > 0 for v in d.values()))
+                total = sum(atual.values()) + aporte
+                erro = lambda x: sum((atual.get(k, 0) + x.get(k, 0) - self.META[k] / 100 * total) ** 2 for k in self.META)
+                passo = aporte / 40
+                melhor = min(erro({"acoes_globais": i * passo, "acoes_brasil": j * passo, "ipca": (40 - i - j) * passo}) for i, j in itertools.product(range(41), repeat=2) if i + j <= 40)
+                self.assertLessEqual(erro(d), melhor + 1e-3)
+
+    def test_exemplo_da_base(self):
+        """R$ 300 mil, meta 60/40, hoje 66/34, R$ 3 mil por mes: carteiras-modelo.md diz 60/40 em 10 meses."""
+        atual, meta = {"acoes_globais": 198000, "ipca": 102000}, {"acoes_globais": 60, "ipca": 40}
+        for _ in range(10):
+            for k, v in c.dividir_aporte(3000, atual, meta).items(): atual[k] += v
+        self.assertEqual({k: round(v) for k, v in atual.items()}, {"acoes_globais": 198000, "ipca": 132000})
+
+    def test_meses(self):
+        meta = {"acoes_globais": 60, "ipca": 40}
+        self.assertEqual(c.meses_ate_a_faixa({"acoes_globais": 60, "ipca": 40}, meta, 0), 0)
+        self.assertIsNone(c.meses_ate_a_faixa({"acoes_globais": 90, "ipca": 10}, meta, 0))
+        self.assertGreater(c.meses_ate_a_faixa({"cripto": 10000}, meta, 1000), 12)
+
+
+class TrocaEMeta(unittest.TestCase):
+    def test_imposto_da_troca(self):
+        t = c.troca(80000, 50000, 15, 2, .3)
+        self.assertEqual((t["imposto_hoje"], t["recebe"], t["prejuizo_a_compensar"]), (4500, 75500, 0))
+        self.assertAlmostEqual(t["economia_no_primeiro_ano"], 1283.5)
+
+    def test_com_prejuizo_nao_ha_imposto_e_compensa_logo(self):
+        t = c.troca(40000, 50000, 15, 2, .3)
+        self.assertEqual((t["imposto_hoje"], t["prejuizo_a_compensar"], t["anos_ate_compensar"]), (0, 10000, 1))
+
+    def test_mesma_taxa_nunca_vale_pagar_imposto_antes(self):
+        self.assertIsNone(c.troca(80000, 50000, 15, .3, .3)["anos_ate_compensar"])
+
+    def test_projecao_bate_com_a_conta_mes_a_mes(self):
+        m = c.meta_financeira(10000, 4000, 3.5, 300000, 3000, 20, (0.0, 4.0))
+        self.assertAlmostEqual(m["necessario"], 72000 / .035)
+        self.assertEqual(m["cenarios"][0]["patrimonio_final"], 300000 + 3000 * 240)
+        saldo = 300000
+        for _ in range(240): saldo = saldo * 1.04 ** (1 / 12) + 3000
+        self.assertAlmostEqual(m["cenarios"][1]["patrimonio_final"], saldo, 4)
+        exato = c.meta_financeira(10000, 4000, 3.5, 300000, m["cenarios"][1]["aporte_necessario"], 20, (4.0,))
+        self.assertAlmostEqual(exato["cenarios"][0]["cobre_pct"], 100)
+
+    def test_inss_cobre_tudo(self):
+        self.assertEqual(c.meta_financeira(3000, 4000, 3.5, 0, 0, 10)["necessario"], 0)
+
+
+class Base(unittest.TestCase):
+    def test_limites_iguais_aos_da_base(self):
+        """Se brasil/ mudar, estas constantes tem de mudar junto."""
+        for arquivo, trecho in (("renda-fixa.md", "R$ 250 mil por CPF e por conglomerado"), ("investir-no-exterior.md", "Isenção de só **US$ 60 mil**"), ("carteiras-modelo.md", "se afastar **5 pontos** da meta")):
+            self.assertIn(trecho, (R / "brasil" / arquivo).read_text(encoding="utf-8"))
+        self.assertEqual((c.LIMITE_FGC, c.LIMITE_HERANCA_EUA, c.FAIXA), (250_000, 60_000, 5))
+
+
+if __name__ == "__main__":
+    unittest.main()
