@@ -14,14 +14,68 @@ Não é recomendação de investimento, nem substitui contador ou advogado.
 
 ## Analisar a sua carteira (Claude Code)
 
-1. Copie `perfil/modelo-carteira.csv` para `perfil/carteira.csv` e preencha uma linha por investimento. Só quatro colunas são obrigatórias: `ativo`, `tipo`, `valor` e `onde`. O arquivo explica as outras.
-2. Abra o Claude Code nesta pasta e digite `/analisar-carteira`.
-3. Responda às perguntas sobre objetivo, orçamento, imposto e risco. "Não sei" vale.
-4. Confirme a alocação sugerida e receba a análise: o que está de acordo com a filosofia, o que não está, o que mudar, quanto custa e por quê.
+### 1. Monte o arquivo `perfil/carteira.csv`
 
-Sem CSV também funciona: conte o que você tem, aponte um extrato, ou comece do zero. Serve ainda para uma pergunta só: `/analisar-carteira tenho R$ 10 mil, onde aporto?`
+É uma lista do que você **tem hoje**, uma linha por investimento. Não é o histórico de compras e vendas.
 
-Para testar sem dados seus: `/analisar-carteira exemplos/bruno/carteira.csv`.
+O menor arquivo que funciona tem quatro colunas:
+
+```csv
+ativo;tipo;valor;onde
+Tesouro Selic 2029;tesouro_selic;30.000,00;NuInvest
+VWRA11;etf;85.400,00;XP
+CDB Banco X 110% do CDI;cdb;50.000,00;XP
+```
+
+| Coluna | O que pôr |
+|---|---|
+| `ativo` | Nome ou código |
+| `tipo` | `tesouro_selic`, `tesouro_ipca`, `cdb`, `lci_lca`, `etf`, `acao`, `fii`, `pgbl`, `conta`... A lista completa está no modelo |
+| `valor` | Quanto vale **hoje**, no total, não por cota |
+| `onde` | Banco ou corretora |
+
+As outras colunas são opcionais, e cada uma permite uma conta a mais. As que mais ajudam:
+
+```csv
+ativo;tipo;valor;onde;moeda;custo;cambio_compra;taxa_adm;emissor;vencimento;objetivo
+Tesouro Selic 2029;tesouro_selic;30.000,00;NuInvest;;27.500,00;;;;01/03/2029;reserva
+CDB 110% do CDI;cdb;50.000,00;XP;;45.000,00;;;Banco X;10/05/2028;
+VOO;etf;12.000,00;Avenue;USD;9.500,00;5,05;0,03;;;aposentadoria
+```
+
+| Coluna | Para quê |
+|---|---|
+| `custo` | Imposto se vender. É o total pago, na moeda da linha |
+| `moeda` e `cambio_compra` | Investimento em dólar: `USD` e o dólar do dia da compra |
+| `taxa_adm` | Quanto os fundos custam por ano |
+| `emissor` e `vencimento` | Limite do FGC, por banco |
+| `objetivo` | `reserva`, `aposentadoria` ou um seu, como `casa 2029`. Vazio conta como longo prazo |
+
+Três jeitos de criar o arquivo:
+
+- **À mão:** copie `perfil/modelo-carteira.csv` para `perfil/carteira.csv` e preencha no Excel ou no Google Planilhas. O modelo explica todas as colunas.
+- **Com um extrato:** baixe a posição da sua corretora e peça ao Claude: *"converta este extrato para perfil/carteira.csv"*, com o caminho do arquivo.
+- **Sem arquivo:** rode a skill e conte o que você tem. Ela monta o arquivo.
+
+Exemplos completos: [`exemplos/ana`](exemplos/ana/carteira.csv) e [`exemplos/bruno`](exemplos/bruno/carteira.csv).
+
+### 2. Chame a skill
+
+Abra o Claude Code nesta pasta e digite um destes:
+
+| Comando | O que faz |
+|---|---|
+| `/analisar-carteira` | Análise completa de `perfil/carteira.csv` |
+| `/analisar-carteira tenho R$ 10 mil, onde aporto?` | Responde só à pergunta |
+| `/analisar-carteira vale a pena vender o fundo X?` | Idem, com o imposto na conta |
+| `/analisar-carteira não invisto nada ainda, por onde começo?` | Monta um plano do zero |
+| `/analisar-carteira exemplos/bruno/carteira.csv` | Teste com uma pessoa fictícia |
+
+Pedir com suas palavras, como *"analise minha carteira"*, também funciona.
+
+### 3. Responda e confirme
+
+Ela pergunta sobre objetivo, orçamento, imposto e risco. "Não sei" vale. Depois sugere uma alocação e espera você confirmar. Só então entrega o relatório: o que está de acordo com a filosofia, o que não está, o que mudar, quanto custa e por quê.
 
 **Privacidade.** Carteira, perfil e análises ficam em `perfil/`, que o git ignora. O conteúdo é lido pelo modelo de IA que você usa, como tudo o que se escreve na conversa. Não escreva CPF, senha nem número de conta. A ferramenta não acessa corretora e não executa ordens.
 

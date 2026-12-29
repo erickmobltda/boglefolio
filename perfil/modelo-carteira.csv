@@ -7,7 +7,8 @@
 #   tipo   tesouro_selic, tesouro_ipca, tesouro_renda (RendA+ e Educa+), tesouro_pre, cdb, lci_lca, lc, lig, cri_cra, debenture,
 #          poupanca, conta, fgts, fundo_rf, multimercado, fundo_acoes, etf, bdr, acao, fii, ouro, cripto, pgbl, vgbl,
 #          previdencia_empresa (fundo de pensao), coe, capitalizacao, outro
-#   valor  quanto vale hoje, na moeda da linha
+#          FI-Infra entra como fundo_rf; Fiagro, como fii
+#   valor  quanto vale hoje, no total, na moeda da linha
 #   onde   banco ou corretora
 #
 # OPCIONAIS (cada uma permite uma conta a mais)
