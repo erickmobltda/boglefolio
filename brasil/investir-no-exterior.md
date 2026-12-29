@@ -3,15 +3,15 @@ titulo: "Investir fora do Brasil: ETF irlandês, americano ou via B3"
 resumo: "Compara os caminhos para ter ações globais, com imposto sobre dividendos, imposto de herança dos EUA, IOF, custos e quando cada um compensa."
 verificado_em: "2026-12-29"
 revisar_em: "2027-06-30"
-fontes: ["https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm", "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns", "https://www.irs.gov/businesses/small-businesses-self-employed/estate-gift-tax-treaties-international", "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z", "https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens", "https://www.justetf.com/en/etf-profile.html?isin=IE00BK5BQT80", "https://www.contabeis.com.br/legislacao/5990/ato-declaratorio-srf-28-2000/", "https://www.bogleheads.org/wiki/Nonresident_alien_investors_and_Ireland_domiciled_ETFs"]
+fontes: ["https://arquivos-site.investoetf.com.br/documentos/mund11-lamina.pdf", "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1333523", "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm", "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns", "https://www.irs.gov/businesses/small-businesses-self-employed/estate-gift-tax-treaties-international", "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z", "https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens", "https://www.justetf.com/en/etf-profile.html?isin=IE00BK5BQT80", "https://www.contabeis.com.br/legislacao/5990/ato-declaratorio-srf-28-2000/", "https://www.bogleheads.org/wiki/Nonresident_alien_investors_and_Ireland_domiciled_ETFs"]
 ---
 
 # Investir fora do Brasil: ETF irlandês, americano ou via B3
 
 ## Resposta curta
 
-- **Para começar, ou para quem quer simplicidade:** ETF global na B3. **VWRA11** é o padrão.
-- **Prazo de 10 anos ou mais e disposição para declarar todo ano:** corretora no exterior com **ETF irlandês que acumula** (VWRA ou similar). O ganho sobre o VWRA11 é pequeno, cerca de 0,3% ao ano.
+- **Para começar, ou para quem quer simplicidade:** ETF global na B3. **MUND11** é o mais barato, e **VWRA11** o de histórico mais longo: veja [etfs-e-acoes-b3.md](etfs-e-acoes-b3.md).
+- **Prazo de 10 anos ou mais e disposição para declarar todo ano:** corretora no exterior com **ETF irlandês que acumula** (VWRA ou similar). O ganho é pequeno: cerca de 0,3% ao ano sobre o VWRA11 e 0,1% sobre o MUND11.
 - **ETF americano (VT, VTI, VOO):** quase nunca é o melhor para quem mora no Brasil. Paga 30% sobre dividendos e expõe a família ao imposto de herança dos EUA acima de US$ 60 mil.
 
 Base: [tabela de domicílio](../wiki/nao-americanos/nonresident-alien-s-etf-domicile-decision-table.md) e [ETFs irlandeses](../wiki/nao-americanos/nonresident-alien-investors-and-ireland-domiciled-etfs.md).
@@ -20,7 +20,7 @@ Base: [tabela de domicílio](../wiki/nao-americanos/nonresident-alien-s-etf-domi
 
 | | ETF irlandês, corretora fora | ETF americano, corretora fora | ETF global na B3 | BDR de ETF |
 |---|---|---|---|---|
-| Exemplo | VWRA, FWRA, IMID | VT, VTI + VXUS | WRLD11, VWRA11 | BDRs de ETFs da iShares |
+| Exemplo | VWRA, FWRA, IMID | VT, VTI + VXUS | MUND11, VWRA11, WRLD11 | BDRs de ETFs da iShares |
 | Retenção dos EUA sobre dividendos | 15%, dentro do fundo | 30%, na sua conta | 30% ou 15% dentro do fundo, conforme o que ele compra | 30% |
 | IR brasileiro sobre dividendo | Nenhum, se acumula | 15% menos o crédito dos 30%: na prática zero (interpretação) | Nenhum, se reinveste | Tabela progressiva, segundo a Receita *(secundária)* |
 | IR brasileiro na venda | 15%, na declaração anual | 15%, na declaração anual | 15%, DARF mensal | 15%, DARF mensal |
@@ -50,20 +50,21 @@ Enviar dinheiro custa uma vez: 1,1% de IOF mais o spread do câmbio. Manter na B
 | | Custo anual aproximado (taxa + retenção) | Custo de entrada |
 |---|---|---|
 | VWRA direto | 0,14% + 0,21% = **0,35%** | 1,1% + spread |
+| MUND11 | 0,22% + 0,21% = **0,43%** | Corretagem, em geral zero |
 | VWRA11 | 0,44% + 0,21% = **0,65%** | Corretagem, em geral zero |
 | WRLD11 | 0,36% + 0,62% = **0,98%** | Corretagem, em geral zero |
 
 **Em quanto tempo sair da B3 se paga?** Contando ida (1,1% de IOF) e volta (0,38%), mais o spread nas duas pontas:
 
-| Spread do câmbio, cada ponta | Contra o VWRA11 | Contra o WRLD11 |
-|---|---|---|
-| 0,25% | 7 anos | 3 anos |
-| 0,5% | 8 anos | 4 anos |
-| 1% | 12 anos | 6 anos |
+| Spread do câmbio, cada ponta | Contra o MUND11 | Contra o VWRA11 | Contra o WRLD11 |
+|---|---|---|---|
+| 0,25% | 25 anos | 7 anos | 3 anos |
+| 0,5% | 31 anos | 8 anos | 4 anos |
+| 1% | 44 anos | 12 anos | 6 anos |
 
-Conta: `(1,48% + 2 × spread) ÷ diferença de custo anual` (0,30% ou 0,63%). É aproximação: não inclui corretagem, diferença entre compra e venda, nem o desvio do ETF da B3 em relação ao fundo de dentro.
+Conta: `(1,48% + 2 × spread) ÷ diferença de custo anual` (0,08%, 0,30% ou 0,63%), comprando VWRA lá fora. Com o VALU, o fundo que o MUND11 tem por dentro, a diferença para ele é de 0,15% e os prazos caem para 13, 17 e 23 anos. É aproximação: supõe a mesma retenção para MUND11 e VWRA11, não inclui corretagem, diferença entre compra e venda, nem o desvio do ETF da B3 em relação ao fundo de dentro.
 
-**Conclusão:** com VWRA11 na B3, o caminho externo só ganha em prazo longo e com câmbio barato. Outros motivos para ir para fora: mais opções de fundos e dinheiro fora do sistema brasileiro. Motivos para ficar: declaração mais simples, inventário só aqui, prejuízo compensa com ações.
+**Conclusão:** com o MUND11 na B3, mandar dinheiro para fora só para pagar menos deixou de fazer sentido em quase todos os prazos. Contra o VWRA11, só ganha em prazo longo e com câmbio barato. Isso vale para dinheiro que está no Brasil: quem **já tem** dólares fora não paga o IOF de ida, e lá o fundo irlandês continua mais barato. Outros motivos para ir para fora: mais opções de fundos e dinheiro fora do sistema brasileiro. Motivos para ficar: declaração mais simples, inventário só aqui, prejuízo compensa com ações.
 
 ## Imposto de herança dos EUA: o risco esquecido
 

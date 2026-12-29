@@ -52,7 +52,7 @@ A wiki registra estudos a favor de alguma inclinação para casa e outros a favo
 
 | Parte | B3 | Exterior |
 |---|---|---|
-| Ações globais | VWRA11 (ou WRLD11) | VWRA, FWRA ou IMID |
+| Ações globais | MUND11 ou VWRA11 | VWRA, FWRA ou IMID |
 | Renda fixa | Tesouro IPCA+ ou ETF de IPCA+ | Continua no Brasil |
 
 É a mais simples que funciona. **Se estiver em dúvida, é esta.**
@@ -61,7 +61,7 @@ A wiki registra estudos a favor de alguma inclinação para casa e outros a favo
 
 | Parte | Produto | Exemplo 60/40 |
 |---|---|---|
-| Ações globais | VWRA11, ou VWRA no exterior | 50% |
+| Ações globais | MUND11 ou VWRA11, ou VWRA no exterior | 50% |
 | Ações Brasil | BBOV11 ou BOVV11 | 10% |
 | Renda fixa em IPCA+ | Tesouro IPCA+ ou IMAB11 | 40% |
 
@@ -86,7 +86,7 @@ FII, ouro e cripto não são necessários. Se quiser, limite a soma a 10% e veja
 | Conta | O que pôr | Motivo |
 |---|---|---|
 | PGBL ou VGBL barato | Renda fixa | Sem come-cotas, 10% depois de 10 anos, rebalanceia sem imposto |
-| Corretora no Brasil | Tesouro, ETF Brasil, ETF global enquanto a carteira é pequena | Simples |
+| Corretora no Brasil | Tesouro, ETF Brasil, ETF global | Simples, e com o MUND11 o custo é quase o mesmo |
 | Corretora no exterior | ETF irlandês que acumula | Custo menor, imposto só na venda |
 
 Pense na carteira como **uma só**, somando todas as contas. Veja [alocação em várias contas](../wiki/alocacao/asset-allocation-in-multiple-accounts.md).

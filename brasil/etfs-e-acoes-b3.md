@@ -3,12 +3,12 @@ titulo: "ETFs e ações na B3"
 resumo: "ETFs de índice disponíveis na B3 para uma carteira passiva, com taxa, o que há por dentro, imposto e como comprar."
 verificado_em: "2026-12-29"
 revisar_em: "2027-06-30"
-fontes: ["https://marcelofayh.com.br/lista-de-etfs-da-b3/", "https://marcelofayh.com.br/etf-ibovespa-bova11-bovv11-bbov11/", "https://marcelofayh.com.br/etf-sp-500-ivvb11-spxi11/", "https://www.investoetf.com/etf/wrld11/", "https://www.investoetf.com/etf/vwra11/", "https://www.etfsbrasil.com.br/etfs/vwra11", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm"]
+fontes: ["https://marcelofayh.com.br/lista-de-etfs-da-b3/", "https://marcelofayh.com.br/etf-ibovespa-bova11-bovv11-bbov11/", "https://marcelofayh.com.br/etf-sp-500-ivvb11-spxi11/", "https://www.investoetf.com/etf/wrld11/", "https://www.investoetf.com/etf/vwra11/", "https://arquivos-site.investoetf.com.br/documentos/mund11-lamina.pdf", "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1333523", "https://www.etfsbrasil.com.br/etfs/mund11", "https://www.etfsbrasil.com.br/etfs/vwra11", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm"]
 ---
 
 # ETFs e ações na B3
 
-**Aviso sobre as taxas.** Quase todas vêm de uma lista independente atualizada em dezembro de 2026. Só LFTB11 e NTNS11 foram conferidos na gestora. BlackRock, Itaú, XP e BB bloquearam a leitura. Confirme a **taxa global** na página do ETF antes de recomendar compra.
+**Aviso sobre as taxas.** Quase todas vêm de uma lista independente atualizada em dezembro de 2026. Só LFTB11, NTNS11 e MUND11 foram conferidos na gestora. BlackRock, Itaú, XP e BB bloquearam a leitura. Confirme a **taxa global** na página do ETF antes de recomendar compra.
 
 ## ETFs que importam para uma carteira passiva
 
@@ -16,13 +16,23 @@ fontes: ["https://marcelofayh.com.br/lista-de-etfs-da-b3/", "https://marcelofayh
 
 | ETF | Por dentro | Taxa ao ano | Patrimônio |
 |---|---|---|---|
-| **VWRA11** | Vanguard FTSE All-World irlandês (UCITS) | 0,44% no total: 0,30% do ETF e 0,14% do fundo de dentro | R$ 192 mi |
+| **MUND11** | Vanguard FTSE Global All-Cap irlandês (VALU, UCITS): grandes, médias e pequenas, cerca de 7 mil ações | **0,22% no total**: 0,15% do ETF e 0,07% do fundo de dentro (gestora, 30/11/2026) | R$ 70 mi em 30/11/2026 (gestora); R$ 95 mi em 28/12 *(secundária)* |
+| **VWRA11** | Vanguard FTSE All-World irlandês (UCITS): grandes e médias | 0,44% no total: 0,30% do ETF e 0,14% do fundo de dentro | R$ 192 mi |
 | **WRLD11** | Vanguard VT (EUA), cerca de 10 mil ações | 0,36% no total: 0,30% do ETF e 0,06% do fundo de dentro | R$ 1,49 bi |
 | ACWI11 | Países desenvolvidos e emergentes | 0,62% | R$ 359 mi |
 
 Sites ainda mostram 0,49% ou 0,52% para o VWRA11. O número é anterior à queda da taxa do fundo irlandês para 0,14%. *(A divisão é a leitura mais provável das fontes; confirme a taxa global na gestora.)*
 
-**Qual escolher: VWRA11 como padrão.** Somando a taxa e o imposto retido por dentro sobre dividendos, ele sai por cerca de **0,65% ao ano, contra 0,98% do WRLD11** (conta em [investir-no-exterior.md](investir-no-exterior.md)). O WRLD11 é razoável para quem prefere um fundo maior e mais negociado, ou inclui pequenas empresas. Não tenha os dois.
+Sobre o MUND11, a imprensa divulgou no lançamento 0,19% mais 0,07%, ou 0,26%. A lâmina da gestora, mais recente, diz 0,22%. Confira na página do fundo antes de comprar.
+
+**Qual escolher** *(julgamento desta base)*: **MUND11 para dinheiro novo.** Somando a taxa e o imposto retido por dentro sobre dividendos, ele sai por cerca de **0,43% ao ano, contra 0,65% do VWRA11 e 0,98% do WRLD11** (conta em [investir-no-exterior.md](investir-no-exterior.md)). Também é o mais amplo dos dois irlandeses.
+
+- **O risco dele é ser novo.** Negocia desde 30/09/2026, e o fundo de dentro é de agosto de 2026. Ainda está abaixo dos R$ 100 milhões que usamos como referência. Se um ETF fecha, você recebe o valor das cotas, mas paga o imposto do lucro antes da hora.
+- **Prefere histórico?** O VWRA11 cumpre o mesmo papel, custa cerca de R$ 220 a mais por ano a cada R$ 100 mil, e é da mesma gestora.
+- **Já tem VWRA11 ou WRLD11?** Não venda só para trocar: com 25% de lucro, sair do VWRA11 leva uns 8 anos para se pagar; com 50%, uns 23. Mude os aportes novos ou fique onde está.
+- O WRLD11 é o maior e mais negociado, mas o fundo de dentro é americano e perde o dobro em imposto sobre dividendos dos EUA.
+
+São o mesmo investimento com nomes diferentes. Comprar um segundo não diversifica nada.
 
 ### Estados Unidos (S&P 500)
 
