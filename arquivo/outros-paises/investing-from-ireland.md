@@ -15,7 +15,7 @@ categorias: ["european union", "ireland"]
 
 In particular, the choice from the investing options available are not advantageous to the use of a Boglehead and a DIY approach. The costs of local pension fund investments can weigh on returns but the tax advantages are attractive. The taxation of ETFs in Ireland for Irish tax domiciled residents is a significant issue and one that should be carefully researched and understood before committing to any purchases. Please ask portfolio questions in the Bogleheads forum and contact a professional advisor before acting on them.
 
-The general guidance given in [EU investing](../../wiki/nao-americanos/eu-investing.md) is applicable.
+The general guidance given in [EU investing](eu-investing.md) is applicable.
 
 This page is not intended for US resident investors, as their situation is very specific. US expats who live in Ireland should look at [Taxation as a US person living abroad](../regras-eua/taxation-as-a-us-person-living-abroad.md) before investing in Europe domiciled funds.
 
@@ -118,7 +118,7 @@ The current rate of inheritance tax or CAT in Ireland is 33%. Amounts under cert
 
 ### Taxation of investments
 
-Note: Due to the [PRIIPs](../../wiki/nao-americanos/eu-investing.md) (Packaged retail investment and insurance products) requirements it is not feasible for an Irish domiciled retail investor to purchase US ETFs or funds in any case.
+Note: Due to the [PRIIPs](eu-investing.md) (Packaged retail investment and insurance products) requirements it is not feasible for an Irish domiciled retail investor to purchase US ETFs or funds in any case.
 
 - Shares – gains are subject to tax at your income tax rate + PRSI (4%) + USC (Universal Social Charge) (4.5%).
 - UCITS ETFs – gains are subject to tax at a flat rate of 41%. This tax has to be applied every 8 years either through a sale or a deemed sale.

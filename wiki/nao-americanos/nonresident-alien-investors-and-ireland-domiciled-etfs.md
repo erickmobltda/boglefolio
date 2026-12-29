@@ -29,7 +29,7 @@ Depending on your country of residence, you may be able to benefit from a US tax
 
 Canada does not have a separate estate tax treaty with the US. Instead, the US maintains a single treaty with Canada that combines both income taxes and estate taxes. Under this combined treaty, Canadians receive protection up to the level of the US estate tax exemption allowed to US citizens, the same as generally provided by the separate US estate tax treaties for other countries.[^5]
 
-Since 2018, [European MiFID and PRIIPs regulations](eu-investing.md) have made it difficult or impossible for European and UK investors to buy US domiciled funds.[^6]
+Since 2018, [European MiFID and PRIIPs regulations](../../arquivo/outros-paises/eu-investing.md) have made it difficult or impossible for European and UK investors to buy US domiciled funds.[^6]
 
 ## Why invest in Ireland domiciled ETFs?
 
@@ -152,7 +152,7 @@ Vanguard S&P 500 ETF (VOO):
 - YIELD = 1.74%, estimated as we need it for comparison purposes, not exact dollar calculations
 - TER = 0.03%
 
-`TWR for VOO = `
+`TWR for VOO = 0.513%`
 
 Vanguard S&P 500 UCITS ETF (VUSA):
 
@@ -161,7 +161,7 @@ Vanguard S&P 500 UCITS ETF (VUSA):
 - YIELD = 1.74%, estimation, from VOO
 - TER = 0.07%
 
-`TWR for VUSA = `
+`TWR for VUSA = 0.261%`
 
 L1TW for VUSA can be also calculated using its annual report.[^32] For 2014, Foreign Withholding Tax (7,721,652) divided by Dividend Income (52,371,805) = 14.74%. [TedSwippet suggests](https://www.bogleheads.org/forum/viewtopic.php?f=10&t=162636#p2442026) that it's not 15.0% on the dot due to a 2.5% REIT allocation, which may distribute dividends or capital gains at different rates than the US treaty rate of 15% for dividends. A tax drag differing from the treaty rate may for instance be caused by foreign companies in an index, capital gains being taxed differently than dividends and REITs can recharacterize distributed dividends as return of capital, which is not to be taxed.
 
@@ -180,7 +180,7 @@ Vanguard Total World Stock ETF (VT):
 
 † Ratios of US/EM/DM obtained from VT's Vanguard.com portfolio page.
 
-`TWR for VT = `
+`TWR for VT = 0.623%`
 
 Vanguard FTSE All-World UCITS ETF (VWRL):
 
@@ -189,7 +189,7 @@ Vanguard FTSE All-World UCITS ETF (VWRL):
 - YIELD = 2.0%, estimation, same as used for VT
 - TER = 0.14%
 
-`TWR for VWRL = `
+`TWR for VWRL = 0.206%`
 
 Including the fund expense ratios: VT's total cost is 0.683% for a nonresident alien with no US tax treaty, while VWRL's total cost is 0.346%. For this investor, VWRL is the better holding.
 
@@ -202,7 +202,7 @@ Vanguard FTSE Global All-Cap UCITS ETF (VALL):
 - YIELD = 2.0%, estimation, same as used for VT
 - TER = 0.07%
 
-`TWR for VALL = `
+`TWR for VALL = 0.206%`
 
 Including the fund expense ratios: VT's total cost is, as before, 0.683% for a nonresident alien with no US tax treaty, while VALL's total cost is 0.276%. For this investor, VALL is the better holding.
 
@@ -270,7 +270,7 @@ Also, the exchange where you buy and hold Ireland domiciled ETFs does not add an
 - [Nonresident alien taxation](nonresident-alien-taxation.md)
 - [Non-US investor's guide to navigating US tax traps](non-us-investor-s-guide-to-navigating-us-tax-traps.md)
 - [Nonresident alien's ETF domicile decision table](nonresident-alien-s-etf-domicile-decision-table.md)
-- [EU investing](eu-investing.md)
+- [EU investing](../../arquivo/outros-paises/eu-investing.md)
 
 ## External links
 

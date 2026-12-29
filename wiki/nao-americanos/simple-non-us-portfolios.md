@@ -114,7 +114,7 @@ It is fine to follow allocation percentages approximately. You do not need to ro
 
 ## See also
 
-- [EU investing](eu-investing.md)
+- [EU investing](../../arquivo/outros-paises/eu-investing.md)
 - [Outline of non-US domiciles](outline-of-non-us-domiciles.md)
 - [Building a non-US Boglehead portfolio](building-a-non-us-boglehead-portfolio.md)
 - [Bond basics for non-US investors](bond-basics-for-non-us-investors.md)

@@ -15,13 +15,13 @@ categorias: ["european union", "germany"]
 
 You can apply the [Bogleheads® investment philosophy](../../wiki/nao-americanos/bogleheads-investment-philosophy-for-non-us-investors.md) if you live in Germany, but you must be aware of a few particularities. **Investing from Germany** introduces a series of them. Please ask [portfolio questions](https://www.bogleheads.org/forum/viewtopic.php?f=1&t=6212) in the Bogleheads forum and contact a professional advisor before acting on them.
 
-The general guidance given in [EU investing](../../wiki/nao-americanos/eu-investing.md) is applicable.
+The general guidance given in [EU investing](eu-investing.md) is applicable.
 
 This page is not intended for US resident investors, as their situation is very specific. US expats who live in Germany should look at [Taxation as a US person living abroad](../regras-eua/taxation-as-a-us-person-living-abroad.md) before investing in Europe domiciled funds.
 
 ## Bogleheads style investing
 
-*See also: [EU investing#Sample portfolios](../../wiki/nao-americanos/eu-investing.md)*
+*See also: [EU investing#Sample portfolios](eu-investing.md)*
 
 The funds described in the *EU investing* page (above link) can also be used by German investors.[^1]
 
@@ -48,7 +48,7 @@ According to Vanguard,[^6] all their Ireland domiciled ETFs are German tax repor
 
 ## See also
 
-- [Accumulating versus distributing ETF share classes](../../wiki/nao-americanos/eu-investing.md)
+- [Accumulating versus distributing ETF share classes](eu-investing.md)
 - [Investing from the Netherlands](investing-from-the-netherlands.md)
 - [Investing from the UK](investing-from-the-uk.md)
 

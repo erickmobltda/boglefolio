@@ -15,7 +15,7 @@ categorias: ["european union", "italy"]
 
 The [Bogleheads® investment philosophy](../../wiki/nao-americanos/bogleheads-investment-philosophy-for-non-us-investors.md) can be used by Italian resident investors, as long as they are aware of the specifics that come with their [domicile](../../wiki/nao-americanos/domicile.md). A main point that comes with investing from Italy, is that the taxation is different from that in other countries. On this page a few thoughts are shared that may be helpful when constructing an investment plan from Italy.
 
-Please [see advice](../../wiki/nao-americanos/my-portfolio-seeking-advice.md) in the Bogleheads forum or consult a professional advisor. The general guidance given in [Bogleheads® investing start-up kit for non-US investors](../../wiki/nao-americanos/bogleheads-investing-start-up-kit-for-non-us-investors.md), [Investing from outside of the US](../../wiki/nao-americanos/investing-from-outside-of-the-us.md) and [EU investing](../../wiki/nao-americanos/eu-investing.md) is applicable.
+Please [see advice](../../wiki/nao-americanos/my-portfolio-seeking-advice.md) in the Bogleheads forum or consult a professional advisor. The general guidance given in [Bogleheads® investing start-up kit for non-US investors](../../wiki/nao-americanos/bogleheads-investing-start-up-kit-for-non-us-investors.md), [Investing from outside of the US](../../wiki/nao-americanos/investing-from-outside-of-the-us.md) and [EU investing](eu-investing.md) is applicable.
 
 This page is not intended for US persons, as their situation is very specific. See [Taxation as a US person living abroad](../regras-eua/taxation-as-a-us-person-living-abroad.md) if you are a US person in Italy.
 
@@ -98,7 +98,7 @@ Another option is to hold a global government bond fund hedged to Euro. Accordin
 
 ## See also
 
-- [EU investing](../../wiki/nao-americanos/eu-investing.md)
+- [EU investing](eu-investing.md)
 - [Nonresident alien taxation](../../wiki/nao-americanos/nonresident-alien-taxation.md)
 - [Nonresident alien investors and Ireland domiciled ETFs](../../wiki/nao-americanos/nonresident-alien-investors-and-ireland-domiciled-etfs.md)
 

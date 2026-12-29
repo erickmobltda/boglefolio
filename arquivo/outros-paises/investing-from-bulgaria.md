@@ -18,7 +18,7 @@ categorias: ["bulgaria", "european union"]
 
 The [Bogleheads® investment philosophy](../../wiki/nao-americanos/bogleheads-investment-philosophy-for-non-us-investors.md) can be used by investors resident in Bulgaria, as long as they are aware of the specifics that come with their [domicile](../../wiki/nao-americanos/domicile.md), some of which are discussed in this article.
 
-Please [seek advice](../../wiki/nao-americanos/my-portfolio-seeking-advice.md) in the Bogleheads forum and contact a professional advisor before acting on them. The general guidance given in [Bogleheads® investing start-up kit for non-US investors](../../wiki/nao-americanos/bogleheads-investing-start-up-kit-for-non-us-investors.md), [Investing from outside of the US](../../wiki/nao-americanos/investing-from-outside-of-the-us.md) and [EU investing](../../wiki/nao-americanos/eu-investing.md) is applicable.
+Please [seek advice](../../wiki/nao-americanos/my-portfolio-seeking-advice.md) in the Bogleheads forum and contact a professional advisor before acting on them. The general guidance given in [Bogleheads® investing start-up kit for non-US investors](../../wiki/nao-americanos/bogleheads-investing-start-up-kit-for-non-us-investors.md), [Investing from outside of the US](../../wiki/nao-americanos/investing-from-outside-of-the-us.md) and [EU investing](eu-investing.md) is applicable.
 
 ## Brokers
 
@@ -90,7 +90,7 @@ For more details, check the **[National Revenue Service of Bulgaria](https://nra
 
 ## See also
 
-- [EU investing](../../wiki/nao-americanos/eu-investing.md)
+- [EU investing](eu-investing.md)
 - [Comparison of accumulating ETFs and distributing ETFs](../../wiki/nao-americanos/comparison-of-accumulating-etfs-and-distributing-etfs.md)
 - [Nonresident alien taxation](../../wiki/nao-americanos/nonresident-alien-taxation.md)
 - [Nonresident alien investors and Ireland domiciled ETFs](../../wiki/nao-americanos/nonresident-alien-investors-and-ireland-domiciled-etfs.md)

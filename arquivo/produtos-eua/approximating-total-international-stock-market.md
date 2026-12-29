@@ -71,7 +71,7 @@ The collection of funds making up the first box in the EAFE table is weighted in
 
 - **Small-cap stocks** are weighted at 10% per [Vanguard FTSE All-World ex-US Small-Cap Index](vanguard-ftse-all-world-ex-us-small-cap-index-fund.md).
 - **Canadian stocks** are 6.6% of Vanguard's Total International Stock ETF[^26] and 14.8% of Vanguard's FTSE All-World ex-US Small Cap ETF.[^27] Given that Vanguard's international small cap fund overlaps the total international market fund, it was decided to weight the Canadian MSCI fund at 5% of the overall collection of funds (which is 6.6% - (14.8% × 10%)).
-- **Emerging markets** (per MSCI) are 29.6% of Vanguard's Total International Stock ETF, and are 28.3% of the Vanguard FTSE All-World ex-US Small-Cap ETF. Given that these funds overlap, the MSCI Emerging Markets ETF was weighted at 27% (which is 29.6% - (28.3% × 10%)).
+- **Emerging markets** (per MSCI) are 29.6% of Vanguard's Total International Stock ETF,[^28] and are 28.3% of the Vanguard FTSE All-World ex-US Small-Cap ETF.[^29] Given that these funds overlap, the MSCI Emerging Markets ETF was weighted at 27% (which is 29.6% - (28.3% × 10%)).
 - **Europe, Australasia, and the Far East (EAFE)** is everything left over, which is 58%. The MSCI EAFE index fund is a proxy for the I Fund, Schwab International Index Fund (SWISX) or any MSCI EAFE fund.
 
 ## Region and sector comparison
@@ -136,3 +136,7 @@ These percentages were last updated on May 30, 2021.
 [^26]: \[vxus Vanguard Total International Stock ETF (VXUS) Portfolio & Management\], Vanguard, April 30, 2021
 
 [^27]: \[vss Vanguard FTSE All-World ex-US Small-Cap ETF (VSS) Portfolio & Management\], Vanguard, April 30, 2021
+
+[^28]: 29.6% = 25.5% FTSE emerging markets + 4.1% South Korea.
+
+[^29]: 28.3% = 23.4% FTSE emerging markets + 4.9% South Korea.

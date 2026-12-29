@@ -67,7 +67,7 @@ You might be, and not know it. A *US person* is anyone who is a US citizen or US
 
 **I live in a European Union country. Is there anything special I should know?**
 
-`See: `[`EU investing`](eu-investing.md)`, `[`EU non-habitual residence`](../../arquivo/outros-paises/eu-non-habitual-residence.md)`, and `[`Cash equivalents for EU investors`](../../arquivo/outros-paises/cash-equivalents-for-eu-investors.md)`.`
+`See: `[`EU investing`](../../arquivo/outros-paises/eu-investing.md)`, `[`EU non-habitual residence`](../../arquivo/outros-paises/eu-non-habitual-residence.md)`, and `[`Cash equivalents for EU investors`](../../arquivo/outros-paises/cash-equivalents-for-eu-investors.md)`.`
 
 **Is there anything here specific to my home country?**
 

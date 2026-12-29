@@ -158,7 +158,7 @@ Some of the country pages in the [Non-US domiciles](outline-of-non-us-domiciles.
 
 ## Non-US ETF exchanges and trading volume
 
-*See also: [EU investing#EU domiciled ETF exchanges](eu-investing.md)*
+*See also: [EU investing#EU domiciled ETF exchanges](../../arquivo/outros-paises/eu-investing.md)*
 
 Many ETFs trade on their home country exchanges. For example, Australian domiciled ETFs are quoted on the Australian Stock Exchange, and Canadian domiciled ones on the Toronto Stock Exchange.
 

@@ -75,7 +75,7 @@ Starting in 2013, Vanguard includes international bonds (non-USD bonds hedged to
 
 ## EU version of Bogleheads portfolio
 
-You can find a version of the three-fund Bogleheads portfolio suitable for EU investors in [EU investing § Sample portfolios](eu-investing.md). The article offers two portfolio versions: accumulating, and distributing.
+You can find a version of the three-fund Bogleheads portfolio suitable for EU investors in [EU investing § Sample portfolios](../../arquivo/outros-paises/eu-investing.md). The article offers two portfolio versions: accumulating, and distributing.
 
 ## Equivalent non-US bond fund to "total bond market"
 
@@ -83,7 +83,7 @@ The US version of the total global bond market (BNDW) indicates that Vanguard an
 
 For some non-US investors, in particular investors in the EU and the UK, the main asset managers offer bond funds tailored to those countries.
 
-In addition, for EU and UK based investors there is investor protection legislation that makes it hard or impossible to access US domiciled funds. For more, see: [EU legislation § UCITS, MiFID II and PRIIPs](eu-investing.md)
+In addition, for EU and UK based investors there is investor protection legislation that makes it hard or impossible to access US domiciled funds. For more, see: [EU legislation § UCITS, MiFID II and PRIIPs](../../arquivo/outros-paises/eu-investing.md)
 
 The fixed income suggestions are based upon investment grade global funds: the first aggregate version including corporate bonds and the second version only including government bonds:
 
@@ -311,7 +311,7 @@ The FTSE World Government Bond Index (WGBI)[^3] measures the performance of fixe
 - [Bond basics](../renda-fixa/bond-basics.md)
 - [Simple non-US portfolios](simple-non-us-portfolios.md)
 - [Three-fund portfolio](../alocacao/three-fund-portfolio.md)
-- [EU investing](eu-investing.md)
+- [EU investing](../../arquivo/outros-paises/eu-investing.md)
 - [Cash equivalents for EU investors](../../arquivo/outros-paises/cash-equivalents-for-eu-investors.md)
 
 ## External links

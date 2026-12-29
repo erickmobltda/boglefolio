@@ -58,7 +58,11 @@ def modelo(t, titulo):
     g = lambda *ks: next((kv[k] for k in ks if kv.get(k)), "")
     if nome.startswith(("pagename", "fullpagename")): return titulo
     if nome.startswith("#tag:ref"):
-        return f"<ref>{str(t.name).split(':', 1)[1].split('|')[0][3:].strip() or (pos[0] if pos else '')}</ref>"
+        corpo = pos[0] if pos else " = ".join(next(((k, v) for k, v in ((str(p.name).strip(), str(p.value).strip()) for p in t.params) if k not in ("name", "group")), ()))
+        return f"<ref>{str(t.name).split(':', 1)[1].split('|')[0][3:].strip() or corpo}</ref>"
+    if nome == "twr":  # retencao total de imposto: formula publicada no proprio artigo
+        l1, l2, y, ter = (float(g(k)) for k in ("l1tw", "l2tw", "yield", "ter"))
+        return f"{y * l1 / 100 + (y * (1 - l1 / 100) - ter) * l2 / 100:.3f}%"
     if nome.startswith("#ifexist"): return pos[-1] if pos else ""
     if nome.startswith("#widget:youtube"): return f"[https://www.youtube.com/watch?v={g('id')} Video]" if g("id") else ""
     if nome.startswith("cite") or nome == "citation":
@@ -82,6 +86,7 @@ def modelo(t, titulo):
         return f"\n'''{nome.capitalize()}:''' {g('1', 'text')}\n"
     if nome == "update": return "\n'''Wiki notice:''' this page is flagged as out of date at the source.\n"
     if nome in ("hlist", "ubl", "unbulleted list"): return ", ".join(pos)
+    if nome == "flatlist": return "\n" + (pos[0] if pos else "") + "\n"
     if nome in ("isin", "mf", "vf", "mstarfundlink", "etf", "ticker", "url", "date"): return pos[0] if pos else ""
     if nome in ("sfn", "harvnb", "harv"):
         ref = " ".join(pos) + (f", p. {g('p', 'pp')}" if g("p", "pp") else "")

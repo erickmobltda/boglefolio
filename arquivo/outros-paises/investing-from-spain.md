@@ -18,7 +18,7 @@ categorias: ["european union", "spain"]
 
 The [Bogleheads® investment philosophy](../../wiki/nao-americanos/bogleheads-investment-philosophy-for-non-us-investors.md) can be used by investors resident in Spain, as long as they are aware of the specifics that come with their [domicile](../../wiki/nao-americanos/domicile.md), some of which are discussed in this article.
 
-Please [seek advice](../../wiki/nao-americanos/my-portfolio-seeking-advice.md) in the Bogleheads forum and contact a professional advisor before acting on them. The general guidance given in [Bogleheads® investing start-up kit for non-US investors](../../wiki/nao-americanos/bogleheads-investing-start-up-kit-for-non-us-investors.md), [Investing from outside of the US](../../wiki/nao-americanos/investing-from-outside-of-the-us.md) and [EU investing](../../wiki/nao-americanos/eu-investing.md) is applicable.
+Please [seek advice](../../wiki/nao-americanos/my-portfolio-seeking-advice.md) in the Bogleheads forum and contact a professional advisor before acting on them. The general guidance given in [Bogleheads® investing start-up kit for non-US investors](../../wiki/nao-americanos/bogleheads-investing-start-up-kit-for-non-us-investors.md), [Investing from outside of the US](../../wiki/nao-americanos/investing-from-outside-of-the-us.md) and [EU investing](eu-investing.md) is applicable.
 
 ## Investing with Vanguard in Spain
 
@@ -121,7 +121,7 @@ S
 
 ## See also
 
-- [EU investing](../../wiki/nao-americanos/eu-investing.md)
+- [EU investing](eu-investing.md)
 - [Nonresident alien taxation](../../wiki/nao-americanos/nonresident-alien-taxation.md)
 - [Nonresident alien investors and Ireland domiciled ETFs](../../wiki/nao-americanos/nonresident-alien-investors-and-ireland-domiciled-etfs.md)
 

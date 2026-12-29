@@ -15,7 +15,7 @@ categorias: ["belgium", "european union"]
 
 You can apply the [Bogleheads® investment philosophy](../../wiki/nao-americanos/bogleheads-investment-philosophy-for-non-us-investors.md) if you [live](../../wiki/nao-americanos/domicile.md) in Belgium, but you must be aware of a few details. This article introduces a series of them. Please [seek advice](../../wiki/nao-americanos/my-portfolio-seeking-advice.md) in the Bogleheads forum and contact a professional advisor before acting on them.
 
-The general guidance given in [Bogleheads® investing start-up kit for non-US investors](../../wiki/nao-americanos/bogleheads-investing-start-up-kit-for-non-us-investors.md), [Investing from outside of the US](../../wiki/nao-americanos/investing-from-outside-of-the-us.md) and [EU investing](../../wiki/nao-americanos/eu-investing.md) is applicable.
+The general guidance given in [Bogleheads® investing start-up kit for non-US investors](../../wiki/nao-americanos/bogleheads-investing-start-up-kit-for-non-us-investors.md), [Investing from outside of the US](../../wiki/nao-americanos/investing-from-outside-of-the-us.md) and [EU investing](eu-investing.md) is applicable.
 
 This article is not intended for US (tax) resident investors, as their situation is [very specific](../regras-eua/taxation-as-a-us-person-living-abroad.md).
 
@@ -246,7 +246,7 @@ Examples for broad market, Europe bonds funds:
 
 ## See also
 
-- [EU investing](../../wiki/nao-americanos/eu-investing.md)
+- [EU investing](eu-investing.md)
 - [Investing from the Netherlands](investing-from-the-netherlands.md)
 - [Investing from the UK](investing-from-the-uk.md)
 - [Nonresident alien taxation](../../wiki/nao-americanos/nonresident-alien-taxation.md)

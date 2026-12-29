@@ -90,7 +90,7 @@ In both cases, **be sure to understand these tax rules and restrictions early on
 
 ### Introduction to investing in and from European Union countries
 
-- [EU investing](eu-investing.md) — Describes investing for European Union residents
+- [EU investing](../../arquivo/outros-paises/eu-investing.md) — Describes investing for European Union residents
 - [EU non-habitual residence](../../arquivo/outros-paises/eu-non-habitual-residence.md) — Some European Union countries offer attractive tax regimes to new residents
 - [Cash equivalents for EU investors](../../arquivo/outros-paises/cash-equivalents-for-eu-investors.md) — Discusses cash and near-cash investments useful for EU and other non-US investors
 

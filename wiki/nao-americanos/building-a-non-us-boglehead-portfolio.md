@@ -43,7 +43,7 @@ The [Outline of non-US domiciles](outline-of-non-us-domiciles.md) is essential r
 
 Articles in this outline include:
 
-- [EU investing](eu-investing.md) (describes Bogleheads portfolios specifically for EU investors)
+- [EU investing](../../arquivo/outros-paises/eu-investing.md) (describes Bogleheads portfolios specifically for EU investors)
 - [EU non-habitual residence](../../arquivo/outros-paises/eu-non-habitual-residence.md) (describes tax regimes available in Europe that may be advantageous for retirees and others)
 - [Cash equivalents for EU investors](../../arquivo/outros-paises/cash-equivalents-for-eu-investors.md) (examines the cash equivalents available in the EU for retail investors)
 - [Bond basics for Non-US investors](bond-basics-for-non-us-investors.md) (examines the suitability of the fixed income side of the portfolio, for all non-US investors)
@@ -85,7 +85,7 @@ The original Boglehead [three-fund portfolio](../alocacao/three-fund-portfolio.m
 
 ## Creating an EU version of the Boglehead portfolio
 
-The wiki article for [EU investors](eu-investing.md) includes some suggested portfolios suitable for the Boglehead approach to investing. The [individual country](outline-of-non-us-domiciles.md) wiki articles offer various suggested portfolios for selected countries.
+The wiki article for [EU investors](../../arquivo/outros-paises/eu-investing.md) includes some suggested portfolios suitable for the Boglehead approach to investing. The [individual country](outline-of-non-us-domiciles.md) wiki articles offer various suggested portfolios for selected countries.
 
 This wiki section provides a clear and logical path for any EU investor who is new to Boglehead investing, one that avoids some well known pitfalls. For EU investors, the fundamental Boglehead principles are the same as for US investors, but the building blocks, the construction process for their portfolio, and its implementation, are all different from those US investors use.
 
@@ -155,7 +155,7 @@ To avoid discriminatory US tax laws, most non-US investors will generally prefer
 
 #### European Union legislation
 
-EU-wide investment legislation (see this section: [EU legislation: UCITS, MiFID II and PRIIPs](eu-investing.md)) creates significant hurdles for EU and UK investors who might wish to access US domiciled funds.
+EU-wide investment legislation (see this section: [EU legislation: UCITS, MiFID II and PRIIPs](../../arquivo/outros-paises/eu-investing.md)) creates significant hurdles for EU and UK investors who might wish to access US domiciled funds.
 
 #### Weak support for understanding the non-US investors' portfolio strategy
 

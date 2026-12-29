@@ -1,10 +1,10 @@
-# arquivo/produtos-eua: 76 artigos, ~148267 tokens
+# arquivo/produtos-eua: 76 artigos, ~148302 tokens
 
 Conteúdo arquivado: não aplicar a residente no Brasil.
 
 - [7702 private pension](7702-private-pension.md) | nao | ~1045
 - [Accounts for children](accounts-for-children.md) | nao | ~3160
-- [Approximating total international stock market](approximating-total-international-stock-market.md) | nao | ~3233
+- [Approximating total international stock market](approximating-total-international-stock-market.md) | nao | ~3268
 - [Approximating total stock market](approximating-total-stock-market.md) | nao | ~2484
 - [Approximating Vanguard target date funds](approximating-vanguard-target-date-funds.md) | nao | ~5659
 - [Auto insurance](auto-insurance.md) | nao | ~186

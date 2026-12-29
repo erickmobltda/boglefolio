@@ -81,7 +81,7 @@ Dutch cash deposits are insured up until €100,000 per accountholder per bank.[
 
 ## Other considerations
 
-The [EU investing](../../wiki/nao-americanos/eu-investing.md) wiki page mentions useful aspects of funds to consider, such as; whether the fund distributes dividends, if it is synthetically or physically replicating and the distinction between base currency and trading currency.
+The [EU investing](eu-investing.md) wiki page mentions useful aspects of funds to consider, such as; whether the fund distributes dividends, if it is synthetically or physically replicating and the distinction between base currency and trading currency.
 
 ## Pensions and tax-advantaged accounts
 

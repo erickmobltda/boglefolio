@@ -75,13 +75,13 @@ Your domicile will impact which funds you can and should invest in. For more, se
 
 ### EU and UK residents
 
-*See also: [EU investing#EU legislation: UCITS, MiFID II and PRIIPs](eu-investing.md)*
+*See also: [EU investing#EU legislation: UCITS, MiFID II and PRIIPs](../../arquivo/outros-paises/eu-investing.md)*
 
 EU-wide investment legislation, and UK equivalent regulation, now creates significant hurdles for EU and UK investors who want access to funds domiciled outside of the EU and UK, in particular US domiciled funds.
 
 The UK left the EU in January 2020, but created its own 'UK PRIIPs' regime that is fully aligned with EU PRIIPs, so PRIIPs restrictions continue to apply in the UK.[^6]
 
-For more, see: [EU investing](eu-investing.md). For information on choosing your EU residence country to optimise taxation, see: [EU non-habitual residence](../../arquivo/outros-paises/eu-non-habitual-residence.md).
+For more, see: [EU investing](../../arquivo/outros-paises/eu-investing.md). For information on choosing your EU residence country to optimise taxation, see: [EU non-habitual residence](../../arquivo/outros-paises/eu-non-habitual-residence.md).
 
 ### Impact of US legislation on investing by non-US persons
 

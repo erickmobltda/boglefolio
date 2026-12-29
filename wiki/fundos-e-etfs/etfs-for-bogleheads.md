@@ -35,9 +35,9 @@ By [size](../../arquivo/produtos-eua/approximating-total-stock-market.md)
 
 | Category | Ticker | ETF name | ER | Index tracked | No. of holdings [^4] |
 |---|---|---|---|---|---|
-| Large-Cap | VOO | Vanguard S&P 500 ETF | 0.03% | [S&P 500](s-and-p-500-index.md) | \~ 500 |
-| Large-Cap | SCHX | Schwab U.S. Large-Cap ETF | 0.03% | Dow Jones US Large-Cap | \~ 800 |
-| Large-Cap | ILCB | iShares Morningstar U.S. Equity ETF | 0.03% | Morningstar US Large-Mid Cap | \~ 800 |
+| Large-Cap [^6] | VOO | Vanguard S&P 500 ETF | 0.03% | [S&P 500](s-and-p-500-index.md) | \~ 500 |
+| Large-Cap [^6] | SCHX | Schwab U.S. Large-Cap ETF | 0.03% | Dow Jones US Large-Cap | \~ 800 |
+| Large-Cap [^6] | ILCB | iShares Morningstar U.S. Equity ETF | 0.03% | Morningstar US Large-Mid Cap | \~ 800 |
 | [Extended Market](../../arquivo/produtos-eua/extended-market-index-fund.md) | VXF | Vanguard Extended Market ETF | 0.05% | S&P Completion | \~ 3500 |
 | Mid-Cap | VO | Vanguard Mid-Cap ETF | 0.04% | CRSP US Mid Cap | \~ 400 |
 | Mid-Cap | SCHM | Schwab U.S. Mid-Cap ETF | 0.04% | Dow Jones US Mid-Cap | \~ 500 |
@@ -62,12 +62,12 @@ By [style](../../arquivo/produtos-eua/approximating-total-stock-market.md)
 | Large-Cap Value | VTV | Vanguard Value ETF | 0.04% | CRSP US Large Cap Value | \~ 300 |
 | Large-Cap Value | IUSV | iShares Core S&P U.S. Value ETF | 0.04% | S&P 900 Value | \~ 700 |
 | Large-Cap Value | SCHV | Schwab U.S. Large-Cap Value ETF | 0.04% | Dow Jones US Large-Cap Value | \~ 500 |
-| Small-Cap Growth [^7] | ISCG | iShares Morningstar Small-Cap Growth ETF | 0.06% | Morningstar US Small Cap Broad Growth | \~ 1300 |
-| Small-Cap Growth [^7] | VBK | Vanguard Small-Cap Growth ETF | 0.07% | CRSP US Small Cap Growth | \~ 700 |
-| Small-Cap Growth [^7] | SLYG | SPDR S&P 600 Small Cap Growth ETF | 0.15% | S&P Small Cap 600 Growth | \~ 300 |
-| Small-Cap Value [^7] | ISCV | iShares Morningstar Small-Cap Value ETF | 0.06% | Morningstar US Small Cap Broad Value | \~ 1300 |
-| Small-Cap Value [^7] | VBR | Vanguard Small-Cap Value ETF | 0.07% | CRSP US Small Cap Value | \~ 900 |
-| Small-Cap Value [^7] | SLYV | SPDR S&P 600 Small Cap Value ETF | 0.15% | S&P Small Cap 600 Value | \~ 500 |
+| Small-Cap Growth [^10] | ISCG | iShares Morningstar Small-Cap Growth ETF | 0.06% | Morningstar US Small Cap Broad Growth | \~ 1300 |
+| Small-Cap Growth [^10] | VBK | Vanguard Small-Cap Growth ETF | 0.07% | CRSP US Small Cap Growth | \~ 700 |
+| Small-Cap Growth [^10] | SLYG | SPDR S&P 600 Small Cap Growth ETF | 0.15% | S&P Small Cap 600 Growth | \~ 300 |
+| Small-Cap Value [^10] | ISCV | iShares Morningstar Small-Cap Value ETF | 0.06% | Morningstar US Small Cap Broad Value | \~ 1300 |
+| Small-Cap Value [^10] | VBR | Vanguard Small-Cap Value ETF | 0.07% | CRSP US Small Cap Value | \~ 900 |
+| Small-Cap Value [^10] | SLYV | SPDR S&P 600 Small Cap Value ETF | 0.15% | S&P Small Cap 600 Value | \~ 500 |
 
 ### International stock
 
@@ -99,23 +99,23 @@ By [style](../../arquivo/produtos-eua/approximating-total-international-stock-ma
 
 | Category | Ticker | ETF name | ER | Index tracked | No. of holdings [^4] |
 |---|---|---|---|---|---|
-| Developed Markets [^16] | SPDW | SPDR Portfolio Developed World ex-US ETF | 0.04% | S&P Developed Ex-U.S. BMI | \~ 2300 |
-| Developed Markets [^16] | VEA | Vanguard FTSE Developed Markets ETF | 0.03% | FTSE Developed All Cap ex US | \~ 4000 |
-| Developed Markets [^16] | IDEV | iShares Core MSCI International Developed Markets ETF | 0.05% | MSCI World ex USA IMI | \~ 2200 |
+| Developed Markets [^19] | SPDW | SPDR Portfolio Developed World ex-US ETF | 0.04% | S&P Developed Ex-U.S. BMI | \~ 2300 |
+| Developed Markets [^19] | VEA | Vanguard FTSE Developed Markets ETF | 0.03% | FTSE Developed All Cap ex US | \~ 4000 |
+| Developed Markets [^19] | IDEV | iShares Core MSCI International Developed Markets ETF | 0.05% | MSCI World ex USA IMI | \~ 2200 |
 | [Emerging Markets](../acoes/emerging-market-stocks.md) | VWO | Vanguard FTSE Emerging Markets ETF | 0.07% | FTSE Emerging Markets All Cap China A Inclusion | \~ 5200 |
 | [Emerging Markets](../acoes/emerging-market-stocks.md) | SPEM | SPDR Portfolio Emerging Markets ETF | 0.11% | S&P Emerging Markets BMI | \~ 2600 |
 | [Emerging Markets](../acoes/emerging-market-stocks.md) | IEMG | iShares Core MSCI Emerging Markets ETF | 0.11% | MSCI Emerging Markets IMI | \~ 2600 |
 | Developed Large-Cap | SCHF | Schwab International Equity ETF | 0.06% | FTSE Developed ex US | \~ 1500 |
-| Developed Small-Cap | SCHC | Schwab International Small-Cap Equity ETF[^19] | 0.11% | FTSE Developed Small Cap ex U.S. Liquid | \~ 2300 |
+| Developed Small-Cap | SCHC | Schwab International Small-Cap Equity ETF[^22] | 0.11% | FTSE Developed Small Cap ex U.S. Liquid | \~ 2300 |
 | Emerging Large-Cap | SCHE | Schwab Emerging Markets Equity ETF | 0.11% | FTSE Emerging | \~ 1600 |
-| Emerging Small-Cap | – | – [^20] | – | – | – |
+| Emerging Small-Cap | – | – [^23] | – | – | – |
 
 ### Global stock
 
 | Category | Ticker | ETF name | ER | Index tracked | No. of holdings [^4] |
 |---|---|---|---|---|---|
 | [Total World Stock](../alocacao/domestic-international.md) | VT | Vanguard Total World Stock ETF | 0.08% | FTSE Global All Cap | \~ 9100 |
-| [Total World Stock](../alocacao/domestic-international.md) | SPGM | SPDR Portfolio MSCI Global Stock Market ETF[^7] | 0.09% | MSCI ACWI IMI | \~ 1700 |
+| [Total World Stock](../alocacao/domestic-international.md) | SPGM | SPDR Portfolio MSCI Global Stock Market ETF[^10] | 0.09% | MSCI ACWI IMI | \~ 1700 |
 
 ## Bond ETFs
 
@@ -146,9 +146,9 @@ By [style](../../arquivo/produtos-eua/approximating-total-international-stock-ma
 | Long-Term Treasury | VGLT | Vanguard Long-Term Treasury ETF | 0.03% | Bloomberg U.S. Long Treasury Bond | 18 yr |
 | Long-Term Treasury | SCHQ | Schwab Long-Term U.S. Treasury ETF | 0.05% | Bloomberg U.S. Long Treasury Bond | 18 yr |
 | Long-Term Treasury | SPTL | SPDR Portfolio Long Term Treasury ETF | 0.06% | Bloomberg U.S. Long Treasury Bond | 19 yr |
-| Extended [Duration](../renda-fixa/bond-basics.md) Treasury [^7] | EDV | Vanguard Extended Duration Treasury ETF | 0.05% | Bloomberg U.S. Treasury STRIPS 20-30 Year | 25 yr |
-| Extended [Duration](../renda-fixa/bond-basics.md) Treasury [^7] | GOVZ | iShares 25+ Year Treasury STRIPS Bond ETF | 0.07% | ICE BofA Long US Treasury Principal STRIPS | 27 yr |
-| Extended [Duration](../renda-fixa/bond-basics.md) Treasury [^7] | ZROZ | PIMCO 25+ Year Zero Coupon U.S. Treasury Index ETF | 0.15% | ICE BofA Long US Treasury Principal STRIPS | 27 yr |
+| Extended [Duration](../renda-fixa/bond-basics.md) Treasury [^10] | EDV | Vanguard Extended Duration Treasury ETF | 0.05% | Bloomberg U.S. Treasury STRIPS 20-30 Year | 25 yr |
+| Extended [Duration](../renda-fixa/bond-basics.md) Treasury [^10] | GOVZ | iShares 25+ Year Treasury STRIPS Bond ETF | 0.07% | ICE BofA Long US Treasury Principal STRIPS | 27 yr |
+| Extended [Duration](../renda-fixa/bond-basics.md) Treasury [^10] | ZROZ | PIMCO 25+ Year Zero Coupon U.S. Treasury Index ETF | 0.15% | ICE BofA Long US Treasury Principal STRIPS | 27 yr |
 | Short-Term [TIPS](../renda-fixa/treasury-inflation-protected-security.md) | VTIP | Vanguard Short-Term Inflation-Protected Securities ETF | 0.03% | Bloomberg US Treasury TIPS (0-5 Y) | 3 yr |
 | Short-Term [TIPS](../renda-fixa/treasury-inflation-protected-security.md) | STIP | iShares 0-5 Year TIPS Bond | 0.05% | Bloomberg US Treasury TIPS (0-5 Y) | 3 yr |
 | Short-Term [TIPS](../renda-fixa/treasury-inflation-protected-security.md) | PBTP | Invesco PureBeta 0-5 Yr US TIPS ETF | 0.07% | ICE BofA ML 0-5 Year US Inflation-Linked Treasury | 2 yr |
@@ -156,7 +156,7 @@ By [style](../../arquivo/produtos-eua/approximating-total-international-stock-ma
 | Intermediate TIPS | SPIP | SPDR Portfolio TIPS ETF | 0.12% | Bloomberg U.S. Government Inflation-Linked Bond | 8 yr |
 | Intermediate TIPS | TIP | iShares TIPS Bond ETF | 0.19% | ICE U.S. Treasury Inflation Linked Bond Index | 7 yr |
 | Intermediate TIPS | VTP | Vanguard Total Inflation-Protected Securities ETF | 0.05% | ICE U.S. Treasury Inflation Linked Bond Index | 7 yr |
-| Long-Term TIPS [^7] | LTPZ | PIMCO 15+ Year U.S. TIPS Index ETF | 0.20% | ICE BofA ML 15+ Year US Inflation-Linked Treasury | 21 yr |
+| Long-Term TIPS [^10] | LTPZ | PIMCO 15+ Year U.S. TIPS Index ETF | 0.20% | ICE BofA ML 15+ Year US Inflation-Linked Treasury | 21 yr |
 
   
   
@@ -208,10 +208,12 @@ Investment-grade
 
 [^4]: The number of holdings an ETF has depends on how it tracks its [index](index-fund.md). An ETF can mirror the index by holding all its constituents: this is known as [index replication](index-fund.md). Alternatively, it may use [sampling techniques](index-fund.md): a smaller number of securities may be used to match the return of the index. This can increase the risk of [tracking error](index-fund.md). For investors, the number of holdings may also be useful for [tax loss harvesting](../../arquivo/regras-eua/tax-loss-harvesting.md): it can be a significant differentiator if you ever need to make the case that a fund is not [substantially identical](../../arquivo/regras-eua/wash-sale.md) to another. (See the fund's prospectus for exact numbers and details of holdings.)
 
-[^7]: This category of ETFs has been less liquid than others, and you may see a large [bid/ask spread](bid-ask-spread.md). As an illustration of what the spread might look like, the following tables show the 60-day average spreads reported on [Etf.com](https://www.etf.com) on July 1, 2021. Experienced investors should avoid trading these ETFs near market open/close, and to use [limit orders](order.md). (New investors can safely ignore this information. This is a minor concern and should not influence your decision to trade.); Category , Ticker , Bid/ask spread ; Small-Cap Growth , ISCG , 0.24% ; SLYG , 0.10%; Small-Cap Value , ISCV , 0.18%; [Total World Stock](../alocacao/domestic-international.md) , SPGM , 0.19%; Extended [Duration](../renda-fixa/bond-basics.md) Treasury , GOVZ , 0.15% ; ZROZ , 0.25%; Long-Term TIPS , LTPZ , 0.11% ;
+[^6]: Index providers differ on what constitutes large, mid and small-cap. The oldest large-cap benchmark is the [S&P 500](s-and-p-500-index.md), which covers 82% of the US stock market (as of July 2021); in comparison, the [CRSP large-cap](https://www.bogleheads.org/wiki/CRSP_equity_indexes) covers 85%. (Morningstar X-Ray) (Morningstar's *Instant X-Ray* portfolio analysis tool has been discontinued effective April 17, 2025. Source: [Upcoming changes to our membership offerings, tools, and features](https://global.morningstar.com/en-gb/updates/upcoming-changes-our-membership-offerings-tools-features), Morningstar, April 15, 2025 Forum member LadyGeek has developed an alternative [Equity style box calculator](https://docs.google.com/spreadsheets/d/113HpxXv5NrKWDXpv_xGNIVeOQk3giuRD/edit?pli=1&gid=63194195#gid=63194195) spreadsheet. Discussion and support is in [Wiki - Morningstar's free Instant X-ray tool no longer available - Alternatives?](https://www.bogleheads.org/forum/viewtopic.php?t=469099).) A different definition, the top 70%, is used in Morningstar's [style box](../acoes/stock-market-indexing.md); this is also known as "mega-cap" (per CRSP). ([Morningstar Broad Style Indexes](https://www.morningstar.com/content/dam/marketing/shared/Company/Products/Indexes/OS_Broad%20Style%20Index%204_21.pdf), Morningstar) Morningstar also has a "large-mid" cap index that covers the top 90%. For mid-cap stocks, providers usually carve out a distinct space in between large and small-caps. CRSP [instead prefers](https://www.bogleheads.org/wiki/CRSP_equity_indexes) an overlap: CRSP large-cap = CRSP mid-cap + CRSP mega-cap. ([Key concept 4: The CRSP approach to combining size benchmarks](http://www.crsp.org/indexes-pages/key-concept-4-crsp-approach-combining-size-benchmarks), CRSP) For small-caps, some common notions are the bottom 15% of the market (used by CRSP), the bottom 10% (used by Morningstar) and the bottom 5% (per the S&P 600 small-cap index, as of July 2021).
 
-[^16]: Index providers differ on which countries are considered developed and [emerging](../acoes/emerging-market-stocks.md). FTSE and S&P classify South Korea as a developed market, while MSCI considers it an emerging market. ([Is South Korea crowding your emerging markets allocation?](https://www.spglobal.com/en/research-insights/articles/is-south-korea-crowding-your-emerging-markets-allocation), S&P Global, November 24, 2020) South Korea makes up about 5% of international market cap (as of July 2021).
+[^10]: This category of ETFs has been less liquid than others, and you may see a large [bid/ask spread](bid-ask-spread.md). As an illustration of what the spread might look like, the following tables show the 60-day average spreads reported on [Etf.com](https://www.etf.com) on July 1, 2021. Experienced investors should avoid trading these ETFs near market open/close, and to use [limit orders](order.md). (New investors can safely ignore this information. This is a minor concern and should not influence your decision to trade.); Category , Ticker , Bid/ask spread ; Small-Cap Growth , ISCG , 0.24% ; SLYG , 0.10%; Small-Cap Value , ISCV , 0.18%; [Total World Stock](../alocacao/domestic-international.md) , SPGM , 0.19%; Extended [Duration](../renda-fixa/bond-basics.md) Treasury , GOVZ , 0.15% ; ZROZ , 0.25%; Long-Term TIPS , LTPZ , 0.11% ;
 
-[^19]: International large-cap can be obtained by combining developed large-cap (SCHF) and emerging markets large-cap (SCHE). A 75:25 ratio of SCHF and SCHE is equivalent to VEU, with a slightly lower ER (0.0725% vs 0.08%). But consider that it may be simpler to use a single fund. You can synthesize developed markets by combining developed large-cap (SCHF) and small-cap (SCHC), but this has a higher ER than the single fund options.
+[^19]: Index providers differ on which countries are considered developed and [emerging](../acoes/emerging-market-stocks.md). FTSE and S&P classify South Korea as a developed market, while MSCI considers it an emerging market. ([Is South Korea crowding your emerging markets allocation?](https://www.spglobal.com/en/research-insights/articles/is-south-korea-crowding-your-emerging-markets-allocation), S&P Global, November 24, 2020) South Korea makes up about 5% of international market cap (as of July 2021).
 
-[^20]: There is currently no low-cost emerging small-cap ETF. The cheapest index fund is EWX (SPDR S&P Emerging Markets Small Cap ETF) with an ER of 0.65%.
+[^22]: International large-cap can be obtained by combining developed large-cap (SCHF) and emerging markets large-cap (SCHE). A 75:25 ratio of SCHF and SCHE is equivalent to VEU, with a slightly lower ER (0.0725% vs 0.08%). But consider that it may be simpler to use a single fund. You can synthesize developed markets by combining developed large-cap (SCHF) and small-cap (SCHC), but this has a higher ER than the single fund options.
+
+[^23]: There is currently no low-cost emerging small-cap ETF. The cheapest index fund is EWX (SPDR S&P Emerging Markets Small Cap ETF) with an ER of 0.65%.

@@ -1,4 +1,4 @@
-# wiki/fundos-e-etfs: 67 artigos, ~127972 tokens
+# wiki/fundos-e-etfs: 67 artigos, ~128477 tokens
 
 artigo | uso no Brasil | tokens | sobre o que é
 
@@ -16,7 +16,7 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Dividend weighted indices](dividend-weighted-indices.md) | conceito | ~918 | `(Figure, image not included: Dividend Weighted Index Strategy Box) `
 - [Effect of expenses on a portfolio](effect-of-expenses-on-a-portfolio.md) | direto | ~272 | This spreadsheet shows the effect of expenses on your portfolio value over time
 - [Equal weighted indices](equal-weighted-indices.md) | conceito | ~1274 | `(Figure, image not included: Equal Weight Index Index Strategy Box) `
-- [ETFs for Bogleheads](etfs-for-bogleheads.md) | conceito | ~4260 | Exchange-traded funds (ETFs) have become increasingly popular due to their low barrier to entry
+- [ETFs for Bogleheads](etfs-for-bogleheads.md) | conceito | ~4765 | Exchange-traded funds (ETFs) have become increasingly popular due to their low barrier to entry
 - [ETFs vs mutual funds](etfs-vs-mutual-funds.md) | conceito | ~3518 | Exchange-traded funds (ETFs) and mutual funds are two different investment products that you can use to hold a diversified portfolio of stocks, bonds or other assets
 - [Exchange-traded fund](exchange-traded-fund.md) | conceito | ~5746 | An exchange-traded fund, or ETF, is a registered investment company
 - [Expense ratios](expense-ratios.md) | conceito | ~2165 | The annual expense ratio is a fund's recurring management fees as a percentage of its assets

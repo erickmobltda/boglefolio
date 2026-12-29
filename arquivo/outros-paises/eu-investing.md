@@ -3,25 +3,27 @@ titulo: "EU investing"
 fonte: "https://www.bogleheads.org/wiki/EU_investing"
 revisado_em: "2026-09-17"
 licenca: "CC BY-SA 4.0"
-uso_no_brasil: "direto"
+uso_no_brasil: "nao"
 categorias: ["european union"]
 ---
 
 # EU investing
 
-**EU investing** shows how you can apply the [Bogleheads investment philosophy](bogleheads-investment-philosophy-for-non-us-investors.md) if you live in the European Union (EU). As well as the topics described in the [Bogleheads® investing start-up kit for non-US investors](bogleheads-investing-start-up-kit-for-non-us-investors.md) and [Index funds and ETFs outside of the US](index-funds-and-etfs-outside-of-the-us.md), there is some additional information below.
+> **Arquivo:** conteúdo específico de outro país ou sem uso direto no Brasil. Não aplique a residente no Brasil.
 
-Your [domicile](domicile.md) is usually the determining factor for many legal aspects, including investing and taxation. Investment funds also have a domicile, and here this too determines the applicable legislation, including taxation.
+**EU investing** shows how you can apply the [Bogleheads investment philosophy](../../wiki/nao-americanos/bogleheads-investment-philosophy-for-non-us-investors.md) if you live in the European Union (EU). As well as the topics described in the [Bogleheads® investing start-up kit for non-US investors](../../wiki/nao-americanos/bogleheads-investing-start-up-kit-for-non-us-investors.md) and [Index funds and ETFs outside of the US](../../wiki/nao-americanos/index-funds-and-etfs-outside-of-the-us.md), there is some additional information below.
+
+Your [domicile](../../wiki/nao-americanos/domicile.md) is usually the determining factor for many legal aspects, including investing and taxation. Investment funds also have a domicile, and here this too determines the applicable legislation, including taxation.
 
 ## Introduction
 
 European MiFID II and PRIIPs regulations make it difficult or even impossible for residents of the EU community to purchase funds domiciled outside of the EU. See [below](#EU_legislation:_UCITS,_MiFID_II_and_PRIIPs) for more.
 
-There are few low-cost index [mutual funds](../fundos-e-etfs/mutual-fund.md) available in the EU, but there are a lot of index [exchange-traded funds](../fundos-e-etfs/exchange-traded-fund.md) (ETFs) available. You can find all the ETFs available in the EU at [etfinfo.com](https://www.etfinfo.com/en/home/).[^1] These ETFs are usually domiciled in Ireland or Luxembourg. You should consult with your tax advisor before investing in ETFs. You must carefully read the Key Investor Information Document (KIID) and the prospectus of each ETF you choose. Look for important tax-related information such as registration and reporting in these documents.[^2]
+There are few low-cost index [mutual funds](../../wiki/fundos-e-etfs/mutual-fund.md) available in the EU, but there are a lot of index [exchange-traded funds](../../wiki/fundos-e-etfs/exchange-traded-fund.md) (ETFs) available. You can find all the ETFs available in the EU at [etfinfo.com](https://www.etfinfo.com/en/home/).[^1] These ETFs are usually domiciled in Ireland or Luxembourg. You should consult with your tax advisor before investing in ETFs. You must carefully read the Key Investor Information Document (KIID) and the prospectus of each ETF you choose. Look for important tax-related information such as registration and reporting in these documents.[^2]
 
 The same ETF can have different share classes, and can be listed on several different stock exchanges in different currencies. Look for the ISIN code as unique identifier together with the name. Funds with different trading currencies will have a different ticker if traded on the same exchange. If the fund trades on different exchanges then it may or may not have the same ticker.
 
-Some of the country pages in the [Non-US domiciles](outline-of-non-us-domiciles.md) wiki category contain sample portfolios or suggestions for (ETF) funds. While you can use these to draft a first portfolio it is good to post a question on the forum as every country is different and the recommendation might change over time.
+Some of the country pages in the [Non-US domiciles](../../wiki/nao-americanos/outline-of-non-us-domiciles.md) wiki category contain sample portfolios or suggestions for (ETF) funds. While you can use these to draft a first portfolio it is good to post a question on the forum as every country is different and the recommendation might change over time.
 
 ## Non-EU domiciled funds
 
@@ -29,7 +31,7 @@ If you plan on using non-EU domiciled funds, you need to be careful to understan
 
 For example, US domiciled funds distribute their income periodically, and you must pay [withholding tax](https://en.wikipedia.org/wiki/Withholding_tax) to the US government. US domiciled funds can also distribute capital gains to holders, something that does not happen with EU domiciled funds.
 
-And depending on your country of residence, there may be [other tax-related problems](nonresident-alien-taxation.md) with US domiciled funds, for example US estate tax on holdings above just \$60,000.
+And depending on your country of residence, there may be [other tax-related problems](../../wiki/nao-americanos/nonresident-alien-taxation.md) with US domiciled funds, for example US estate tax on holdings above just \$60,000.
 
 In short, US tax policy can make US domiciled funds unattractive to EU investors.
 
@@ -77,19 +79,19 @@ As a result, it is now difficult or even impossible for EU and UK residents to p
 
 ## Index funds and ETFs outside of the US
 
-*See also: [Index funds and ETFs outside of the US](index-funds-and-etfs-outside-of-the-us.md)*
+*See also: [Index funds and ETFs outside of the US](../../wiki/nao-americanos/index-funds-and-etfs-outside-of-the-us.md)*
 
 Index funds and ETFs were first created in the US and are now widely available outside of the US.
 
-A fund's domicile can affect its returns. Some notable topics covered in [Index funds and ETFs outside of the US](index-funds-and-etfs-outside-of-the-us.md) are:
+A fund's domicile can affect its returns. Some notable topics covered in [Index funds and ETFs outside of the US](../../wiki/nao-americanos/index-funds-and-etfs-outside-of-the-us.md) are:
 
-- Differences between [accumulating (or capitalizing) and distributing ETF share classes](index-funds-and-etfs-outside-of-the-us.md)
-- Differences between [base currency of the fund, trading currency of the fund, and currency of the underlying assets](index-funds-and-etfs-outside-of-the-us.md). The same ETF can have different share classes, and can be listed on several different stock exchanges in different currencies. Look for the ISIN code as unique identifier together with the name.
-- [Securities lending](index-funds-and-etfs-outside-of-the-us.md)
-- [Index tracking strategies: replication or synthetic](index-funds-and-etfs-outside-of-the-us.md)
-- [Net total return and gross total return index](index-funds-and-etfs-outside-of-the-us.md)
-- [Cost and expenses related to UCITS index funds and ETFs](index-funds-and-etfs-outside-of-the-us.md)
-- Investors that hold funds that hold securities are taxed at multiple levels: level of the asset, level of the fund, level of the investor. Depending on your situation you can perhaps [optimize the taxation](index-funds-and-etfs-outside-of-the-us.md).
+- Differences between [accumulating (or capitalizing) and distributing ETF share classes](../../wiki/nao-americanos/index-funds-and-etfs-outside-of-the-us.md)
+- Differences between [base currency of the fund, trading currency of the fund, and currency of the underlying assets](../../wiki/nao-americanos/index-funds-and-etfs-outside-of-the-us.md). The same ETF can have different share classes, and can be listed on several different stock exchanges in different currencies. Look for the ISIN code as unique identifier together with the name.
+- [Securities lending](../../wiki/nao-americanos/index-funds-and-etfs-outside-of-the-us.md)
+- [Index tracking strategies: replication or synthetic](../../wiki/nao-americanos/index-funds-and-etfs-outside-of-the-us.md)
+- [Net total return and gross total return index](../../wiki/nao-americanos/index-funds-and-etfs-outside-of-the-us.md)
+- [Cost and expenses related to UCITS index funds and ETFs](../../wiki/nao-americanos/index-funds-and-etfs-outside-of-the-us.md)
+- Investors that hold funds that hold securities are taxed at multiple levels: level of the asset, level of the fund, level of the investor. Depending on your situation you can perhaps [optimize the taxation](../../wiki/nao-americanos/index-funds-and-etfs-outside-of-the-us.md).
 
 ## Sample portfolios
 
@@ -97,13 +99,13 @@ There are many Boglehead inspired portfolios that you can use. Below are some EU
 
 #### Simple portfolios
 
-*See also: [Simple non-US portfolios](simple-non-us-portfolios.md)*
+*See also: [Simple non-US portfolios](../../wiki/nao-americanos/simple-non-us-portfolios.md)*
 
 The simplest portfolios use index funds (that is, mutual funds where these are easily available, otherwise the corresponding ETFs) to build a low-cost portfolio with a small number of funds that are easy to rebalance and follow the spirit and principles of the Bogleheads approach.
 
 #### Complex portfolios
 
-*See also: [Complex non-US portfolios](complex-non-us-portfolios.md)*
+*See also: [Complex non-US portfolios](../../wiki/nao-americanos/complex-non-us-portfolios.md)*
 
 If you want to move beyond simple three, four or five-component portfolios you can include additional components, slice and dice existing components, or use individual stocks and bonds.
 
@@ -113,7 +115,7 @@ You need to assess your risk appetite, among other criteria, to decide which par
 
 The Xtrackers global bond ETFs are domiciled in Luxembourg, so you need to check your tax situation for these ETFs.
 
-Please also review the [country specific pages](outline-of-non-us-domiciles.md).
+Please also review the [country specific pages](../../wiki/nao-americanos/outline-of-non-us-domiciles.md).
 
 Finally, please check before you invest that the information shown for these suggested ETFs is not out of date.
 
@@ -128,10 +130,10 @@ The following websites are designed to help you compare the results you might ex
 
 ## See also
 
-- [EU non-habitual residence](../../arquivo/outros-paises/eu-non-habitual-residence.md)
-- [Investing from outside of the US](investing-from-outside-of-the-us.md)
-- [Nonresident alien taxation](nonresident-alien-taxation.md)
-- [Nonresident alien investors and Ireland domiciled ETFs](nonresident-alien-investors-and-ireland-domiciled-etfs.md)
+- [EU non-habitual residence](eu-non-habitual-residence.md)
+- [Investing from outside of the US](../../wiki/nao-americanos/investing-from-outside-of-the-us.md)
+- [Nonresident alien taxation](../../wiki/nao-americanos/nonresident-alien-taxation.md)
+- [Nonresident alien investors and Ireland domiciled ETFs](../../wiki/nao-americanos/nonresident-alien-investors-and-ireland-domiciled-etfs.md)
 
 ## Further reading
 

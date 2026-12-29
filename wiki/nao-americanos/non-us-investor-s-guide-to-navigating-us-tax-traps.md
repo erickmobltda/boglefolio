@@ -3,11 +3,13 @@ titulo: "Non-US investor's guide to navigating US tax traps"
 fonte: "https://www.bogleheads.org/wiki/Non-US_investor%27s_guide_to_navigating_US_tax_traps"
 revisado_em: "2026-08-25"
 licenca: "CC BY-SA 4.0"
-uso_no_brasil: "direto"
+uso_no_brasil: "conceito"
 categorias: ["non-us domiciles", "tax considerations"]
 ---
 
 # Non-US investor's guide to navigating US tax traps
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
 
 US tax laws contain multiple traps for unwary **investors based outside the US** and for **non-US citizens living in the US**. US nonresident aliens, US citizens or green card holders living outside the US, and non-US citizens living temporarily in the US are all at risk. In the worst cases these traps can lead to outcomes such as US tax rates of 100% on gains,[^1] loss of 40% of total assets[^2] to US [estate taxes](https://en.wikipedia.org/wiki/Estate_tax_in_the_United_States), and huge fines for non-disclosure of assets.[^3][^4]
 
