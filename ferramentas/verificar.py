@@ -6,6 +6,8 @@
 import collections, datetime, re, sys
 from pathlib import Path
 
+import gerar_pacote
+
 R = Path(__file__).resolve().parent.parent
 CAMPOS = {"wiki": ("titulo", "fonte", "revisado_em", "licenca", "uso_no_brasil"), "arquivo": ("titulo", "fonte", "revisado_em", "licenca", "uso_no_brasil"),
           "brasil": ("titulo", "resumo", "verificado_em", "revisar_em", "fontes")}
@@ -16,7 +18,7 @@ hoje = datetime.date.today().isoformat()
 for p in sorted(x for x in R.rglob("*.md") if ".git" not in x.parts):
     rel = p.relative_to(R).as_posix(); topo = rel.split("/")[0]; t = p.read_text(encoding="utf-8")
     for m in re.finditer(r"\]\((?!https?:|#|mailto:|ftp:|//)([^)#\s]+)(?:#[^)]*)?\)", t):
-        if topo != "pacote-claude-ai" and not (p.parent / m[1]).exists(): erros["link quebrado"].append(f"{rel} -> {m[1]}")
+        if not (p.parent / m[1]).exists(): erros["link quebrado"].append(f"{rel} -> {m[1]}")
     if topo not in CAMPOS or p.name == "INDICE.md": continue
     cab, _, corpo = t.partition("\n---\n")
     for c in CAMPOS[topo]:
@@ -30,6 +32,10 @@ for p in sorted(x for x in R.rglob("*.md") if ".git" not in x.parts):
     if topo == "brasil":
         r = re.search(r'^revisar_em:\s*"?(\d{4}-\d{2}-\d{2})', cab, re.M)
         if r and r[1] < hoje: avisos["revisao vencida"].append(f"{rel} ({r[1]})")
+
+for nome, texto in gerar_pacote.montar().items():
+    f = gerar_pacote.SAIDA / nome
+    if not f.exists() or f.read_text(encoding="utf-8") != texto: erros["pacote desatualizado (rode gerar_pacote.py)"].append(nome)
 
 for nome, lista in avisos.items(): print(f"AVISO {nome}: {len(lista)}", *lista[:20], sep="\n  ")
 for nome, lista in erros.items(): print(f"ERRO {nome}: {len(lista)}", *lista[:20], sep="\n  ")

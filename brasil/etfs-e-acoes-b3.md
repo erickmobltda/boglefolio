@@ -1,0 +1,93 @@
+---
+titulo: "ETFs e ações na B3"
+resumo: "ETFs de índice disponíveis na B3 para uma carteira passiva, com taxa, o que há por dentro, imposto e como comprar."
+verificado_em: "2026-12-29"
+revisar_em: "2027-06-30"
+fontes: ["https://marcelofayh.com.br/lista-de-etfs-da-b3/", "https://marcelofayh.com.br/etf-ibovespa-bova11-bovv11-bbov11/", "https://marcelofayh.com.br/etf-sp-500-ivvb11-spxi11/", "https://www.investoetf.com/etf/wrld11/", "https://www.investoetf.com/etf/vwra11/", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm"]
+---
+
+# ETFs e ações na B3
+
+**Aviso sobre as taxas.** Quase todas vêm de uma lista independente atualizada em dezembro de 2026. Só LFTB11 e NTNS11 foram conferidos na gestora. BlackRock, Itaú, XP e BB bloquearam a leitura. Confirme a **taxa global** na página do ETF antes de recomendar compra.
+
+## ETFs que importam para uma carteira passiva
+
+### Ações do mundo inteiro
+
+| ETF | Por dentro | Taxa ao ano | Patrimônio |
+|---|---|---|---|
+| **WRLD11** | Vanguard VT (EUA), cerca de 10 mil ações | 0,36% | R$ 1,49 bi |
+| **VWRA11** | Vanguard FTSE All-World irlandês (UCITS) | 0,52%, em conflito: outra fonte diz 0,44% | R$ 192 mi |
+| ACWI11 | Países desenvolvidos e emergentes | 0,62% | R$ 359 mi |
+
+A taxa do fundo de fora (VT ou VWRA) pode vir **somada**. A gestora informa 0,14% para o fundo irlandês dentro do VWRA11.
+
+**WRLD11 ou VWRA11?** O WRLD11 é maior e cobra menos. O VWRA11 perde menos imposto por dentro: 15% de retenção americana sobre dividendos, contra 30%. Pela estimativa de [investir-no-exterior.md](investir-no-exterior.md), essa diferença vale cerca de 0,4% ao ano, o que tende a compensar a taxa maior. Os dois servem. Escolha um.
+
+### Estados Unidos (S&P 500)
+
+| ETF | Dólar | Taxa ao ano | Patrimônio |
+|---|---|---|---|
+| SPXU11 | Com variação cambial | 0,16% | R$ 380 mi |
+| SPXI11 | Com variação cambial | 0,25% | R$ 2,0 bi |
+| IVVB11 | Com variação cambial | 0,27% | R$ 8,3 bi |
+| SPXH11 | Sem variação, mais o diferencial de juros | 0,20% | R$ 541 mi |
+| SPXR11 | Sem variação, mais o diferencial de juros | 0,25% | R$ 5,9 bi |
+
+S&P 500 **não é o mundo**: são cerca de 500 empresas de um país. Quem já tem um ETF global já tem o S&P 500 dentro.
+
+### Resto do mundo
+
+| ETF | O que cobre | Taxa ao ano | Patrimônio |
+|---|---|---|---|
+| GXUS11 | Global sem EUA, desenvolvidos e emergentes | 0,30% | R$ 51 mi |
+| IVWO11 | Emergentes | 0,30% | R$ 11 mi |
+
+São pequenos. Fundo pequeno tem mais chance de fechar e diferença maior entre compra e venda.
+
+### Brasil
+
+| ETF | Índice | Taxa ao ano | Patrimônio |
+|---|---|---|---|
+| **BBOV11** | Ibovespa | 0,03% (outra fonte: 0,02%) | R$ 2,8 bi |
+| BOVV11 | Ibovespa | 0,10% | R$ 6,7 bi |
+| BOVA11 | Ibovespa | 0,10% | R$ 17,0 bi |
+| BRAX11 | IBrX-100 | 0,20% | R$ 268 mi |
+| SMAL11 | Pequenas empresas | 0,50% | R$ 3,9 bi |
+
+O Ibovespa é concentrado em poucos nomes, sobretudo Petrobras, Vale e bancos. Não existe na lista um "mercado total" brasileiro barato. O Ibovespa a 0,03% é a aproximação razoável.
+
+Renda fixa: [renda-fixa.md](renda-fixa.md). FII e ouro: [fii-ouro-cripto.md](fii-ouro-cripto.md).
+
+## Como escolher entre dois ETFs do mesmo índice
+
+1. Índice amplo.
+2. Menor **custo total**, com o do fundo de dentro.
+3. Patrimônio acima de uns R$ 100 milhões, para reduzir o risco de fechamento.
+4. Diferença pequena entre compra e venda na tela.
+5. Reinveste dividendos em vez de distribuir: adia imposto.
+
+Conceitos: [ETFs para Bogleheads](../wiki/fundos-e-etfs/etfs-for-bogleheads.md), [spread](../wiki/fundos-e-etfs/bid-ask-spread.md), [erro de acompanhamento](../wiki/fundos-e-etfs/tracking-error.md).
+
+## Imposto
+
+- **Venda de ETF de renda variável:** 15% sobre o lucro, qualquer valor. A isenção de R$ 20 mil por mês é **só para ações**. Quem vende R$ 5 mil de BOVA11 com lucro deve DARF.
+- **DARF 6015**, até o último dia útil do mês seguinte à venda.
+- **Prejuízo** compensa lucro futuro com ações e ETFs de renda variável, sem prazo. Day trade só com day trade. Não mistura com FII nem com exterior.
+- **Dividendos dentro do ETF** são reinvestidos na maioria dos casos, sem imposto para você até a venda.
+- **Custo médio em reais** é a base do cálculo. Guarde as notas.
+
+Vantagem de ações avulsas: vender até R$ 20 mil por mês sem imposto. Não justifica trocar o índice por meia dúzia de papéis. Veja [gerir ações passivamente](../wiki/acoes/passively-managing-individual-stocks.md).
+
+## Como comprar
+
+1. Ordem **limitada**, nunca a mercado, no preço da tela.
+2. Evite os primeiros e últimos 15 minutos do pregão. Para ETF global, prefira horário em que a bolsa americana está aberta.
+3. Um aporte por mês no dia do salário. Não espere queda. Veja [aporte único](../wiki/alocacao/lump-sum-investing.md) e [aportes parcelados](../wiki/alocacao/dollar-cost-averaging.md).
+
+## O que evitar
+
+- ETFs setoriais, temáticos, alavancados ou inversos.
+- BDR para montar carteira: os dividendos caem na tabela progressiva. Prefira o ETF.
+- Vários ETFs que se sobrepõem. WRLD11 com IVVB11 é quase o mesmo ativo duas vezes.
+- Fundo de ações ativo com taxa de performance: 89% perderam do índice em 10 anos. Veja [filosofia-no-brasil.md](filosofia-no-brasil.md).

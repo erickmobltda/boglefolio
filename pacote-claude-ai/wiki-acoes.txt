@@ -1,0 +1,1968 @@
+WIKI: ACOES (fora os artigos do nucleo)
+Artigos da wiki Bogleheads, CC BY-SA 4.0, colaboradores da wiki. Notas de rodape retiradas para compactar.
+
+================================================================================
+arquivo: wiki/acoes/capm-capital-asset-pricing-model.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/CAPM_-_Capital_Asset_Pricing_Model
+================================================================================
+
+# CAPM - Capital Asset Pricing Model
+
+The **Capital Asset Pricing Model** (CAPM) determines a theoretically appropriate required rate of return of an asset, if that asset is to be added to an already well-diversified portfolio, and given that asset's non-diversifiable risk.
+
+The model takes into account the asset's sensitivity to non-diversifiable risk (also known as systematic risk or market risk), often represented by the symbol beta (β), as well as the expected return of the market and the expected return of a theoretical risk-free asset.
+
+## Risk and return
+
+In general, investors expect higher returns from higher risks. Conversely, investors will accept lower returns to reduce risk.
+
+An asset has two types of risk: systematic and unsystematic.
+
+Unsystematic risk is the risk of an individual security or portfolio; systematic risk is the risk inherent in the whole market. In a portfolio, unsystematic risk is effectively "random noise" in its *volatility of returns*. By diversifying (adding many securities), the random noise component eventually averages out to zero (the definition of random noise). The standard deviation of the portfolio's return also falls as the number of securities in the portfolio increases.
+
+If there are enough assets in a portfolio to ensure that diversification *cannot* affect the performance, the portfolio's return volatility matches that of the overall market.
+
+Risk that diversification cannot reduce is *systematic* risk. The degree to which a portfolio's return varies relative to that of the overall market measures the amount of systematic volatility.
+
+### Beta
+
+Beta (β) is calculated by taking the risk-adjusted return R_(i) (return over the risk-free rate, also known as the "Risk-adjusted" or "excess" return) over a time period of the individual asset (i) (or portfolio) divided by the risk-adjusted return (R_(m)) of the market. Simplifying further, β is the slope of the line of the returns over this period.
+
+  
+β = Slope of the line = R_(i) / R_(m).
+
+For example: If an equity X has a return of 8%, the expected return of the market *m* is 10%, and the risk-free rate is 2%:
+
+  
+β = 0.75 = R_(i) / R_(m) = (8% - 2%) / (10% - 2%)
+
+More comprehensively, beta (β) describes the relationship between the returns of a security or portfolio (an *asset*) and the returns of the market as a whole; it combines the correlation of the asset's returns and the market's returns with the relative volatility of those returns:
+
+  
+β = cov(r_(A), r_(M)) / σ_(M)² = ρ(r_(A), r_(M)) × (σ_(A) / σ_(M))
+
+where:
+
+- r_(A) is the set of returns of the asset
+- r_(M) is the set of returns of the market
+- σ_(M)² is the variance of the returns of the market
+- cov(r_(A), r_(M)) is the covariance between the returns of the asset and the returns of the market
+- ρ(r_(A), r_(M)) is the correlation between the returns of the asset and the returns of the market
+- σ_(A) is the standard deviation of the returns of the asset
+- σ_(M) is the standard deviation of the returns of the market
+
+Market risk (β) is calculated using historical returns for both the asset and the market, with the market portfolio being represented by a broad index, for example the S&P 500 index or the Russell 2000 index.
+
+## Capital Asset Pricing Model
+
+### Assumptions
+
+The Capital Asset Pricing Model (CAPM) tries to quantify the relationship between the beta of an asset and its corresponding expected return. It makes several assumptions:
+
+1.  Investors care only about expected returns and volatility of returns. Therefore, it maximizes expected returns for any given level of expected volatility of returns.
+2.  All investors have the same beliefs about the risk/reward trade-offs in the market.
+3.  There is only one risk factor common to a broad-based market portfolio, called systematic market risk. It assumes that investors hold diversified portfolios. As a result, the CAPM model states that if an asset's beta is known, it can predict the corresponding expected return.
+
+### Model description
+
+There are three areas of interest:
+
+  
+1\. β = 0: An asset that has no volatility of returns (no risk) does not have returns that vary with the market, and therefore has a beta of zero and an expected return equal to the risk-free rate.
+
+2\. β = 1: An asset that moves with a volatility of returns exactly equal to the market's has a beta of one. In other words, the returns are perfectly positively correlated. By definition, its expected return is equal to the market's expected return:
+
+  
+E(r_(A)) = E(r_(M))
+
+3\. β \> 1: An asset that experiences greater swings in periodic returns than the market, which, by definition, has a beta greater than one. This asset is expected to earn better than market returns to compensate for this extra risk.
+
+Making a lot of generalizations leads to the CAPM model:
+
+  
+E(r_(A)) = r_(f) + β_(A)(E(r_(M)) - r_(f))
+
+where:
+
+- E(r_(A)) is the expected return of the asset
+- r_(f) is the risk-free rate
+- E(r_(M)) is the expected return of the market portfolio
+
+(Note: the quantity E(r_(M)) - r_(f), which is the expected excess return of the market above the risk-free rate, is called the *market risk premium*, often abbreviated *MRP*.)
+
+The general idea of CAPM is that investors should be compensated in two ways: time value of money, and risk.
+
+- The time value of money is represented by the risk-free (r_(f)) rate in the formula, and compensates investors for placing money in any investment over a period.
+- The other part of the formula represents risk, and calculates the amount of compensation the investor needs for taking on additional risk. It does this by using an estimate of risk, (β_(A)), and multiplying by the MRP, (E(r_(M)) - r_(f)).
+
+An asset is expected to earn the risk-free rate plus a reward for bearing risk as measured by that asset’s beta. The figure below shows this predicted relationship between beta and expected return – this line is called the Security Market Line.
+
+For example, a stock with a beta of 1.5 would be expected to have an excess return of 15% in a time period where the overall market beat the risk-free asset by 10%.
+
+The CAPM model is used for pricing an individual security or a portfolio. For individual securities, the security market line (SML) and its relation to expected return and systematic risk (beta) shows how the market must price individual securities in relation to their security risk class.
+
+Because the CAPM predicts expected returns of assets or portfolios relative to risk and market return, it can also be used to evaluate the performance of active fund managers. The difference is "excess return", which is often referred to as alpha (α). If α is greater than zero, the portfolio lies above the Security Market Line.
+
+## Shortcomings of the CAPM model
+
+The CAPM model has several shortcomings. Criticisms include incorrectly predicting results compared to realized returns, and the effects of other risk factors. Its assumption that there is a single risk factor limits the model's usefulness.
+
+Eugene Fama and Kenneth French found that on average, a portfolio’s beta explains about 70% of its actual returns. For example, if a portfolio is up 10%, about 7% of the return can be explained by the advance of all stocks and the other 3% is the result of other factors not related to beta. This observation led to the development of the Fama and French three-factor model.
+
+## Other uses of CAPM
+
+CAPM is also used to cost equities in applications other than investing. For example, the [Weighted average cost of capital](https://en.wikipedia.org/wiki/Weighted_average_cost_of_capital) (the rate that a company is expected to pay to finance its assets) uses CAPM to calculate the *cost of equity*:
+
+  
+Weighted Average Cost of Capital (for a firm)
+
+  
+= (% of the firm in debt, at market value) × K_(d)\[*cost of debt*\] × (1 - marginal tax rate for the firm)
+
+  
+\+ (% of the firm in equity, at market value) × K_(e)\[*cost of equity*\]
+
+(Note: this formula assumes the firm has only debt and common equity; that is, no preferred equity.)
+
+  
+K_(e) is estimated using the CAPM:
+
+  
+K_(e) = r_(f) + β_(e)(E(r_(M)) - r_(f))
+
+where:
+
+- K_(e) is the cost of equity
+- r_(f) is the risk-free rate of return
+- E(r_(M)) is the expected return of the market
+- E(r_(M)) - r_(f) is the market risk premium and is held to be, normally, between 4% - 5% (real) per year (the last 110 years of UK data, similar to the US)
+
+(Another method of calculating K_(e) uses the Dividend discount model.)
+
+## See also
+
+- Factors (finance)
+- Fama and French three-factor model
+- Fama-French three-factor model analysis
+
+## External links
+
+- [Understanding Risk and Return, the CAPM, and the Fama-French Three-Factor Model](https://ssrn.com/abstract=481881), available from SSRN
+- [Capital asset pricing model](https://en.wikipedia.org/wiki/Capital_asset_pricing_model), from Wikipedia
+- [Beta (finance)](https://en.wikipedia.org/wiki/Beta_%28finance%29), from Wikipedia
+- [Capital Asset Pricing Model (CAPM) and Assumptions Explained](https://www.investopedia.com/terms/c/capm.asp), from Investopedia
+- [Weighted average cost of capital](https://en.wikipedia.org/wiki/Weighted_average_cost_of_capital), from Wikipedia
+- [Source for graph](https://docs.google.com/Presentation?id=dh58qs9_1dw7w3gcz), (link quebrado) in Google Docs
+
+
+================================================================================
+arquivo: wiki/acoes/dividend-discount-model.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Dividend_discount_model
+================================================================================
+
+# Dividend discount model
+
+*For a full discussion, see [wikipedia:Dividend discount model](https://en.wikipedia.org/wiki/Dividend_discount_model).*
+
+The **dividend discount model** is a way of valuing a company based on the theory that a stock is worth the discounted sum of all of its future dividend payments. Dividend discount models are used to determine if a stock is a good buy (selling at a lower current price than indicated by the model) or a bad buy (selling at a higher current price than indicated by the model).
+
+The value of a stock is worth all of the future cash flows expected to be generated by the firm, discounted by an appropriate [risk-adjusted](https://www.bogleheads.org/wiki/Risk) rate. According to the model, dividends are the cash flows that are returned to the shareholder.
+
+Over the long term, assuming dividends grow at a constant rate the stock price can be modeled as:
+
+``` math
+Price = D_1 / (r - g)
+```
+
+where D₁ is the value of dividends at the end of the period, r is constant cost of equity for the firm, and g is the expected dividend growth rate.
+
+
+================================================================================
+arquivo: wiki/acoes/dividend.md | uso no Brasil: conceito | fonte: https://www.bogleheads.org/wiki/Dividend
+================================================================================
+
+# Dividend
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
+
+**Dividends**are payments a corporation makes to its shareholders. Mutual fund dividends are distributions to a mutual fund shareholder, representing their share of interest and dividends the fund receives from the assets it holds.
+
+## Stock dividends
+
+> **Dividends** A dividend is the distribution of a company's earnings to its shareholders and is determined by the company's board of directors. Dividends are often distributed quarterly and may be paid out as cash or in the form of reinvestment in additional stock.\
+> The dividend yield is the dividend per share and is expressed as dividend/price as a percentage of a company's share price, such as 2.5%.\
+> Common shareholders of dividend-paying companies are eligible to receive a distribution as long as they own the stock before the ex-dividend date.
+
+Dividends are payments a corporation makes to its shareholders. It is the portion of corporate profits paid out to stockholders. When a corporation earns a profit or surplus, it can put that money to two uses: the business can either re-invest it (called retained earnings), or it can pay it to shareholders as a dividend. Many corporations retain a portion of their earnings and pay the remainder as a dividend. In other words, dividend payments are based on many factors, and decided by the corporation issuing the stock.
+
+Deciding to invest in dividend paying stocks rather than stocks that do *not* pay dividends is uncertain at best. There are many reasons to support either position, as well as tax implications for both the issuing corporation and the stockholder.
+
+See also: [What is so great about dividends? A lot of misinformation?](https://www.bogleheads.org/forum/viewtopic.php?t=46454).
+
+## Mutual fund dividends
+
+When a mutual fund pays you a dividend, it is not a payment "for keeping your money in the fund for a year," but rather it is a net after expense distribution to you of your share of interest and dividends the fund received from the assets it holds. The fund must make these distributions, and it is required to decrease the net asset value (NAV) accordingly, because after paying a dividend the fund holds less wealth. This is true of most equity funds, but not of bond funds.
+
+Your interest in holding a fund is the total return on your investment, which is increase in NAV plus value of distributions. If the fund NAV at the end of the year, after distributions, is actually less than the fund NAV at the beginning of the year, then the capital gain return for that year may have been negative. If you add to that the total of distributions received, the result may still be negative, or it may be positive.
+
+Generally, you can expect both stock and bond funds to have a positive total return in a year, but your actual results in a year can vary widely, and do include negative total returns in some years.
+
+### Dividend distributions
+
+*See also: Why did my fund unexpectedly drop in value*
+
+Dividend distribution in a mutual fund represents not only bond interest but also stock dividends accumulated in the NAV since the previous distribution.
+
+Dividend distributions accumulate in the fund's NAV throughout the year. Then when paid, the fund is reduced by that dividend amount. (This is not true of most Vanguard bond funds, as noted above. See net asset value (NAV) for more detail.) If you reinvest dividends, then you simply receive additional shares that equal the dividend amount times the number of shares you already owned.
+
+You can think of these distributions as a bookkeeping tool to get stock dividends and bond interest income off the books and out to investors, either by reinvestment in additional shares or as a cash payment.
+
+*For example:* You own 500 shares at \$11 per share at year-end, for a total worth of \$5,500. There is a \$1 per share dividend. Therefore, net of accumulated dividends in the fund, your fund is worth \$10 per share. Assuming dividends are reinvested, you will get \$500 (\$1 x 500 shares) reinvested in the fund. \$500 / \$10 per share = 50 additional shares. Now you own 550 shares at \$10 each, which equals your original \$5,500.
+
+Except for taxes in a taxable account, there is no reason to "time" the dividend in a mutual fund.
+
+### Dividend distributions and fund prices
+
+If your fund is paying out a dividend or capital gains distribution (sometimes quarterly, often annually), its NAV will drop by the per share amount of the distributions on the ex-dividend date. Your economic position does not change because of the distributions, regardless of whether you re-invest the distributions in the fund or take them in cash. Substantial drops in NAV from distributions most often occur in December, when many funds are paying annual dividend and capital gains distributions, especially if the distributions are large.
+
+### Dates and timing
+
+There are four dates associated with dividends:
+
+- **Declaration date** - the company announces that it will be issuing a dividend in the future
+- **Record date** - the company examines its current list of shareholders to determine who will receive dividends
+- **Ex-dividend date** - this determines which of these shareholders will be entitled to receive the dividend
+- **Payable date** - the dividend is actually paid to eligible shareholders
+
+If you own shares on the record date, you will receive the dividend.
+
+For mutual funds, the record date is one business day before the ex-dividend date. For ETFs, the record date is one business day after the ex-dividend date. The two day difference between mutual funds and ETFs is due to the two-day settlement period for ETFs (and stocks). Therefore, the following holds for both mutual funds and ETFs:
+
+- If you buy shares on or after the ex-dividend date, you will not receive the dividend. If you buy shares before the ex-dividend date, you will receive the dividend.
+- If you sell shares on or after the ex-dividend date, you will receive the dividend. If you sell shares before the ex-dividend date, you will not receive the dividend.
+
+Vanguard says that their payable date will usually be two to four business days after the record date.
+
+For mutual funds, Vanguard uses the term *Reinvest date* instead of *Ex-dividend date*.
+
+#### End-of-year distributions
+
+- Vanguard provides [dates and estimates](https://advisors.vanguard.com/tax-center) for end-of-year dividends and qualified dividends.
+- Fidelity provides [dates and estimates](https://www.fidelity.com/mutual-funds/information/distributions#/?table=estimated) for end-of-year capital gains.
+- Schwab provides [dates and estimates](https://www.schwabassetmanagement.com/resources/distributions-and-tax-center) for end-of-year capital gains.
+
+## See also
+
+- Non-qualified dividends
+- Qualified dividend
+- Capital gains distribution
+
+## External links
+
+- [Dividends- exactly where do they come from?](https://www.bogleheads.org/forum/viewtopic.php?t=86122)
+- [Ex-Dividend Dates: When Are You Entitled to Dividends](https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and), from the SEC
+
+
+================================================================================
+arquivo: wiki/acoes/emerging-market-stocks.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Emerging_market_stocks
+================================================================================
+
+# Emerging market stocks
+
+**Wiki notice:** this page is flagged as out of date at the source.
+
+\| (Figure, image not included: Figure 1. Developing countries that are neither part of the least developed countries, nor of the newly industrialized countries)
+
+`(Figure, image not included: Figure 2. Newly industrialized countries as of 2010. This is an intermediate category between fully developed and developing.) `
+
+An **emerging market** is defined as an economy that is progressing towards standards of market liquidity, transparency, accounting regularity, and securities regulation which are standard features of what are termed "developed markets." The term 'emerging market' dates from 1981 when Antoine W. Van Antmael, an official of the International Finance Corporation of the World Bank, first coined the term. Emerging market economies encompass nearly 80% of the world's population and make up 20% of its economies.
+
+The map figures (Figure 1 and Figure 2) show nations considered to be emerging markets.
+
+In 1992, Farida Khambata, an official at the International Finance Corporation, coined the term *"frontier markets"* for nations with smaller market capitalization and less liquidity than nations classified as emerging markets.
+
+Over time, national markets can migrate from the continuum of classifications, moving between developed, emerging, and frontier markets. Argentina is an example of this migration. At the start of the twentieth century, Argentina was the seventh largest developed economy in the world. By the late 1960s, as a result of inflation and interest rate policies, the Buenos Aires stock market virtually disappeared. By the 1980s, Argentina was considered an emerging market. In 2009 Argentina was dropped into the frontier market classification by MSCI, Russell, and S&P.
+
+As of October 2012, emerging market stocks comprised 13.60% of the global equity market.
+
+## Emerging market stocks
+
+`(Figure, image not included: Figure 3. Global real returns (no dividends)``) `
+
+Many emerging market countries have stock markets dating back to the nineteenth century. However, reliable return data is not easily available for many markets. Current index providers have measured returns since 1989. Philippe Jorion and William N. Goetzmann examined global stock returns during the twentieth century and published the results in their 1999 paper *Global Stock Markets in the Twentieth Century*. Figure 3 presents the results of the study as a graph.
+
+The table data provides real returns, and because dividend histories in many markets are not always available, the returns do not reflect dividends. Given that dividends in most markets averaged 4% during the twentieth century, adding 4% to the returns is a reasonable assumption for arriving at total real return.
+
+Philippe Jorion and William Goetzmann also point out that the historical returns record contains selection bias, because countries contained in the indexes are the ones that have been relatively successful.
+
+## Risk, volatility, correlation
+
+A Vanguard white paper, *International equity investing: Investing in emerging markets*, examines emerging market stock returns over the 1985 to 2005 period. The paper examines returns, risks, volatility, and asset correlations.
+
+The paper notes that in addition to market and currency risks, emerging stock markets are especially susceptible to the following risks:
+
+- **Political risks**. Political instability can result from external conflict, coups, and racial and national tensions.
+- **Economic risks.** Economic policies and reforms can fail.
+- **Regulatory and operational environment**. The quality of market regulation, corporate governance, transparency, and accounting standards is often below that of developed markets.
+- **Limits on investment**. Foreign investment may be limited or taxed.
+- **High industry/firm concentration**. In emerging markets, a large share of a country’s stock market capitalization may be concentrated in a particular industry or company.
+
+Between 1985 and 2005, emerging market stocks provided the following returns and standard deviations, a measure of volatility. Note that emerging market stocks were more volatile than both U.S. stocks and developed market stocks. Over the same period, emerging market stocks displayed an increasing correlation (rising to nearly 80%) with both U.S. and developed stock markets. Correlations between emerging market countries also increased over this time period, but remained low (rising from 5% to 35%). These low correlations between national emerging markets suggest that the high risk and high volatility of single nation emerging market stock returns can be prudently mitigated by diversifying emerging market investments over a wide selection of countries. For example, the MSCI emerging market index annual returns have ranged from a low of -53.33% in 2008 to +78.51% in 2009. This compares to the Thailand market, which provided a 113.8% return in 1993 and was followed by a combined loss of 86.7% over 1996 and 1997.
+
+**Comparative returns 1985-2005**
+
+| Market | Compound return | Volatility |
+|---|---|---|
+| Emerging Markets | 13.90% | 23.43% |
+| US Market | 11.89% | 15.34% |
+| Developed Markets | 11.27% | 17.14% |
+
+## Suggested asset allocation
+
+*See also: Lazy portfolios, Three-fund portfolio*
+
+Investors wanting to include emerging markets in a portfolio might consider the following.
+
+- Investors wanting to hold a market allocation of stocks might consider holding a global stock market index fund, which would hold market weights of domestic market, developed market and emerging market stocks.
+- Investors wanting to hold specific weights of domestic and international stocks, and wanting to hold a market weighting of developed market and emerging market stocks in the international allocation might consider holding a total international index fund.
+- Vanguard suggests that investors should allocate between 10% to 15% of the international allocation to emerging market stocks.
+- In his book *All About Asset Allocation*, Rick Ferri suggests that investors using multiple asset class portfolios should hold equal weights of international indexes: a European stock index fund, a Pacific stock index fund, an emerging markets stock index fund, and a small cap international index fund.
+
+## See also
+
+- Emerging market bonds
+- Slice and dice international
+
+## External links
+
+- [Emerging Markets](https://www.finiki.org/wiki/Emerging_Markets), finiki
+- [Stocks? For the Long Run?](https://www.efficientfrontier.com/ef/998/global.htm), William Bernstein article on Philippe Jorion and William Goetzmann's 1999 paper
+
+### Bibliography
+
+\|**White papers**
+
+- Joseph H. Davis, Roger Aliaga-Díaz, D.C. William Cole, and Julieann Shanahan, " [Investing in emerging markets: Evaluating the allure of rapid economic growth](https://institutional.vanguard.com/VGApp/iip/site/institutional/researchcommentary/article/InvResInvestEmerging)", (link quebrado) Vanguard Research & Counseling, (19 April, 2010)
+- Joseph H. Davis and Roger Aliaga-Díaz,"[The global recession and international investing](https://institutional.vanguard.com/VGApp/iip/site/institutional/researchcommentary/article/InvResGlobalRecession)", (link quebrado) Vanguard Research & Counseling, (January 16, 2009)
+- Christopher B. Philips, "[Considerations for investing in non-U.S. equities](https://institutional.vanguard.com/VGApp/iip/site/institutional/researchcommentary/article/ConsiderationsRecommendations)", (link quebrado) Vanguard Research & Counseling, (March 20, 2012)
+- Christopher B. Philips, Joseph H. Davis, Roger Aliaga-Díaz, and Francis M. Kinniry Jr., "[Research note: Emerging markets - Individual country or broad-market exposure?](https://institutional.vanguard.com/VGApp/iip/site/institutional/researchcommentary/article/InvResEmergingexposure)", (link quebrado) Vanguard Research & Counseling, (April 5, 2011)
+- Yesim Tokat, "[International equity investing: Investing in emerging markets](https://institutional.vanguard.com/VGApp/iip/site/institutional/researchcommentary/article/IntEqInvestingEmMkt)", (link quebrado) Vanguard Research & Counseling, (April 2, 2006)
+
+Academic papers  
+
+- Geert Bekaert, Claude B. Erb, Campbell R. Harvey, and Tadas E. Viskanta, "[The Cross-Sectional Determinants of Emerging Equity Market Returns](https://ssrn.com/abstract=826454)" (November 1996). Available at SSRN.
+- Geert Bekaert and Campbell R. Harvey, "[Emerging Equity Market Volatility](https://ssrn.com/abstract=225371)" (June 1997). NBER Working Paper No. w5307. Available at SSRN.
+- Geert Bekaert and Campbell R. Harvey, "[Emerging Equity Markets in a Globalizing World](https://ssrn.com/abstract=2344817)" (October 24, 2013). Available at SSRN.
+- David Blitz and Joop Huij, "[Evaluating the Performance of Global Emerging Markets Equity Exchange-Traded Funds](https://ssrn.com/abstract=1757740)" (February 8, 2011). Available at SSRN.
+- Wilma De Groot, Juan Pang, and Laurens A.P. Swinkels, "[The Cross-Section of Stock Returns in Frontier Emerging Markets](https://ssrn.com/abstract=1600023)" (August 1, 2012). Journal of Empirical Finance, Vol. 19, Issue 5, pp. 796-818.. Available at SSRN.
+- Jorion, Philippe, and William N. Goetzmann, 1999. "[Global Stock Markets in the Twentieth Century](https://web.archive.org/web/20190220032909/https://merage.uci.edu/~jorion/papers/century.pdf)", Journal of Finance 54:953-80.
+- K. Geert Rouwenhorst, "[Local Return Factors and Turnover in Emerging Stock Markets](https://ssrn.com/abstract=115788)" (July 1998). Available at SSRN.
+
+
+================================================================================
+arquivo: wiki/acoes/factors-finance.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Factors_%28finance%29
+================================================================================
+
+# Factors (finance)
+
+A **factor**is a common characteristic among a group of assets. In the equities market, it could be a particular financial ratio such as the price–earnings (P/E) or the book–price (B/P) ratios. Additional objectives are:
+
+- Factors frequently are intended to capture some economic intuition. For example, a factor may help understand the prices of assets by reference to their exposure to sources of macroeconomic risk, fundamental characteristics, or basic market behaviour.
+- Assets with similar factors (characteristics) tend to behave in similar ways. This attribute is *critical* to the success of a factor.
+- The factor should be able to differentiate across different markets and samples.
+- The factor should be robust across different time periods.
+
+Factors fall into three categories—macroeconomic influences, cross-sectional characteristics, and statistical factors.
+
+- Macroeconomic influences are time series that measure observable economic activity. Examples include interest rate levels, gross domestic production, and industrial production.
+- Cross-sectional characteristics are observable asset specifics or firm characteristics. Examples include, dividend yield, book value, and volatility.
+- Statistical factors are very different in nature than the above factors as they do not have direct economic interpretation.
+
+Factors are variables used to create a linear model (equation) which describes the returns of a portfolio. In the CAPM model, a portfolio's returns can be described reasonably well based on its exposure to one factor: *Beta*.
+
+In their three-factor model, Fama and French expand on the CAPM model by adding two factors, *HmL* and *SmB*, that fits actual portfolio returns more closely.
+
+## See also
+
+- CAPM - Capital Asset Pricing Model
+- Fama and French three-factor model
+- Fama-French three-factor model analysis
+
+
+================================================================================
+arquivo: wiki/acoes/fama-and-french-five-factor-model.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Fama_and_French_five-factor_model
+================================================================================
+
+# Fama and French five-factor model
+
+**Notice:** This is an advanced investing topic. New investors should ask in the forum for advice.
+
+As described by Eugene F. Fama and Kenneth R. French, there are five common risk factors in the return on stocks and bonds.
+
+- Three stock market factors: An overall market factor, and two factors related to firm size and book-to-market equity: equity risk; value risk, and size risk.
+- Two bond market factors, related to maturity and default risks: term risk, and default risk.
+
+The Fama and French 5-Factor Model is not a predictive tool; it is an explanatory tool. It shows where portfolio return came from. It is not possible to know how large the risk premiums will be from each of the five risks in the future. Thus, the model is not predictive.
+
+## Five factor asset pricing model
+
+In 2013, Fama and French introduced a five-factor asset pricing model, adding profitability and investment factors to augment the three-factor model. Dimensional Fund Advisors (DFA) is adding the profitability and investment loading factors to a number of its equity asset class funds.
+
+## See also
+
+- Risk and return: an introduction
+
+## External links
+
+- [The Five Dimensions of Risk](https://www.bogleheads.org/forum/viewtopic.php?t=100046)
+- [Collective thoughts](https://www.bogleheads.org/forum/viewtopic.php?t=7353). A collection of references on "The five dimensions of risk".
+- [Few more articles](https://www.bogleheads.org/forum/viewtopic.php?t=32216). A list of periodicals revolving around Fama and French's seminal paper, "Common Risk Factors in the Returns on Stocks and Bonds."
+- *[The Only Guide to a Winning Investment Strategy You'll Ever Need](https://www.bogleheads.org/wiki/Special:BookSources/9780525944355)*, Larry Swedroe (2005).
+
+### Bibliography
+
+\|
+
+- Eugene F. Fama and Kenneth R. French, "[Common Risk Factors in the Returns on Stocks and Bonds](https://faculty.fuqua.duke.edu/~charvey/Teaching/BA453_2004/FF_Common_risk.pdf)". Journal of Financial Economics, Vol 33, Number 56. 1993.
+
+
+================================================================================
+arquivo: wiki/acoes/fama-and-french-three-factor-model.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Fama_and_French_three-factor_model
+================================================================================
+
+# Fama and French three-factor model
+
+The **Fama and French three-factor model** is used to explain differences in the returns of diversified equity portfolios. The model compares a portfolio to three distinct risks found in the equity market to, help decompose returns. Before the three-factor model, the Capital Asset Pricing Model (CAPM) was used as a "single factor" way to explain portfolio returns.
+
+## Background
+
+The CAPM model has several shortcomings when compared to realized returns, and the effect of other risk factors have put this model under criticism. The assumption of a single risk factor limits the usefulness of this model.
+
+Eugene F. Fama and Kenneth R. French found that on average, a portfolio’s beta (single-factor model) only explains about 70% of its actual returns. For example, if a portfolio was up 10%, about 70% of the return can be explained by the advance of all stocks and the other 30% is due to other factors not related to beta.
+
+- "Beta," the measure of market exposure of a given stock or portfolio, which was previously thought to be the be-all/end-all measurement of stock risk/return, is of only limited use. Fama-French showed that this parameter did not explain the returns of all equity portfolios, although it is still useful in explaining the return of stock/bond and stock/cash mixes.
+- The return of any stock portfolio can be explained almost entirely (around 95%) by including two additional factors: Market cap ("Size") and book/market ratio ("Value"). Therefore, a portfolio with a small median market cap and a high book/market ratio will have a higher **Expected** return than a portfolio with a large median market cap and a low book/market ratio, if the expected return of small stocks is greater than big stocks and the expected return of high book to market stocks is greater than low book to market stocks.
+
+The three-factor model explains up to 95% of returns for a cross-section of equity portfolios of various sizes and styles, independent of the sign of any of the factors.
+
+Note: The terminology by Fama-French is different than common usage. "Book/market ratio" is the inverse of the more familiar "price/book ratio." In other words, a high book/market ratio is the same as a low price/book ratio— a "value". In their paper, high book/market is given the acronym "HBM."
+
+In summary, Fama-French viewed both size and value as risk factors, for which you may be rewarded with extra return or punished with extra loss.
+
+## The three-factor model
+
+To represent the market cap ("Size") and book/market ratio ("Value") returns, Fama and French modified the original CAPM model with two additional risk factors: *size* risk and *value* risk.
+
+``` math
+r_{it}-r_{ft}=\alpha_i +\beta_{im}(r_{mt}-r_{ft})+\beta_{is}\mathit{SMB}_t+\beta_{ih}\mathit{HML}_t+\epsilon_{it}
+```
+
+where $`\mathit{SMB}_t`$ is the "Small Minus Big" market capitalization risk factor and $`\mathit{HML}_t`$ is the "High Minus Low" value premium risk factor.
+
+$`\mathit{SMB}`$ (Small Minus Big) measures the additional return investors have historically received by investing in stocks of companies with relatively small market capitalization. This additional return is often referred to as the "size premium." The Small/Big boundary is defined by the median size of NYSE stocks.
+
+$`\mathit{HML}`$ (High Minus Low) has been constructed to measure the “value premium” provided to investors for investing in companies with high book-to-market values (essentially,the value placed on the company by accountants as a ratio relative to the value the public markets placed on the company, commonly expressed as B/M). High/Low is defined by the top/bottom 30% of BE/ME for NYSE stocks.
+
+The key point of the model is that it allows investors to weight their portfolios so that they have greater or lesser exposure to each of the specific risk factors, and therefore can target more precisely different levels of expected return.
+
+Refer to the Risk Factor Exposure plot below, which represents a universe of opportunities. A portfolio can land anywhere on this plot (the axes values are not restricted) and an expected return can be calculated. The axes represent exposures to the two risk factors. As all equity portfolios take similar market risk (common to both), there is no need for a 3rd axis, β (beta).
+
+The horizontal axis (X-axis) is the "Value" factor, represented as *HML*. The left side (more negative) is termed "Growth," the right side (more positive) is "Value."
+
+The vertical axis (Y-axis) is the "Size" factor, represented as *SMB*. The upper side (more positive) is termed "Small Cap," the lower side (more negative) is "Large Cap."
+
+At the plot origin (0, 0) is the "The Market," the baseline reference. The dashed line running through the origin represents equivalent market risk. Values along this line represent the point where the risk factors cancel out. For example, (-0.55, 0.55) represents ((-0.55)\**SMB*, (+0.55)\**HML*); which, when added together (and skipping a lot of details) results in the expected return of the market (stated in relative terms, which is 0.00%).
+
+This dashed line is used to define risk relative to the market. The farther up and to the right of the market line you go, the higher the expected return and the higher the risk. Lower and to the left of the line represents less expected return but lower risk, relative to the market. Note that stocks which fit definitions of "Small Cap and Value" represent the highest risk and highest expected return.
+
+| | |
+|---|---|
+| **Risk Factor Exposure** | \| |
+
+## Categorizing portfolios
+
+One powerful feature of the Three Factor Model is that it provides a way to categorize mutual funds by size and value risks, and therefore predict expected return premiums. This classification provides two main benefits.
+
+### Classifying funds into style buckets
+
+Funds *(and their fund managers)* can be compared by placing them in specific "buckets" based on the style of asset allocation chosen in their portfolios. For this purpose, funds are often plotted on a 3x3 matrix, demonstrating the relative amount of risk represented by different strategies.
+
+The mutual fund rating company Morningstar is the biggest resource for classification. Funds are separated horizontally into three groups through a B/M ranking (value ranking) and vertically based on a ranking of market capitalization (size ranking).
+
+**Notice:** The Morningstar style box is inverted when compared to the Risk Factor Exposure plot. Stocks classified as "Small Cap and Value" are in the lower-left corner in the equity style box, but are in the upper-right corner in the plot.
+
+### Specifying risk factor helps investor choices
+
+The second advantage of categorizing funds is that investors can easily choose the amount of exposed risk factor when investing in particular funds. This characterization is typically derived by multivariate regression. The historical returns of a specific portfolio are regressed against the historical values of the three factors, generating estimates of the coefficients.
+
+Note how easy it is to see the spectrum of possible strategies with a style graph.
+
+## Evaluating fund managers
+
+As shown above, the Three-Factor Model allows classification of mutual funds and enables investors to choose exposure to certain risk factors. This model can also used to measure historical fund manager performance to determine the amount of value added by management.
+
+``` math
+r_{it}-r_{ft}=\alpha_i +\beta_{im}(r_{mt}-r_{ft})+\beta_{is}\mathit{SMB}_t+\beta_{ih}\mathit{HML}_t
+```
+
+where $`\alpha`$, the Y-intercept of the equation, is the *Active Return* and defined as:
+
+``` math
+\alpha
+```
+= Active Return = (Portfolio Actual Return - Benchmark Actual Return)
+
+In this case, the benchmark is the $`r_{ft}`$, risk-free market return. Historical data is used in a multiple regression analysis to determine the value of $`\alpha`$.
+
+Alpha indicates how well the fund manager is capturing the expected returns, given the portfolio's exposure to the $`\mathit{(r_{mt}-r_{ft})}`$, $`\mathit{HML}`$ and $`\mathit{SMB}`$ factors.
+
+If the fund manager captures the factor exposures perfectly, the expected alpha would be zero, minus the expense ratio (ER) of the fund. An alpha greater than this suggests that the fund manager is adding value beyond the underlying factor exposures. In other words, the three-factor model can help determine the effectiveness of a fund manager.
+
+*Tracking error* is a measure of how closely a portfolio follows the index to which it is benchmarked. See: below for additional details.
+
+### Tracking error
+
+*See also: Tracking error, [wikipedia:Tracking error](https://en.wikipedia.org/wiki/Tracking_error)*
+
+Tracking error is measured as the dispersion of a portfolio's returns relative to the returns of its benchmark, and is expressed as the standard deviation of the portfolio's *active return* (annualized).
+
+A portfolio created to match the benchmark index (for example, an index fund) that always matches its benchmark's actual return (zero active returns) would have a tracking error of zero.
+
+There are two types of tracking error models:
+
+- Based on historical performance: Also called *backward-looking* or *ex post* tracking error.
+- Predicted future performance: Also called *predicted* or *ex ante* tracking error.
+
+Backward looking tracking error is useful to analyze fund manager performance. This model has little predictive value and may be misleading if used in that fashion.
+
+A portfolio manager uses tracking error estimates to project portfolio risk. They do this using a *multifactor risk model* which contains the risks associated with the benchmark index. Statistical analysis of historical returns in the benchmark index are used to obtain the factors and quantify their risk (variances and correlations are involved). The portfolio's current exposure to the various factors are calculated and compared to the benchmark's exposures to the factors. A forward-looking tracking error is then calculated from the differential factor exposures and risks of the factors.
+
+The forward-looking tracking error is useful in risk control and portfolio construction. "What-if" scenarios can be evaluated to optimize the portfolio within the desired level of risk. Although there are no guarantees that the forward-looking tracking error will match the backward-looking historical error over a period (for example, one year), the average of forward-looking tracking error estimates obtained at different times during the year will be reasonably close to the backward-looking tracking error estimate obtained at the end of the year.
+
+## See also
+
+- Factors (finance)
+- Fama-French three-factor model analysis
+- CAPM - Capital Asset Pricing Model
+
+## External links
+
+- [Saint Louis Post-Dispatch](https://www.bogleheads.org/forum/viewtopic.php?p=28279#p28279). A tutorial on Fama and French's Three-Factor model, focusing on risk factors as a technique for portfolio diversification.
+- [Collective thoughts](https://www.bogleheads.org/forum/viewtopic.php?t=7353). The best reference collection of anything you need to know about Fama-French, as well as risk factors, risk exposure and more. Includes both equity and fixed income risk.
+- [Alpha (investment)](https://en.wikipedia.org/wiki/Alpha_%28investment%29), from Wikipedia
+- [Beta (finance)](https://en.wikipedia.org/wiki/Beta_%28finance%29), from Wikipedia
+- [Fama–French three-factor model](https://en.wikipedia.org/wiki/Fama%E2%80%93French_three-factor_model), from Wikipedia
+
+### Articles
+
+- [Small Cap Growth Indexing and the Multifactor Threestep](https://efficientfrontier.com/ef/499/scg.htm), William Bernstein, EF (April 1999)
+- [Factor Rotation](https://efficientfrontier.com/ef/700/factors.htm), William Bernstein, EF (Summer 2000)
+- [Rolling Your Own: Three Factor Analysis](https://efficientfrontier.com/ef/101/roll101.htm), William Bernstein EF (Winter 2001)
+
+:\*[The Investment Entertainment Pricing Theory](https://efficientfrontier.com/ef/499/inept.htm), William Bernstein EF (Winter 2001)
+
+- [The Cross-Section of Expected Stock Returns: A Tenth Anniversary Reflection](https://efficientfrontier.com/ef/702/3FM-10.htm) William Bernstein, EF (Summer 2002)
+- [The Dimensions of Stock Returns](https://www.capital-partners.com.au/wp-content/uploads/2015/03/The-Dimensions-of-Stock-Returns.pdf), Truman A. Clark, DFA (September 2007)
+- [Asset Management: Engineering Portfolios for Better Returns](https://www.ifa.com/Media/Images/ThreeFactorsFamaJr.pdf), Eugene F. Fama Jr. (May 1998)
+- [Fama-French Three Factor Model](https://web.archive.org/web/20120704235920/http://www.portfoliosolutions.com/our-process-2/confidencemap-planning/understanding-risk/), Rick Ferri
+
+### Other references
+
+- [Wiki_charts_CAPM_Fama_French_3_factor.ppt (Google Docs)](https://docs.google.com/open?id=0B8VSNcUR-B6Ib29kMGtKUWtMREU) Source file for graphs, MS PowerPoint.
+
+### Bibliography
+
+\|
+
+- Aydin Akgun, and Rajna Gibson, "Recovery Risk in Stock Returns", Journal of Portfolio Management, Winter 2001.
+- Howard W. Chan, and Robert W. Faff, "Asset Pricing and the Illiquidity Premium", The Financial Review (November 2005).
+- Nai-fu Chen, and Feng Zhang, "Risk and Return of Value Stocks", Journal of Business, October 1998.
+- James L. Davis, Eugene F. Fama and Kenneth R. French, "[Characteristics, Covariances, and Average Returns: 1929-1997](https://ssrn.com/abstract=217732)". Journal of Finance, Vol. 55, No. 1, February 2000. Available at SSRN.
+- Elroy Dimson, Stefan Nagel, and Garrett Quigley, "[Capturing the Value Premium in the U.K. 1955-2001](https://ssrn.com/abstract=376340)" (January 2003). Available at SSRN.
+- Eugene F. Fama and Kenneth R. French, "[The Cross-Section of Expected Stock Returns](https://www.ivey.uwo.ca/cmsmedia/3775518/the_cross-section_of_expected_stock_returns.pdf)", Journal of Finance, Vol 47, Number 2. June 1992.
+- Eugene F. Fama and Kenneth R. French, "[Value Versus Growth: The International Evidence](https://ssrn.com/abstract=2358)", (August 1997). Available at SSRN.
+- Eugene F. Fama and Kenneth R. French, "[The Anatomy of Value and Growth Stock Returns](https://ssrn.com/abstract=806664)", (August 2007). CRSP Working Paper. Available at SSRN.
+- Eugene F. Fama and Kenneth R. French, "[Migration](https://ssrn.com/abstract=926556)", (February 2007). CRSP Working Paper No. 614. Available at SSRN.
+- Xinting Fan, and Ming Liu, "Understanding Size and the Book-to-Market Ratio: An Empirical Exploration of Berk’s Critique", Journal of Financial Research (Winter 2005).
+- Joao Gomes, Leonid Kogan, and Lu Zhang, "[Equilibrium Cross-Section of Returns](https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2014/04/0111.pdf)", March 2001.
+- Gerald R. Jensen, and Jeffrey M. Mercer, "Monetary Policy and the Cross-Section of Expected Returns", Journal of Financial Research, Spring 2002.
+- Moon K. Kim, and David A. Burnie, "The Firm Size Effect and the Economic Cycle", Journal of Financial Research, Spring 2002.
+- Charles Lee, and Bhaskaran Swaminathan, "Price Momentum and Trading Volume", Journal of Finance (October 2000).
+- Baruch Lev, and Theodore Sougiannis, "Penetrating the Book-to-Market Black Box", Journal of Business Finance and Accounting (April/May 1999).
+- Gabriel Perez-Quiros, and Allan G. Timmermann, "Firm Size and Cyclical Variations in Stock Returns", July 1999.
+- Robert F. Peterkort, and James F. Neilsen, "Is the Book-to-Market Ratio a Measure of Risk?", Journal of Financial Research (Winter 2005).
+- Ralitsa Petkova, "Do the Fama-French Factors Proxy for Innovations in Predictive Variables?", Journal of Finance (April 2006).
+- Maria Vassalou, and Yuhang Xing, "Default Risk in Equity Returns,", Journal of Finance (April 2004).
+- Lu Zhang, "[The Value Premium](https://ssrn.com/abstract=351060)", (November 13, 2002). Simon School of Business Working Paper No. FR 02-19. Available at SSRN.
+- Kent L. Womack, and Ying Zhang, "[Understanding Risk and Return, the CAPM, and the Fama-French Three-Factor Model](https://ssrn.com/abstract=481881)", Tuck Case No. 03-111. Available at SSRN.
+
+
+================================================================================
+arquivo: wiki/acoes/fama-french-three-factor-model-analysis.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Fama-French_three-factor_model_analysis
+================================================================================
+
+# Fama-French three-factor model analysis
+
+**Notice:** This article is intended for *investing enthusiasts* who wish to analyze historical equity performance. The analysis is used for tilting a portfolio, which intentionally deviates from the total market approach. Past performance does not predict future performance.
+
+**Notice:** [finiki:Multifactor investing - a comprehensive tutorial](https://www.finiki.org/wiki/Multifactor_investing_-_a_comprehensive_tutorial) contains numerous referenced examples throughout the article, many of which contain a detailed regression analysis. There is no need to repeat those examples here. The [External links](https://www.finiki.org/wiki/Multifactor_investing_-_a_comprehensive_tutorial) section contains an example summary, which include both the Bogleheads and Financial Wisdom Forums.
+
+**Fama-French three-factor model analysis** describes aspects of Fama and French three-factor model loading (weighting) factors which determine the expected return of a portfolio or fund manager performance. These factors are determined by a regression analysis. Building a portfolio by determining loading factors is known as *multifactor investing.*
+
+## Multifactor investing
+
+*See also: [finiki:Multifactor investing - a comprehensive tutorial](https://www.finiki.org/wiki/Multifactor_investing_-_a_comprehensive_tutorial)*
+
+This article describes the end-to-end process to create and maintain a portfolio. The objective is to match the desired factor loads while optimizing other factors such as costs, (negative) alpha, diversification, and taxes. The basic steps are:
+
+- Determine equity / fixed income split (asset allocation)
+- Determine reasonable targets for Fama-French factor tilts
+- Choose specific funds for each region
+- Choose global asset allocations - Each regional fund must be weighted according to its global allocation
+- Re-adjusting asset allocation
+- Maintenance
+
+## Portfolio weighting
+
+Factor weightings of a portfolio are the weighted averages of the factor weightings of all the funds in the portfolio. For example, a portfolio consisting of 60% of Fund A, and 40% of Fund B with the following factors:
+
+``` math
+Fund_A=60%(1\times(r_{mt}-r_{ft})+0.6\times\mathit{SMB}+0.4\times\mathit{HML})
+```
+
+``` math
+Fund_B=40%(1\times(r_{mt}-r_{ft})-0.2\times\mathit{SMB}+0.3\times\mathit{HML})
+```
+Results in portfolio factor weightings of:
+
+``` math
+Fund_{A+B}=(60%(1)+40%(1))\times(r_{mt}-r_{ft})+(60%(0.6)+40%(-0.2))\times\mathit{SMB}+(60%(0.4)+40%(0.3))\times\mathit{HML}
+```
+
+``` math
+Fund_{A+B}=1\times(r_{mt}-r_{ft})+0.28\times\mathit{SMB}+0.36\times\mathit{HML}
+```
+
+## Regression analysis model
+
+The regression analysis uses the Fama-French three-factor model as follows.
+
+Define the equation:
+
+``` math
+r_{it}-r_{ft}=\alpha_i +\beta_{im}(r_{mt}-r_{ft})+\beta_{is}\mathit{SMB}_t+\beta_{ih}\mathit{HML}_t+\epsilon_{it}
+```
+
+Configuration:
+
+- Dependent variable ("Y-axis"): $`(r_{it}-r_{ft})`$
+- Independent variables ("X-axis"): $`(r_{mt}-r_{ft})`$, $`{SMB}_t`$, $`{HML}_t`$
+
+**Fama-French parameters**
+
+| **Parameter** | **Description** | **Regression Input / Output** |
+|---|---|---|
+| $`(r_{it}-r_{ft})`$ | *Excess return:* (Asset Return - *Risk Free* Return), also known as "Risk Adjusted Return." | Inputs: asset return, 30-day T-bill return |
+| $`\alpha_i`$ | *Active return:* The Y-axis intercept of *Excess Return*. An investment's return over its benchmark. | Output |
+| $`\beta_{im}`$ | *Market loading factor:* A measure of the exposure an asset has to market risk (although this beta will have a different value from the beta in a CAPM model as a result of the added factors). | Output |
+| $`(r_{mt}-r_{ft})`$ | *Market:* (Market Return - *Risk Free* Return) the excess return on the market, value-weight return of all CRSP firms incorporated in the US and listed on the NYSE, AMEX, or NASDAQ that have a CRSP share code of 10 or 11 at the beginning of month t, good shares and price data at the beginning of t, and good return data for t minus the one-month Treasury bill rate (from Ibbotson Associates). | Input: Rm-Rf data |
+| $`\beta_{is}`$ | *Size loading factor:* The level of exposure to *size* risk. | Output |
+| $`{SMB}_t`$ | *Small Minus Big:* The *size* premium, is the average return on the three small portfolios minus the average return on the three big portfolios, 1/3 (Small Value + Small Neutral + Small Growth) - 1/3 (Big Value + Big Neutral + Big Growth). | Input: SMB data |
+| $`\beta_{ih}`$ | *Value loading factor:* The level of exposure to *value* risk. | Output |
+| $`{HML}_t`$ | *High Minus Low:* The *value* premium, is the average return on the two value portfolios minus the average return on the two growth portfolios, 1/2 (Small Value + Big Value) - 1/2 (Small Growth + Big Growth). | Input: HML data |
+| $`\epsilon_{it}`$ | A random error, which can be regarded as firm-specific risk. This is the part of the return which can't be explained by the factors. | Not applicable. |
+
+Regression outputs:
+
+- Y-axis intercept: $`\alpha`$
+- Coefficients (loading factors, the slope of the line): $`\beta_{im}`$(Market), $`\beta_{is}`$ (size), $`\beta_{ih}`$ (value)
+
+Small/Big and High/Low definitions:
+
+> The median NYSE size is then used to split NYSE, Amex, and (after 1972) NASDAQ stocks into two groups, small and big (S and B). Most Amex and NASDAQ stocks are smaller than the NYSE median, so the small group contains a disproportionate number of stocks (3,616 out of 4,797 in 1991). Despite its large number of stocks, the small group contains far less than half (about 8% in 1991) of the combined value of the two size groups.\
+> \
+> We also break NYSE, Amex, and NASDAQ stocks into three book-to-market equity groups based on the breakpoints for the bottom 30% (Low), middle 40% (Medium), and top 30% (High) of the ranked values of BE/ME for NYSE stocks.
+
+## Data quality
+
+There are two metrics, R² and t-values. Use best judgment to determine if the metrics are within acceptable limits. If not, modify input parameters (or assumptions) and repeat the analysis.
+
+### Coefficient of determination
+
+The [Goodness of fit](https://en.wikipedia.org/wiki/Goodness_of_fit) of a statistical model describes how well it fits a set of observations. In regression, the R² [Coefficient of determination](https://en.wikipedia.org/wiki/Coefficient_of_determination) is a statistical measure of how well the regression line approximates the real data points. The lower the R², the more unexplained movements there are in the returns data, which means greater uncertainty.
+
+An R² value of 1.0 is a perfect fit. For this analysis, R² applies to the regression of the complete model. When comparing several portfolios over the same number of samples, the ones with higher R² are explained more completely by the linear model.
+
+### T-statistics
+
+The [t-statistic](https://en.wikipedia.org/wiki/t-statistic) is a ratio of the departure of an estimated parameter from its notional value and its [standard error](https://en.wikipedia.org/wiki/Standard_error). For this analysis, the *t-statistics* apply to each factor.
+
+The confidence levels depend on the number of data points. Refer to the Student's t-distribution [Table of selected values](https://en.wikipedia.org/wiki/Student%27s_t-distribution) on Wikipedia. (Or, do it yourself using TDIST() and TINV() spreadsheet functions.) For a large number of data points, the t-distribution approaches a normal distribution. A t-value of 1 (or -1 for a negative factor) means the standard error is equal to the magnitude of the value itself.
+
+For example, an **HmL** of 0.3 with a t-value of 1 means the standard error of that measurement is also 0.3. For 68% of the time (normal distribution assumed), the true value is 0.3 +/-0.3, or between 0.0 and 0.6.
+
+If the **HmL** result was again 0.3, but the t-value was 3, the standard error is 0.1. For 68% of the time (normal distribution assumed), the true value is 0.3 +/-0.1, or between 0.2 and 0.4.
+
+## Applications
+
+### Expected return
+
+Using the Fama-French three factor model:
+
+``` math
+r_{it}-r_{ft}=\alpha_i +\beta_{im}(r_{mt}-r_{ft})+\beta_{is}\mathit{SMB}_t+\beta_{ih}\mathit{HML}_t
+```
+
+Move $`r_{ft}`$ to the right side of the equation.
+
+``` math
+r_{it}=r_{ft} +\beta_{im}(r_{mt}-r_{ft})+\beta_{is}\mathit{SMB}_t+\beta_{ih}\mathit{HML}_t+\alpha_i
+```
+
+where $`r_{it}`$ is the expected return. For example:
+
+- $`r_{ft}=4.67`$, $`\beta_{im}=0.87`$, $`(r_{mt}-r_{ft})=2.65`$, $`\beta_{is}=0.63`$, $`\mathit{SMB}_t=-8.22`$, $`\beta_{ih}=0.50`$, $`\mathit{HML}_t=-12.04`$, $`\alpha_i=0.05`$
+
+``` math
+-4.17%=4.67+(0.87)\times2.65+(0.63)\times(-8.22)+(0.50)\times(-12.04)+0.05
+```
+
+### Alpha
+
+Alpha is used to evaluate fund manager performance.
+
+``` math
+r_{it}-r_{ft}=\alpha_i+\beta_{im}(r_{mt}-r_{ft})+\beta_{is}\mathit{SMB}_t+\beta_{ih}\mathit{HML}_t
+```
+
+*See: Evaluating fund managers*
+
+## Software
+
+- [Kenneth R. French - Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) - the source of the Fama-French factors.
+
+### R
+
+[RStudio](https://rstudio.org/) is the recommended tool for performing regression analysis.
+
+- [RStudio](https://rstudio.org/), a free and open source integrated development environment (IDE) for [**R**](https://www.r-project.org/) (a free software environment for statistical computing and graphics).
+- [Screencast: Fama-French Regression Tutorial Using R](https://www.calculatinginvestor.com/2011/04/19/fama-french-tutorial/), from [The Calculating Investor](https://www.calculatinginvestor.com/) by forum member camontgo.
+- [Fama-French Regression example in R](https://www.closetindexer.com/files/Personal/ff/ff_regression.R), R script by forum member ClosetIndexer
+- [Factor Attribution « Systematic Investor](https://systematicinvestor.wordpress.com/2012/06/20/factor-attribution/)
+  - [Systematic Investor Toolbox](https://github.com/systematicinvestor/SIT/blob/master/R/bt.test.r), (includes the *Three Factor Rolling Regression Viewer* by forum member mas)
+
+### Spreadsheet
+
+- [Rolling Your Own: Three Factor Analysis](https://efficientfrontier.com/ef/101/roll101.htm) William Bernstein EF (Winter 2001) - an excellent tutorial on how to do this in Excel.
+
+### Rolling regression viewer
+
+- [mas financial tools](https://mas.xtreemhost.com/), experimental java utility by forum member mas.
+
+### Online factor regression analysis tool
+
+[Portfolio Visualizer](https://www.portfoliovisualizer.com/PerformFactorAnalysis), by forum member pvguy, is an easy-to-use online tool to determine Fama-French factors for one or more assets.
+
+## See also
+
+- CAPM - Capital Asset Pricing Model
+- Expected return
+- Fama and French three-factor model
+- Factors (finance)
+
+## External links
+
+- [Asset Management: Engineering Portfolios for Better Returns](https://www.ifa.com/Media/Images/ThreeFactorsFamaJr.pdf), Eugene F. Fama (May 1998)
+- [Fama–French three-factor model](https://en.wikipedia.org/wiki/Fama%E2%80%93French_three-factor_model), from Wikipedia
+- [Capital asset pricing model](https://en.wikipedia.org/wiki/CAPM), from Wikipedia
+- [Kenneth R. French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html)
+
+### Forum discussions
+
+- [Larry Swedroe - Saint Louis Post-Dispatch 05/06/07](https://www.bogleheads.org/forum/viewtopic.php?p=28279#p28279), forum post by Larry Swedroe. A tutorial on Fama and French's Three-Factor model, focusing on risk factors as a technique for portfolio diversification.
+- [Collective thoughts](https://www.bogleheads.org/forum/viewtopic.php?t=7353#p89854), forum post by Robert T. The best reference collection of anything you need to know about Fama-French, as well as risk factors, risk exposure and more. Includes both equity and fixed income risk.
+- [How to get Fama-French EAFE Factors, with results](https://www.bogleheads.org/forum/viewtopic.php?f=10&t=102393), tutorial by forum member ClosetIndexer
+
+### Other references
+
+- [Wiki_charts_CAPM_Fama_French_3_factor.ppt (Google Docs)](https://docs.google.com/open?id=0B8VSNcUR-B6Ib29kMGtKUWtMREU) Source file for graphs, MS PowerPoint.
+
+### Bibliography
+
+\|
+
+- Eugene F. Fama, and Kenneth R. French, "[Common risk factors in the returns on stocks and bonds](https://www.sciencedirect.com/science/article/pii/0304405X93900235)", Volume 33, Issue 1, February 1993, Pages 3–56.
+- Kent L. Womack, and Ying Zhang, "[Understanding Risk and Return, the CAPM, and the Fama-French Three-Factor Model](https://ssrn.com/abstract=481881)", Tuck Case No. 03-111. Available at SSRN.
+
+
+================================================================================
+arquivo: wiki/acoes/frontier-market-stocks.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Frontier_market_stocks
+================================================================================
+
+# Frontier market stocks
+
+**Wiki notice:** this page is flagged as out of date at the source.
+
+In 1992, Farida Khambata, an official at the International Finance Corporation, coined the term **frontier markets** for nations with smaller market capitalization and less liquidity than nations classified as emerging markets. Frontier markets make up approximately 6% of world GDP and represent 1% of world stock market capitalization.
+
+## Frontier market stocks
+
+`(Figure, image not included: Figure 1. Global equity markets) `
+
+According to FTSE, the world consists of approximately 150 nations possessing stock exchanges. FTSE classifies 48 of these nations as either developed markets or emerging markets. The remaining countries are candidates for frontier market classification.
+
+The majority of countries now included in frontier market indexes come from the following constituents:
+
+- Former soviet and marxist economies establishing private markets and stock markets. These countries include many small states in Eastern Europe and in Central Asia. Vietnam would also be included in this group.
+- Middle Eastern, Arabian peninsula, and North African states establishing and opening stock markets to international investment.
+
+Over time, national markets can migrate from the continuum of classifications, moving between developed, emerging, and frontier markets. Index providers normally have countries on a watch list for future inclusion or exclusion into or out of a frontier market index. For example, MSCI has shifted Sri Lanka (2001), Venezuela (2006), Jordan (2009), Pakistan (2009), and Argentina (2009) from emerging market classification to frontier market classification over the past decade.
+
+Figure 1 provides a map showing the worldwide distribution of frontier, emerging, and developed stock markets.
+
+## Risk, volatility, correlation
+
+### Risk
+
+Frontier market stocks encompass all the risks affecting emerging stock markets. In the case of frontier markets, these risks are magnified. In addition to market and currency risks, frontier markets are especially susceptible to the following risks:
+
+- **Political risks**. Political instability can result from external conflict, coups, and racial and national tensions.
+- **Economic risks.** Economic policies and reforms can fail.
+- **Regulatory and operational environment**. The quality of market regulation, corporate governance, transparency, and accounting standards is often below that of developed markets.
+- **Limits on investment**. Foreign investment may be limited or taxed.
+- **High industry/firm concentration**. In frontier markets, a large share of a country’s stock market capitalization may be concentrated in a particular industry or company.
+
+### Volatility
+
+The volatility of frontier market stock returns, as measured by standard deviation, has generally been greater than the broader global market. Much of this increased volatility occurred during the 2008-2009 financial crisis. Before the crisis, frontier market stock returns exhibited lower volatility relative to U.S. and international market returns, and relative volatility has declined over the last three years. Over the span of measured returns (starting date 2003), the MSCI Frontier Market Index returns have ranged from +72.68% in 2005 to -54.15% in 2008. MSCI reports standard deviation of monthly returns for the MSCI Frontier Market Index compared to the MSCI ACWI (All Country World Index) + Frontier Markets Index in the table below:
+
+**Standard deviation (2003-2012)**
+
+| Index | 10-year standard deviation | 3-year standard deviation |
+|---|---|---|
+| MSCI Frontier Market Index | 21.09 | 13.94 |
+| MSCI ACWI + Frontier Markets Index | 16.87 | 17.45 |
+
+### Correlation
+
+`(Figure, image not included: Figure 2. Frontier Market Correlation. Rolling 52 week correlations. `*`Source: Bloomberg`*`) `
+
+The correlation of frontier market returns to emerging market stock returns and developed market stock returns has been low, especially during the period preceding the 2008 financial crisis. Since the crisis period, correlations have risen. Historically, the correlation between individual frontier markets has been low, resulting in lower overall volatility from a diversified portfolio of frontier markets as opposed to an investment in a single country. This suggests that a prudent strategy would be to invest in a broad-based frontier market index.
+
+**Correlation**
+
+| Index | Time period | Frontier/Emerging | Frontier/Developed | Emerging/Developed |
+|---|---|---|---|---|
+| Frontier market | 1997-2008 | 0.48 | 0.50 | 0.82 |
+| Frontier market | 2008-2011 | 0.76 | 0.78 | 0.90 |
+
+## Transaction costs
+
+Frontier market stocks are less liquid and more thinly traded than developed market stocks. Transaction costs are higher than in the U.S. markets. Ben R. Nhut H. Nguyen, and Nuttawat Visaltanachoti (2011) measure frontier market spread and market impact costs and find value weighted spread costs averaging 1.86% and market impact costs averaging 0.93%. The table below provides comparative value weighted spread costs.
+
+**Transaction costs (2002-2010)**
+
+| | Frontier | Emerging | US |
+|---|---|---|---|
+| Minimum | 1.18 | 1.19 | 0.43 |
+| Mean | 1.86 | 1.90 | 0.72 |
+| Median | 1.59 | 1.66 | 0.59 |
+| Maximum | 6.54 | 3.77 | 2.15 |
+| Std. Dev. | 0.91 | 0.56 | 0.30 |
+
+## Cross section of stock returns in frontier markets
+
+In a 2012 paper, Wilma De Groot, Juan Pang, and Laurens Swinkels investigate the cross section of frontier market stock returns using a unique survivorship-bias free data set consisting of more than 1,400 stocks over the period 1997 to 2008, covering 24 of the most liquid frontier emerging markets. They found the presence of economically and statistically significant value and momentum effects, and a local size effect. They also found that the value and momentum effects continued to exist when incorporating conservative assumptions of transaction costs (2.50%). In addition, the research found that value, momentum, and local size returns in frontier markets could not be explained by global risk factors. They found returns, after incorporating transactions costs, of 6.6% to 7.7% per year for value strategies and net of expense returns of 4.6% to 7.2% for momentum strategies.
+
+## Frontier market indexes
+
+Dow Jones, FTSE, MSCI, Russell, and S&P provide indexes of frontier market stocks. These indexes were introduced in 2007/2008. In addition to broad market indexes, most providers supply regional indexes that cover the pan-Africa region; the Americas; Europe and Central Asia; the GCC (Gulf Cooperation Council) and Arabian peninsula; and the Asian markets. Given the heavy weighting of GCC countries in the broad frontier market indexes, providers also issue frontier market ex-GCC indexes.
+
+In 2011 and 2012 index providers began creating indexes designed for easier investment. Examples include indexes such as the FTSE Frontier 50; the MSCI Frontier 100; the S&P Select Frontier 40 and S&P Extended Frontier 150 indexes.
+
+iShares launched the first index fund to track a geographically broad, focused frontier markets index (MSCI Frontier Markets 100 Index) in September, 2012.
+
+## Suggested asset allocations
+
+Frontier markets occupy 10% to 15% of the total emerging market stock universe. An approximate total market-weighted allocation would hold:
+
+| Asset class | Asset allocation |
+|---|---|
+| Emerging market | 85% -90% |
+| Frontier market | 10% -15% |
+
+## External links
+
+- [What are Frontier Markets?](https://www.indexuniverse.com/publications/journalofindexes/joi-articles/4439-what-are-frontier-markets.html?fullart=1&start=4), (link quebrado) Journal of Indexes, Sept/Oct 2008. Retrieved 25 November, 2012
+- [View From The Frontier](https://www.indexuniverse.com/publications/journalofindexes/joi-articles/4447-view-from-the-frontier.html?fullart=1&start=7), (link quebrado) Journal of Indexes, Sept/Oct 2008. Retrieved 25 November, 2012
+- [A new perspective on classifying markets](https://www.indexuniverse.com/publications/journalofindexes/joi-articles/9432-developed-emerging-or-frontier-markets.html?fullart=1&start=5), (link quebrado) Journal of Indexes, July/Aug 2011. Retrieved 26 November, 2012.
+- [Exploring the next frontier: A review of frontier equity markets](https://advisors.vanguard.com/VGApp/iip/site/advisor/researchcommentary/article/IWE_InvResExploringNextFrontier), (link quebrado) Vanguard Research, February 1, 2013. Retrieved 24 March, 2013.
+
+### Further reading
+
+- Lawrence Speidell, "[Frontier Market Equity Investing: Finding the Winners of the Future"](https://www.cfapubs.org/toc/rf/2011/2011/2)", (link quebrado) Research Foundation Publications, May 2011, Vol. 2011, No. 2, CFA Institute Publications. Online publication.
+
+### Bibliography
+
+\|
+
+- Dave Berger, Kuntara Pukthuanthong, and J. Jimmy Yang, "[Is the Diversification Benefit of Frontier Markets Realizable by Mean-Variance Investors? The Evidence of Investable Funds](https://ssrn.com/abstract=2138228)" (August 29, 2012). Available at SSRN.
+- Jorge A. Chan-Lau,, "[Frontier Markets: Punching Below Their Weight? A Risk Parity Perspective on Asset Allocation](https://ssrn.com/abstract=1992118)" (December 1, 2011). Available at SSRN.
+- Wilma De Groot, Juan Pang, and Laurens A.P. Swinkels, "[The Cross-Section of Stock Returns in Frontier Emerging Markets](https://ssrn.com/abstract=1600023)" (August 1, 2012). Journal of Empirical Finance, Vol. 19, Issue 5, pp. 796-818. Available at SSRN.
+- Ben R. Marshall, Nhut H. Nguyen, and Nuttawat Visaltanachoti, "[Liquidity Measurement in Frontier Markets](https://ssrn.com/abstract=2168548)" (October 30, 2012). Available at SSRN.
+- Ben R. Marshall, Nhut H. Nguyen, and Nuttawat Visaltanachoti, "[Frontier Market Transaction Costs and Diversification](https://ssrn.com/abstract=1942592)" (October 11, 2011). Available at SSRN.
+- Kamanda Morara, "[Co-Movements between Developed Stock Markets and the Frontier Stock Markets of Africa](https://ssrn.com/abstract=2112923)" (March 1, 2011). Available at SSRN.
+- Nasser Saidi, Aathira Prasad, and Vineeth Naik, "[From Frontier to Emerging: Does Market Reclassification Matter?](https://ssrn.com/abstract=1994623)" (January 22, 2012). Available at SSRN.
+- Galin Todorov, and Prasad V. Bidarkota, "[Time-Varying Risk and Risk Premiums in Frontier Markets](https://ssrn.com/abstract=2011366)" (February 26, 2012). Available at SSRN.
+
+
+================================================================================
+arquivo: wiki/acoes/international-small-cap.md | uso no Brasil: conceito | fonte: https://www.bogleheads.org/wiki/International_small_cap
+================================================================================
+
+# International small cap
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
+
+Because US large-cap stocks and international large-cap stocks have high correlation, some investors look for **international small cap** mutual funds and ETFs to further diversify their portfolios. This page is intended to present a summary of international small cap mutual funds and ETFs.
+
+## Selection
+
+New ETFs open regularly, so this list is not complete. It includes the major ETFs and mutual funds, but excludes those which are unlikely to be of interest to most investors because they are only available through advisors, very expensive, or very small and so expensive to trade. You can get more information about the funds from the fund provider, and for ETFs, [ETFDb.com](https://etfdb.com) has good information about the trading volume and bid/ask spread which will affect trading costs.
+
+| Ticker symbol | Name | Markets | Weighting | Expense ratio |
+|---|---|---|---|---|
+| VFSAX | [Vanguard FTSE All-World ex-US Small-Cap Index Fund Admiral Shares](https://investor.vanguard.com/mutual-funds/profile/VFSAX) | All | Market cap | 0.17% |
+| VSS | [Vanguard FTSE All-World ex-US Small-Cap ETF](https://investor.vanguard.com/mutual-funds/profile/overview/vinex) | All | Market cap | 0.08% |
+| WSML | [iShares MSCI World Small Cap](https://www.ishares.com/us/products/342357/ishares-msci-world-small-cap-etf) | All | Market cap | 0.30% |
+| VINEX | \[0126 Vanguard International Explorer Fund\] | All | Active | 0.45% |
+| AVDS | [Avantis International Small Cap Equity ETF](https://www.avantisinvestors.com/avantis-investments/avantis-international-small-cap-equity-etf/) | Developed | Market cap, non-index | 0.30% |
+| GWX | [SPDR S&P International Small Cap](https://www.ssga.com/us/en/individual/etfs/funds/spdr-sp-international-small-cap-etf-gwx) | Developed | Market cap | 0.40% |
+| SCZ | [iShares MSCI EAFE Small Cap Index](https://www.ishares.com/us/products/239627/ishares-msci-eafe-smallcap-etf) | Developed | Market cap | 0.40% |
+| SCHC | [Schwab International Small Cap](https://www.schwabfunds.com/products/schc) | Developed | Market cap | 0.08% |
+| DFIS | [DFA International Small Cap](https://www.dimensional.com/us-en/funds/dfis/international-small-cap-etf) | Developed | Market cap, non-index | 0.39% |
+| DISV | [DFA International Small Cap Value](https://us.dimensional.com/etfs/disv/international-small-cap-value-etf) | Developed | Factor value | 0.42% |
+| DLS | [WisdomTree International SmallCap Dividend](https://www.wisdomtree.com/investments/etfs/equity/dls) | Developed | Dividend | 0.58% |
+| FNDC | [Schwab Fundamental International Small Company Index](https://www.schwabfunds.com/products/fndc) | Developed | Fundamental | 0.39% |
+| SFILX | [Schwab Fundamental Small Company Index Fund](https://www.schwabfunds.com/products/sfilx) | Developed | Fundamental | 0.39% |
+| AVDV | [Avantis International Small Cap Value ETF](https://www.avantisinvestors.com/content/avantis/en/investments/avantis-international-small-cap-value-etf.html) | Developed | Factor value | 0.36% |
+| AVDVX | [Avantis International Small Cap Value Fund](https://www.avantisinvestors.com/content/avantis/en/investments/avantis-international-small-cap-value.html) | Developed | Factor value | 0.36% |
+| ISVL | [iShares International Developed Small Cap Value Factor ETF](https://www.ishares.com/us/products/317548/) | Developed | Factor value | 0.31% |
+| ISCF | [iShares International Small-Cap Equity Factor ETF](https://www.ishares.com/us/products/272823/) | Developed | Multifactor | 0.23% |
+| EWX | [SPDR S&P Emerging Markets Small Cap](https://www.ssga.com/us/en/individual/etfs/funds/spdr-sp-emerging-markets-small-cap-etf-ewx) | Emerging | Market cap | 0.65% |
+| EEMS | [iShares MSCI Emerging Markets Small Cap](https://www.ishares.com/us/products/239642/ishares-msci-emerging-markets-smallcap-etf) | Emerging | Market cap | 0.72% |
+| DGS | [WisdomTree Emerging Markets Small Cap Dividend](https://www.wisdomtree.com/investments/etfs/equity/dgs) | Emerging | Dividend | 0.58% |
+| AVEE | [Avantis Emerging Markets Small Cap Equity ETF](https://www.avantisinvestors.com/avantis-investments/avantis-emerging-markets-small-cap-equity-etf) | Emerging | Market cap, non-index | 0.42% |
+
+## Caution
+
+### Tracking error
+
+Because these ETFs trade in illiquid stocks, many of them only sample the indexes they track, and they incur transaction costs when the indexes change. Therefore, the ETFs do not necessarily track the index well; deviations of 1% annually are common. EWX underperformed its index by about 3% annually through 2012, was close in 2013-2015, outperformed the index in 2016-2018, and underperformed again in 2020 and 2023-2024. (This tracking error is based on the net asset value; when you buy or sell an ETF, this may add to the tracking error because these ETFs frequently trade at a premium or discount to net asset value.)
+
+### Tax efficiency
+
+Small-cap mutual funds (excluding Vanguard FTSE All-World Ex-US Small-Cap, which has an ETF share class and shares the tax benefit) are tax-inefficient, as they must distribute capital gains when their small-cap stocks grow to large-cap. They should not be held in a taxable account. Vanguard International Explorer Fund has been very tax inefficient, and since it is actively managed and is not an ETF, it is likely to remain tax-inefficient. Similarly, Schwab Fundamental Small Company Index Fund and Avantis International Small Cap-Value Fund frequently distribute capital gains; in a taxable account, use the analogous ETFs FNDC and AVDV instead. (Even though AVDV is an actively managed ETF, the ETF structure makes it less likely to distribute capital gains, and it has never distributed any.)
+
+Small-cap international ETFs tend to distribute more capital gains than other ETFs, possibly because there is less creation/redemption activity. Some foreign countries, particularly emerging markets, do not allow in-kind redemptions, eliminating the tax benefit from the redemption process. Small-cap ETFs should be less likely to distribute gains after several years of operation, because the redemption process is more effective at reducing gains when shares have been purchased at a wide range of prices. As of 2025, only the SPDR ETFs GWX and EWX have distributed gains after the second year.
+
+GWX has the largest distributions; it distributed a 1.5% short-term gain in its first year (2007), an 0.8% long-term gain in 2011, a 2.7% short-term and 7.5% long-term gain in 2014, an 0.5% short-term and trivial long-term gain in 2015, an 0.8% short-term and 0.5% long-term gain in 2016, and a 2.0% short-term and 0.9% long-term gain in 2019. EWX distributed a 1.5% short-term gain in its second year (2009), a 2.1% short-term and 0.5% long-term gain in 2010, and a 1.3% short-term and 2.2% long-term gain in 2011. VSS distributed a 0.7% short-term gain in its first year (2009) and 0.4% short-term and 0.4% long-term in its second year (2010). DLS distributed an 0.8% short-term gain in its second year (2007). WSML distributed an 0.9% short-term gain and trivial long-term gain in its first year (2025).
+
+Independent of capital gains, DLS and DGS are likely to have higher tax costs than the other ETFs, because their indexes overweight stocks with a higher dividend yield. The other value ETFs are factor-based, not dividend-based, and tend not to have a higher dividend yield than blend ETFs.
+
+### Trading costs
+
+Many of the ETFs above are thinly traded, and even those which have fairly high volume have larger-than-average bid/ask spread because the value of the underlying stocks is more difficult to estimate.
+
+### Underlying securities
+
+The products above have quite different sets and weights of underlying securities. Because of different definitions of developed and emerging markets, two indexes in the same market segment may have different country holdings. Even within the same countries, market-cap-weighted indexes have different country weights because of different definitions of small-cap by country. Be sure to read the prospectus of each product and, if necessary, do additional research before investing in any of the products above.
+
+## See also
+
+- Small caps
+
+### Resources
+
+- [Altruist FA: Foreign Developed Markets Small Cap Funds](https://www.altruistfa.com/Intlsmallcapfunds.htm)
+- [Altruist FA: Emerging Markets Small Cap Funds](https://www.altruistfa.com/emergingmktssmall%20funds.htm)
+
+### Bibliography
+
+\|
+
+- Wei Huang, Cheol S. Eun, and Sandy Lai, "[International Diversification with Large- and Small-Cap Stocks](https://ssrn.com/abstract=932961)", Journal of Financial and Quantitative Analysis (JFQA), Forthcoming. Available at SSRN.
+- Wei Huang, "[Financial Integration and the Price of World Covariance Risk: Large vs. Small-Cap Stocks](https://ssrn.com/abstract=898067)", Journal of International Money and Finance, Forthcoming Available at SSRN.
+- Gabriel Hawakini and Donald B. Keim, "[The Cross Section of Common Stock Returns:A Review of the Evidence and Some New Findings](https://knowledge.emory.edu/papers/794.pdf)", (link quebrado) Wharton 1999.
+- Garrett Quigley, "[Investing in International Small Company Stock](https://web.archive.org/web/20060620220809/http:/www.ifecorp.com/Papers-PDFs/Quigley701.pdf)", Institute for Fiduciary Education, July 8 2001.
+
+
+================================================================================
+arquivo: wiki/acoes/mean-reversion.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Mean_reversion
+================================================================================
+
+# Mean reversion
+
+**Mean reversion** in finance has a different meaning from regression to the mean in statistics. The language used by writers clearly implies a *compensating* effect, not simply the effect of statistical regression to the mean, nor of the law of averages. The clearest expression of this is Jeremy Siegel's description of stock market returns as "clinging" to a trend line and being brought down by "forces" of mean reversion.
+
+According to Balvers & al. (2000), "Mean reversion refers to the tendency of asset prices to return to a trend path." Ho and Sears (2006) state that:
+
+> Recent research... reports significant negative serial correlation in long-term stock returns. One explanation for this statistical phenomenon is that there exists a stationary component in stock prices. The existence of a stationary component in stock prices implies that stock returns should revert to their mean returns in the long run. In this sense, the term *mean reversion* can be used to describe the existence of a stationary component in stock prices. In the absence of an equilibrium model for expected stock returns, the link between mean reversion in stock returns and market efficiency is not clear.
+
+Jeremy Siegel's influential book, *[Stocks for the Long Run](https://www.bogleheads.org/wiki/Special:BookSources/978-1264269808)*, refers to "remarkable stability" in long-term returns. He says the stability is "called the *mean reversion* of equity returns, which means that returns can be very unstable in the short run but very stable in the long run." He describes returns as "clinging" to a "statistical trend line," and states that after 1990 "forces of mean reversion eventually worked to bring total returns down." More formally, he states, as evidence for mean reversion, data showing that the "risk for average real return" of stocks declines with holding period at a rate that is faster than would be predicted by a random walk hypothesis:
+
+John Bogle regards mean reversion (or RTM, reversion to the mean, as he calls it) as an important factor affecting all investments. In a 2002 presentation entitled [The Telltale Chart](http://www.vanguard.com/bogle_site/sp20020626.html) (with an updated version included in his 2010 book, *[Don't Count On It!](https://www.bogleheads.org/wiki/Special:BookSources/978-0470643969)*), he states that RTM is widespread and "can help us to understand financial markets and thereby become more successful investors." (He does not explicitly define the term in that presentation, and it is not perfectly clear whether he regards RTM as an active compensatory process, or a mere failure of persistence).
+
+## See also
+
+- [Google Definition of mean reversion](http://www.google.com/search?hl=en&q=define%3A+mean+reversion&btnG=Search)
+- Callan periodic table of investment returns
+- Regression to the mean
+- Telltale chart
+
+
+================================================================================
+arquivo: wiki/acoes/mid-caps.md | uso no Brasil: conceito | fonte: https://www.bogleheads.org/wiki/Mid_caps
+================================================================================
+
+# Mid caps
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
+
+A **mid cap**, a short form of middle capitalization, has a market capitalization in the middle of large caps and small caps. Although there is no standardized definition, it is generally accepted that mid caps are companies having a market capitalization of between two and ten billion dollars.
+
+## Market capitalization
+
+*See also: Market capitalization*
+
+Stocks may be classified by the size of the corporation. This is most commonly done looking at the market capitalization. Market Capitalization is simply a measurement found by taking a stock's current share price and multiplying it by the number of stock shares outstanding.
+
+Exact market cap ranges will vary among different financial and rating institutions, but there are three different terms commonly used to describe stocks by their general size: Large Cap stocks; Mid Cap stocks; and Small Cap stocks. Market cap terms are relative and are constantly changing as companies get bigger and smaller.
+
+In terms of the market size ranges spanned by mid-cap indexes, most mid cap stocks are in the range below the 70% of the market capitalization occupied by large-caps and above the bottom 10% occupied by small-cap stocks.
+
+## See also
+
+- Small caps
+
+## External links
+
+- [Forum search: Mel's Unloved Mid caps](http://www.google.com/search?q=mels+unloved+mid+caps&sitesearch=bogleheads.org) (Mel Lindauer)
+- [Of Markets and Barbells](http://www.efficientfrontier.com/ef/900/barbell.htm), William Bernstein, Efficient Frontier, 2000.
+
+
+================================================================================
+arquivo: wiki/acoes/momentum-investing.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Momentum_investing
+================================================================================
+
+# Momentum investing
+
+*For a full discussion, see [wikipedia:Momentum investing](https://en.wikipedia.org/wiki/Momentum_investing).*
+
+**Momentum investing** is an investment strategy that aims to capitalize on the continuance of existing trends in the market. The momentum investor believes that large increases in the price of a security will be followed by additional gains, and vice versa for declining values.
+
+## Forum posts
+
+- [Momentum Investing Study](https://www.bogleheads.org/forum/viewtopic.php?t=13545)
+- [Momentum - it back tests, but is it a risk story?](https://www.bogleheads.org/forum/viewtopic.php?t=88215)
+- [Momentum Investing ?](https://www.bogleheads.org/forum/viewtopic.php?t=143264)
+
+## External links
+
+- [Momentum Investment: Meaning, Formula, Controversy](https://www.investopedia.com/terms/m/momentum_investing.asp) - Investopedia
+- [Fact, Fiction and Momentum Investing](https://www.aqr.com/library/journal-articles/fact-fiction-and-momentum-investing), AQR Capital Management, LLC, (“AQR”), September 23, 2014
+
+
+================================================================================
+arquivo: wiki/acoes/noisy-market-hypothesis.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Noisy_market_hypothesis
+================================================================================
+
+# Noisy market hypothesis
+
+*For a full discussion, see [wikipedia:Noisy market hypothesis](https://en.wikipedia.org/wiki/Noisy_market_hypothesis).*
+
+Jeremy J. Siegel, author of *[Stocks for the Long Run](https://www.bogleheads.org/wiki/Special:BookSources/978-1264269808)*, coined the term **Noisy market hypothesis**. He explains it this way:
+
+> The 'Noisy Market' Hypothesis
+>
+> This new paradigm claims that the prices of securities are not always the best estimate of the true underlying value of the firm. It argues that prices can be influenced by speculators and momentum traders, as well as by insiders and institutions that often buy and sell stocks for reasons unrelated to fundamental value, such as for diversification, liquidity and taxes. In other words, prices of securities are subject to temporary shocks that I call "noise" that obscures their true value. These temporary shocks may last for days or for years, and their unpredictability makes it difficult to design a trading strategy that consistently produces superior returns. To distinguish this paradigm from the reigning efficient market hypothesis, I call it the "noisy market hypothesis."
+
+## See also
+
+- Cost matters hypothesis
+
+
+================================================================================
+arquivo: wiki/acoes/outline-of-stocks.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Outline_of_stocks
+================================================================================
+
+# Outline of stocks
+
+A **stock** share (also known as an equity share) represents ownership of a corporation.
+
+## Stock basics
+
+- Stock basics
+- Market capitalization
+- Dividend
+- Foreign tax credit
+- Preferred stock
+- Mid caps
+- Small caps
+- Business development company
+- Real estate investment trust
+- Domestic/international
+- International small cap
+- Emerging market stocks
+- Frontier market stocks
+- International REITs
+
+## Valuation models
+
+- CAPM - Capital Asset Pricing Model
+- Dividend discount model
+- Fama and French three-factor model
+
+## Investment strategies
+
+- Approximating total stock market
+- Approximating total international stock market
+- Slice and dice
+- Slice and dice international
+- Value tilting - stock
+
+## Vanguard stock funds
+
+- [FAQ small cap funds](https://www.bogleheads.org/wiki/FAQ_small_cap_funds)
+- Compare Vanguard international funds
+- FAQ on Vanguard international funds
+- Vanguard US sector ETFs
+- Vanguard US stock ETFs
+- Vanguard international stock ETFs
+
+
+================================================================================
+arquivo: wiki/acoes/p-b.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/P/B
+================================================================================
+
+# P/B
+
+For a full discussion, see [Price-to-Book (P/B) Ratio: Meaning, Formula, and Example](https://www.investopedia.com/terms/p/price-to-bookratio.asp)
+
+The **price-to-book** (P/B) ratio is used to compare a stock's market value to its book value. It is also known as the "price-equity ratio". The ratio is calculated by dividing the current closing price of the stock by the latest quarter's book value per share.
+
+The ratio is calculated as:
+
+``` math
+\text{Ratio} = \text{Stock price} / (\text{Total assets} - \text{Intangible assets and liabilities})
+```
+
+A lower P/B ratio could mean that the stock is undervalued. However, it could also mean that something is fundamentally wrong with the company. As with most ratios, be aware that this varies by industry.
+
+This ratio also gives some idea of whether you are paying too much for what would be left if the company went bankrupt immediately. Take care not to confuse the [P/B ratio ](https://en.wikipedia.org/wiki/P/B_ratio) with the [P/E ratio](https://en.wikipedia.org/wiki/Price%E2%80%93earnings_ratio) (price / earnings ratio).
+
+
+================================================================================
+arquivo: wiki/acoes/p-e.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/P/E
+================================================================================
+
+# P/E
+
+For a full discussion, see [Price-to-Earnings (P/E) Ratio: Definition, Formula, and Examples](https://www.investopedia.com/terms/p/price-earningsratio.asp)
+
+The Price/Earnings Ratio (P/E) is a valuation ratio where a company's current share price is divided by its per-share earnings.
+
+P/E ratio is one of the most widely watched measures of valuation for both the stock market as a whole and for individual stocks. It is sometimes referred to as the "multiple," because it shows how much investors are willing to pay per dollar of earnings. If a company is trading at a P/E of 15, an investor would be paying \$15 for \$1 of earnings.
+
+## P/E for a public company
+
+**P/E** is a valuation ratio of a company's current share price compared to its per-share earnings. The ratio is calculated as:
+
+``` math
+\text{Ratio} = \text{Market value per share} / \text{Earnings per share (EPS)}
+```
+
+Investopedia explains:
+
+> For example, if a company is currently trading at \$43 a share and earnings over the last 12 months were \$1.95 per share, the P/E ratio for the stock would be 22.05 (\$43/\$1.95).
+>
+> EPS is usually from the last four quarters (Trailing P/E), but sometimes it can be taken from the estimates of earnings expected in the next four quarters (Projected or Forward P/E). A third variation uses the sum of the last two actual quarters and the estimates of the next two quarters.
+>
+> The price-earnings ratio is also sometimes known as "price multiple" or "earnings multiple".
+>
+> In general, a high P/E suggests that investors are expecting higher earnings growth in the future compared to companies with a lower P/E. However, the P/E ratio doesn't tell us the whole story by itself. It's usually more useful to compare the P/E ratios of one company to other companies in the same industry, to the market in general or against the company's own historical P/E. It would not be useful for investors using the P/E ratio as a basis for their investment to compare the P/E of a technology company (high P/E) to a utility company (low P/E) as each industry has much different growth prospects.
+>
+> The P/E is sometimes referred to as the "multiple", because it shows how much investors are willing to pay per dollar of earnings. If a company were currently trading at a multiple (P/E) of 20, the interpretation is that an investor is willing to pay \$20 for \$1 of current earnings.
+
+It is important to understand a problem that arises with the P/E measure, and to avoid basing a decision on this measure alone. The denominator (earnings) is based on an accounting measure of earnings that is susceptible to forms of manipulation, making the quality of the P/E only as good as the quality of the underlying earnings number. Using (GAAP) reported earnings vs using (non-GAAP) operating earnings is also a common source of confusion.
+
+## P/E for a fund or an index
+
+There are multiple ways to compute the P/E of a fund (or an index) as a composite of individual companies' earnings and market values. The following describes distinct methodologies for TTM (Trailing Twelve Months) P/Es. It is important to only compare P/E values computed with the same methodology. There is no consensus on which approach is better.
+
+S&P computes the S&P 500 index TTM P/E by dividing the current index price by the sum of the TTM earnings (positive or negative) of all constituents. To have a more manageable number for the index level, the sum of the earnings is divided by a fixed scale factor called the divisor. In other words, the P/E of the index is directly proportional to the aggregate market capitalization divided by the aggregate earnings. The State Street SPDR funds display TTM P/E for the indices they track (for example, S&P), based on a weighted harmonic average computation, which is mathematically equivalent to the S&P methodology.
+
+ETF.com follows the same methodology as S&P for all ETFs it tracks.
+
+MSCI follows the same methodology as S&P for all indices it publishes. PE information from MSCI is only available to subscribers though.
+
+Vanguard provides a TTM P/E metric on the Web pages describing its funds, using the following methodology. First, the P/E of each constituent is determined, based on price and TTM earnings. Then a weighted [harmonic average](https://en.wikipedia.org/wiki/Harmonic_mean) of such individual P/Es is computed, associating a weight to each constituent proportional to its market value relative to the aggregate market value of the fund. Using a harmonic average presents the advantage of reducing the effect of outliers (for example, companies with very small earnings, hence a high P/E). Companies with negative earnings were included in the computation until May 2017 (like S&P does). Starting from June 2017, Vanguard aligned its methodology with Morningstar and now excludes companies with negative earnings from the computation.
+
+Morningstar performs a computation similar to Vanguard, while applying a filter to individual P/Es. Negative values are eliminated (and corresponding companies not included in the aggregate market value). Then the weighted harmonic average is computed. Note that this TTM P/E metric isn't directly accessible via the Morningstar Web pages, which display a Forward P/E (based on analysts estimates) instead of a Trailing (TTM) P/E.
+
+## Shiller PE10
+
+Robert Shiller has developed a stock valuation metric known as "PE10"; alternatively called CAPE (Cyclically Adjusted Price Earnings) ratio, or Shiller PE ratio. It is a variation of P/E, but with EPS (Earnings Per Share) averaged over the prior 10 years. Both terms (Price and Earnings) have to be expressed in real terms, i.e. adjusted for inflation.
+
+``` math
+\text{PE10} = \frac{\text{Stock Price}}{\text{average EPS over prior 10 years}}
+```
+
+Note that Professor Shiller uses the same methodology as Standard & Poor's (S&P) to compute the 'Price' and 'Earnings' components of the equation (that is, a simple aggregate).
+
+## External links
+
+- [Shiller PE10 nearing nosebleed territory?](https://www.bogleheads.org/forum/viewtopic.php?t=112450)
+
+
+================================================================================
+arquivo: wiki/acoes/passively-managing-individual-stocks.md | uso no Brasil: conceito | fonte: https://www.bogleheads.org/wiki/Passively_managing_individual_stocks
+================================================================================
+
+# Passively managing individual stocks
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
+
+**Notice:** This article is intended for experienced investors.
+
+Bogleheads generally accept that the best portfolios use passive management, low costs, wide diversification and aim for tax efficiency. The simplest way to achieve these is to use a low-cost passive index fund. However, you may find that constructing your own portfolio of individual stocks offers some cost or tax advantages, and these advantages may be enough to overcome any potential disadvantages from a less diversified portfolio.
+
+In *Common Sense on Mutual Funds*, John Bogle suggests that a reasonable alternative to an index fund for some investors would be to hold a well-diversified portfolio of individual stocks, as long as they hold them long-term and minimize trading costs. This article outlines some suggestions for how to build a portfolio of individual stocks to cover at least part of your overall stock allocation. It also aims to summarize the advantages and possible pitfalls of doing this.
+
+The discussion here assumes that you are not trying to beat the market, but instead **passively managing individual stocks** to create your own "DIY index fund."
+
+## Advantages
+
+Holding a well-diversified portfolio of passively managed individual stocks instead of index funds may give you some cost advantages, and more opportunities for tax loss harvesting and for donating appreciated assets.
+
+US citizens living abroad can have special difficulties using index funds, and these may also make holding individual stocks a suitable option.
+
+### Costs
+
+One obvious advantage that individual stocks have over an index fund is an expense ratio (ER) of zero. Depending on what class of stocks you are trying to cover, this may or may not be a significant advantage in itself. For example, index funds for single-country or single-industry stocks often have expense ratios of 0.5% or more, and here the saving from using individual stocks would be more substantial than for the broader S&P 500 index.
+
+A hidden cost in mutual funds is the impact of turnover, because those costs are not reflected in the expense ratio. If you have a lower turnover than a comparable index fund, you will probably have lower turnover costs. And an index fund may be forced to trade, to track companies removed from or added to the index, while someone with a limited portfolio is not forced to make as many changes.
+
+### Taxes
+
+Individual stocks offer many more opportunities for tax loss harvesting than index funds. Estimates put the potential advantage at about 0.5%/year, depending on your tax bracket.
+
+If you have individual stocks you can find additional tax management benefits through donations, gifting and dividend yield management. The tax management section below discusses these in more depth.
+
+#### US taxpayers abroad
+
+In particular, if you are a US taxpayer living outside the US (but still subject to citizenship-based taxation):
+
+- US tax law treats almost all locally-domiciled and non-US domiciled index funds as a passive foreign investment company (PFIC), and this creates extremely unfavorable taxation; and
+- US-domiciled funds may not be available to you, or they may have unfavorable or double taxation in your country of residence, or they may have high expense ratios (for example, single-country funds covering your country of residence).
+
+Given these constraints, US taxpayers living outside the US may find that a portfolio of individual stocks is the best way to invest.
+
+## Disadvantages
+
+Although creating a portfolio of individual stocks has some advantages, keep the following in mind. An individual stock portfolio will be less diversified than the market portfolio, and will be exposed to the problem of market skewness. Also, a portfolio of individual stocks is likely to need more bookkeeping than investing in a total market index fund. Finally, empirical studies have shown that investors are susceptible to behavioral pitfalls that result in poor performance.
+
+### Diversification
+
+By definition, any subset of stocks is less diversified than the whole market, and so exposes you to greater unsystematic risk.
+
+### Skewness
+
+Individual stocks generally exhibit positive skewness, meaning that most stocks will have a somewhat lower return than the market average, with a few having much higher return. As noted by Bernstein and many others, any subset of stocks is likely to have a lower return than the whole market, due to failing to include some of the highest performers; that is, the median return is lower than the mean return.
+
+Skewness is more pronounced in smaller stocks, so that a strategy of investing only in Large Capital individual stocks (and using mutual funds for diversification in other areas) tends to be less exposed to this issue.
+
+### Documentation
+
+You will have to track more cost bases (see below) for a collection of individual stocks than for a single index fund, depending on how you made the purchases (for example, single lump-sum into the index instead of monthly purchases). In addition, individual stocks sometimes create taxable or other paperwork-generating events such as going private, getting bought out, going bankrupt and splitting. This is particularly the case with smaller cap stocks.
+
+### Behavioral effects
+
+Owning individual stocks instead of an index fund is like seeing how the proverbial sausage is made. Some of your stocks will rocket up, some will go out of business, and, because of the skewness mentioned above, the majority will underperform the market as a whole. Of course, the same things happen inside an index fund, but hidden from view. While these gyrations can give you opportunities to save tax, they also take some getting used to. Not everyone wants to watch the sausage production process in their portfolio with equanimity. Know yourself.
+
+These difficulties are evident in empirical studies of the stock trading behavior of individual stock market investors. Odean and Barber have studied individual performance (beginning in 1991) and stated of overconfident individual investors:
+
+> \[They\] (1) underperform standard benchmarks (for example, a low cost index fund), (2) sell winning investments while holding losing investments (the "disposition effect"), (3) are heavily influenced by limited attention and past return performance in their purchase decisions, (4) engage in naïve reinforcement learning by repeating past behaviors that coincided with pleasure while avoiding past behaviors that generated pain, and (5) tend to hold undiversified stock portfolios. These behaviors deleteriously affect the financial well being of individual investors.
+
+## How many stocks?
+
+There are several different ways to estimate the minimum number of stocks you should aim to hold. A few approaches found in the academic literature are discussed here. While none of the papers discussed below provide a definitive answer to that question, they may help to give you some ideas.
+
+### Meir Statman
+
+Meir Statman provides the following formula for the benefit $`B_{nm}`$ in terms of risk-adjusted return gained by moving from $`n`$ stocks to $`m`$ stocks:
+
+``` math
+B_{nm} = \left(\sqrt{\frac{\frac{1}{n}+\frac{n-1}{n}\rho}{\frac{1}{m}+\frac{m-1}{m}\rho}}-1\right)EP
+```
+where $`\rho`$ is the expected correlation between any pair of stocks, and $`EP`$ is the expected equity premium. (In his paper, he uses $`\rho`$ = 0.08, and $`EP`$ = 8.79%/year.)
+
+This formula assumes simple Gaussian return distributions with zero skewness (which is known not to be correct, as noted above), and requires the use of some assumptions about correlation and equity premium, but with those caveats in mind, it is useful to get a ballpark idea of the minimum number of stocks to aim for.
+
+For example, for an investor in Canada who is a US taxpayer, the best non-PFIC alternative for covering Canadian stocks might be the [iShares MSCI Canada ETF (EWC)](https://www.ishares.com/us/products/239615/ishares-msci-canada-etf). EWC has $`m`$ = 97 stocks, and an ER of 0.49%/year. If the investor holds at least $`n`$ individual Canadian stocks such that $`B_{nm}`$ \< 0.49%/year, that investor will have a higher expected risk-adjusted return by holding those individual stocks than by holding the ETF. Using the somewhat bold assumption that $`\rho`$ and $`EP`$ for the Canadian market are similar to the values Statman uses above for the US market, the investor expectedly comes out ahead over EWC after about 50 stocks.
+
+For another example, a US taxpayer in Japan might consider [iShares MSCI Japan ETF (EWJ)](https://www.ishares.com/us/products/239665/ishares-msci-japan-etf) for Japanese equities, which has 317 holdings and 0.49%/year expense ratio. That investor would have a higher expected risk-adjusted return than EWJ after about 75 individual Japanese stocks.
+
+For the above two investors, the minimum required number of stocks would go down if possible savings due to tax loss harvesting are taken into account. However, since they both have to pay taxes to two different governments, based on gains and losses calculated in two different currencies that float relative to each other, the tax loss harvesting opportunities would likely be considerably reduced as compared to a taxpayer subject only to one country's tax code.
+
+A US-based investor, on the other hand, might instead expect for tax loss harvesting to provide a bigger benefit than ER savings. In comparison to an S&P 500 index fund such as the \[0968 Vanguard S&P 500 ETF (VOO)\] with ER of 0.05%/year, if the expected tax savings from tax loss harvesting are 0.5%/year, that investor would expect to come out ahead of VOO on a risk-adjusted basis after about 75 stocks. If the expected tax savings are 1%/year, that number falls to about 40 stocks. Similar considerations would apply to any investor based outside the US who is not also a US taxpayer.
+
+Note that the minimum number of stocks according to this formula goes down for lower values of $`EP`$, and higher values of $`\rho`$.
+
+Meir Statman's formula implicitly assumes portfolios of equally-weighted stocks. For a capitalization-weighted index, the effective number of stocks would be less than the actual number, because the fluctuations of the largest capitalization stocks contribute much more to the overall portfolio volatility than to those of the smallest capitalization stocks (though this would be partially counterbalanced by the higher individual volatilities of smaller-capitalization stocks). If you are comparing a roughly equal-weighted portfolio to a capitalization-weighted index fund, substituting the effective number of stocks in the index for the actual number would produce a somewhat lower suggested minimum number of individual stocks to hold. On the other hand, accounting for skewness should lead to an increase in the suggested minimum number of stocks to hold.
+
+### Ronald Surz and Mitchell Price
+
+Ronald Surz and Mitchell Price (2000) examine diversification measures such as R-squared and tracking error for US individual stock selections over the January 1986 - June 1999 period.
+
+Over this period the overall market experienced a standard deviation of 14.5%. A single stock portfolio provided an average standard deviation of 45.0%; a fifteen stock portfolio averaged 16.5% (range 14.3% - 19.2%); a thirty stock portfolio averaged 15.4% (range 13.9% - 17.5%); a sixty stock portfolio averaged 15.2% (range 13.6% - 17.2%).
+
+While one individual stock has a standard deviation of 45% and the entire market has 14.5%, portfolios of 30 stocks are shown to eliminate 97% of the excess (diversifiable) standard deviation. A 60 stock portfolio eliminates 98% of excess standard deviation.
+
+Ronald Surz and Mitchell Price found that increasing the number of stocks in a portfolio increased the portfolio's R-squared and reduced portfolio tracking error. The authors suggest two methods for reducing tracking error over random stock selection:
+
+1.  Professional money managers can use portfolio optimization.
+2.  A less sophisticated approach can invest in the largest capitalization stocks.
+
+### David Ikenberry, Richard Shockley and Kent Womack
+
+David Ikenberry, Richard Shockley and Kent Womack use historical backtesting over the 34-year period from 1962 through 1995 to examine the impact of skewness, which they measure as the difference between the mean and median yearly average return for an n-stock portfolio, for several values of n from 15 to 150. They found that for 35-stock portfolios, where the stocks are randomly chosen from the S&P 500 index and equally weighted, the average yearly median portfolio return lags the mean by 0.22%. This number goes down to 0.14% for 50-stock portfolios, 0.09% for 75-stock portfolios, 0.06% for 100-stock portfolios, and 0.03% for 150-stock portfolios. The skewness cost is somewhat lower for capitalization-weighted portfolios, and for equal-weighted portfolios where the probability of selecting a stock is proportional to its market capitalization. For more details, see Table V and Figure 2 of their paper.
+
+They do not find evidence of any systematic return penalty for sub-sampling the S&P 500 index. (However, they are not comparing risk-adjusted returns, just straight returns, so their results cannot be directly compared with, for example, Meir Statman's formula.) They find that for the portfolios where the holdings are capitalization weighted, or equally weighted but selected with a probability proportional to capitalization, the yearly mean and median returns slightly exceed the return of the S&P 500 index itself, though not by statistically significant amounts (about 1-sigma in standard deviation of the mean, if calculated using the yearly numbers in their Table II). They also find that equal-probability, equal-weighted portfolios show about a 2.5% boost in mean and median returns compared to the capitalization-weighted portfolios, and slightly more compared to the S&P 500 index itself. This is only a little over a 2-sigma effect (again, calculating from their yearly numbers in Table II), but suggests the presence of a measurable small-cap premium even within the confines of the S&P 500 universe.
+
+### Dale Domian, David Louton and Marie Racine
+
+Dale Domian, David Louton and Marie Racine use historical backtesting over the 20-year period from Jan 1985 to Dec 2004 to study the effect of the number of stocks in a portfolio on shortfall risk. They created equal-weighted portfolios from a universe of 1000 stocks, consisting of the 100 largest companies in each of 10 industries, covering 82% of the capitalization of the total market. They calculate ending wealth distributions for random buy-and-hold portfolios of varying numbers of stocks. Using a 1% chance of underperforming US Treasuries over that time period as criterion, they state that at least 164 stocks are needed.
+
+In the context of the present discussion, a more apt comparison might be with the return of a cap-weighted index fund covering that universe. For nearest comparison purposes, the 20-year cumulative return of the MSCI US Large and Mid cap index turned one dollar invested over that same period into \$11.96, for an annualized return of 13.2%. Looking at Figure 3 of their paper (Wealth per dollar of initial investment), it can be seen that a 30-stock portfolio had just over a 50% chance of beating the index, a 50-stock portfolio over 55%, and a 100-stock portfolio about a 65% chance. These results presumably reflect the effect of a small-cap premium within the 1000-stock universe.
+
+These results do not consider costs. If a cost advantage of 0.5%/year is expected from individual stocks over an index fund tracking the index, the ending value of one dollar in the index with an annualized return of 12.7% (= 13.2%-0.5%) becomes \$10.94, at which point a 20-stock portfolio has a greater than 50% chance of beating the index fund. A 30-stock portfolio then has close to a 60% chance of coming out ahead, a 50-stock portfolio better than 65%, and a 100-stock portfolio has better than 75% chance of outperforming the index fund.
+
+Of course, the magnitude of possible shortfalls should also be taken into consideration. Figure 3 shows how that magnitude grows with decreasing numbers of stocks.
+
+### Summary
+
+In general, the answer to "how many stocks are recommended?" is, of course, as many as practically possible. Holding fewer stocks increases unsystematic risk and the effect of skewness on final portfolio value. Holding stocks in equal weights can pick up some small-cap premium, but remember that this also increases volatility. There is no free lunch.
+
+As a rule, reducing the number of stocks held is always a negative when it comes to risk/reward ratio. Lower costs, from reduced expense ratios and increased tax savings, are the only guaranteed benefit. The trick is to figure out where the benefit balances out the increased risk. This is a personal decision.
+
+## Portfolio construction
+
+### How to choose stocks?
+
+Some potentially useful factors to consider in choosing stocks are:
+
+- Size (capitalization)
+- Value (book-to-market ratio)
+- Industry (at least early on)
+- Liquidity (for smaller stocks)
+- Dividend rate (for tax management purposes)
+
+Size and value loadings and industry classification are of interest if you are trying to match or tilt away from market weights. Size and value are established Fama-French risk factors, which some investors like to tilt towards or away from. Dale Domian, David Louton and Marie Racine (see above) found that diversification across industries helped reduce dispersion of returns for small portfolio sizes, though it becomes less important for larger numbers of stocks held. Industry classification may also be of interest if you already have too much exposure to the risk of a certain industry through work, and want to reduce your portfolio's exposure to that industry. Low liquidity can be a problem in very small-cap stocks, leading to larger bid-ask spreads. Dividend yield may be of interest if you want to minimize your current taxable income.
+
+Some other factors which have support in the academic literature are momentum, profitability, and low-beta. If you are interested in pursuing these tilts you may find individual stocks can do this, in the absence of easily-available index funds that incorporate those tilts.
+
+If the Efficient Market Hypothesis holds, then reading balance sheets, shareholder reports and analyst recommendations is unnecessary and a complete waste of time. The strategy you use for deciding which exact stocks to hold should not matter; you can neither help nor hurt yourself through choice of strategy. Random selection is a perfectly valid strategy, although it is not much trouble to select stocks from different industries so that you have a reasonable diversification across sectors and industries.
+
+### Weighting
+
+The easiest way for you to buy stocks is in roughly equal weights -- for example, by buying equal-sized amounts of new stocks every month with new money. This will typically lead to a significant small-cap tilt in the portfolio if you choose stocks more or less at random. If you do not want exposure to the size factor, then David Ikenberry, Richard Shockley and Kent Womack found that weighting your stocks by relative market capitalization to yield median returns very close to the overall (capitalization-weighted) index (see above). As a practical matter, this leads to huge disparities in stock holding sizes for an individual investor, and is difficult to maintain as new money is added to the portfolio. An alternative is to buy equal dollar amounts of each stock, but weight the probability of buying a stock in proportion to its market capitalization; David Ikenberry, Richard Shockley and Kent Womack found that this generates results that are statistically indistinguishable from weighting individual holdings in proportion to market cap.
+
+### Tracking error
+
+With smaller portfolios, you will experience "tracking error". This is the effect in which your returns in any one period differ from the entire market. While your long-term returns should be similar to the market, in any individual period you will see differences. The best example of this is when comparing US stock returns to international stock returns. Both may have the same long-term returns, but in any one year the returns will certainly differ.
+
+If you compare international returns to a US benchmark index, you will see a difference each year and that would be tracking error. If you build a portfolio of US large cap stocks and compare the yearly results to the S&P 500, you will see a difference each year. Over the long-term the cumulative results should be similar, but in any given year there will be a difference. Ronald Surz and Mitchell Price address tracking error and they indicate that random portfolios of 15 stocks should expect a tracking error of 8.1%, which reduces to 6.2% for a 30-stock portfolio and 5.3% for a 60 stock portfolio. They also indicate that by constructing the portfolio with a focus on balance among industries will reduce the tracking error to 5.4% (15 stocks), 4.2% (30 stocks) and 3.5% (60 stocks).
+
+Tracking error is harmless to the disciplined long-term investor. Over time, you will generate the same cumulative returns as your benchmark index since your portfolio has the same risk characteristics. However, some investors may be alarmed to see tracking error, especially in years when their small portfolio underperforms the benchmark index.
+
+### Transaction costs
+
+To minimize transaction costs (commissions and bid-ask spreads), it is best to avoid turnover as much as possible. For example, if you are considering tax loss harvesting then you should only do this if your tax benefit significantly outweighs your transaction costs.
+
+One of the results that Dale Domian, David Louton and Marie Racine (above) found was that rebalanced portfolios have lower terminal wealth dispersions. However, besides incurring extra transaction costs, rebalancing systematically would create immediate taxable gains, so it is probably best avoided outside of a commission-free and tax-free situation. An exception might be if a single stock grows to become a significant fraction of the size of the portfolio all by itself; in this case, selling off some losing positions along with paring down the excess position can help minimize the tax impact.
+
+## Tax management
+
+*See also: Specific identification of shares*
+
+If you have individual stocks, you can cherry-pick the big winners and the big losers for tax management, while the index fund investor can only choose to buy, sell or donate the fund at today's net asset value (NAV) (which reflects the net of winners and losers). The individual stock investor will cherry-pick out the largest gainers and use those for more tax-efficient donations.
+
+For example, if you plan to donate \$2,000 to a charity, you can donate shares worth \$2,000 (with a cost basis of \$500) and pay no capital gains tax on that appreciation. The alternative is to sell the shares, realize a capital gain of \$1,500 and pay \$225 in income tax, leaving less money for charity or other purposes.
+
+Another alternative is to gift highly appreciated shares to children. The child can often sell the shares and pay no capital gains tax, or pay tax at a lower rate than the parent. Donating or gifting the biggest gainers helps to rebalance the portfolio, so that the largest holdings do not further impair diversification.
+
+When death is imminent or foreseen, holding appreciated stocks may be useful, because appreciated assets qualify for a step-up in basis to market value, which greatly reduces, or even eliminates, the beneficiary's tax liability upon sale.
+
+If you hold taxable accounts, you may want to minimize the dividend yield for tax efficiency, as realizing appreciation through capital gains is often more tax efficient than realizing the stock returns through dividends. An index investor must accept the dividend from the portfolio held by the index fund, while an individual stocks investor might prefer low-dividend or no-dividend stocks for their portfolio (as a general proposition, value stocks pay higher dividends than growth stocks). A note of caution - it is not realistic to construct a portfolio with a 0.0% dividend yield, since there are not enough no-dividend companies in diverse industries and sectors to build a reasonably diversified portfolio.
+
+As noted above, the most powerful tax management tool is tax loss harvesting, and if you hold individual stocks you can cherry-pick the losers from your portfolio and sell them for tax losses. You can use tax losses to offset capital gains, or (preferably) as a deduction against ordinary income of up to \$3,000 per year. If your tax losses are greater than \$3,000, you can carry over the remainder to be used in the following years. Unused carryover tax losses only expire after the death of the stockholder.
+
+Controlling - meaning avoiding or minimizing - capital gains is also a tax management strategy. Tax losses are most valuable when you use them to reduce your ordinary income. These tax loss benefits typically accrue at higher tax rates, up to the maximum tax rate. When and if you generate any capital gains, these gains cancel out your banked tax losses, and this benefit is only at the capital gains rate (typically only 15%).
+
+You can minimize capital gains using several tactics. An index mutual fund must sell shares when the company is removed from the benchmark index, but an individual investor is not forced to sell for that reason. As a result, an individual stock investor can realize a lower turnover and lower capital gains. If you use charitable donations to help rebalance, this also serves to minimize realized capital gains. Using new money to help rebalance is another strategy to minimize realizing capital gains.
+
+Although it is possible to manage realizing gains, it is probably not practical to assume the individual stock investor will never have capital gains, as companies are periodically taken over in cash transactions. In addition, it may be worth realizing capital gains if rebalancing is truly necessary and there are no other viable alternatives (such as using new money or charitable donations).
+
+After many years of tax management, you might end up with a portfolio with some shares that have little appreciation and some with greater appreciation. Those with little appreciation are perfect candidates to use in situations where you have a cash flow need, but want to avoid moving into a higher tax bracket. You can sell shares with little or no gain for cash flow without any impact on income taxes. In that sense, selling those stocks is identical to withdrawing funds from a Roth IRA.
+
+## Record keeping
+
+The minimum records that you need to keep are the same as those for index funds: cost basis and date of each purchased lot, for eventual tax reporting purposes. For tax management purposes, it is also helpful to track your current unrealized gain or loss. The records your brokerage maintains may be enough.
+
+If you want to track your performance against an index fund, it is straightforward to add an automatic lookup for the current price of that fund, and have the spreadsheet calculate how much a particular lot is worth as compared to what the same amount of money invested in the index fund would have been worth.
+
+What is not so straightforward is accounting for dividends. If your dividend yield is similar to that of the fund, then comparing prices only may be sufficient. Otherwise, differences in dividend yield between the portfolio and the index fund will contribute to (apparent) tracking error. If this is a concern, you may need to manually account for dividends.
+
+### US taxpayers abroad
+
+A US taxpayer abroad will need to keep this information in two different currencies. A convenient way to do this is to set up a spreadsheet with a line for each lot, with columns for purchase date and cost in the currency used for purchase, number of shares, exchange rate, and a calculated column for the purchase price in the other currency. Current prices and exchange rates can generally be automatically updated from the internet, and current gain or loss for each position automatically calculated in both currencies.
+
+A little knowledge of spreadsheet programming is required, but once set up, the majority of the ongoing maintenance is just to add a new line whenever a new purchase is made. When a stock is sold or is delisted, the "current price" can be frozen to the sale or final price, and the line moved to a different area of the spreadsheet for historical tracking purposes. If a stock splits, you will need to update the number of shares.
+
+## External links
+
+- [Index Funds vs Individual Stocks](https://www.bogleheads.org/forum/viewtopic.php?t=126022)
+- [Basket of stocks vs an index fund?](https://www.bogleheads.org/forum/viewtopic.php?t=97029)
+- [Think 100 stocks are enough diversification-think again](https://www.bogleheads.org/forum/viewtopic.php?t=8932)
+- [New Wiki page: Passively managing individual stocks](https://www.bogleheads.org/forum/viewtopic.php?t=128339)
+
+### Bibliography
+
+\|
+
+- Edward E. Qian, Ronald H. Hua, Eric H. Sorensen, *[Quantitative Equity Portfolio Management: Modern Techniques and Applications](https://www.crcpress.com/product/isbn/9781584885580)*, CRC Press
+- Christopher S. Jones, *[Extracting factors from heteroskedastic asset returns](https://www.efalken.com/video/Joneshpc_jfe.pdf)*, Journal of Financial Economics 62 (2001) 293–325.
+- Gregory Connor and Robert A. Korajczyk, *[A Test for the Number of Factors in an Approximate Factor Model](https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1993.tb04754.x/abstract)*, Journal of Finance 48 (1993): 1263-1291.
+
+
+================================================================================
+arquivo: wiki/acoes/regression-to-the-mean.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Regression_to_the_mean
+================================================================================
+
+# Regression to the mean
+
+**Regression to the mean** is a term used in statistics. It is a different term to mean reversion as used in finance, and with a completely different meaning. The term originated in population genetics with Francis Galton, and its original meaning is captured in the title of his 1886 paper, "Regression toward mediocrity in hereditary stature." That is, the children of unusually tall parents tend to be shorter than their parents.
+
+As Galton put it:
+
+> When Mid-parents are shorter than mediocrity, their Children tend to be shorter than they. The Deviates of the Children are to those of their Mid-parents as 2 to 3.
+
+The important thing to understand about regression in this sense is that it is not a case of compensation. There is nothing about the genes of a tall person that say "this person is taller than average so we will compensate for that by making the next generation shorter than average." Rather, it is an expression of imperfect correlation between generations, which in turn is an expression of the fact that stature is partially determined by genetics and partially by other factors.
+
+If a person is unusually tall, we cannot tell how much of the tallness is explained by genetics and how much by other factors. However, the way the mathematics of a bivariate distribution works, the taller the person is, the greater the likelihood that chance has played some role. A woman who is three inches taller than the population average most likely is bearing genes that encode only for a height that is two inches taller than the population average, and the other inch is due to other factors. Her children will have an average height that is only two inches above average, not three inches.
+
+An interesting example of regression toward the mean occurred some years ago in Massachusetts, shortly after the introduction of standardized testing in the schools. In addition to releasing the scores, officials calculated and released rankings based on the difference in scores between one year and the next, with the idea of recognizing improvement. A pattern was soon noticed: wealthy high-scoring school systems were showing dismal "improvement" scores and, vice versa, troubled urban schools were showing good "improvement" scores. Various conclusions were drawn from this until statisticians pointed out that this did not imply any causal association, but was merely a classic demonstration of regression toward the mean, and a simple reflection of that fact that standardized test scores are an imprecise measuring tool.
+
+## See also
+
+- Callan periodic table of investment returns
+- Mean reversion
+
+
+================================================================================
+arquivo: wiki/acoes/small-caps.md | uso no Brasil: conceito | fonte: https://www.bogleheads.org/wiki/Small_caps
+================================================================================
+
+# Small caps
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
+
+Stocks may be classified by the size of the corporation. This is most commonly done looking at the market capitalization. Market capitalization is simply a measurement found by taking a stock's current share price and multiplying it by the number of stock shares outstanding.
+
+Exact market cap ranges will vary among different financial and rating institutions, but there are three different terms commonly used to describe stocks by their general size: Large Cap stocks; Mid Cap stocks; and Small Cap stocks. Market cap terms are relative and are constantly changing as companies get bigger and smaller.
+
+Capitalization ranges for companies that are smaller than small cap stocks include micro cap and nano cap stocks.
+
+## Risk and returns
+
+### US markets
+
+`(Figure, image not included: Figure 1, from ``William Bernstein``, `[`The Investment Entertainment Pricing Theory (INEPT)`](http://www.efficientfrontier.com/ef/499/inept.htm)`, `*`Efficient Frontier`*`, 1999) `
+
+Beginning with Rolf Banz in 1981 and continuing with Eugene F. Fama and Kenneth R. French in 1992 and 1999, academic studies have found that US small cap and US small cap value stocks provided premium returns during the twentieth century. These premium returns were accompanied by greater risk. (See Table 3 and Table 4 below). While US small cap stocks provided a 2% premium return over US large cap stocks over the twentieth century, small cap stocks declined a real -70% over three years during the Great Depression and declined a nominal -90.78% (1929 - 1932) and -53.15% (1972-1974).
+
+**Table 3. Historical returns and risks of U.S. stocks in the 20th century**
+
+| Asset | Annualized return | Worst real three-year loss |
+|---|---|---|
+| Large company stocks | 10% | -60% |
+| Small company stocks | 12% | -70% |
+
+**Table 4. Small vs. large, July 1926 - June 2000**
+
+| Asset''' | Annualized Return ''' | September 1929 - June 1932 | December 1972 - September 1974 |
+|---|---|---|---|
+| Small Stocks | 12.35% | -90.78% | -53.15% |
+| Large Stocks | 10.91% | -84.44% | -43.47% |
+
+In addition to a size premium, twentieth century returns showed the presence of a realized value premium. The 1926 - 2000 return of US small value stocks was 14.87% as compared to the 9.92% return of US small growth stocks. Figure 1 shows the growth of a dollar investment in each of the four quadrants of market capitalization from 1927 - 2000. For investors to attain these premium returns required long term holding periods, as the market, value, and size factor returns often rotate over time and there are long periods when portfolio [tilts](https://www.bogleheads.org/wiki/FAQ_small_cap_funds) to small and small value stocks lag the market.
+
+### Prospective risk premium
+
+The prospective risk premium for small cap and small value stocks is subject to debate. Classic financial theory argues that reliable future premium returns must be based on compensation for risk or there is the possibility that, because the premiums are known, they can be arbitraged away. Behavioral economists have suggested behavioral reasons for the historical risk premiums.
+
+Others, such as John Bogle, have expressed doubts as to the viability of the small cap and small value premium (see: Telltale chart):
+
+> From 1925 through 1964 - a period of fully 39 years - small caps and large caps provided identical returns. Then, in just four years, through 1968, the small-cap return more than doubled the large-cap return. Virtually that entire margin was lost during the next five years. By 1973, small caps were about at par with large caps for nearly the full half-century. The small caps' reputation was made largely during the 1973-1983 decade.
+
+John Bogle also cites the high transaction costs in executing small cap portfolios as a hurdle for realizing small cap premiums. According to Edelen, et.al. US large cap fund have transaction costs (mean 0.77%, median 0.55%); US small cap funds have transaction costs (mean 2.85%, median 2.33%).
+
+### International markets
+
+Research into international stock market performance over the last quarter/half of the twentieth century provided evidence of a realized small cap premium. Hawakini and Keim (2000), in a study of 16 international markets found evidence of a small cap premium in 15 of the 16 countries (the exception being Korea, which provided a monthly -0.40% small cap discount). The positive monthly premium ranged from 0.41% in Singapore to 4.16% in Mexico. The data series in the study varied, with most study periods ending in the 1980s to 1990.
+
+As Dimson, Marsh, and Staunton report, after the publication of these findings, the small cap premium reversed in international markets during the 1990s. In reference to UK markets, they note:
+
+> Using a new dataset of accounting information merged with share price data we find a strong value premium in the UK for the period 1955-2001. The value premium exists within the small-cap as well as the large-cap universe. We also find that dividend yield as a measure of value produces strikingly similar results. The time-series of return spreads between portfolios sorted according to dividend yields closely matches the results obtained from sorts on book-to-market. However, managers attempting to capture the value premium in the small-cap segment should pay particular attention to rebalancing-induced portfolio turnover and market illiquidity in small-value stocks. Compared to the U.S., the U.K. market for small-cap stocks is relatively illiquid. Trading costs are therefore an even more crucial determinant of overall performance. This is likely to be the case in other non-U.S. markets as well.
+
+The 2000s witnessed premium returns for international small cap stocks as evidenced by the performance of MSCI EAFE indexes. Small cap international stocks demonstrated lower correlation to US large (0.72 vs. EAFE 0.86) and US small (0.71 vs. 0.76 EAFE) stocks during the 1999-2008 period. The case for persistence in lower correlation for small cap international stocks is the tendency for small cap stocks to be economically tied to local national economies as opposed to being global enterprises.
+
+As is true in US markets, international small cap stocks incur higher transaction costs compared to large cap stocks. Quigley provides transaction cost breakdowns for regional markets.
+
+## Small cap funds
+
+*See also: International small cap*
+
+### Vanguard small cap funds
+
+Vanguard offers the following small cap funds. Note that the Vanguard CRSP based small cap funds, as well as the international small cap fund are also available as ETFs.
+
+**Table 5. Vanguard funds**
+
+| Active funds | Index funds | ETFs |
+|---|---|---|
+| Strategic Small-Cap Equity (active small blend) \[0615 VSTCX\]; Explorer (active small growth) \[0024 VEXPX\]; Explorer Admiral shares \[5024 VEXRX\]; Explorer Value (active small value) \[1690 VEVFX\]; International Explorer (active international small growth) \[0126 VINEX\] | Small cap index Admiral shares \[0548 VSMAX\]; Tax-managed small cap index Admiral shares \[0116 VTMSX\]; Small cap growth index Admiral shares \[5861 VSGAX\]; Small cap value index Admiral shares \[5860 VSIAX\]; FTSE All World ex. U.S. Small Cap (International) Index Admiral shares \[2284 VFSAX\] | Russell 2000 ETF \[3351 VTWO\]; Russell 2000 Growth ETF \[3353 VTWG\]; Russell 2000 Value ETF \[3352 VTWV\]; S&P Small Cap 600 ETF \[3345 VIOO\]; S&P Small Cap Growth 600 ETF \[3347 VIOG\]; S&P Small Cap Value 600 ETF \[3346 VIOV\] |
+
+## See also
+
+- US small cap value
+- Vanguard small cap funds FAQ
+- International small cap
+- Value tilting - stock
+
+
+================================================================================
+arquivo: wiki/acoes/stock-basics.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Stock_basics
+================================================================================
+
+# Stock basics
+
+*For additional information, see [wikipedia:Common stock](https://en.wikipedia.org/wiki/Common_stock).*
+
+A **stock** share (also known as an equity share) represents ownership in a corporation.
+
+The two familiar types of stock shares are "common stock" and "preferred stock." Owners of common stock typically have voting rights to elect board members of the corporation. In some cases, such as Ford Motors, there are two (or more) types of common stock. One class has the right to vote and the other does not. The Ford family created this dual-share class in such a way that they were able to maintain control of the company without being fully exposed to its risk as an actual majority shareholder.
+
+Preferred stock typically has no voting rights but is legally entitled to dividends before other shareholders. Holding common stock in a corporation allows a shareholder the right to receive dividends from the company, and gives the shareholder a right to the company's assets during bankruptcy liquidation, though not before all creditors have been paid first. Holding stock may result in capital appreciation, as the demand for the stock goes up as the company grows its profits.
+
+For a very basic introduction to stocks, start with the tutorial at the bottom of this page.
+
+## Buying and selling
+
+You can purchase individual stock through either direct investment with the company (through a dividend reinvestment plan, for example), or through a brokerage account. Buying and selling through a brokerage account usually involves a commission paid to the broker. Many discount brokerages offer commissions under \$20, and some even offer free commissions for certain situations. Full service brokerages can charge anywhere from \$50 to \$200 a trade depending on their rates, the number of shares purchased, and how often you trade a stock.
+
+When you place an order to buy or sell stock, you might not think about where or how your broker will execute the trade. But where and how your order is executed can impact the overall costs of the transaction, including the price you pay for the stock.
+
+While trade execution is usually seamless and quick, it does take time. And prices can change quickly, especially in fast-moving markets. Because price quotes are only for a specific number of shares, investors may not always receive the quoted price. By the time your order reaches the market, the price of the stock could be slightly – or very – different. No SEC regulations require a trade to be executed within a set period.
+
+Just as you have a choice of brokers, your broker generally has a choice of markets to execute your trade such as: a specific stock exchange, a regional exchange, or a market maker. When deciding how to execute orders, your broker has a duty to seek the best execution that is reasonably available for its customers' orders.
+
+## Classification of common stocks
+
+### Country
+
+One classification of stocks is the country where the corporation is headquartered. Knowing where a stock trades is important because international investments can provide a diversification benefit to a portfolio invested solely in the domestic market.
+
+All else being equal, you should see a diversification benefit from investing internationally because the equity markets in other economies are less-than-perfectly correlated with your own domestic equity market. However, investing in foreign markets also exposes you to fluctuations in foreign exchange rates. In the long term, currency movements should have no impact on the returns of a foreign portfolio, but in the short term these fluctuations can significantly impact both your portfolio volatility and your returns.
+
+Stocks trade on stock exchanges all over the world, and trading stocks on an exchange in a different country from your own usually results in higher costs to buy and sell. This expense is greater if the company is located in a smaller or more underdeveloped country where the stock may not get traded frequently, resulting in even higher transaction costs.
+
+In the U.S., an American Depository Receipt (more commonly known as ADR) is a type of stock traded on U.S. exchanges that represents ownership of a non-U.S. corporation. ADRs allow U.S. investors the ability to more easily and cheaply buy stock in corporations from many countries.
+
+A representative global index such as the S&P Global Broad Market Index illustrates the breakdown of the global equity market by country.
+
+### Sector
+
+Stocks may also be classified by the sector of business or industry where the corporation makes its revenue and profits. MSCI and S&P have created the widely used [GICS global system of business sectors](https://www.msci.com/gics). This divides companies into four levels: 11 sectors, 24 industry groups, 69 industries, and 158 sub-industries. The eleven sectors are:
+
+** Global Industry Classification Standard (GICS) **
+
+Communication Services
+
+Consumer Discretionary
+
+Consumer Staples
+
+Energy
+
+Financials
+
+Health Care
+
+Industrials
+
+Information Technology
+
+Materials
+
+Real Estate
+
+Utilities
+
+For a detailed description of the GICS sectors, see: [Global Industry Classification Standard (GICS®)](https://www.msci.com/documents/1296102/11185224/GICS+Sector+definitions+Sept+2018.pdf), from MSCI.
+
+### Size
+
+Stocks may be classified by the size of the corporation. This is most commonly done by market capitalization. This is simply a value calculated by taking a stock's current share price and multiplying it by the number of stock shares outstanding.
+
+Exact market cap ranges will vary among different financial and rating institutions, but there are three different terms commonly used to describe stocks by their general size:
+
+- **Large capitalization stocks**: Large cap stocks have a market cap over \$10 billion.
+- **Mid capitalization stocks**: Mid cap stocks have a market cap between \$2 billion and \$10 billion.
+- **Small capitalization stocks**: Small cap stocks have a market cap between \$300 million and \$2 billion.
+
+While these are the most common market cap references, there are also some less commonly used: mega cap, micro cap, and nano cap. Market cap terms are relative and change constantly as companies get bigger and smaller.
+
+### Style
+
+Stocks may also be classified by "style," either value, blend, or growth. Growth stocks are companies that are growing their profits at a very fast rate and are expected to continue to grow at an increasing rate. Value stocks are stocks that tend to trade at a deep discount relative to their intrinsic value (as defined by profits, book value, and so on). Investors commonly perceive growth stocks as "high flying companies" and value stocks as "distressed companies."
+
+Both growth and value stocks have taken turns leading and lagging one another during different markets and economic conditions.
+
+## Dividends
+
+*See also: Dividend*
+
+*(Embedded table or spreadsheet: not included in the export, see the source.)*
+
+## Risks
+
+`(Figure, image not included: Figure 1. Risk vs. return``) `
+
+Stocks are subject to the following risks:
+
+- **Business risk** -- A measure of risk associated with a particular security. It is also known as unsystematic risk and refers to the risk associated with a specific issuer of a security. A common way to avoid unsystematic risk is to diversify - that is, to buy mutual funds, which hold the securities of many different companies.
+- **Financial risk** -- Risk due to the capital structure of a firm. Corporate debt magnifies financial risk.
+- **Liquidity risk** -- The risk that an asset cannot be sold when desired due to a thin market.
+- **Market risk** -- Systematic risk faced by all equity investors due to market volatility. This risk can not be diversified away. This is the type of risk most people are referring to when they casually use the term "risk" with respect to investments, without qualification.
+- **Political risk** -- Risk to an investment due to changes in the law or political regime. Potential changes in tax law or changes in a country's structure of governance are sources of political risk.
+
+In addition to these risks, international stocks are subject to currency risk.
+
+As Figure 1 illustrates, these risks result in considerable volatility of returns.\
+
+## Role in a portfolio
+
+*See also: Asset allocation*
+
+An investment in stocks gives you an ownership stake in the profitability of corporate business enterprise. By receiving the dividends and potential long term appreciation of equity value, you participate in the growth potential of capitalism. A diversified portfolio of stocks, invested for the long term, can provide a portfolio with an asset that has the potential to grow over time.
+
+### Style boxes
+
+Style boxes are based on the Fama and French three-factor model. They are 3 x 3 grids that categorize securities. Different investment styles have various levels of risk which leads to differences in returns. This visualization allows investors to compare securities using an easy-to-understand standardized format.
+
+For equities (stocks and stock funds), securities are classified by market capitalization ("market cap") on the vertical axis, and value and growth factors on the horizontal axis.
+
+**Stock and stock fund style box**
+
+| | | | |
+|---|---|---|---|
+| **Investment style** | **Investment style** | **Investment style** | **Market capitalization** |
+| Value | Blend | Growth | **Market capitalization** |
+|   |   |   | Large |
+|   |   |   | Mid |
+|   |   |   | Small |
+
+Morningstar introduced the Style Box™ in 1992 to help investors determine the investment style of a fund. Other fund providers, such as Vanguard, also use style boxes.
+
+Equity style boxes (stock funds) and fixed income style boxes (bond funds) represent two-dimensional (horizontal and vertical axis) views of risk versus return. However, the background behind these boxes is based on very different concepts. **Only compare stocks-to-stocks and bonds-to-bonds.**
+
+Both equity and fixed income style boxes are a way to visualize how diversified your portfolio is with respect to the main characteristic of each asset class - size and value for equities; credit risk and term risk for fixed income.
+
+For example, you are interested in [Vanguard's balanced funds](https://personal.vanguard.com/us/funds/tools/stylebox?View=Fund&Cat=Domestic_Balanced_Balanced), which contain both stock and bond funds. The style boxes show you a simple collection of colored boxes, and this can make asset allocation decisions easier.
+
+## See also
+
+- Orders
+
+## External links
+
+- [Trade Execution](http://www.sec.gov/investor/pubs/tradexec.htm) from the [SEC](http://www.sec.gov/index.htm)
+- [Morningstar Style Box™ Methodology](https://www.morningstar.com/content/dam/marketing/shared/research/methodology/678263-StyleBoxMethodolgy.pdf), Morningstar Methodology Paper (February 2018)
+- [Style boxes - Why the differences? Some questions](https://www.bogleheads.org/forum/viewtopic.php?t=56339)
+
+### Tutorial
+
+Easy to understand, fundamental information about stocks. From [Investopedia](http://www.investopedia.com/):
+
+- [Stocks: What They Are, Main Types, How They Differ From Bonds](https://www.investopedia.com/terms/s/stock.asp), Investopedia (updated April 21, 2023)
+
+
+================================================================================
+arquivo: wiki/acoes/stock-market-indexing.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Stock_market_indexing
+================================================================================
+
+# Stock market indexing
+
+The growing popularity of index-based investing through mutual funds and exchange-traded funds (ETFs) has led to a large increase in index providers. Many of these providers license their indexes to investment companies and receive royalty payments in return.
+
+For investors, this growth has created more index fund choices. However, because index providers measure and divide the stock market in different ways, the returns of these funds can vary significantly over the short- and medium-term.
+
+## Benchmark indexes
+
+The benchmark indexes created by the major index providers share a number of characteristics.
+
+### Benchmark index strategy box
+
+These characteristics place benchmark indexes in the *Passive* security selection and *Capitalization* security weighting segment of the Index Strategy Box (see Figure 1). The index weighting of securities is based on the market capitalization of the companies included in the index.
+
+**Figure 1. Index strategy box**
+
+### Benchmark index style box
+
+In general, the stock market breaks down into three levels of market capitalization and three styles, resulting in a 3 × 3 "style" box showing large cap, mid cap and small cap stocks, divided among value, blend, and growth stocks:
+
+**Table 1. Total Market Index style box (%)**
+
+| | Value | Blend | Growth |
+|---|---|---|---|
+| Large cap | LV | LB | LG |
+| Mid cap | MV | MB | MG |
+| Small cap | SV | SB | SG |
+
+You may also see an expanded breakdown of market cap ranges that includes Mega cap, Micro cap, and Nano cap stocks.
+
+**Table 2. Market capitalization**
+
+| Size characterization | Capitalization range |
+|---|---|
+| Mega capitalization stocks | Over \$200 billion |
+| Large capitalization stocks | Between \$10 billion and \$200 billion |
+| Mid capitalization stocks | Between \$2 billion and \$10 billion |
+| Small capitalization stocks | Between \$300 million and \$2 billion |
+| Micro capitalization stocks | Between \$30 million and \$375 million |
+| Nano capitalization stocks | Below \$50 million |
+
+In addition to index provider companies, since 1960 the Center for Research in Security Prices [CRSP](https://www.bogleheads.org/wiki/CRSP_equity_indexes) has provided the academic community with market return data extending from 1926 to the present. CRSP offers Historical Cap-Based Portfolio data tracking micro, small, mid and large-cap stock. For the cap-based portfolios, CRSP ranks all NYSE companies by market capitalization and then divides them into ten equally populated portfolios. Amex and NASDAQ stocks are then placed into the deciles determined by the NYSE breakpoints, based on their market capitalization. CRSP portfolios 1-2 represent large cap stocks, portfolios 3-5 represent mid-caps, portfolios 6-8 represent small caps, and portfolios 9-10 represent a benchmark of micro-cap stocks.
+
+Starting in 2010, CRSP also provides its own investable capitalization-based indexes, which are now tracked by index funds like Vanguard, and defined in a different way from the historical cap-based portfolios (see Index methodology below).
+
+## Index providers
+
+One way that index providers can segment the equity market is by the market capitalization of the companies in the index. This figure shows breakpoints for the Russell family of US equity indexes. Investors following the Bogleheads investment philosophy typically choose a fund that tracks a broad US equity index. For Russell, that would be the Russell 3000 Index.
+
+The table below lists the top index providers, the provider's broad market index, and the top fund that tracks that index.
+
+**Table 3: Index providers and relevant index funds**
+
+| Index provider | Broad market index | Largest fund tracking index | Total Assets (billions) |
+|---|---|---|---|
+| [CRSP](https://www.crsp.org/indexes/breakpoints-chart/) | [CRSP US Total Market Index](https://www.marketwatch.com/investing/index/crsptm?countrycode=xx) | [Vanguard Total Stock Market](https://investor.vanguard.com/investment-products/etfs/profile/vti) | \$2,100 |
+| Dow Jones | [Down Jones U.S. Total Stock Market Index](https://www.marketwatch.com/investing/index/dwcf) | [Fidelity Total Market Index Fund](https://fundresearch.fidelity.com/mutual-funds/summary/315911693) | \$122 |
+| [MCSI](https://www.msci.com/indexes/group/usa-equity-indexes) | [MCSI USA IMI Index](https://www.msci.com/indexes/index/664187) | None | \- |
+| [Morningstar](https://advisor.morningstar.com/Principia/pdf/MorningstarIndex_FactSheet.pdf) | [Morningstar US Index](https://indexes.morningstar.com/indexes/details/morningstar-us-market-fsusa00kgp?currency=USD&variant=TR&tab=overview) | None | \- |
+| [Russell](https://www.lseg.com/content/dam/ftse-russell/en_us/documents/brochures/russell-us-indexes-product-highlights.pdf) | [Russell 3000 Index](https://www.marketwatch.com/investing/index/rua) | [iShares Russell 3000 ETF](https://www.ishares.com/us/products/239714/ishares-russell-3000-etf) | \$18 |
+| [S&P](https://www.spglobal.com/spdji/en/landing/investment-themes/us-core/) | [S&P Total Market Index](https://www.marketwatch.com/investing/index/sptmi?countryCode=xx) | [iShares Core S&P Total U.S. Stock Market ETF](https://www.ishares.com/us/products/239724/ishares-core-sp-total-us-stock-market-etf) | \$82 |
+
+## Indices and funds
+
+### Index types
+
+Usually, an index provider supplies three different index returns for its market segment:
+
+- A *Price Index* (Price, PR) which does not include dividends or dividend reinvestment.
+- A *Gross Dividend Index* (Total Return, TR) which includes all dividends reinvested.
+- A *Net Dividend Index* (Net Return, NR) which recognizes that the dividends are subject to tax and not received by the investor. Only the remaining portion of the dividend (net of tax) can be reinvested.
+
+For benchmarking international indices, the Net Return index is most commonly used. The Morningstar Index Returns identifies indices by type.
+
+### US total market
+
+In 1974 by Wilshire Associates established the [Wilshire 5000 Index](https://en.wikipedia.org/wiki/Wilshire_5000), the first index to measure the entirety of the US public market. In 1984, Russell introduced the [Russell 3000 Index](https://en.wikipedia.org/wiki/Russell_Indexes), measuring 98% of the US Market. S&P created its first broad based index of the US market in 1994 with the S&P Composite 1500 index, composed of the S&P 500, S&P 400, and S&P 600 indices. The index measures approximately 85% of the market. The first retail index fund based on a total market index became available in 1992.
+
+**Index inception dates and market coverage**
+
+| Index provider | Inception | Backdate data | Market coverage |
+|---|---|---|---|
+| Wilshire | 1974 | 1971 | 100% |
+| Russell | 1984 | 1984 | 98% |
+| Dow Jones | 1991 | 1987 | 100% |
+| Morningstar | 1998 | 1998 | 97% |
+| MSCI | 2004 | 2004 | 99.5% |
+| S&P | 2006 | 2006 (?) | 100% |
+| CRSP | 2001 | 2002 | 100% (?) |
+
+After 2000, the number of index providers in the US market expanded, and indexes broadened to encompass the total market. Russell added 1000 micro cap stocks to its Russell 3000 index to create its broadest index, the Russell 3000e (extended), encompassing 99% of the US market. In 2006, S&P created its S&P Completion Index, which in combination with the S&P 500 index produced the S&P Total Market Index. Between 2000 and 2010, MSCI, Dow Jones, and Morningstar also created broad based total market indexes. (See Figure 1. for a chart of index provider market coverage.)
+
+At present, only Russell provides total market style indexes (Russell 3000 Value and Russell 3000 Growth).
+
+Broad total market indexes from all providers means very low stock turnover and very similar results across providers, especially over long holding periods. The differences in return are most often attributed to the breadth of micro cap stocks in a total market index. For example, Morningstar (97%), Russell (98%), and MSCI (99.5%) total market indexes hold lower ranges of micro cap market coverage than does the Wilshire 5000 index (99.9%).
+
+### US large and mid cap
+
+#### Size indices
+
+**Large Cap Index inception dates and market coverage**
+
+| Index provider | Inception | Backdate data | Market coverage | Holdings |
+|---|---|---|---|---|
+| S&P | 1954 | 1926 | 75% | 1-500 |
+| Russell | 1984 | 1984 | 92% | 1-1000 |
+| MSCI | 1996 | 1992 | 86% | 1-750 |
+| Morningstar | 1998 | 1998 | 70% | (?) |
+| Dow Jones | 2005 | 1991 | 86% | 1-750 |
+| CRSP | 2001 | 2002 | 85% | (?) |
+
+**Mid Cap Index inception dates and market coverage**
+
+| Index provider | Inception | Backdate data | Market coverage | Holdings |
+|---|---|---|---|---|
+| Russell | 1984 | 1984 | 27% | 200-1000 |
+| S&P | 1991 | 1991 | 7% | 501-900 |
+| MSCI | 1996 | 1992 | 15% | 301-750 |
+| Morningstar | 1998 | 1998 | 20% | (?) |
+| Dow Jones | 2005 | 1991 | (?) | 501-1000 |
+| CRSP | 2001 | 2002 | 15% | (?) |
+
+### US small cap
+
+*See also: Small caps*
+
+Russell introduced the first small cap index (the Russell 2000) in 1984. Other index providers created small cap indexes in the last decade of the twentieth century: S&P in 1992; MSCI in 1996; Morningstar 1998. The first retail small cap index fund, based on the Russell 2000 index, was initiated in 1989. More institutional investors' small cap allocation assets are benchmarked to the Russell 2000 index than to any other provider.
+
+#### Size indices
+
+**Small Cap Index inception dates and market coverage**
+
+| Index provider | Inception | Backdate data | Market coverage | Holdings |
+|---|---|---|---|---|
+| Russell | 1984 | 1984 | 8% | 1,001-3,000 |
+| S&P | 1994 | 1994 | 3% | 901-1,500 |
+| MSCI | 1996 | 1992 | 12% | 751-2,500 |
+| Morningstar | 1998 | 1998 | 7% | (?) |
+| Dow Jones | 2005 | 1991 | 12% | 751-2,500 |
+| CRSP | 2001 | 2002 | 13% | (?) |
+
+### International and global
+
+*See also: Domestic/international*
+
+**International index market coverage**
+
+| Index Provider | Large Cap | Mid Cap | Small Cap |
+|---|---|---|---|
+| Dow Jones | Top 85% | Top 80% - 90% (overlaps large and small) | 85% - 100% |
+| FTSE | \> 72% | between 72% and 92% | \< 92% |
+| MSCI | Top 70% +/- 5% | between 70% and 85% +/- 5% | between 85% and 99% |
+| S&P | Top 70% | Top 70% - 85% | 85% - 100% |
+
+## Index methodology
+
+Index providers differ in the ways they select and weight securities in the benchmarks’ return calculation. There are three key issues:
+
+1.  Security selection and weighting
+2.  Calculation of returns
+3.  Ongoing index maintenance
+
+To make their indexes more easily investable for index funds, index providers have adopted [free-float](https://www.investopedia.com/terms/f/float.asp) weighting, and added buffer zones to their methodologies. Free float weighting eliminates non-trading shares in a company's capital base. These can include cross-ownership of shares by other companies, government owned shares, privately held shares, and other restricted shares. A company's free-float weighting will reflect the actual amount of shares available for public investment.
+
+All equity-index providers periodically adjust membership to reflect market changes as well as those made necessary by corporate actions such as mergers or spin-offs. Buffer zones reduce the amount of turnover incurred as stocks migrate across market capitalization and style boundaries. Lower turnover helps reduce transaction costs for funds tracking an index.
+
+Each major index provider has a different methodology for determining buffer zones. For example:
+
+- CRSP: [CRSP U.S. Equity Indexes Methodology Guide](http://www.crsp.chicagobooth.edu/indexes-pages/methodology) (link quebrado)
+- Dow Jones: [Dow Jones Size Segment and Style Indexes Methodology](http://www.djindexes.com/mdsidx/downloads/meth_info/Dow_Jones_US_Total_Stock_Market_Indexes_Size-Segment_and_Style_Indexes_Methodology.pdf) (link quebrado)
+- FTSE: [FTSE UK Index Series, Ground rules](https://www.ftse.com/products/downloads/FTSE_UK_Index_Series.pdf?836)
+- MSCI: [MSCI US Equity Indices Methodology (Nov 11)](https://www.msci.com/eqb/methodology/meth_docs/MSCI_Nov11_USMethod.pdf)
+- Russell: [Russell US Indexes Construction and Methodology](https://www.ftse.com/products/downloads/Russell-US-indexes.pdf?272)
+- Wilshire: [Wilshire U.S. Style Indexes: A Methodology Overview](https://www.wilshire.com/indexinfo/pdf/Wilshire%20US%20Large-Cap/Wilshire%20US%20Style%20Indexes%20Introduction.pdf) (link quebrado)
+
+The table below shows a summary of methodologies.
+
+**Equity index methodology for major U.S. index providers**
+
+| | | | | | | |
+|---|---|---|---|---|---|---|
+| \|  | Standard & Poor's | Dow Jones | Russell | MSCI | CRSP | FTSE |
+| Weighting methodology | Float-adjusted market capitalization. | Full market capitalization (float-adjusted market capitalization also available). | Full market capitalization, adjusted for free float only after inclusion in index. | Full market capitalization, adjusted for free float before inclusion in index. | Float-adjusted market capitalization. | Float-adjusted market capitalization. |
+| Construction methodology | Based on criteria established by S&P committee. | Rules-based. | Rules-based. | Rules-based. | Rules-based. | Rules-based. |
+| Rebalancing methodology | Changes made on an as-needed basis. No annual or semiannual reconstitution. | Quarterly, to coincide with review of Dow Jones U.S. Total Stock Market Index. | Annual rebalance in June, subject to capitalization banding (+/- 2.5%) as of 2007. | Quarterly review (two full reviews, two partial reviews), with security migration subject to "buffer zones." | Quarterly rebalancing, with security migration subject to “packeting.” | Semi-annual review in June and December, subject to capitalization buffers around large, mid-, and small-cap indexes. |
+| Number of securities | S&P Total Market Index includes all listed securities. | DJ U.S. Total Stock Market Index includes all U.S. equity securities with readily available prices. | Russell 3000E Index represents approximately 99% of U.S. equity market. | MSCI US Broad Market Index targets 99.5% of cumulative full market capitalization of U.S. equity universe. | CRSP US Total Market Index targets 99.5% of cumulative full-market capitalization of U.S. equity universe. | FTSE US Total Market Index captures more than 99.5% of U.S. stock market. |
+| Number of securities | Subcomponents of Total Market Index include fixed number of stocks (e.g., S&P 500 contains 500 stocks). | Subcomponents of U.S. Total Stock Market Index include fixed number of stocks (e.g., DJ Large-Cap Index contains 750 stocks). | Subcomponents of 3000E Index include fixed number of stocks (e.g., Russell 3000 Index includes 3,000 stocks). | Subcomponents of US Broad Market Index include fixed number of stocks (e.g., MSCI US Prime Market 750 Index contains 750 stocks). | Subcomponents of US Total Market Index based on market-capitalization targets: Largest 70% constitute mega cap index; next 15%, mid-cap index; final 13.5%, small-cap index. | Subcomponents of US Total Market Index based on market capitalization targets: largest 70% constitute large-cap index; next 20%, mid-cap index; final 9.5%, small-cap index. |
+| Security makeup | Securities that reflect the U.S. equity markets and, through the markets, the U.S. economy. | Equity issues, common stocks, and REITs. | Publicly traded companies in the United States with market cap greater than \$30 million. | U.S. common stocks, REITs, and select non-U.S.- domiciled stocks trading in the United States. | U.S. equities traded on NYSE, AMEX, NASDAQ, or NYSE Arca. | Publically traded companies in United States with an investable market cap exceeding \$20 million including REITs, Master Limited Partnerships, Royalty Trusts, American Depository Receipts, and securities listed on OTC Bulletin Boards. |
+| Liquidity requirements | Ratio of annual dollar value traded to float-adjusted market cap should be 1.00 or greater. Company should trade a minimum of 250,000 shares in each of the six months leading up to the evaluation date. | Stock must meet minimum threshold for trading volume. | Securities must trade above \$1 per share on May 31. | Measured along two dimensions: the level of stock price and a relative criterion known as Annualized Traded Value Ratio (ATVR). | Total market capitalization must be greater than \$10 million, float shares must be greater than 10% of total shares, there are trading volume requirements, and a security must not have ten sequential days without trading volume. | Securities must maintain at least \$10 million in market capitalization as of review dates. |
+| Growth criteria | • Trailing three-year earnings per share (EPS) growth. • Three-year sales growth. • Momentum—12-month percentage price change. | • Forward P/E ratio. • Projected earnings growth. • Price/book ratio. • Dividend yield. • Trailing revenue growth. • Trailing earnings growth. | • Price/book ratio. • Long-term earnings growth mean forecast by Institutional Brokers Estimate System (IBES). | • Long- and short-term projected EPS growth rates. • Current internal growth rate. • Long-term historical EPS growth trend. • Long-term historical sales/share growth trend. | • Consensus long-term growth forecast from I/B/E/S. • Consensus one-year forecast from I/B/E/S. • Three-year growth in earnings per share. • Three-year growth in sales per share. • Current investment-to-assets ratio. • Return on assets. | • Trailing three-year sales growth. • Trailing three-year EPS growth. • Two-year forward sales growth. • Two-year forward EPS growth. • Return on equity times retention ratio. |
+| Value criteria | • Price/book ratio. • Price/earnings ratio. • Price/sales ratio. | • Forward P/E ratio. • Projected earnings growth. • Price/book ratio. • Dividend yield. • Trailing revenue growth. • Trailing earnings growth. | • Price/book ratio. • Long-term earnings growth mean forecast by Institutional Brokers Estimate System (IBES). | • Price/book ratio. • 12-month forward EPS. • Dividend yield. | • Book/price ratio. • Earnings per share consensus forecast one year ahead divided by stock price. • Most recent EPS divided by stock price. • Dividend/price ratio. • Sales/price ratio. | • Price/book ratio. • Sales/price ratio. • Dividend yield. • Cash flow/price ratio. |
+| Growth and value crossover | Style indexes- limited overlap between growth and value indexes. Pure style indexes- stocks placed in either growth or value index. | 50% of stocks by float-adjusted market cap are in growth index and 50% are in value index. | Securities may be classified proportionately in both growth and value indexes. | Securities may be classified proportionately in both growth and value indexes. | Securities may be classified proportionately in both growth and value indexes. | Securities may be classified proportionately in both growth and value indexes. |
+
+### Alternative methodologies
+
+*See also: Alternative indices*
+
+Although most indexes use market capitalization as a basis for fund selection, there are other types of indexes.
+
+## See also
+
+- Alternative indices
+- Bond market indexing
+- Exchange-traded funds
+
+## External links
+
+- [What Is an Index? Examples, How It's Used, and How to Invest](https://www.investopedia.com/terms/i/index.asp), from Investopedia
+
+
+================================================================================
+arquivo: wiki/acoes/us-small-cap-value.md | uso no Brasil: conceito | fonte: https://www.bogleheads.org/wiki/US_small_cap_value
+================================================================================
+
+# US small cap value
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
+
+This page presents a selection of **US small cap value** index funds and exchange traded funds.
+
+## Selection
+
+Most indexes are market-cap weighted and hold a subset of the target small-cap index. However, the "pure value" indexes weight the value stocks by a measure of their value characteristic.
+
+**Selected funds (as of June 2025)**
+
+| Ticker | Name | Expense ratio |
+|---|---|---|
+| ISCV | [iShares Morningstar Small-Cap Value ETF](https://www.ishares.com/us/products/239588/ishares-morningstar-smallcap-value-etf) | 0.06% |
+| VBR | [Vanguard Small-Cap Value ETF](https://advisors.vanguard.com/investments/products/vbr/vanguard-small-cap-value-etf) | 0.07% |
+| SLYV | [SPDR S&P Small-Cap 600 Value ETF](https://www.ssga.com/us/en/individual/etfs/funds/spdr-sp-600-small-cap-value-etf-slyv) | 0.15% |
+| VIOV | [S&P Small-Cap 600 Value ETF](https://advisors.vanguard.com/investments/products/viov/vanguard-sp-small-cap-600-value-etf) | 0.15% |
+| VTWV | [Vanguard Russell 2000 Value ETF](https://advisors.vanguard.com/investments/products/vtwv/vanguard-russell-2000-value-etf) | 0.10% |
+| IJS | [iShares S&P Small-Cap 600 Value Index](https://www.ishares.com/us/products/239775/ishares-sp-smallcap-600-value-etf) | 0.18% |
+| IWN | [iShares Russell 2000 Value Index](https://www.ishares.com/us/products/239712/ishares-russell-2000-value-etf) | 0.24% |
+| RZV | [Invesco S&P Small-Cap 600 Pure Value ETF](https://www.invesco.com/us/financial-products/etfs/product-detail?ticker=RZV) | 0.35% |
+| XSVM | [Invesco S&P SmallCap Value with Momentum ETF](https://www.invesco.com/us/financial-products/etfs/product-detail?productId=XSVM) | 0.39% |
+
+Small cap value ETFs based on alternative indices include [WisdomTree SmallCap Earnings (EES)](https://www.morningstar.com/etfs/arcx/ees/quote).
+
+## See also
+
+- Fama and French three-factor model
+
+## External links
+
+### Resources
+
+- [US Small Cap Value Funds](https://www.prufidfa.com/USsmallcapvaluefunds.htm) - PruFid Financial Advisors LLC
+
+### Forum discussions
+
+- [Which SCV ETF to pair with TSM?](https://www.bogleheads.org/forum/viewtopic.php?t=12352)
+- [Persistence of the value premium](https://www.bogleheads.org/forum/viewtopic.php?t=22002)
+- [Small value in taxable](https://www.bogleheads.org/forum/viewtopic.php?t=24090), includes factor loading estimates

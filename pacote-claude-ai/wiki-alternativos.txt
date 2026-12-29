@@ -1,0 +1,921 @@
+WIKI: ALTERNATIVOS (fora os artigos do nucleo)
+Artigos da wiki Bogleheads, CC BY-SA 4.0, colaboradores da wiki. Notas de rodape retiradas para compactar.
+
+================================================================================
+arquivo: wiki/alternativos/alternative-asset-class.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Alternative_asset_class
+================================================================================
+
+# Alternative asset class
+
+*For a full discussion, see [wikipedia:Alternative investment](https://en.wikipedia.org/wiki/Alternative_investment).*
+
+**Alternative asset class** refers to any non-traditional asset with potential economic value that would not be found in a standard investment portfolio. Due to the unconventional nature of some of these investment assets, valuation may be a problem.
+
+For most people, examples of alternative assets would include art and antiques, precious metals, fine wines, rare stamps and coins, and other collectibles such as sports cards. However, to the very wealthy, hedge funds, venture capital-related projects and infrastructure could be alternative assets. In both cases, alternative assets tend to be less liquid than traditional investments. Investors who use alternative assets need to consider a very long investment horizon.
+
+
+================================================================================
+arquivo: wiki/alternativos/bitcoin.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Bitcoin
+================================================================================
+
+# Bitcoin
+
+**Notice:** In a departure from the wiki's policy of neutrality, this article follows the principles of "Investing Advice Inspired by John Bogle".
+
+**Warning:** Bitcoin is strongly *not recommended* for use in an investment portfolio. Only invest in bitcoin if you can afford a total loss.
+
+**Bitcoin** is a virtual currency or digital payment system with no intermediaries or banks. It was invented by a person or group using the alias Satoshi Nakamoto, and released as open-source software in 2009.
+
+> I would say avoid bitcoin like the plague. Did I make myself clear?
+
+Bitcoin has been described as a decentralized, peer-to-peer virtual currency that is used like money – it can be exchanged for traditional currencies such as the U.S. dollar, or used to purchase goods or services, usually online. *Unlike traditional currencies, Bitcoin operates without central authority or banks and is not backed by any government.*
+
+This article outlines some of the characteristics of Bitcoin, but you are reminded that it does not fit within the Bogleheads® investment philosophy.
+
+## Overview
+
+Many websites provide tutorial overviews. Here are a few suggestions:
+
+- [Bitcoin: More than a Bit Risky](http://www.finra.org/investors/alerts/bitcoin-more-bit-risky), from the Financial Industry Regulatory Authority (FINRA). The section titled "How Bitcoin Works" contains an unbiased, concise summary from an investing perspective. If you don't know where to start, read this publication first.
+- [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf) is "Satoshi Nakamoto's" original paper describing Bitcoin.
+- [What is Bitcoin? (v2)](https://www.youtube.com/watch?time_continue=87&v=Gc2en3nHxA4), on youtube.com. The most watched Bitcoin introduction video ever.
+- [Bitcoin](https://en.wikipedia.org/wiki/Bitcoin), on Wikipedia. Provides a general overview, but read the FINRA publication first.
+- From: [bitcoin.org](https://bitcoin.org/en/about-us), the open-source Bitcoin community site.
+  - [Getting started](https://bitcoin.org/en/getting-started)
+  - [How does Bitcoin work?](https://bitcoin.org/en/how-it-works)
+  - [Some things you need to know](https://bitcoin.org/en/you-need-to-know)
+
+## Risk
+
+*See also: Risk and return: an introduction*
+
+Consider these risks when evaluating investments involving Bitcoin:
+
+- **Not insured.** While securities accounts at U.S. brokerage firms are often insured by the Securities Investor Protection Corporation (SIPC) and bank accounts at U.S. banks are often insured by the Federal Deposit Insurance Corporation (FDIC), bitcoins held in a digital wallet or Bitcoin exchange currently do not have similar protections. Some exchanges do take out extra insurance to protect against a large-scale hack, but will usually not cover account-level breaches.
+- **History of volatility.** The exchange rate of Bitcoin historically has been very volatile and the exchange rate of Bitcoin could drastically decline. For example, the exchange rate of Bitcoin has dropped more than 50% in a single day. Bitcoin-related investments may be affected by such volatility.
+- **Government regulation.** Bitcoins are not legal tender. Federal, state or foreign governments may restrict the use and exchange of Bitcoin. No law requires companies or individuals to accept bitcoins as a form of payment. Instead, Bitcoin use is limited to businesses and individuals that are willing to accept bitcoins. If no one accepts bitcoins, bitcoins will become worthless.
+- **Security concerns.** Bitcoin exchanges may stop operating or permanently shut down due to fraud, technical glitches, hackers or malware. Bitcoins also may be stolen by hackers. Platforms that buy and sell bitcoins can be hacked, and some have failed. In addition, like the platforms themselves, digital wallets can be hacked. As a result, consumers can – and have – lost money.
+- **New and developing.** As a recent invention, Bitcoin does not have an established track record of credibility and trust. Bitcoin and other virtual currencies are evolving.
+- **Bitcoin payments are irreversible.** Once you complete a transaction, it cannot be reversed. Purchases can be refunded, but that depends solely on the willingness of the establishment to do so.
+- **Anonymity.** In part because of the anonymity Bitcoin offers, it has been used in illegal activity, including drug dealing, money laundering and other forms of illegal commerce. Abuses could impact consumers and speculators; for instance, law enforcement agencies could shut down or restrict the use of platforms and exchanges, limiting or shutting off the ability to use or trade bitcoins.
+
+## Role in a portfolio
+
+Bitcoin investments should be considered similar to the *gambling* portion of your portfolio. In other words, only invest in Bitcoin if you can afford to lose all of the investment.
+
+## Asset class
+
+Bitcoin, a virtual currency, is a commodity unlike any the Commodity Futures Trading Commission has dealt with in the past. The Commodity Futures Trading Commission (CFTC) has ruled that Bitcoin and other virtual currencies are a commodity covered by the Commodity Exchange Act.
+
+## Taxes
+
+Virtual currency is treated as property for U.S. federal tax purposes. General tax principles that apply to property transactions apply to transactions using virtual currency. Among other things, this means that:
+
+- Wages paid to employees using virtual currency are taxable to the employee, must be reported by an employer on a Form W-2, and are subject to federal income tax withholding and payroll taxes.
+- Payments using virtual currency made to independent contractors and other service providers are taxable and self-employment tax rules generally apply. Normally, payers must issue Form 1099.
+- The character of gain or loss from the sale or exchange of virtual currency depends on whether the virtual currency is a capital asset in the hands of the taxpayer.
+- A payment made using virtual currency is subject to information reporting to the same extent as any other payment made in property.
+
+## See also
+
+- Commodities
+
+## Further reading
+
+- [Investor Bulletin: Initial Coin Offerings](https://www.sec.gov/oiea/investor-alerts-and-bulletins/ib_coinofferings), from the SEC, July 25, 2017, Viewed September 9, 2017.
+
+## External links
+
+### Academic papers
+
+- Shi Chen, Cathy Chen, Wolfgang Karl Härdle, TM Lee, and Bobby Ong, "[A First Econometric Analysis of the CRIX Family](https://ssrn.com/abstract=2832099)" (August 30, 2016). Available at SSRN.
+- Garrick Hileman, and Michel Rauchs, "[2017 Global Cryptocurrency Benchmarking Study](https://ssrn.com/abstract=2965436)" (April 6, 2017). Available at SSRN.
+- Satoshi Nakamoto, "[Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/en/bitcoin-paper)". The paper that first introduced Bitcoin. (2009)
+
+### Forum discussions
+
+- [New Forum Policy Prohibiting Discussions of Cryptocurrency, Market Manipulation Schemes, etc as Investing Strategies](https://www.bogleheads.org/forum/viewtopic.php?t=349207)
+- [Wiki article - Bitcoin](https://www.bogleheads.org/forum/viewtopic.php?t=227345)
+- [Bitcoin in 3-fund indexed portfolio?](https://www.bogleheads.org/forum/viewtopic.php?t=227209)
+- [\[Bitcoin\] question](https://www.bogleheads.org/forum/viewtopic.php?t=226656)
+- [What is Bitcoin?](https://www.bogleheads.org/forum/viewtopic.php?t=225953)
+- [Trusting Bitcoin \[How do I protect my private key?\]](https://www.bogleheads.org/forum/viewtopic.php?t=224554)
+- [Bitcoin in the event of owner death](https://www.bogleheads.org/forum/viewtopic.php?t=221838)
+- [Bitcoin: The worst investment in 2014](https://www.bogleheads.org/forum/viewtopic.php?t=153173)
+
+### General
+
+- From [Bitcoin.org](https://bitcoin.org/en/)
+  - [Resources](https://bitcoin.org/en/resources), Useful websites and resources about Bitcoin.
+  - [Bitcoin Wiki](https://en.bitcoin.it/wiki/Main_Page), a public resource for the community of Bitcoin users, developers, and businesses as well as anyone interested in Bitcoin.
+
+### Programming
+
+- [Developer Documentation](https://bitcoin.org/en/developer-documentation), from bitcoin.org. Resources, guides and reference material for developers.
+- *[Mastering Bitcoin](https://www.bogleheads.org/wiki/Special:BookSources/1491954388)*, Andreas M. Antonopoulos (2013). Essential reading for those who want to learn more about the technical operation of bitcoin or build your own app. *Free [online access](https://github.com/bitcoinbook/bitcoinbook).*
+
+### Investing / financial
+
+- [What Is Bitcoin?](https://www.fool.com/retirement/2017/01/10/what-is-bitcoin-2.aspx), Motley Fool (2017).
+- [CryptoCurrency Market Capitalizations](https://coinmarketcap.com/)
+
+
+================================================================================
+arquivo: wiki/alternativos/business-development-company.md | uso no Brasil: conceito | fonte: https://www.bogleheads.org/wiki/Business_development_company
+================================================================================
+
+# Business development company
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
+
+*For additional information, see [wikipedia:Business Development Company](https://en.wikipedia.org/wiki/Business_Development_Company).*
+
+A **business development company** (BDC) is a company designed to help grow small and midsize companies (mostly privately owned companies). These companies are similar to venture capital funds, but are public stocks listed on the New York and NASDAQ stock exchanges. Congress created BDCs with the Small Business Incentive Act of 1980. To qualify as a regulated BDC, companies must be registered in compliance with Section 54 of the Investment Company Act of 1940. They are similar in structure to closed-end funds.
+
+## Overview
+
+A BDC usually invests in privately held companies in three ways:
+
+1.  By offering debt financing to the company.
+2.  By offering equity financing to the company by taking an equity stake in the company.
+3.  By taking an active consultancy role in the management of a company.
+
+BDCs roughly fall into three types:
+
+- **Growth focused**: These BDCs resemble venture capital funds. They invest mostly equity capital in early development stage companies which usually have limited operating histories.
+- **Value focused** : These BDCs invest in companies with more established operating histories than do growth focused BDCs.
+- **Income focused**: An income focused BDC primarily makes loans to later stage companies. The loans often are accompanied with warrants.
+
+BDCs are similar to real estate investment trusts (REITs) in that they must distribute 90% of investment income. Distributed income and capital gains are not taxed at the corporate level but are assessed to the individual shareholder when distributed. BDCs usually have high dividend yields. These dividends (primarily representing interest on loans) are considered ordinary income and are not qualified dividend, which under current tax law are taxed at lower rates. However, any dividends that a BDC receives from a stock investment and distributes to shareholders can be a qualified dividend.
+
+A BDC is limited to 1:1 leverage. This means that a BDC with \$100 of equity can borrow a maximum \$100 and invest \$200 in businesses.
+
+## Mutual funds and BDCs
+
+> Regulation
+>
+> To be treated as a "regulated investment company" (RIC) under Subchapter M of the Internal Revenue Code a BDC must:
+>
+> - Qualify as a regulated investment company.
+> - Distribute to stockholders in a timely manner at least 90% of their "investment company taxable income," as defined in the Internal Revenue Code -- this rule similar to that of REITs means BDCs are typically high yielding stocks.
+>
+> A BDC will receive an exempt status on the 4% nondeductible federal excise tax if they distribute to their shareholders:
+>
+> - 98% of their ordinary income for each calendar year, and
+> - 98% of their capital gain net income for the one-year period ending December 31 in that calendar year, and
+> - Any income not distributed in prior years.
+>
+> In order to qualify as a regulated investment company for federal income tax purposes, the BDC must, among other things:
+>
+> - Continue to qualify as a business development company under the 1940 Act.
+> - Derive in each taxable year at least 90% of their gross income from dividends, interest, payments with respect to securities loans, gains from the sale of stock or other securities, or other income derived with respect to their business of investing in such stock or securities (the "90% Income Test").
+> - Diversify their holdings so that at the end of each quarter of the taxable year:
+>
+> \- At least 50% of the value of their assets consists of cash, cash items, U.S. government securities, securities of other regulated investment companies, and other securities if such other securities of any one issuer do not represent more than 5% of their assets or more than 10% of the outstanding voting securities of the issuer.
+>
+> \- No more than 25% of the value of their assets is invested in the securities (other than U.S. government securities or securities of other regulated investment companies) of any one issuer or of two or more issuers that are controlled (as determined under applicable Internal Revenue Code rules) by the BDC and are engaged in the same or similar or related trades or businesses (the "Diversification Tests*). \|source = —*[Introduction to BDCs](https://www.valueforum.com/bdcs/intro/)''
+
+A BDC can be either internally managed by its staff or externally managed by hiring an investment advisor. An internally managed BDC does not pay advisory fees. It pays the operating costs of the business.
+
+An externally managed BDC has an investment advisor and pays advisory fees. Approximately half of all BDCs are now externally managed. The advisory fee of externally managed BDCs typically runs between 1.75% to 2.50% per year. In addition to a base fee, the advisor is permitted by law to receive an incentive performance fee up to a maximum 20% of a BDC's realized capital gains net of all realized capital losses and unrealized capital depreciation over a specified period.
+
+The SEC mandates that a mutual fund must account for the expenses of a BDC as an "acquired expense". Here is an example statement of Vanguard fund expenses adjusted for BDC costs.
+
+> SEC rules nevertheless require that any expenses incurred by a BDC be included in a fund’s expense ratio as "Acquired Fund Fees and Expenses." The expense ratio of a fund that holds a BDC will need to overstate what the fund actually spends on portfolio management, administrative services, and other shareholder services by an amount equal to these Acquired Fund Fees and Expenses. The Acquired Fund Fees and Expenses do not impact a fund’s total return or index tracking error and are not included in a fund’s financial statements, which provide a clearer picture of a fund's actual operating expenses.
+
+### Index exclusion
+
+By 2014, most major index providers had removed BDCs from their US indexes.
+
+| Provider | Includes BDCs |
+|---|---|
+| CRSP | No |
+| MSCI | No |
+| Russell | No |
+| S&P | No |
+| Wilshire | Yes |
+
+## External links
+
+- [Understanding Business Development Companies (BDCs) and Investment Tips](https://www.investopedia.com/terms/b/bdc.asp) - Investopedia
+- [BDC Introduction - What are BDCs](https://www.valueforum.com/bdcs/intro/) - ValueForum.com
+- [BDC Reporter](https://bdcreporter.com/)
+
+
+================================================================================
+arquivo: wiki/alternativos/commodities.md | uso no Brasil: conceito | fonte: https://www.bogleheads.org/wiki/Commodities
+================================================================================
+
+# Commodities
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
+
+**Commodities** are marketable items produced to satisfy wants or needs. Economic commodities comprise goods and services. In terms of financial markets, commodities are raw materials that are traded on futures trading markets. Examples include oil, crops and precious metals.
+
+The primary purposes of commodities futures trading are:
+
+- Hedging - locking in future commodity prices by farmers, industry and other parties.
+- Speculation - attempting to profit on commodity price movement by speculators.
+
+In terms of individual portfolio management, there are also mutual funds and exchange-traded funds (ETFs) that attempt to track and capture future price appreciation of commodities.
+
+## Regulatory
+
+The Commodity Futures Trading Commission (CFTC) is the federal government agency that regulates the commodity futures, commodity options, and swaps trading markets.
+
+The Commission was established as an independent agency in 1974, assuming responsibilities that had previously belonged to the Department of Agriculture since the 1920s. The Commission historically has been charged by the CEA with regulatory authority over the commodity futures markets. These markets have existed since the 1860s, beginning with agricultural commodities such as wheat, corn, and cotton.
+
+Over time, these commodity futures markets, known as designated contract markets (DCMs) regulated by the Commission, have grown to include those for energy and metals commodities such as crude oil, heating oil, gasoline, copper, gold, and silver. The agency now also oversees DCMs for financial products such as interest rates, stock indexes, and foreign currency.
+
+## Risks
+
+Direct trading of commodities via the futures markets tends to be very risky because commodity prices can be volatile. In addition leverage is typically used when speculating with financial futures. Direct trading in commodity futures is not ordinarily a part of an individual investor's portfolio.
+
+Commodities investments via mutual funds and ETFs are comparatively safer and more appropriate for individual investors, but still come with material risks:
+
+- Commodities have significant price volatility and can have positive or negative multi-year periods of return, but over the very long term tend to have low or no real inflation adjusted return. By themselves their risk return relationship is not particularly attractive.
+- Commodity prices are often sensitive to economic cycles, and may experience price declines at the same time as stock/equity investments.
+- Commodities are traded via futures and do not exactly equal the current "spot" prices. Thus returns on commodity based funds may have material variances in returns vs. popular commodity price indices. The causes of this are "contango" and "backwardation". These result due to rollover of futures contracts because individual investors do not want to take delivery of the actual commodities.
+- Commodity funds tend to have higher expense ratios than comparable stock and bond funds.
+- Some commodity ETFs issue K-1 tax forms which can complicate and delay individuals annual tax return filings.
+
+## Role in a portfolio
+
+Commodity spot prices, as an asset class, over the very long term, have not generated a significant real return. Commodity mutual funds and ETFs invest in futures contracts that derive excess returns over the risk free rate of return from two sources:
+
+- Changes in futures prices
+- The roll yield—which can be either positive or negative—that results from replacing an expiring contract with a further out contract to avoid physical delivery yet maintain positions in the futures markets.
+
+Some individual and institutional investors include commodities as part of their portfolio for purposes of diversification of returns and inflation protection. Commodities do provide some level of protection against unexpected inflation. Protection against expected inflation is more modest.
+
+## Funds
+
+### Open-ended mutual funds
+
+- [PIMCO CommodityRealReturn Strategy Fund Institutional (PCRIX)](https://investments.pimco.com/Products/pages/287.aspx?ShareClassCode=INSTL) is an open-ended mutual fund which tracks Bloomberg Commodity Total Return Index with collateral in inflation-indexed bonds. Expense Ratio 0.79%.
+- [Vanguard Commodity Strategy Fund Admiral Shares (VCMDX)](https://investor.vanguard.com/mutual-funds/profile/VCMDX) relies on commodity derivative securities to maximize inflation protection by seeking to outperform its benchmark and reduce the long-term volatility of a well-diversified, balanced portfolio. The commodity-linked exposure will be collateralized with a mix of short-term Treasury inflation-protected securities (TIPS) and Treasury bills (T-bills). The fund has a lower expense ratio (0.20%) than most peers and a more modest allocation to energy commodities than some others. \$50k minimum required.
+
+### ETFs
+
+- [Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF (PDBC)](https://www.invesco.com/portal/site/us/investors/etfs/product-detail?productId=Pdbc) offers exposure to commodity futures without the tax hassle of a K-1. The fund is actively-managed, and tries to avoid “negative roll yield,” a well-known problem of passive commodity funds that can substantially erode returns over time. PDBC has the most assets and trading volume in this class. Expense Ratio 0.59%.
+- [PowerShares DB Commodity Index Tracking Fund (DBC)](https://www.invesco.com/portal/site/us/investors/etfs/product-detail?productId=dbc) is an Exchange Traded Fund which tracks the Deutsche Bank Liquid Commodity Index - Optimum Yield Excess Return. The Index is a rules-based index composed of futures contracts on six of the most heavily-traded and important physical commodities in the world - crude oil, heating oil, gold, aluminum, corn and wheat. Expense Ratio 0.85%.
+- [iShares S&P GSCI Commodity-Indexed Trust (GSG)](https://www.ishares.com/us/products/239757/ishares-sp-gsci-commodityindexed-trust-fund) is an Exchange Traded Fund which tracks the S&P GSCI Total Return Index. Expense Ratio 0.76%.
+
+Source: [Top 26 Commodity ETFs](https://etfdb.com/etfdb-category/commodities/), ETF.com
+
+### ETNs
+
+- [iPath Dow Jones–UBS Commodity Total Return Index ETN (DJP)](https://www.ipathetn.com/US/16/en/details.app?instrumentId=1193) is an Exchange Traded Note which tracks Dow Jones–UBS Commodity Total Return Index. The note is issued by Barclays Bank PLC. Expense Ratio 0.75%.
+- [ELEMENTS RICI-Total Return (RJI)](https://www.elementsetn.com/ElementsETNUI/RICI-Total-Return-ETN.aspx) is an Exchange Traded Note which tracks the Rogers International Commodity Index - Total Return. The index is composed of futures contracts of 36 different commodities and is weighted based on global commodity consumption. The note is issued by the Swedish Export Credit Corporation. Expense Ratio 0.75%.
+
+## External links
+
+### Articles
+
+- [On Stuff](https://www.efficientfrontier.com/ef/0adhoc/stuff.htm) by William J. Bernstein, September 2006
+- [Robert Greer Discusses the Benefits of Commodity Investing](https://web.archive.org/web/20050305100603/https://www.pimco.com/LeftNav/Product+Focus/2004/pf_Greer-interview_mar04.htm) by Robert J. Greer, PIMCO, 03/01/2004
+- [What the Price of Gold Is Telling Us](https://www.lewrockwell.com/paul/paul319.html) by Congressman Ron Paul, 04/25/2006
+- [Are Commodities Futures Too Risky for Your Portfolio? Hogwash!](https://knowledge.wharton.upenn.edu/article.cfm?articleid=1441) by Knowledge at Wharton Podcast, 04/05/2006. A summary of the academic paper "Facts and Fantasies about Commodity Futures" (see next section).
+- [Contango, backwardation, and all that good stuff](https://econbrowser.com/archives/2005/06/contango_backwa_1) by Prof. James Hamilton, 06/12/2005
+- The Great Commodities Debate [Part I](https://web.archive.org/web/20080521103121/https://seekingalpha.com/article/64411-the-great-commodities-debate-part-i) and [Part II](https://web.archive.org/web/20080621190905/https://seekingalpha.com/article/64656-the-great-commodities-debate-part-ii), Feb 13 and 14, 2008. An interview with Larry Swedroe and Rick Ferri on [Seeking Alpha](https://en.wikipedia.org/wiki/Seeking_Alpha).
+- Anatoly Shtekhman, [Commodity investing and its role in a portfolio](https://corporate.vanguard.com/content/dam/corp/research/pdf/commodity_investing_and_its_role_in_a_portfolio.pdf), Vanguard Research, February 2023
+
+### Bibliography
+
+\|
+
+Academic papers  
+
+- Geetesh Bhardwaj, Gary B. Gorton, and K. Geert Rouwenhorst, [Facts and Fantasies About Commodity Futures Ten Years Later](https://ssrn.com/abstract=2610772) (May 25, 2015). Yale ICF Working Paper No. 15-18. Available at SSRN.
+- Claude B. Erb, and Campbell R. Harvey, *[The Tactical and Strategic Value of Commodity Futures](https://faculty.fuqua.duke.edu/~charvey/Research/Working_Papers/W77_The_tactical_and.pdf)*, 01/19/2006. Available at [SSRN](https://ssrn.com/abstract=650923).
+- Gary Gorton, and K. Geert Rouwenhorst, ''[Facts and Fantasies about Commodity Futures''](https://ssrn.com/abstract=560042) (06/14/2004). Yale ICF Working Paper No. 04-20. Available at SSRN.
+- Gary B. Gorton, Fumio Hayashi, and K. Geert Rouwenhorst, *[Commodity Futures: A Japanese Perspective](https://ssrn.com/abstract=924340)*, (October 19, 2005). Yale ICF Working Paper No. 05-27. Available at SSRN.
+- Gary B. Gorton, Fumio Hayashi, and K. Geert Rouwenhorst, *[The Fundamentals of Commodity Futures Returns](https://ssrn.com/abstract=996930)*, (June 2007). Yale ICF Working Paper No. 07-08. Available at SSRN.
+- Harry M. Kat and Roel C.A. Oomen, *[What Every Investor Should Know About Commodities, Part I: Univariate Return Analysis](https://ssrn.com/abstract=878361)*, January 26, 2006. Available at SSRN.
+- Harry M. Kat and Roel C.A. Oomen, *[What Every Investor Should Know About Commodities, Part II: Multivariate Return Analysis](https://ssrn.com/abstract=908609)*, June 2006. Available at SSRN.
+
+
+================================================================================
+arquivo: wiki/alternativos/derivative.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Derivative
+================================================================================
+
+# Derivative
+
+*For a full discussion, see [wikipedia:Derivative (finance)](https://en.wikipedia.org/wiki/Derivative_%28finance%29).*
+
+A **derivative** is a security whose price is dependent upon or derived from one or more underlying assets. The derivative itself is merely a contract between two or more parties. Fluctuations in the underlying assets determine its valuation.
+
+The most common underlying assets include stocks, bonds, commodities, currencies, interest rates and market indexes. Most derivatives include high leverage.
+
+
+================================================================================
+arquivo: wiki/alternativos/futures.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Futures
+================================================================================
+
+# Futures
+
+*For a full discussion, see [wikipedia:Futures contract](https://en.wikipedia.org/wiki/Futures_contract).*
+
+**Futures** represent a contractual agreement, generally made on the trading floor of a futures exchange, to buy or sell a particular commodity or financial instrument at a pre-determined price in the future. Futures contracts detail the quality and quantity of the underlying asset; they are standardized for easier trading on a futures exchange. Some futures contracts may call for physical delivery of the asset, while others are settled in cash.
+
+Investors use futures contracts to hedge risk. Followers of the Bogleheads investment philosophy should be wary of using futures for long-term investing, especially if considering futures with leverage.
+
+Futures contracts have some associated costs:
+
+- Price of the contract
+- Commissions
+- Futures contracts do not pay dividends
+- Opportunity loss of required margin amount (usually calculated by comparing to a 3 month treasure bond)
+- There is usually a fee for data from the exchange
+- Very low interest on excess margin
+
+## External links
+
+- [Forward Contracts vs. Futures Contracts: What’s the Difference?](https://www.investopedia.com/ask/answers/06/forwardsandfutures.asp) - Investopedia
+
+
+================================================================================
+arquivo: wiki/alternativos/hedge-fund.md | uso no Brasil: conceito | fonte: https://www.bogleheads.org/wiki/Hedge_fund
+================================================================================
+
+# Hedge fund
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
+
+**Notice:** This is an advanced investing topic. Hedge funds are not recommended for retirement portfolios and should only be considered by experienced investors who are willing to accept a high level of risk (see below). Please ask in the forum for advice.
+
+A **hedge fund** is a type of investment fund that has more flexibility in its investment and trading activities than traditional funds. However, it is only available to certain categories of investors, defined by regulators. These investors are typically institutions, such as pension funds, university endowments and foundations, or high net worth individuals. Hedge funds invest in a wide range of assets, but they most commonly trade liquid securities in public markets. They use diverse and often complex strategies, such as [short selling](https://www.investopedia.com/terms/s/shortselling.asp) and leverage.
+
+*Like* mutual funds, hedge funds pool investors' money and invest those funds in financial instruments in an effort to make a positive return. Many hedge funds aim to profit in all kinds of markets using leverage and other speculative investment practices that may increase the risk of investment loss.
+
+*Unlike* mutual funds, however, hedge funds are *not* required to register with the SEC. Hedge funds typically raise money from "private offerings" that are exempt from the Securities Act of 1933. In addition, hedge funds are exempt from the reporting requirements of the Securities Exchange Act of 1934. Despite this, hedge funds have the same prohibitions against fraud as other market participants, and their managers have the same fiduciary duties as other investment advisers. (Superseded by the Dodd-Frank legislation, see below.)
+
+Hedge fund investors do have the same level of protection that commonly applies to most registered investments. For example, you will not get the disclosures from a hedge fund that you will get from registered investments. This can make it difficult to verify information a hedge fund sends you. While the SEC may examine any hedge fund manager who is a registered investment adviser, regulators generally have limited ability to routinely check hedge fund activities.
+
+Hedge funds are commonly grouped into "alternative investments", alongside commodities and private equity. However, they are better understood as *investment strategies* that trade across existing asset classes.
+
+## Strategies
+
+Hedge funds, in short, are largely unregulated, private pools of capital. Hedge fund managers can invest in a broad range of assets, and use investment strategies such as *global macro*, *market neutral equity*, *convertible arbitrage*, or *event-driven*.
+
+These four categories are different investment styles, and each has its own risk and return characteristics. Managed futures or multi-strategy funds may not fit into these categories, but are nonetheless popular strategies with investors. A hedge fund might commit to a certain strategy, or it might use multiple strategies for flexibility, to manage risk, or for diversified returns. The hedge fund's prospectus, also known as an offering memorandum, gives potential investors information about key aspects of the fund, including the fund's investment strategy, investment type, and leverage limit.
+
+Although no two funds or strategies are exactly alike, many funds operate within a common framework; specifically, they use offsetting positions to control risk. In fact, Alfred Winslow Jones formed the first hedge fund in 1949 - hedging long stock positions by shorting other positions - to reduce stock market ups and downs. He based his model on the premise that performance depends more on stock selection than market direction. This practice of hedging market risk remains common in today’s hedge funds.
+
+## Characteristics
+
+Although strategies and individual hedge funds vary, it is useful to focus on four broad characteristics that distinguish them from other types of money management funds.
+
+First, hedge funds are not restricted by the type of trading strategies and financial instruments they may use. In particular, hedge funds can and do use short selling, derivatives, and options, all of which are complex and potentially nonlinear in payoffs.
+
+Second, hedge funds use leverage, either directly through debt, or indirectly through derivatives. They can do this because they are exempt from U.S regulation, being open only to accredited investors and large institutions.
+
+Hedge fund investors and counterparties impose some discipline on the amount of leverage a hedge fund will use. This discipline, however, may be limited by the third key characteristic - opacity to outsiders - which again is in large part due to their being unregulated.
+
+Finally, hedge fund managers are typically compensated based on both scale and absolute performance through a dual fee structure, for example, the "2-and-20" set-up, where managers retain 2% of the net asset value of the fund and 20% of returns above some benchmark.
+
+### Opacity
+
+Opacity is not unique to hedge funds. Financial institutions generally, and banks especially, are thought to be more opaque than firms in other industries. Financial firms, however, often have traded instruments such as equity shares or bonds outstanding, so they are subjected to further scrutiny by market participants. By contrast, unregulated and private hedge funds are not subject to such wide scrutiny unless they chose to issue public securities.
+
+Also, the success of a hedge fund often depends on proprietary trading strategies which, if made public, can be used by others to trade against them. Investors know this, and so are willing to tolerate more opacity than found in the mutual fund industry, hoping to secure particularly rich returns.
+
+#### U.S. regulation
+
+Effective July 21, 2011 for all registered advisers, the Dodd-Frank Wall Street Reform Act aims to increase regulation of financial companies, including hedge funds. The act requires advisers with private pools of capital exceeding \$150 million or more in assets to register with the SEC as investment advisers and become subject to all rules which apply to registered advisers. Under Dodd-Frank, hedge fund managers who have less than \$100 million in assets under management will be overseen by the state where the manager is domiciled and become subject to state regulation. This will significantly increase the number of hedge funds under state supervision, as the threshold for SEC regulation was previously \$30 million.
+
+In response to Dodd-Frank, some of the larger hedge funds have gone entirely private; closing to outside investors and only trading their owner's money..
+
+### Compensation
+
+The compensation structure of hedge funds differs markedly from other institutional investors such as mutual funds. In particular, hedge fund traders and managers tend to be compensated more on absolute return and scale, while their brethren in institutional investing typically have their compensation tied to performance relative to some benchmark such as the S&P 500 index. In addition, hedge fund managers may have hurdle rates (no incentive fee if returns are below the hurdle rate) and high water marks (incentive fee only on new profits, that is, after past losses are made up), making payoffs potentially very convex and therefore asymmetric: gains and losses are treated differently. This convex payoff structure gives hedge fund managers a strong incentive to take on risk and leverage. Although incentive fees also play an important role in the mutual fund industry, U.S law requires them to be symmetric.
+
+## Investment risk
+
+While in theory hedge funds enhance the risk-adjusted returns of traditional portfolios, they are also often acknowledged to be potentially risky investments. Because of their potential pitfalls, you should view hedge funds as long-term investments.
+
+Although "hedging" is actually the practice of trying to reduce risk, the goal of most hedge funds is to maximize investment return. Nowadays, hedge funds use dozens of different strategies, so it is inaccurate to say that hedge funds only "hedge risk". In fact, because hedge fund managers make speculative investments, these funds can carry *more* risk than the overall market.
+
+Further, there is a growing amount of literature showing that hedge fund returns come mostly from their exposure to common risk factors, and not manager skill. *Investors seeking higher returns should avoid hedge funds, and gain access to the risk factors they want in lower cost ways, such as index or other low-cost, passively managed funds.*
+
+## See also
+
+- Alternative asset class
+- Master limited partnership
+
+## External links
+
+- [Hedge Fund: Definition, Examples, and Strategies](https://www.investopedia.com/terms/h/hedgefund.asp) - Investopedia
+- [Hedge fund](https://en.wikipedia.org/wiki/Hedge_fund) - Wikipedia
+
+### Forum discussions
+
+- [Why would anyone buy hedge funds?](https://www.bogleheads.org/forum/viewtopic.php?t=87129)
+- [Why do people invest in hedge funds?](https://www.bogleheads.org/forum/viewtopic.php?t=68457)
+- [How do hedge funds obtain high leverage?](https://www.bogleheads.org/forum/viewtopic.php?t=85588)
+- [Wiki Update - Hedge Funds](https://www.bogleheads.org/forum/viewtopic.php?t=87434)
+
+### Bibliography
+
+\|
+
+- Clifford S. Asness, Robert Krail, and John M. Liew, "[Do Hedge Funds Hedge?](https://ssrn.com/abstract=252810)", (May 2001). Available from SSRN.
+- G. Baquero, and Marno Verbeek, "[A Portrait of Hedge Fund Investors: Flows, Performance and Smart Money](https://ssrn.com/abstract=773384)", (February 28, 2006). Available from SSRN.
+- Nicholas T. Chan, Mila Getmansky, Shane M. Haas, and Andrew Lo, "[Systemic Risk and Hedge Funds](https://ssrn.com/abstract=671443)", (February 22, 2005). MIT Sloan Research Paper No. 4535-05. Available from SSRN.
+- Harry M. Kat, "[Alternative Routes to Hedge Fund Return Replication: Extended Version](https://ssrn.com/abstract=939395)", (April 30, 2007). Cass Business School Research Paper No. 0037. Available from SSRN.
+- Harry M. Kat, and Helder P. Palaro, "[FundCreator-Based Evaluation of Hedge Fund Performance](https://ssrn.com/abstract=964301)", (February 22, 2007). Available from SSRN.
+- Harry M. Kat, and Helder P. Palaro, "[Hedge Fund Indexation the FundCreator Way: Efficient Hedge Fund Indexation Without Hedge Funds](https://ssrn.com/abstract=949057)". Available from SSRN.
+- Patrick McGuire, Eli Remolona, and Kostas Tsatsaronis, "[Time-varying exposures and leverage in hedge funds](https://www.bis.org/publ/qtrpdf/r_qt0503f.pdf)". (December 7, 2006). Alternative Investment Research Centre Working Paper No. 38.
+- Nolke Posthuma, and Pieter Jelle van der Sluis, "[A Reality Check on Hedge Funds Returns](https://ssrn.com/abstract=438840)", (July 8, 2003). Available from SSRN.
+- René M. Stulz, "[Hedge Funds: Past, Present and Future](https://ssrn.com/abstract=939629)", Fisher College of Business Working Paper No. 2007-03-003. Available from SSRN.
+
+
+================================================================================
+arquivo: wiki/alternativos/insurance-based-investing.md | uso no Brasil: conceito | fonte: https://www.bogleheads.org/wiki/Insurance-based_investing
+================================================================================
+
+# Insurance-based investing
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
+
+**Insurance-based investing** products are financial products that combine elements of both insurance and investing, and are sold by life insurance companies. In this context, *insurance* means transferring the risk of a possible future financial loss to another party, and *investing* means growing the value of assets over time. The most common insurance-based investing products are permanent life insurance and certain types of annuities.
+
+Bogleheads-style investors generally prefer to avoid insurance-based investing products, reflected in common adages like, "Buy term (life insurance) and invest the difference" and "Don't mix insurance and investing." These products tend to be more complex than either traditional investments or "protection-based" insurance, and tend to have high fees, both at odds with the Bogleheads® investment philosophy. Bogleheads-style investors usually purchase competitively-priced insurance and investing products separately, for both theoretical and practical reasons; see Problems for Bogleheads-style investing for more detail. However, certain products may be useful in specific circumstances; see Appropriate uses below.
+
+## Examples
+
+There are two types of insurance-based investing products: permanent life insurance and certain types of annuities.
+
+Permanent life insurance (whole life, universal life, indexed universal life, variable universal life, and others) pays a death benefit regardless of when the insured dies, even if at an old age, so long as the policy remains in force. Because 100% of permanent life policies must eventually pay out if they are kept until death, they behave somewhat like an investment in that they must build up a large cash value over time to provide for the death benefit that will likely be paid in later policy years. Note that *term* life insurance is "pure" insurance without an investment component, and is the recommended life insurance product in the overwhelming majority of situations.
+
+Annuities are a very diverse category of products. The name comes from notionally paying an *annual* (more typically, monthly) recurring payment, but there are many types of annuities with very different characteristics. The types most similar to an investment account, and most heavily marketed by insurance agents, are variable annuities, indexed annuities, and registered indexed linked annuities (RILAs, also known as “buffer annuities”). Variable annuities allow the owner to choose their own mutual-fund-like investments within the annuity. Indexed annuities credit interest based on the performance of an external index like the S&P 500, with severe limits on the “upside” passed through to the policyholder and with a guaranteed floor of zero percent interest. RILAs are similar to indexed annuities, but have the possibility of negative interest credits, offset by greater upside potential than with an indexed annuity. The policies may come with riders such as guaranteed withdrawal benefits or guaranteed death benefits, at an additional cost. These complex products combine features of both insurance and investments.
+
+Other types of annuities behave very differently, and can be much better products for the consumer. Single Premium Immediate Annuities generally provide a monthly benefit for so long as the purchaser (and possibility their spouse) are alive, and protect against longevity. SPIAs are standardized and sold as a commodity, and competition keeps prices down. Multi-Year Guaranteed Annuities (MYGAs) are arguably a pure investment product without a significant insurance component, and so may be easily compared to bonds, Certificates of Deposits (CDs), and similar fixed income investments.
+
+## Problems for Bogleheads-style investing
+
+With some exceptions listed below, insurance-based investing products have these problems for Bogleheads-style investing, which emphasizes simplicity, low fees, and taking appropriate risk:
+
+- Insurance-based investing products are complex and non-standardized, and so may be difficult to compare between different insurers. As the insurer has teams of actuaries and analysts, this complexity favors the insurer (or the agent selling the product), not the consumer.
+- Complexity remains a disadvantage after you purchase the product. For example, withdrawing from a permanent life insurance policy usually requires policy loans (on which the insurer charges you interest, which may or may not be offset by interest paid on policy value) and/or partial surrenders. Complexity takes time to navigate and makes it less likely you will use the product optimally. Compare this to stocks, bonds, or mutual funds, which can be sold for cash any day the market is open. You should expect sufficient compensation for this complexity, which these products generally do not offer.
+- By bundling together both insurance and investment features, you tend to get lower-quality versions of both, compared to comparison-shopping for each separately.
+- You may not need both features. An investor with no dependents buying permanent life insurance for retirement savings would pay for life insurance they don't need, as would anyone keeping permanent life insurance past financial independence. Insurance necessarily costs money on-average, so this is a disadvantage. Conversely, many investors insured with only permanent life insurance are under-insured, because the premiums on a permanent policy with the \$500k-1M+ death benefit they need are unaffordable.
+- If you are buying a product with a death benefit, you have to qualify for life insurance, which could be difficult if you have health issues or dangerous hobbies. This is a disadvantage if you lack a strong need for a death benefit.
+- The investments the insurance company buys to capitalize these products are, in most cases, similar or identical to what you can buy yourself for negligible cost through an online broker. Wrapping them in an insurance product adds a middle-man, along with the attendant costs and complexity.
+- They tend to be illiquid, having high surrender fees or negative value (less cash value than the total premiums paid) for years after the initial purchase. Even their proponents concede they require a long-term (decades) commitment to earn reasonable returns, and you are stuck dealing with one entity (the insurance company). These products generally do not offer sufficient compensation for this illiquidity.
+- These products are typically sold by agents who earn large sales commissions. Those commissions ultimately come out of the value of the product to the consumer. Whole life insurance has a negative cash value for a long time (often about ten years) due to the large up-front commission. That insurers need to pay agents large commissions to sell them is also a sign they are not great products.
+
+There are also theoretical problems with insurance-based investing problems laid out in more detail here. For these reasons, insurance-based investment products are broadly not recommended by experts for either insurance or investment needs.
+
+## Appropriate uses
+
+There are exceptions to this general rule - for situations where the features of insurance-based investing products are unusually valuable, and for certain types of annuities that can be much more valuable to certain investors. Most insurance-based investing products have the feature of fully tax-deferred growth. Tax deferral has more value when investing inside a trust, because of the compressed trust tax brackets. Most ordinary investors will have sufficient tax-protected space inside their IRAs, employer retirement plans, and possibly a Health Savings Account (HSA) to hold their allocation of tax-inefficient investments. Tax-efficient investments are perfectly fine to hold in a taxable account, because of the reduced tax rate on qualified dividends and the eventual step-up in basis. Investors looking for additional tax-deferred space could consider a low-cost variable annuity, discussed below. Other exceptions to the general recommendation against insurance-based investing are also listed.
+
+### Rare uses for permanent life insurance
+
+Permanent life insurance can be useful in certain *rare* estate planning situations, such as when estate taxes are expected to owed on an illiquid estate - for example, a valuable family business that heirs won't want to liquidate (for example, for sentimental reasons, or couldn't sell it for a fair price) and won't have enough liquid assets to pay the estate tax bill. There are other similarly rare situations when the need for a guaranteed benefit is strong enough to outweigh the lower expected return compared to a portfolio of traditional investments. See also: Boglehead view of life insurance products
+
+Other similarly rare uses for permanent life insurance include providing for a disabled child who is expected to outlive their parents. In cases where permanent life insurance is indicated, guaranteed universal life, which has a lower cost and builds little or no cash value, may be better choice than whole life or other forms of universal life.
+
+Permanent life insurance is also a component of an Irrevocable Life Insurance Trust (ILIT), commonly used to pass assets to heirs estate tax-free. The policy should be specially designed for this use. The full tax-deferral of the policy is more valuable inside a trust. But, any investment can be purchased inside an irrevocable trust, so the value of an ILIT compared to a trust with traditional investments would only be favorable if there is a strong need for a guaranteed return.
+
+### Single Premium Immediate Annuities (SPIAs)
+
+*See also: Immediate fixed annuity*
+
+Singe Premium Immediate Annuities (SPIAs) convert a lump sum premium into a stream of monthly payments for the rest of the annuitant's life starting within the next year. The annuitants who die early, who end up paying more into the insurance pool than they receive in benefits, fund the long retirements of those who live the longest, so SPIAs are an effective way to for retirees to insure their portfolio against longevity. For the insurer, longevity risk is relatively easy to predict and capitalize against, and SPIAs are comparatively very simple. They are sold as a commodity, and competition keeps prices down. See the main page for more details on when they are appropriate.
+
+A “sister” product to the SPIA is the Deferred Income Annuity (DIA), which converts a lump sum premium into a stream of monthly payments, starting more than one year after the premium is paid. Though not as common as SPIAs and lacking the level of simplicity and commoditization, they might be appropriate for longevity insurance in some situations.
+
+### Multi-Year Guaranteed Annuities (MYGAs)
+
+Another type of immediate fixed annuity is the Multi-Year Guaranteed Annuity (MYGA). Despite being labeled as a type annuity, they are arguably a pure investment product. MYGAs typically have terms of 2-10 years, with the most popular terms being 3, 5, and 7 years. MYGAs are very similar to certificates of deposit (CDs) from a bank, in that they pay a known, fixed interest rate for a fixed term. They are simple products with a guaranteed return, are sold as a commodity, and are easy to compare against each other and competing fixed-income investments. Like CDs, they have penalties for early surrender. Unlike a CD within a taxable account, the earned interest is fully tax-deferred until the MYGA matures or is surrendered, which can be an advantage over a CD. If an investor is looking for fixed-income investments or CDs, it is worth checking if available MYGAs are competitive or even superior to other options.
+
+### Low-cost variable annuities
+
+Some brokers offer low-cost variable annuities; one such product is the Fidelity Personal Retirement Annuity. These products avoid many of the usual drawbacks of insurance-based investing products, because of their low fees and lack of a surrender charge. Investors looking for additional tax-deferred space for tax-inefficient investments beyond retirement accounts and HSAs should consider them. They do have significant downsides compared to a taxable account, such as a lack of reduced tax rates on qualified dividends and long-term capital gains, and no step-up in basis. See also: Performance of a non-deductible traditional IRA, as variable annuities have the same tax structure as non-deductible traditional IRAs.
+
+### Asset protection
+
+*See also: Asset protection*
+
+Depending on the state you live in, certain insurance-based investing products may receive special asset protection by state law. About two-thirds of states provide excellent asset protection to life insurance cash value depending on the beneficiary. Some states provide protection for annuities. If you think you have an abnormally high chance of being successfully sued, and live in a state that provides good asset protection for insurance-based investing products, that could be a factor in deciding whether to purchase them. However, consider that other assets may also get excellent asset protection:
+
+- ERISA-governed retirement accounts (401(k), 403(b), etc.) get 100% protection at the federal level from civil judgments and bankruptcy. Purchasing life insurance or annuities for asset protection before maxing out your available ERISA retirement accounts would be foolish.
+- IRAs receive \$1M federal protection from bankruptcy and state-level protection from civil judgements. Most states provide excellent protection for IRAs.
+- Some states provide creditor protection for 529 plans
+- A few states provide protection for Health Savings Accounts (HSAs)
+- Some states provide high or unlimited homestead exemptions for your primary residence. If you live in such a state, you get excellent asset protection on any money paid toward your mortgage.
+- Some states provide external protection for LLCs - that is, protect assets inside the LLC from creditor claims against the owner originating outside the LLC. If you live in such a state, investing in rental properties or other business activities inside an LLC would provide additional asset-protected investments.
+
+Therefore, consider your state's asset protection laws, and choose the investments first that align most closely with your investment strategy, and provide the asset protection you want. Also consider that umbrella insurance (and professional liability insurance, if needed) provide an excellent first line of defense against creditor claims. Even then, unless the chance of a successful creditor claim is very high, the numbers may still favor investing in higher-returning traditional investments rather than lower-returning products.
+
+## External links
+
+- [Purchasing MYGAs (multi year guaranteed annuities) - mega thread](https://www.bogleheads.org/forum/viewtopic.php?t=334589)
+- [Proposed wiki edits: Insurance, and Insurance-based investing](https://www.bogleheads.org/forum/viewtopic.php?t=469564)
+- [Before You Buy an Annuity, Watch This First](https://www.youtube.com/watch?v=5PNR8hlgkAQ&pp=ygUJYW5udWl0aWVz), The Retirement Nerds
+
+
+================================================================================
+arquivo: wiki/alternativos/international-reits.md | uso no Brasil: conceito | fonte: https://www.bogleheads.org/wiki/International_REITs
+================================================================================
+
+# International REITs
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
+
+For a US investor, **International REITs** are a component of the global market in ex-U.S securities.
+
+The US was the first country to create the REIT structure for holding commercial real estate, in 1960. Australia created its REIT structure in 1971. Beginning in 2000 an increasing number of nations have legislated REIT structures. In international markets, especially emerging markets, a common way to invest in commercial real estate is a Real Estate Operating Company (REOC). Unlike a REIT, which distributes earnings to shareholders, a REOC reinvests earnings into the business.
+
+## Role of international REITs in an investment portfolio
+
+For portfolios that include an allocation to domestic real estate securities, the arguments for inclusion of international REITs include:
+
+- Diversifying the risk of a single domestic real estate market by accessing a wider universe of real estate companies. This argument is similar to the basic argument for adding international stocks to a domestic stock portfolio. For US investors, domestic real estate securities cover about one third of the global real estate markets.
+- International real estate markets exhibit lower correlations between regions, giving them a potential diversification benefit. Vanguard research indicates that the rolling annual correlation between international REITs and US REITs (1990-2010, measured by S&P indexes) ranges from -0.4 to 0.85. International REITs also provide varying correlations with US stocks, US bonds, US cash, and international securities markets.
+- Wilshire argues that target retirement funds employing global real estate allocations should allocate between 7% to 15% of the portfolio to a global real estate index fund.
+
+Caveats regarding using an international REIT fund include the following:
+
+- If you are a total market investor, the international total market index funds hold the market capitalization of international real estate securities.
+- An international REIT fund creates an asset location issue because international REITs have comparatively high dividend distribution that is mostly taxed at marginal income tax rates. The expected high distributions, mostly non-qualified, suggest that international REITs are candidates for placement in tax-deferred or tax-free investment accounts. However, to the extent that income is taxed by local national governments, the fund's dividend distribution may qualify for a foreign tax credit, which is lost if you hold the fund in a tax-advantaged account. In sum, most foreign REIT index funds and ETFs have a foreign tax credit of only 5% of the dividend yield; therefore, the high tax rate is the more important cost factor, so that REIT funds are better held in tax-advantaged accounts.
+
+## Funds
+
+Indexed exchange traded funds covering international REITs are available from iShares, State Street, Vanguard, and Wisdom Tree. Passively managed international REIT mutual funds are available from [DFA](https://www.bogleheads.org/wiki/DFA) and Vanguard. Index mutual funds that track global real estate companies are available from Index Trust and Northern Trust.
+
+## See also
+
+- Real estate investment trust
+- [International REIT Index Returns](https://www.bogleheads.org/wiki/International_REIT_Index_Returns)
+- [Canadian Real Estate Investment Trusts](https://www.finiki.org/wiki/Real_Estate_Investment_Trust)
+
+## Further reading
+
+### Articles
+
+- [REIT ETF: What it is, How it Works, Special Considerations](https://www.investopedia.com/terms/r/reit_etf.asp) - Investopedia
+- [The Role of REITs and Listed Real Estate Equities in Target Date Fund Asset Allocations](https://www.epra.com/media/Wilshire-Target-Date-Fund-White-Paper-2012.pdf) - Wilshire Associates, March 2012
+
+### Bibliography
+
+\|
+
+Academic papers  
+
+- Alastair Adair, Stanley McGreal, and James R. Webb, "[Diversification Effects of Private versus Public Real Estate in the U.K.](https://www.prres.net/papers/Adair_Diversification_Effects_Private_v_Public%20R_E_UK.pdf)", (2006).
+- Nicola Fritsch, John Prebble, and Rebecca Prebble, "[Real Estate Investment Trusts in Germany](https://ssrn.com/abstract=1640895)", Bulletin for International Taxation, pp. 320-329, June 2010; Victoria University of Wellington Legal Research Paper No. 13/2013 (June 1, 2010). Available at SSRN.
+- Nicola Fritsch, John Prebble, and Rebecca Prebble, "[Real Estate Investment Trusts in the United Kingdom](https://ssrn.com/abstract=1640894)", Bulletin for International Taxation, pp. 259-270, May 2010; Victoria University of Wellington Legal Research Paper No. 12/2013 (May 1, 2010). Available at SSRN.
+- Peter Westerheide, "[Cointegration of Real Estate Stocks and REITs with Common Stocks, Bonds and Consumer Price Inflation - An International Comparison](https://ssrn.com/abstract=927712)", (2006). Available at SSRN.
+
+## External links
+
+- [APREA](https://www.aprea.asia/), Asia Pacific Real Estate Association
+- [EPRA](https://www.epra.com/), European Public Real Estate Association
+- [Australian Real Estate Investment Trusts (A-REITs)](https://www.asx.com.au/products/asx-australian-real-estate-investment-trusts.htm), Australian Securities Exchange
+- [Real Estate Investment Trusts](https://www.hkex.com.hk/eng/prod/secprod/reit/reitmain.htm), Hong Kong Exchange
+- [REITs](https://www.londonstockexchange.com/raise-finance/investment-funds/reits), London Stock Exchange
+
+
+================================================================================
+arquivo: wiki/alternativos/long-short-investment-strategies.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Long/short_investment_strategies
+================================================================================
+
+# Long/short investment strategies
+
+For a full discussion, see [130-30 Strategy: What it is, How it Works](https://www.investopedia.com/terms/1/130-30_strategy.asp)
+
+A **Long/short investment strategy**, also known as a 130-30 strategy, is a way for institutional investors and funds to efficiently use capital. The 130-30 indicates assigning 130% of starting capital allocated to long positions and 30% of the starting capital to shorting stocks.
+
+## See also
+
+- Hedge fund
+
+## External links
+
+- David Blitz, *[130/30 Investing: Just Another Hype or Here to Stay?](http://ssrn.com/abstract=1132940)*, (May 14, 2008).
+- Daniel P.J. Capocci, *[The Neutrality of Market Neutral Funds](http://ssrn.com/abstract=517282)*, (June 2005).
+- Walter Géhin, *[130/30 Funds: What is Behind the Commercial Offensive?](http://ssrn.com/abstract=1032110)*, (October 2007).
+- Andrew W. Lo, and Pankaj N. Patel, *[130/30: The New Long-Only](http://ssrn.com/abstract=1074622)*, (December 11, 2007).
+- Andrew J. Patton, *[Are 'Market Neutral' Hedge Funds Really Market Neutral?](http://ssrn.com/abstract=557096)*, (March 11, 2004). EFA 2004 Maastricht Meetings Paper No. 2691.
+
+
+================================================================================
+arquivo: wiki/alternativos/margin.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Margin
+================================================================================
+
+# Margin
+
+*For a full discussion, see [wikipedia:Margin (finance)](https://en.wikipedia.org/wiki/Margin_%28finance%29).*
+
+Investors can borrow money that is then used to purchase securities. This practice is referred to as "buying on **margin**". Also, the amount of equity contributed by a customer as a percentage of the current market value of the securities held in a margin account.
+
+Alternatively, "margin" is collateral that the holder of a position in securities, options, or futures contracts has to deposit to cover the credit risk of their counterparty (most often their broker). This risk can arise if the holder has done any of the following:
+
+- Borrowed cash from the counterparty to buy securities or options,
+- Sold securities or options short, or
+- Entered into a futures contract.
+
+The collateral can be in the form of cash or securities, and it is deposited in a margin account. On U.S. futures exchanges, "margin" was formally called performance bond.
+
+## Margin trading
+
+Margin trading involves borrowing against securities you already own to purchase additional securities. By leveraging your assets, you can potentially increase your investment returns.
+
+### Margin trading risks
+
+Investing on margin is not necessarily gambling. But you can draw some parallels between margin trading and the casino. Margin is a high-risk strategy that can yield a huge profit if executed correctly. The dark side of margin is that you can lose your shirt.
+
+## Margin accounts
+
+Note that borrowing capital via a margin account incurs interest expenses. In order for a leveraged portfolio to be profitable, the portfolio's returns over the target period must exceed the amount of interest paid to the lender to finance the loaned funds.
+
+Additionally, margin accounts have minimum margin (equity) requirements (usually 30% of the total value of the portfolio's assets, if the portfolio consists entirely of long stock positions). If the account's equity drops below the minimum requirement, you face a margin call: you must liquidate assets or add funds to the account until the equity ratio reaches the minimum requirement.
+
+Margin requirements change according to the time of day: regular trading hours versus overnight margin (usually 2x regular trading hours)
+
+A margin call also gives the broker the right to liquidate any or all of your positions, at will and without your approval, until the margin requirement is met. Therefore, unless you closely monitor the account, there may be a substantial risk that positions will be liquidated unintentionally, and creating unexpected capital gains or losses.
+
+Brokers who offer margin accounts are required to inform investors of their margin requirements and margin rates, and to provide them with standardized materials regarding the risks of buying on margin.
+
+## See also
+
+- Securities lending
+- Short selling stock
+
+## External links
+
+- [Margin and Margin Trading Explained Plus Advantages and Disadvantages](https://www.investopedia.com/terms/m/margin.asp) - Investopedia
+
+
+================================================================================
+arquivo: wiki/alternativos/option.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Option
+================================================================================
+
+# Option
+
+*For a full discussion, see [wikipedia:Option (finance)](https://en.wikipedia.org/wiki/Option_%28finance%29).*
+
+An **option**is a contract that gives the buyer the right, but not the obligation, to buy or sell an underlying asset at a specific price on or before a certain date. An option, just like a stock or bond, is a security. It is also a binding contract with strictly defined terms and properties. The vast majority of options are either [American or European options](https://en.wikipedia.org/wiki/Option_style).
+
+An option can only be exercised before the expiry date if it is an American-style option. European-style options can only be exercised on the expiry date (more like futures in that respect).
+
+## External links
+
+- [What Is Options Trading? A Beginner's Overview](https://www.investopedia.com/options-basics-tutorial-4583012) - Investopedia
+
+
+================================================================================
+arquivo: wiki/alternativos/peer-to-peer-lending.md | uso no Brasil: conceito | fonte: https://www.bogleheads.org/wiki/Peer-to-peer_lending
+================================================================================
+
+# Peer-to-peer lending
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
+
+**Wiki notice:** this page is flagged as out of date at the source.
+
+**Peer-to-peer (P2P) lending** is a collaborative way for individual investors to participate in lending activities previously limited to banks. The information in this article is oriented toward the two major U.S. companies providing mature lending platforms, Lending Club and Prosper.
+
+## Summary
+
+Below summarizes some of the key aspects of P2P:
+
+- The P2P companies screen borrowers according to stringent lending standards but can provide loans more efficiently than banks.
+- Accurate risk ratings with associated interest rates are posted for investors.
+- The P2P company issues "notes" to individual investors, who can invest small amounts (as little as \$25 each) to diversify across hundreds of loans, and investors are charged fees of 0.5% to 1% of the note’s value, which are deducted as principal and interest are paid.
+- Notes are available in two term periods, 36 months and 60 months.
+- P2P companies recommend holding at least 200 notes to obtain adequate diversification.
+- P2P lending is regulated at the state level, and not all states permit investment. Some states limit investment only to Lending Club or to Prosper. Some states that prohibit investment permit purchase and sale of secondary market notes.
+
+## Risks
+
+- Default Risk – Notes issued are unsecured loans and borrowers default more frequently.
+- Single Party Risk – The P2P companies own the loans, issue notes to investors, then collect and disburse payments of principal and interest. Investors do not own the underlying loans. Therefore, if a P2P company becomes bankrupt, the loans may be considered assets to the company’s creditors. Accordingly, investors should carefully consider the limits to investor protections for Lending Club and Prosper before investing.
+- Interest Rate Risk – When interest rates go up, the market value of existing notes will fall in price because new notes can be found at interest rates more attractive than existing (lower interest rate) notes.
+- Economic Risk – During poor economic conditions, and particularly during periods of high unemployment, default rates for notes could increase substantially.
+- Liquidity Risk – Although there is a secondary market for trading P2P notes, market prices can decline significantly due to a lack of willing and available buyers. Investors holding notes to maturity do not incur this risk.
+- Prepayment Risk - Borrowers may pay back loans early, so lenders reinvesting the proceeds may obtain less favorable rates. Additionally, Lending Club investors incur a pre-payment penalty because they are still assessed the 1% fee against the balance of their "pro rata share of the payment."
+- Competition from Institutions and Individuals – The available pool of attractive-rate notes has declined in recent years due to increased involvement by institutional and retail investors. While the number of P2P loans is increasing, investor demand has been greater. Accordingly, the average interest rate earned and number of loans available per retail investor have been declining since 2013.
+
+## Benefits
+
+- The personal loan segment is a recently-available segment for retail investors, and provides a new way to add diversification within a fixed income portfolio.
+- Investors who wish to actively manage their fixed income investments can now do so with P2P notes, even with limited capital.
+- Given the small minimum investment per note (\$25), a high level of loan diversification can be obtained.
+- While lending standards were initially loose for P2P platforms, today they are more stringent. Additionally, P2P providers update their performance records, including loan default rates and returns, on a regular basis.
+- You can filter loans by criteria that you choose, so you can "personalize" the risk characteristics for each individual loan you select. You can also select groups of notes that fit the amount of overall risk and return you prefer.
+- Personal loans, while risky, provide a high return and different risks than other fixed income investments. For example, personal loan notes are different than high yield corporate notes.
+- Some investors may find it fun to select the individual loans they wish to participate in, and cherry-pick certain loans to attempt "better returns." There are differences to be found, even between identically graded loans.
+
+## Implications for investors
+
+P2P is neither a simple nor a low cost investment, and therefore is considered inappropriate by most Boglehead investors. Bogleheads generally "take risk on the equity side" rather than with fixed income.
+
+While the personal loan segment is a lucrative area previously limited to banks, it is not clear whether the risk adjusted return, *after fees*, provides a better risk-adjusted return than comparable investments, such as high yield bonds. P2P should be considered a concentrated investment because of its single party risk. If selected, total investment in P2P should only be a small part of the portfolio (no more than 5%). P2P is not tax-efficient and should be located within tax-advantaged accounts. P2P providers permit IRA accounts.
+
+Investors who might consider P2P useful could be those already including high yield (junk) bonds in their portfolio. The reason is P2P may provide high yield investors additional diversification. P2P and high yield investors should take a corresponding reduction in their equity allocation, since both have a high correlation with equity performance. It is suggested that a high number of P2P notes be held (700-800) for effective diversification, and that maturities for every note be for terms of 36 months, no 60-month term notes included. A best practice for active investors is to acquire notes gradually, over a 36-month period, so a ladder with a portion maturing every month can be reinvested at current rates.
+
+## External links
+
+- [The Lending Club - a critical review](http://www.cbsnews.com/news/the-lending-club-a-critical-review/), CBS MoneyWatch.com, Allan Roth, November 7, 2013. Viewed July 2, 2015.
+- [4 Years of Peer-to-Peer Lending — High Returns, Low Correlations](https://www.whitecoatinvestor.com/4-years-of-peer-to-peer-lending-high-returns-low-correlations/?print=pdf), White Coat Investor (Jim Dahle), November 19, 2015
+- [Consumer Reports "Investing in Lending Club and Prosper"](http://www.consumerreports.org/cro/news/2014/08/investing-in-lending-club-and-prosper/index.htm) August 25, 2014. Viewed July 7, 2015.
+
+### Forum discussions
+
+- [Warning about P2P Lending \[Peer-to-Peer\]](https://www.bogleheads.org/forum/viewtopic.php?t=133307)
+- [Google Invests \$125 Million in Lending Club](https://www.bogleheads.org/forum/viewtopic.php?t=115723)
+
+
+================================================================================
+arquivo: wiki/alternativos/precious-metals-equity.md | uso no Brasil: conceito | fonte: https://www.bogleheads.org/wiki/Precious_metals_equity
+================================================================================
+
+# Precious metals equity
+
+> **Uso no Brasil:** o conceito vale, mas os produtos, contas e impostos citados são dos EUA. Para regras e produtos brasileiros, use `brasil/`.
+
+**Precious metals equity** is a term used to define a company that is involved in the exploration or production of a precious metal. Common precious metals include gold, silver, platinum, iridium, rhodium, and palladium. Some investors prefer using gold mining stocks as a substitute for gold bullion in an investment portfolio, and use a mutual fund or [exchange traded fund](https://www.bogleheads.org/wiki/Exchange_Traded_Funds) that invests in gold mining stocks. The precious metal mining industry is a global industry; so the funds that invest in precious metals equity are global funds.
+
+## Risks
+
+Precious metal mining stocks are subject to a number of risks. These risks include:
+
+- **Market risk**: Mining stocks are subject to the forces that affect the overall stock market.
+- **Concentration risk**: Mining stocks are a small subsector of the market, and are affected by the economic and political forces that can affect precious metals and precious metal mining companies.
+- **Currency risk**: For U.S. investors, the returns realized from foreign mining companies are subject to the rise and fall of currency exchange rates.
+
+## Role in a portfolio
+
+The following arguments support the inclusion of precious metal (gold) mining stocks in an investment portfolio.
+
+- Unlike gold bullion, mining stocks produce economic value by profiting from the extraction and processing of metals. Shareholder's receive this value through the distribution of profits via dividends.
+- Precious metal mining stocks have historically realized low correlations to the broad U.S. stock market and the U.S. treasury bond market. In addition, precious metal mining stocks historically have been volatile. While the returns of precious metals equity have been lower than the broad market, the characteristics of low correlation and high volatility are features which provide for positive returns for a rebalanced portfolio. William Bernstein finds that disciplined rebalancing precious metals equity has historically added a five percent bonus to precious metals equity returns..
+- Bernstein also notes that precious metals equity requires a very long investment horizon, as returns of this sector can have very long periods of poor performance.
+
+Investors who include gold bullion in asset class selection usually do not consider precious metals equity as a suitable replacement for bullion in a portfolio. In this view, commodity gold provides an insurance function against disorder in currency, equity, and bond markets that precious metals mining stocks, as stocks, cannot reliably provide.
+
+## Precious metals equity and gold stock indexes
+
+Commonly sited indexes of gold stocks include the NYSE Arca Gold BUGS Index, the Philadelphia Gold and Silver Index, and the NYSE Arca Gold Miners Index.
+
+- **NYSE Arca Gold BUGS** (Basket of Unhedged Gold Stocks) Index (HUI) is a modified equal dollar weighted index of companies involved in gold mining. The HUI Index was designed to provide significant exposure to near term movements in gold prices by including companies that do not hedge their gold production beyond 1.5 years. The HUI Index was developed with a base value of 200.00 as of March 15, 1996.
+- **Philadelphia Gold and Silver Index** (XUA) is a capitalization-weighted index composed of 16 companies involved in the gold and silver mining industry. XAU was set to an initial value of 100 in January 1979.
+- **NYSE Arca Gold Miners Index** (GDM) is a modified market capitalization weighted index composed of publicly traded companies involved primarily in the mining for gold and silver. The Index divisor was initially determined to yield a benchmark value of 500.00 at the close of trading on December 20, 2002.
+
+In addition, S&P and MSCI provide indexes of gold and silver mining stocks. Dow Jones provides a Precious Metals Index
+
+## Mutual funds
+
+The U.S. mutual fund universe contains a sizable number of gold and precious metals funds, all of which are actively managed funds, and many which are broker-distributed load funds. Morningstar tracks performance of these funds. Active funds add to the risks inherent in investing in precious metals funds by introducing **manager risk**, the chance that poor security selection will cause the fund to underperform relevant benchmarks or other funds with a similar investment objective.
+
+## Exchange traded funds
+
+In the U.S. indexed portfolios containing gold and silver mining companies are offered by Van Eck Global (fund inception 05/16/06), Powershares (fund inception 09/18/2008), Global X (fund inception 11/03/2010) and BlackRock iShares (fund inception 01/31/2012).
+
+Note that the Global X Gold Explorers ETF and the Market Vectors Junior Gold Miners ETF track "junior" gold mining stock indexes. Junior gold mining stocks are small speculative companies that are engaged in finding gold deposits. If exploitable deposits are found, these deposits, or the company itself, is usually sold to an established "major" gold mining company.
+
+| ETF | Ticker | Morningstar | Expense Ratio | Tracking index |
+|---|---|---|---|---|
+| Global X Gold Explorers ETF | GLDX [link](https://www.globalxfunds.com/GLDX) | GLDX | 0.65% | Solactive Global Gold Explorers Index |
+| iShares MSCI Global Gold Miners ETF | RING [link](https://www.ishares.com/us/products/239654/ishares-msci-global-gold-miners-etf) | RING | 0.39% | MSCI ACWI Select Gold Miners Investable Market Index |
+| iShares MSCI Global Silver Miners ETF | SLVP [link](https://www.ishares.com/us/products/239656/ishares-msci-global-silver-miners-etf) | SLVP | 0.39% | MSCI ACWI Select Silver Miners Investable Market Index |
+| Market Vectors Gold Miners ETF | GDX [link](https://www.vaneck.com/market-vectors/equity-etfs/gdx/snapshot/) | GDX | 0.53% | NYSE Arca Gold Miners Index |
+| Market Vectors Junior Gold Miners ETF | GDXJ [link](https://www.vaneck.com/market-vectors/equity-etfs/gdxj/snapshot/) | GDXJ | 0.55% | Market Vectors Global Junior Gold Miners Index |
+| PowerShares Global Gold and Precious Metals Portfolio ETF | PSAU [link](https://www.invescopowershares.com/products/overview.aspx?ticker=psau) | PSAU | 0.75% | NASDAQ OMX Global Gold and Precious Metals Index |
+
+## See also
+
+- Gold
+
+## External links
+
+- [Equity Precious Metals: Total Returns](https://news.morningstar.com/fund-category-returns/equity-precious-metals/$FOCA$SP.aspx), Morningstar
+
+### Articles
+
+- [Rediscovering Gold As An Asset Class](https://www.indexuniverse.com/publications/journalofindexes/joi-articles/8239-rediscovering-gold-as-an-asset-class.html) Juan Carlos Artigas, Journal of Indexing, November/December 2010.
+- [The Expected Return of Precious Metals Equity](https://www.efficientfrontier.com/ef/197/preci197.htm), by William J. Bernstein
+- [What is the Expected Return of Precious Metals Equity? Part II](https://www.efficientfrontier.com/ef/997/precio97.htm), by William J. Bernstein
+- [The Longest Discipline](https://www.efficientfrontier.com/ef/adhoc/gold.htm), by William J. Bernstein
+
+
+================================================================================
+arquivo: wiki/alternativos/short-selling-stock.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Short_selling_stock
+================================================================================
+
+# Short selling stock
+
+**Warning:** Short selling is an advanced investing technique with many risks and the potential for a total loss of investment. Ask in the forum for advice.
+
+**Notice:** Associate a *short sale* with *borrowing* rather than profiting when prices drop. Additional fees and risks are incurred beyond simple stock ownership.
+
+Selling stocks you do not own, with the intention of repurchasing them at a lower price later, is known as **selling stock short**. The act of buying back the stocks that were sold short is called "covering the short" or "covering the position". A short position can be covered at any time before the stocks are due to be returned.
+
+## Short selling
+
+When securities that have been lent out pay a cash dividend, the borrower of the securities is in general contractually required to pass the distribution back to the lender of the securities. This payment “pass-through” is known as a manufactured dividend.
+
+An equity lending market exists to match these short sellers with owners of the stock willing to lend their shares for a fee.
+
+Refer to the figure below. Someone who wants to sell a stock short first finds a party willing to lend the shares. The shares are then *sold short* and delivered to the borrower, with the lender receiving 102% of the loan (US stocks) in collateral. When the shares are returned to the lender, the collateral is returned to the borrower.
+
+While a stock is on loan, the lender invests the collateral and receives interest on this investment. Generally, the lender returns part of the interest to the borrower in the form of a negotiated rebate rate. Therefore, rather than fees, the primary cost to the borrower is the difference between the current market interest rate and the rebate rate the lender pays the borrower on the collateral.
+
+**Short sale loan structure**
+
+\|
+
+The stock owner faces three types of risk when lending stock: investment risk, from choices that the beneficial owner or their agent make in investing collateral; counterparty risk, where the borrower fails to provide additional collateral or fails to return the security; and operational risk, where the responsibilities of the lender or borrower are not met.
+
+The stock borrower faces two types of risk: the risk of a loan recall; and the risk of a decrease in rebate rates.
+
+## See also
+
+- Margin
+
+## External links
+
+- [Investor Bulletin: An Introduction to Short Sales](http://www.sec.gov/oiea/investor-alerts-bulletins/ib_shortsalesintro.html), SEC. Viewed December 2, 2015.
+- Short sale figure source file (download from Google Drive): [Securities lending.odp](https://docs.google.com/file/d/0B8VSNcUR-B6INFJvb3U2alQteTQ/edit?usp=sharing), created with LibreOffice Impress.
+
+
+================================================================================
+arquivo: wiki/alternativos/structured-products.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Structured_products
+================================================================================
+
+# Structured products
+
+**Warning:** Structured products are **strongly not recommended** for investors. The risk of a complete loss of principal is incompatible with investing for retirement. Read \[Wiki - Structured Products\] (forum thread) in its entirety for additional concerns, especially the \[comment\] by Larry Swedroe. If you are considering these products, please ask in the forum for guidance.
+
+**Structured products** are securities derived from or based on a single security, a basket of securities, an index, a commodity, a debt issuance, or a foreign currency. As this definition suggests, there are many types of structured products. Some of them offer full protection of the principal invested, but others offer limited or no protection of the principal.
+
+Most structured products pay an interest or coupon rate substantially above the prevailing market rate. Structured products also often cap or limit the upside participation in the reference asset, particularly if some principal protection is offered or if the security pays an above-market rate of interest. Refer to the graph below.
+
+Investment banks or their affiliates typically issue structured products. These products have a fixed maturity. Some, but not all, structured products may be listed on a national securities exchange. Any structured products listed on a national securities exchange may be very thinly traded.
+
+Structured products typically have two components: a note; and a derivative, often an option. The note pays interest to the investor at a specified rate and interval. The derivative component establishes the payment at maturity. In some products, the derivative is effectively a put option sold by the investor that gives the issuer the right, but not the obligation, to sell the investor the reference security or securities at a predetermined price. In other products, the derivative is effectively a call option sold by the investor that gives the issuer the right, but not the obligation, to buy from the investor the reference security or securities at a predetermined price. Despite the derivative component, structured products are often marketed to investors as debt securities.
+
+## Rules and regulatory requirements
+
+Securities laws do not specifically define structured products. Many use innovative financing techniques, creating customized financing and investment products to suit particular financial needs. Transactions may be *structured* for any number of reasons — for example, for principal protection, tax minimization, accounting cosmetics, monetization, or other specific purposes.
+
+Structured product sales have increasingly been targeted at retail customers. As a result, the US Securities and Exchange Commission (SEC) and the self-regulatory organizations (SROs) focus attention on sales of structured products.
+
+A broker-dealer that does business with a public customer makes an implied representation that it will deal fairly with the customer, following industry standards. This creates obligations under US federal securities law, including the obligation to recommend only specific securities or investment strategies suitable for the customer. Both the NASD and the New York Stock Exchange (NYSE), two key US SROs, have suitability rules.
+
+## Taxes
+
+Structured products may be considered contingent payment debt instruments for federal income tax purposes. This means you will usually have to pay income taxes each year on imputed annual income, even though you may not receive a cash payment until maturity. Also, any gain you realize on selling may be treated as ordinary income.
+
+## Structured notes
+
+A structured note is an IOU from an investment bank that uses derivatives to create the required exposure to one or more investments. Most of these notes make no payments before maturity, and are generally not callable before maturity. At maturity, they offer maturity payments which are based on the results of a stock market index, such as the S&P 500 index, over the term of the note.
+
+The only advantage of a structured note is customized payouts and exposures. Disadvantages include:
+
+- *Credit Risk:* You bear the risk that the investment bank forfeits on the debt. A structured note adds a layer of credit risk on top of market risk.
+- *Liquidity Risk:* Structured notes rarely trade after issuance and are very illiquid.
+- *Daily Pricing:* Pricing accuracy is questionable, because most structured notes never trade after issuance. Prices are usually calculated by a matrix, which is very different from a net asset value (NAV).
+
+The most common type of structured note is the Buffered Return-Enhanced Note (BREN). *Buffered* means it offers incomplete downside protection. *Return-Enhanced* means it leverages market returns on the upside. The BREN is pitched as being ideal for investors forecasting a weak positive market performance but also worried about the market falling.
+
+**Buffered Return-Enhanced Note concepts**
+
+\|
+
+### Examples
+
+Investopedia provides two notional examples:
+
+- [Structured Notes: Risks, Fees, and Downsides for Investors](https://www.investopedia.com/articles/bonds/10/structured-notes.asp), contains a conceptual example using the MSCI index
+- [What Are Alternative Investments? Definition and Examples](https://www.investopedia.com/terms/a/alternative_investment.asp)
+
+A real-world example is discussed in [Wiki - Structured Products](https://www.bogleheads.org/forum/viewtopic.php?p=880876).
+
+## See also
+
+- Market-linked CD
+
+## External links
+
+### Regulatory
+
+- [NASD Provides Guidance Concerning the Sale of Structured Products](https://www.finra.org/sites/default/files/NoticeDocument/p014997.pdf) - [FINRA](https://www.finra.org/)
+- [Speech by SEC Staff:Structured Finance Activities: The Regulatory Viewpoint](https://web.archive.org/web/20250409041439/https://www.sec.gov/news/speech/2006/spch092006mag.htm), Sep. 20, 2006
+
+### Forum discussions
+
+- [Too good gets even better](https://www.bogleheads.org/forum/viewtopic.php?t=63389)
+- [Wiki - Structured Products](https://www.bogleheads.org/forum/viewtopic.php?t=63695)
+
+### Other references
+
+- [An Introduction to Structured Products](https://www.investopedia.com/articles/optioninvestor/07/structured_products.asp) - Investopedia
+- [What Are Alternative Investments? Definition and Examples](https://www.investopedia.com/terms/a/alternative_investment.asp) - Investopedia
+- [Structured Notes: Risks, Fees, and Downsides for Investors](https://www.investopedia.com/articles/bonds/10/structured-notes.asp) - Investopedia
+- [Structured finance](https://en.wikipedia.org/wiki/Structured_finance) - Wikipedia
+- File used for this article (download from Google Docs): [Structured Products.xlsx](https://docs.google.com/leaf?id=0B8VSNcUR-B6INDRjZjhlZDQtMTAzMi00ZTg5LTkwOTUtMDc2NzQ4YzBkMzU4&hl=en). No account required. Contains Excel 2010 file used to create the structured note concepts graph
