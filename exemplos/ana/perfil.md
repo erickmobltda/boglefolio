@@ -23,13 +23,14 @@ Preenchido em: 2026-12-29
 - Tipo de renda (CLT, servidor, autônomo, empresa própria) e estabilidade: servidora federal estável
 - Despesas por mês: R$ 9.000
 - Quanto consegue investir por mês: R$ 3.000
+- Reserva de emergência: quanto e onde: no CSV
 - Declaração do IR: completa ou simplificada? Alíquota mais alta: simplificada, 27,5%
 
 ## Previdência
 
 - Contribui para o INSS ou regime próprio? Sobre quanto? Regime próprio, limitado ao teto do INSS
-- Benefício previsto na simulação: R$ 6.500
-- Previdência da empresa com contrapartida? Usa toda? Sim, fundo de pensão do órgão, e usa toda a contrapartida. O saldo está no CSV
+- Benefício previsto na simulação, e a partir de que idade: R$ 6.500 aos 62, sem contar o fundo de pensão
+- Previdência da empresa com contrapartida? Usa toda? Sim, fundo de pensão do órgão, e usa toda a contrapartida. O desconto é na folha, fora dos R$ 3.000. O saldo está no CSV
 
 ## Dívidas
 
@@ -42,7 +43,7 @@ Nenhuma.
 
 ## Risco
 
-- A partir de qual perda em um ano venderia tudo (−10%, −20%, −30%, não venderia): −30%
+- Maior perda em um ano que aguentaria **sem vender** (−10%, −20%, −30%, −40% ou mais): −30%
 - Já passou por uma queda grande? O que fez? Em 2020 tinha R$ 60 mil, não vendeu nada
 - Conhecimento: iniciante, intermediário, avançado: intermediário
 - Tem ou aceita conta fora do país? Não quer

@@ -12,6 +12,7 @@ Preenchido em: ____-__-__
 - Estado onde mora (define o ITCMD):
 - Estado civil e regime de bens:
 - Dependentes e idades:
+- Seguro de vida? Beneficiários da previdência em dia?
 - Residente fiscal só no Brasil? Cidadania americana ou green card?
 
 ## Objetivos
@@ -29,17 +30,18 @@ Preenchido em: ____-__-__
 - Tipo de renda (CLT, servidor, autônomo, empresa própria) e estabilidade:
 - Despesas por mês:
 - Quanto consegue investir por mês:
+- Reserva de emergência: quanto e onde:
 - Declaração do IR: completa ou simplificada? Alíquota mais alta:
 
 ## Previdência
 
 - Contribui para o INSS ou regime próprio? Sobre quanto?
-- Benefício previsto na simulação do Meu INSS:
+- Benefício previsto na simulação do Meu INSS, e a partir de que idade:
 - Previdência da empresa com contrapartida? Usa toda?
 
 ## Dívidas
 
-| Dívida | Saldo | Juros (ao mês ou ao ano) | Prazo |
+| Dívida | Valor para quitar hoje | Juros (ao mês ou ao ano) | Prazo |
 |---|---|---|---|
 | | | | |
 
@@ -50,7 +52,7 @@ Preenchido em: ____-__-__
 
 ## Risco
 
-- A partir de qual perda em um ano venderia tudo (−10%, −20%, −30%, não venderia):
+- Maior perda em um ano que aguentaria **sem vender** (−10%, −20%, −30%, −40% ou mais):
 - Já passou por uma queda grande? O que fez?
 - Conhecimento: iniciante, intermediário, avançado:
 - Tem ou aceita conta fora do país?

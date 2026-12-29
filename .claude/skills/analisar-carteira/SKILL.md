@@ -34,7 +34,7 @@ Se já existe `perfil/analises/`, leia a mais recente: o que foi combinado, o qu
 
 Use o caminho dado no pedido ou `perfil/carteira.csv`.
 
-CSV dentro de `exemplos/`: a pessoa é fictícia. Use o `perfil.md` da mesma pasta, já respondido, e não grave nada em `perfil/`.
+CSV dentro de `exemplos/`: a pessoa é fictícia. Use o `perfil.md` da mesma pasta, já respondido. Trabalhe numa cópia do CSV em pasta temporária, mostre o relatório na conversa e pule o passo 8.
 
 - **Não existe:** ofereça dois caminhos. Preencher `perfil/modelo-carteira.csv` (copiado para `perfil/carteira.csv`), ou contar na conversa, ou apontar um extrato, e você monta o arquivo.
 - **Veio em outro formato** (extrato, planilha, print): converta para o padrão, mostre a tabela e peça confirmação antes de usar. Não complete valor que não está lá.
@@ -62,24 +62,25 @@ Câmbio: pesquise a cotação do dia, ou pergunte. Diga qual usou.
 2. As hipóteses que assumiu onde a pessoa não soube responder.
 3. A **alocação-alvo** sugerida, com o motivo, pelo método da seção "Alocação-alvo" de [criterios.md](criterios.md).
 
-Se a pessoa já tem um plano escrito, a meta é a do plano. Só proponha outra se a vida dela mudou ou se o plano fere um critério, e diga qual.
-
-Pergunte se a meta serve, com a sugerida, uma mais conservadora e uma mais arrojada como opções, e a perda em reais de cada uma numa queda de 50% das ações.
+Pergunte se a meta serve, com a sugerida, uma mais conservadora e uma mais arrojada como opções, e a perda em reais de cada uma (comando `queda`).
 
 ## 6. Calcular
 
-Nada de conta de cabeça. O script faz:
+Nada de conta de cabeça. O que o script não cobre (juros de dívida, imposto de herança), faça com `python3 -c` e mostre a fórmula. O script faz:
 
 ```bash
-python3 ferramentas/carteira.py resumo perfil/carteira.csv --cambio USD=5.40 --meta acoes_globais=50,acoes_brasil=10,ipca=40
-python3 ferramentas/carteira.py aporte perfil/carteira.csv --valor 3000 --meta ... --cambio ...
+python3 ferramentas/carteira.py resumo perfil/carteira.csv --cambio USD=5.40 --gasto 9000 --cdi 13.65 --ipca 5 --meta acoes_globais=50,acoes_brasil=10,ipca=40
+python3 ferramentas/carteira.py aporte perfil/carteira.csv --valor 3000 --meses 6 --meta ... --cambio ...
+python3 ferramentas/carteira.py queda --patrimonio 450000 --acoes 40,50,60
 python3 ferramentas/carteira.py troca --valor 80000 --custo 50000 --aliquota 15 --taxa-atual 2 --taxa-nova 0.44
-python3 ferramentas/carteira.py meta --gasto 10000 --outras-rendas 4000 --retirada 3.5 --patrimonio 300000 --aporte 3000 --anos 20
+python3 ferramentas/carteira.py meta --gasto 10000 --outras-rendas 4000 --retirada 3.5 --patrimonio 300000 --aporte 3000 --anos 20 --anos-sem-renda 5
 ```
 
-- `--aliquota` e `--retirada` vêm de `brasil/`, lidas agora.
-- `troca`: rode para cada venda que você pensa em sugerir. Sem `custo` no CSV, pergunte o custo ou mostre o resultado para dois custos possíveis.
-- `meta`: patrimônio é só o de longo prazo. Os retornos são **hipóteses**, já sem custos.
+- `--aliquota`, `--retirada` e as taxas de referência vêm de `brasil/`, lidas agora.
+- `resumo --gasto` conta os meses de reserva; `--cdi` e `--ipca` projetam o FGC até o vencimento.
+- `aporte` não sabe de dívida nem de reserva. Enquanto faltarem (critérios 1 a 4), o aporte vai para elas.
+- `troca`: rode para cada venda que você pensa em sugerir. Sem `custo` no CSV, pergunte o custo ou mostre o resultado para dois custos possíveis. As taxas incluem o fundo de dentro e o imposto retido lá fora, como em `brasil/investir-no-exterior.md`. O script supõe imposto pago na venda: aplicação no exterior paga só na declaração do ano seguinte, e fundo com come-cotas já pagou uma parte.
+- `meta`: patrimônio é só o de longo prazo, depois de quitar dívida e formar reserva. `--anos-sem-renda` é o tempo entre parar de trabalhar e o INSS começar: não omita se a pessoa quer parar antes. Os retornos são **hipóteses**, já sem custos.
 
 ## 7. Comparar e responder
 

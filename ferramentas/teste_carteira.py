@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Testes de carteira.py.  python3 ferramentas/teste_carteira.py"""
-import itertools, tempfile, unittest
+import datetime, itertools, math, tempfile, unittest
 from pathlib import Path
 
 import carteira as c
 
 R = Path(__file__).resolve().parent.parent
-CAB = "ativo;tipo;valor;onde;moeda;custo;taxa_adm;indexador;emissor;objetivo;classe;domicilio\n"
+CAB = "ativo;tipo;valor;onde;moeda;custo;taxa_adm;indexador;emissor;objetivo;classe;domicilio;cambio_compra;taxa;vencimento\n"
 
 
 def ler(texto, codificacao="utf-8", **k):
@@ -84,7 +84,7 @@ class Resumo(unittest.TestCase):
         self.assertEqual((r["total"], r["longo_prazo"]), (150000, 100000))
         self.assertEqual({k: v["pct"] for k, v in r["classes"].items()}, {"acoes_globais": 60, "ipca": 40})
         self.assertEqual(r["por_objetivo"], {"longo prazo": 100000, "reserva": 30000, "casa 2029": 20000})
-        self.assertAlmostEqual(r["custo_anual"], 264)
+        self.assertAlmostEqual(r["custo_anual"], 264 + 80 + 40)  # fundo, custodia do IPCA+, custodia do Selic acima de R$ 10 mil
 
     def test_fgc_soma_por_emissor_em_corretoras_diferentes(self):
         r = resumo("A;cdb;200000;XP;;;;cdi;Banco Z;;;\nB;lci_lca;100000;Rico;;;;cdi;banco z;;;\nC;cri_cra;50000;XP;;;;ipca;Cia W;;;\nD;tesouro_selic;900000;XP;;;;;;;;\n")
@@ -95,6 +95,16 @@ class Resumo(unittest.TestCase):
         r = resumo("VOO;etf;100000;Avenue;USD;;0,03;;;;acoes_eua;US\nVWRA;etf;50000;IBKR;USD;;0,14;;;;acoes_globais;IE\n", cambio={"USD": 5.0})
         self.assertEqual((r["domicilio_eua"]["valor_usd"], r["domicilio_eua"]["ativos"], r["total"]), (100000, ["VOO"], 750000))
         with self.assertRaises(c.Erro): resumo("VOO;etf;1;Avenue;USD;;;;;;;\n")
+
+    def test_fgc_com_os_juros_ate_o_vencimento(self):
+        em = lambda dias: str(datetime.date.today() + datetime.timedelta(days=dias))
+        r = lambda **k: c.resumo(c.em_reais(ler(CAB + f"A;cdb;100000;XP;;;;cdi;Z;;;;;110;{em(730)}\nB;cdb;100000;XP;;;;pre;Z;;;;;12;{em(365)}\n")[0], {}), **k)["fgc"][0]
+        self.assertAlmostEqual(r(cdi=10)["no_vencimento"], 100000 * 1.11 + 100000 * 1.12)  # o pico e quando o primeiro vence
+        self.assertIsNone(r()["no_vencimento"])
+
+    def test_ganho_em_outra_moeda_usa_o_cambio_da_compra(self):
+        r = resumo("V;etf;12000;I;USD;10000;0,1;;;;acoes_globais;IE;5,00;;\nW;etf;12000;I;USD;10000;0,1;;;;acoes_globais;IE;;;\n", cambio={"USD": 5.5})
+        self.assertEqual(([(g["ativo"], g["ganho"]) for g in r["ganhos"]], r["falta_cambio_compra"]), ([("V", 16000)], ["W"]))  # exemplo de investir-no-exterior.md
 
     def test_diz_o_que_falta(self):
         r = resumo("XPTO11;etf;1000;X;;;;;;;;\nL;lci_lca;1000;X;;;;;;;;\nQ;etf;10;I;USD;;0,1;;;;acoes_globais;\n", cambio={"USD": 5})
@@ -135,7 +145,7 @@ class Aporte(unittest.TestCase):
                 d = c.dividir_aporte(aporte, atual, self.META)
                 self.assertAlmostEqual(sum(d.values()), aporte, 1); self.assertTrue(all(v > 0 for v in d.values()))
                 total = sum(atual.values()) + aporte
-                erro = lambda x: sum((atual.get(k, 0) + x.get(k, 0) - self.META[k] / 100 * total) ** 2 for k in self.META)
+                erro = lambda x: sum((atual.get(k, 0) + x.get(k, 0) - self.META[k] / 100 * total) ** 2 / c.faixa(self.META[k]) for k in self.META)
                 passo = aporte / 40
                 melhor = min(erro({"acoes_globais": i * passo, "acoes_brasil": j * passo, "ipca": (40 - i - j) * passo}) for i, j in itertools.product(range(41), repeat=2) if i + j <= 40)
                 self.assertLessEqual(erro(d), melhor + 1e-3)
@@ -146,6 +156,11 @@ class Aporte(unittest.TestCase):
         for _ in range(10):
             for k, v in c.dividir_aporte(3000, atual, meta).items(): atual[k] += v
         self.assertEqual({k: round(v) for k, v in atual.items()}, {"acoes_globais": 198000, "ipca": 132000})
+
+    def test_fatia_pequena_nao_atrasa_a_volta_para_a_faixa(self):
+        """Sem vender, as acoes globais so ficam abaixo de 40% quando o total passa de 232.400 / 0,40: este e o menor prazo possivel."""
+        atual, meta = {"acoes_globais": 232400, "acoes_brasil": 20800, "ipca": 196400}, {"acoes_globais": 35, "acoes_brasil": 5, "ipca": 60}
+        self.assertEqual(c.meses_ate_a_faixa(atual, meta, 3000), math.ceil((232400 / .40 - 449600) / 3000))
 
     def test_meses(self):
         meta = {"acoes_globais": 60, "ipca": 40}
@@ -177,6 +192,17 @@ class TrocaEMeta(unittest.TestCase):
         exato = c.meta_financeira(10000, 4000, 3.5, 300000, m["cenarios"][1]["aporte_necessario"], 20, (4.0,))
         self.assertAlmostEqual(exato["cenarios"][0]["cobre_pct"], 100)
 
+    def test_anos_entre_parar_e_o_inss(self):
+        m = c.meta_financeira(12000, 6000, 3.5, 0, 0, 18, anos_sem_renda=5)
+        self.assertEqual((m["ponte"], round(m["necessario"])), (360000, round(72000 / .035 + 360000)))
+        self.assertEqual(c.meta_financeira(3000, 4000, 3.5, 0, 0, 18, anos_sem_renda=5)["necessario"], 3000 * 60)
+
+    def test_queda_igual_a_tabela_da_base(self):
+        """carteiras-modelo.md: com -50% nas acoes, 30/50/70 em acoes perdem 15/25/35%."""
+        q = c.queda(200000, [30, 50, 70])
+        self.assertEqual([l["so_acoes_pct"] for l in q], [15, 25, 35])
+        self.assertEqual((q[1]["so_acoes"], q[1]["com_ipca"]), (50000, 70000))
+
     def test_inss_cobre_tudo(self):
         self.assertEqual(c.meta_financeira(3000, 4000, 3.5, 0, 0, 10)["necessario"], 0)
 
@@ -184,9 +210,10 @@ class TrocaEMeta(unittest.TestCase):
 class Base(unittest.TestCase):
     def test_limites_iguais_aos_da_base(self):
         """Se brasil/ mudar, estas constantes tem de mudar junto."""
-        for arquivo, trecho in (("renda-fixa.md", "R$ 250 mil por CPF e por conglomerado"), ("investir-no-exterior.md", "Isenção de só **US$ 60 mil**"), ("carteiras-modelo.md", "se afastar **5 pontos** da meta")):
+        for arquivo, trecho in (("renda-fixa.md", "R$ 250 mil por CPF e por conglomerado"), ("investir-no-exterior.md", "Isenção de só **US$ 60 mil**"), ("carteiras-modelo.md", "se afastar **5 pontos** da meta"),
+                                ("renda-fixa.md", "0,20% ao ano. Isento até R$ 10 mil"), ("renda-fixa.md", "podem cair 20% ou mais"), ("carteiras-modelo.md", "| −50% |")):
             self.assertIn(trecho, (R / "brasil" / arquivo).read_text(encoding="utf-8"))
-        self.assertEqual((c.LIMITE_FGC, c.LIMITE_HERANCA_EUA, c.FAIXA), (250_000, 60_000, 5))
+        self.assertEqual((c.LIMITE_FGC, c.LIMITE_HERANCA_EUA, c.FAIXA, c.CUSTODIA_TESOURO, c.ISENTO_CUSTODIA_SELIC, c.QUEDA_ACOES, c.QUEDA_IPCA), (250_000, 60_000, 5, .2, 10_000, 50, 20))
 
 
 if __name__ == "__main__":

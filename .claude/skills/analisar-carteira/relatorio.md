@@ -7,9 +7,11 @@
 - Todo número vem do script ou da base. Diga a hipótese quando houver uma.
 - **No máximo 5 mudanças.** Se houver mais, as outras entram numa linha: "depois, sem pressa".
 - Ordene pelo dano: risco de ruína primeiro (dívida, reserva, limite do FGC, herança nos EUA), custo depois, elegância por último.
-- Cite o arquivo da base e a norma em cada ponto. Interpretação e item em aberto aparecem com esse nome.
+- Cite o arquivo da base em cada ponto, e a norma onde há imposto ou lei. Interpretação e item em aberto aparecem com esse nome.
 - Sem nota de 0 a 10: dá precisão que não existe.
 - Bloco vazio sai do relatório. Não escreva "nada a declarar".
+- **Nada fora?** O veredito diz "não mexa", "O que não está" vira "Pontos de atenção" (se houver) e "O que fazer" traz só o próximo aporte. Não crie tarefa para preencher espaço.
+- Critério que não deu para avaliar vai em "O que não sei", com o dado que falta.
 
 ## Estrutura
 
@@ -47,7 +49,9 @@
 Divisão de R$ … e em quantos meses a carteira volta para a faixa.
 
 ## A meta
-Os três cenários do script e o que mais pesa: aporte, prazo ou gasto.
+Os três cenários do script e o que mais pesa: aporte, prazo, gasto ou o benefício do INSS.
+
+**Por que esta alocação:** a sugerida, uma mais conservadora e uma mais arrojada, com a perda em reais de cada uma (comando `queda`).
 
 ## O que não sei
 - Hipóteses usadas, dados que faltaram, regras em aberto. Para cada uma, o que mudaria na recomendação.
