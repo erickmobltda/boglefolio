@@ -1,0 +1,44 @@
+# wiki/referencia: 40 artigos, ~83322 tokens
+
+artigo | uso no Brasil | tokens | sobre o que é
+
+- [Abbreviations and acronyms](abbreviations-and-acronyms.md) | direto | ~10017 | Below are brief descriptions of some abbreviations and acronyms, to help new investors
+- [All About Asset Allocation](all-about-asset-allocation.md) | direto | ~1283 | All About Asset Allocation is a book which focuses on asset allocation and portfolio construction
+- [Bogleheads' Guide To Investing](bogleheads-guide-to-investing.md) | direto | ~2315 | Bogleheads' Guide To Investing is an easy to read, comprehensive guide to investing
+- [Book recommendations and reviews](book-recommendations-and-reviews.md) | direto | ~2507 | Book recommendations and reviews offers suggestions for recommended reading, for both new and experienced investors
+- [Calculating personal returns](calculating-personal-returns.md) | direto | ~1807 | Some investors like to calculate their personal returns
+- [Callan periodic table of investment returns](callan-periodic-table-of-investment-returns.md) | direto | ~1862 | The Callan periodic table of investment returns is patterned after Mendeleev's periodic table of the elements, and features well-known, industry-standard market...
+- [Classic Bernstein](classic-bernstein.md) | direto | ~520 | Classic Bernstein is a series of 12 forum posts which highlight the classic investing insights of William Bernstein, by forum member Simplegift
+- [Common Sense Investing](common-sense-investing.md) | direto | ~1495 | Common Sense Investing (full title: *Common Sense Investing: Ten Simple Rules to Finance Your Dreams*) is an introduction to the Bogleheads® investment philosophy
+- [Excess kurtosis](excess-kurtosis.md) | direto | ~482 | Kurtosis is a measure of whether the data in a data set are heavy-tailed or light-tailed relative to a normal distribution
+- [Financial securities](financial-securities.md) | conceito | ~2463 | Financial securities, also referred to as financial instruments or financial assets, is a generic term that describes stocks, bonds, money market securities (for...
+- [Financial websites and blogs](financial-websites-and-blogs.md) | direto | ~3206 | The following Financial websites and blogs may be of interest
+- [GnuCash](gnucash.md) | direto | ~3899 | GnuCash is a free and open-source personal and small-business financial accounting software
+- [Information ratio](information-ratio.md) | direto | ~441 | The information ratio (IR) is a ratio of portfolio returns above the returns of a benchmark (usually an index) to the volatility of those returns
+- [Intelligent Asset Allocator](intelligent-asset-allocator.md) | direto | ~676 | The Intelligent Asset Allocator focuses on asset allocation
+- [John Bogle](john-bogle.md) | direto | ~2027 | John C. (Jack) Bogle (1929 - 2019), after whom the Bogleheads® are named, was founder of the Vanguard Group and creator of the world's first retail index mutual fund
+- [John Bogle biographical information](john-bogle-biographical-information.md) | direto | ~2888 | John Bogle biographical information reproduces information previously hosted by the Bogle Financial Markets Research Center, as of January 3, 2013
+- [John C. Bogle articles and speeches](john-c-bogle-articles-and-speeches.md) | direto | ~528 | `(Figure, image not included: John Bogle addressing Blair Academy, May 14, 2018.) `
+- [Larry Swedroe](larry-swedroe.md) | direto | ~1158 | Larry Swedroe is a bogleheads.org reading list author
+- [List of John C. Bogle books](list-of-john-c-bogle-books.md) | direto | ~661 | `(Figure, image not included: `*`Little Book of Common Sense Investing`*`) `
+- [Live It Up Without Outliving Your Money](live-it-up-without-outliving-your-money.md) | direto | ~1932 | "Completely expanded and updated, Live it Up Without Outliving Your Money! Second Edition is the financial roadmap that people are looking for
+- [Only Investment Guide](only-investment-guide.md) | direto | ~914 | Only Investment Guide (full title: *The Only Investment Guide You'll Ever Need: How to Manage Your Money In Today's Economy*) is an easy to read book that gives a...
+- [Outline of reference material](outline-of-reference-material.md) | direto | ~641 | Reference material is background information that relates to or supports other wiki articles
+- [Percentage gain and loss](percentage-gain-and-loss.md) | direto | ~2624 | When an investment changes value, the dollar amount needed to return to its initial (starting) value is the same as the dollar amount of the change - but opposite in sign
+- [Retirement Income Redesigned](retirement-income-redesigned.md) | direto | ~1121 | Retirement Income Redesigned (full title: *Retirement Income Redesigned: Master Plans for Distribution*) is a collection of articles all of which deal in one way or...
+- [Rick Ferri](rick-ferri.md) | direto | ~722 | Rick Ferri is a bogleheads.org reading list author
+- [Security](security.md) | direto | ~153 | Security may refer to one of the following:
+- [Simba's backtesting spreadsheet](simba-s-backtesting-spreadsheet.md) | direto | ~2397 | Simba's backtesting spreadsheet describes a spreadsheet originally developed by forum member *Simba*. It is designed to act as a reference for historical returns, and...
+- [Skewness](skewness.md) | direto | ~481 | Skewness describes asymmetry from the normal distribution in a set of statistical data
+- [Smartest Investment Book You'll Ever Read](smartest-investment-book-you-ll-ever-read.md) | direto | ~745 | In *The Smartest Investment Book You'll Ever Read* (sub-titled: *The Simple, Stress-Free Way to Reach Your Investment Goals*), Daniel Solin presents a quick and easy...
+- [Standard deviation](standard-deviation.md) | direto | ~359 | Standard deviation is a statistical measurement that sheds light on historical volatility
+- [Suggested reading](suggested-reading.md) | direto | ~1485 | This article outlines bogleheads.org site owner Alex Frakt's suggested reading books
+- [Taylor Larimore](taylor-larimore.md) | direto | ~1805 | Taylor Larimore was a bogleheads.org reading list author
+- [Taylor Larimore's Investment Gems](taylor-larimore-s-investment-gems.md) | direto | ~5783 | This article provides links to the forum postings of author Taylor Larimore's Investment Gems
+- [The New Savage Number](the-new-savage-number.md) | direto | ~1574 | The New Savage Number (full title: *The New Savage Number: How Much Money Do You Really Need to Retire?*)
+- [Tools and calculators](tools-and-calculators.md) | conceito | ~7705 | Tools and calculators lists applications and utilities for investing and personal finance
+- [Using a spreadsheet to maintain a portfolio](using-a-spreadsheet-to-maintain-a-portfolio.md) | conceito | ~3899 | You should look at all of your accounts as a unified portfolio to construct a portfolio that is low cost, well diversified, and tax efficient
+- [Using open source software for portfolio analysis](using-open-source-software-for-portfolio-analysis.md) | direto | ~4421 | Using open source software for portfolio analysis is a compilation of open source software used to analyze portfolios
+- [Variance drain](variance-drain.md) | direto | ~1841 | Variance drain, also called volatility drag, operates under the theory that between two portfolios with the same beginning and same average return, the one with the...
+- [William Bernstein](william-bernstein.md) | direto | ~1179 | William J. Bernstein, Ph.D., M.D., is a bogleheads.org reading list author
+- [Your Complete Retirement Planning Road Map](your-complete-retirement-planning-road-map.md) | direto | ~1306 | Your Complete Retirement Planning Road Map also has the following subtitles:

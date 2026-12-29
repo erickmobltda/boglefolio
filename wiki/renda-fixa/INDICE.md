@@ -1,0 +1,54 @@
+# wiki/renda-fixa: 50 artigos, ~212414 tokens
+
+artigo | uso no Brasil | tokens | sobre o que é
+
+- [Accuracy of the CPI](accuracy-of-the-cpi.md) | direto | ~1954 | The CPI-U (Consumer Price Index for Urban Consumers) is used to calculate the inflation adjustments on Series I savings bonds, Treasury Inflation Protected Securities...
+- [Asking bond questions](asking-bond-questions.md) | direto | ~578 | Questions about bonds come up frequently in the Bogleheads forum, which is appropriate since they are, together with stocks, the most important part of your asset...
+- [Asset-backed securities](asset-backed-securities.md) | direto | ~3475 | Asset-backed securities (ABS) are financial securities backed by a loan, lease, or receivables against assets other than real estate and mortgage-backed securities
+- [Banker's acceptance](banker-s-acceptance.md) | direto | ~1163 | A Banker's acceptance (BA) is a short-term debt security created "when a time draft drawn on a bank, usually to finance the shipment or temporary storage of goods, is...
+- [Bloomberg US Aggregate Bond Index](bloomberg-us-aggregate-bond-index.md) | conceito | ~907 | The Bloomberg US Aggregate Bond Index (ticker: LBUSTRUU), formerly known as the Lehman Aggregate Bond Index and the Barclays US Aggregate Index, was created in 1986...
+- [Bond basics](bond-basics.md) | conceito | ~7198 | A bond is a debt investment
+- [Bond market indexing](bond-market-indexing.md) | direto | ~743 | Bond market indexing started in the early 1970s as a way to measure bond performance
+- [Bond pricing](bond-pricing.md) | direto | ~5779 | Bonds contain a number of different characteristics that depend on the issuer, priority, coupon rate, and redemption features
+- [Bond yield](bond-yield.md) | direto | ~2512 | Bond yield shows how to calculate several common types of bond yield
+- [Bonds: advanced topics](bonds-advanced-topics.md) | direto | ~3017 | Bonds: advanced topics discusses topics that are intended for experienced investors
+- [Cash equivalent](cash-equivalent.md) | direto | ~298 | A cash equivalent is one of three main asset classes, the other two being stocks and bonds
+- [CDs vs bonds](cds-vs-bonds.md) | conceito | ~1487 | While CDs are often thought of as different assets than bonds, in reality they are simply bonds with special characteristics
+- [Certificate of deposit](certificate-of-deposit.md) | conceito | ~3008 | A certificate of deposit (CD) is a debt instrument issued by a bank or a credit union
+- [Commercial paper](commercial-paper.md) | direto | ~2137 | Commercial paper is an unsecured, short-term debt instrument issued by a corporation, typically for the financing of accounts receivable, inventories and meeting...
+- [Comparing CDs](comparing-cds.md) | conceito | ~2297 | Comparing CDs helps determine whether the early withdrawal penalties invoked by breaking an existing certificate of deposit (CD) will be offset by the better terms of...
+- [Consumer price index](consumer-price-index.md) | direto | ~372 | `(Figure, image not included: Figure: US inflation 1790-2015``) In the United States, the ``Consumer Price...
+- [Convertible bonds](convertible-bonds.md) | direto | ~4475 | Convertible bonds are bonds that can be converted into common stock at the option of the bondholder
+- [Convertible security](convertible-security.md) | direto | ~2050 | A convertible security is a security— usually a bond or a preferred stock— that can be converted into a different security—typically shares of the company's common stock
+- [Corporate bonds](corporate-bonds.md) | direto | ~1539 | Corporate bonds are bonds issued by corporations of sufficient credit quality to be considered investment-grade (that is, excluding High Yield/"Junk" bonds)
+- [Debt security](debt-security.md) | direto | ~821 | A debt security, or debt instrument, is a financial security that represents a claim on a specified future stream of income
+- [Deposit insurance](deposit-insurance.md) | conceito | ~178 | Deposit insurance is the guarantee by a federal agency that an individual depositor at a participating depository institution will receive the full amount of the...
+- [Developed market bonds](developed-market-bonds.md) | conceito | ~3513 | `(Figure, image not included: Figure 1. Global bond market, as of 2009) `
+- [Duration - math definitions](duration-math-definitions.md) | direto | ~2003 | Duration - math definitions provides a mathematical background on the concept of *duration*
+- [Emerging market bonds](emerging-market-bonds.md) | direto | ~3682 | Emerging market debt has a long history in the international debt markets, going back to the early nineteenth century
+- [Eurobond](eurobond.md) | direto | ~682 | A Eurobond is a bond issued in a currency other than the currency of the country or market in which it is issued
+- [Fixed income](fixed-income.md) | direto | ~500 | Fixed income is a term used to describe a type of financial security that promises to pay fixed sums of cash in the future
+- [Floating rate bonds](floating-rate-bonds.md) | direto | ~2703 | `(Figure, image not included: Figure 1. Bloomberg (formerly Barclays Capital) US FRN <5 Years Index Sectors (as of 2025)) `
+- [Government agency bonds](government-agency-bonds.md) | conceito | ~2690 | Government agency bonds are debentures issued by a Federal Agency or a government-sponsored enterprise (GSE)
+- [High yield bonds](high-yield-bonds.md) | direto | ~2074 | High yield bonds, also called junk bonds, are bonds (corporate, municipal, or foreign) with low credit quality
+- [Individual bonds vs a bond fund](individual-bonds-vs-a-bond-fund.md) | conceito | ~10375 | The major factors in deciding between owning individual bonds versus a bond fund are: diversification, convenience, costs, and control over maturity, described below
+- [Inflation: definition](inflation-definition.md) | conceito | ~1544 | The American Heritage Dictionary defines inflation as:
+- [Laddering bonds or CDs](laddering-bonds-or-cds.md) | conceito | ~2805 | Ladderingis a technique of holding bonds or certificates of deposit (CDs) of different maturity dates in a portfolio, to balance high yield and liquidity
+- [Market-linked CD](market-linked-cd.md) | direto | ~4220 | A market-linked CD (MLCD), also referred to as an equity-linked CD, market-indexed CD or index CD, is a certificate of deposit that ties its rate of return to the...
+- [Money markets](money-markets.md) | conceito | ~3579 | Money markets, often simply called "cash", are short-term investment instruments that are highly liquid and easily converted for spending
+- [Mortgage-backed security](mortgage-backed-security.md) | direto | ~1928 | Mortgage backed securities, which include Ginnie Mae Securities (GNMA) and Collateralized Debt Instruments (CDO), are among the most complex fixed income securities
+- [Nominal bond](nominal-bond.md) | direto | ~383 | A nominal bond (also referred to as a *conventional* bond in Canada and the U.K.) is a bond which makes payments of a fixed amount, rather than a fixed real...
+- [Outline of bonds](outline-of-bonds.md) | direto | ~729 | A bond is a debt investment
+- [Preferred stock](preferred-stock.md) | conceito | ~2786 | A preferred stock, also known as a preferred share or simply a *preferred*, is a share of stock carrying additional rights above and beyond those conferred by common...
+- [Rolling ladders versus bond funds](rolling-ladders-versus-bond-funds.md) | conceito | ~8509 | The major factors in deciding between owning a bond fund versus individual bonds are: diversification, convenience, costs, and control over maturity
+- [SEC yield](sec-yield.md) | conceito | ~3834 | The SEC yield of a fund is a standardized calculation of the fund's yield; this allows investors to compare funds from different issuers
+- [Short-term](short-term.md) | direto | ~296 | Usually, short-term savings are invested in bank accounts, money market mutual funds, Treasury bills, and certain very-short-term bond funds and ETFs
+- [The 2008 money market crisis](the-2008-money-market-crisis.md) | direto | ~5478 | The 2008 financial crisis triggered a money market crisis that included the failure of the original and oldest U.S. money fund, the $62 billion Reserve Primary Fund,...
+- [Treasury bill](treasury-bill.md) | conceito | ~1714 | In the U.S., Treasury bills (T-bills) are short term debt instruments issued and backed by the "full faith and credit" of the U.S. Treasury
+- [Treasury bond](treasury-bond.md) | conceito | ~655 | Treasury bonds and Treasury notes are two types of marketable United States Treasury securities
+- [Treasury Inflation Protected Security](treasury-inflation-protected-security.md) | conceito | ~6710 | Treasury Inflation-Protected Securities (TIPS) are one type of the notes and bonds issued by the U.S. Treasury
+- [United States Treasury security](united-states-treasury-security.md) | conceito | ~2090 | A United States Treasury security is a fixed-income security issued by the United States Treasury
+- [Using mutual funds and ETFs for short-term savings (1 year)](using-mutual-funds-and-etfs-for-short-term-savings-1-year.md) | conceito | ~32164 | In investing, we make personal choices about how much risk we are willing to take if we think we can get higher return in exchange
+- [Using mutual funds and ETFs for short-term savings (5 years)](using-mutual-funds-and-etfs-for-short-term-savings-5-years.md) | conceito | ~24453 | In investing, we make personal choices about how much risk we are willing to take if we think we can get higher return in exchange
+- [Using mutual funds and ETFs for short-term savings (6 months)](using-mutual-funds-and-etfs-for-short-term-savings-6-months.md) | conceito | ~32120 | In investing, we make personal choices about how much risk we are willing to take if we think we can get higher return in exchange
+- [Zero-coupon bond](zero-coupon-bond.md) | conceito | ~2207 | Zero coupon bonds are bonds that do not pay interest during the life of the bonds

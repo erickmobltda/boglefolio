@@ -1,0 +1,101 @@
+# arquivo/biografias: 97 artigos, ~38969 tokens
+
+Conteúdo arquivado: não aplicar a residente no Brasil.
+
+- [Allan G. Timmermann](allan-g-timmermann.md) | nao | ~298
+- [Allan Roth](allan-roth.md) | nao | ~453
+- [Alok Kumar](alok-kumar.md) | nao | ~237
+- [Andrew Ang](andrew-ang.md) | nao | ~302
+- [Andrew Lo](andrew-lo.md) | nao | ~434
+- [Aswath Damodaran](aswath-damodaran.md) | nao | ~346
+- [Berk A. Sensoy](berk-a-sensoy.md) | nao | ~244
+- [Bill Schultheis](bill-schultheis.md) | nao | ~447
+- [Brad M. Barber](brad-m-barber.md) | nao | ~297
+- [Brigitte C. Madrian](brigitte-c-madrian.md) | nao | ~304
+- [Bruce N. Lehmann](bruce-n-lehmann.md) | nao | ~259
+- [Burton G. Malkiel](burton-g-malkiel.md) | nao | ~456
+- [Campbell R. Harvey](campbell-r-harvey.md) | nao | ~432
+- [Christopher R. Blake](christopher-r-blake.md) | nao | ~298
+- [Clemens Sialm](clemens-sialm.md) | nao | ~305
+- [Craig Rowland](craig-rowland.md) | nao | ~616
+- [Daniel Kahneman](daniel-kahneman.md) | nao | ~904
+- [Edgar Lawrence Smith](edgar-lawrence-smith.md) | nao | ~1207
+- [Edward Tower](edward-tower.md) | nao | ~391
+- [Edwin J. Elton](edwin-j-elton.md) | nao | ~266
+- [Elroy Dimson](elroy-dimson.md) | nao | ~330
+- [Eric Zitzewitz](eric-zitzewitz.md) | nao | ~267
+- [Eugene F. Fama](eugene-f-fama.md) | nao | ~433
+- [Frank J. Fabozzi](frank-j-fabozzi.md) | nao | ~438
+- [George Comer](george-comer.md) | nao | ~234
+- [George J. Jiang](george-j-jiang.md) | nao | ~225
+- [George Upham Sauter](george-upham-sauter.md) | nao | ~1561
+- [Gur Huberman](gur-huberman.md) | nao | ~248
+- [Harry M. Kat](harry-m-kat.md) | nao | ~160
+- [Harry M. Markowitz](harry-m-markowitz.md) | nao | ~536
+- [Henri Servaes](henri-servaes.md) | nao | ~294
+- [J. M. Lawson](j-m-lawson.md) | nao | ~444
+- [Jack L. Treynor](jack-l-treynor.md) | nao | ~271
+- [James M. Poterba](james-m-poterba.md) | nao | ~296
+- [Jeffrey A. Busse](jeffrey-a-busse.md) | nao | ~223
+- [Jennifer Huang](jennifer-huang.md) | nao | ~306
+- [Jim Dahle](jim-dahle.md) | nao | ~672
+- [John A. Haslem](john-a-haslem.md) | nao | ~216
+- [John Ameriks](john-ameriks.md) | nao | ~297
+- [John B. Shoven](john-b-shoven.md) | nao | ~274
+- [John J. Brennan](john-j-brennan.md) | nao | ~1289
+- [John P. Freeman](john-p-freeman.md) | nao | ~206
+- [John Y. Campbell](john-y-campbell.md) | nao | ~378
+- [Joshua D. Coval](joshua-d-coval.md) | nao | ~202
+- [Julie R. Agnew](julie-r-agnew.md) | nao | ~251
+- [K. Geert Rouwenhorst](k-geert-rouwenhorst.md) | nao | ~406
+- [Kenneth R. French](kenneth-r-french.md) | nao | ~298
+- [Kent Daniel](kent-daniel.md) | nao | ~257
+- [Laura Dogu](laura-dogu.md) | nao | ~619
+- [Lubos Pastor](lubos-pastor.md) | nao | ~316
+- [Lucian A. Bebchuk](lucian-a-bebchuk.md) | nao | ~332
+- [Mark Grinblatt](mark-grinblatt.md) | nao | ~252
+- [Martin J. Gruber](martin-j-gruber.md) | nao | ~304
+- [Massimo Massa](massimo-massa.md) | nao | ~237
+- [Meir Statman](meir-statman.md) | nao | ~345
+- [Mel Lindauer](mel-lindauer.md) | nao | ~940
+- [Michael C. Jensen](michael-c-jensen.md) | nao | ~314
+- [Michael J. Schill](michael-j-schill.md) | nao | ~238
+- [Michael LeBoeuf](michael-leboeuf.md) | nao | ~537
+- [Mike Piper](mike-piper.md) | nao | ~728
+- [Moshe Milevsky](moshe-milevsky.md) | nao | ~543
+- [Nathan Most](nathan-most.md) | nao | ~1145
+- [Nellie Liang](nellie-liang.md) | nao | ~277
+- [Nicholas C. Barberis](nicholas-c-barberis.md) | nao | ~356
+- [Nicolas P. B. Bollen](nicolas-p-b-bollen.md) | nao | ~244
+- [Paul J. Irvine](paul-j-irvine.md) | nao | ~229
+- [Philippe Jorion](philippe-jorion.md) | nao | ~295
+- [Pierluigi Balduzzi](pierluigi-balduzzi.md) | nao | ~337
+- [Randolph B. Cohen](randolph-b-cohen.md) | nao | ~222
+- [Richard B. Evans](richard-b-evans.md) | nao | ~254
+- [Richard H. Thaler](richard-h-thaler.md) | nao | ~645
+- [Rick Van Ness](rick-van-ness.md) | nao | ~512
+- [Robert F. Stambaugh](robert-f-stambaugh.md) | nao | ~297
+- [Robert Kosowski](robert-kosowski.md) | nao | ~283
+- [Robert Shiller](robert-shiller.md) | nao | ~637
+- [Roger Edelen](roger-edelen.md) | nao | ~214
+- [Roger G. Ibbotson](roger-g-ibbotson.md) | nao | ~265
+- [Russ Wermers](russ-wermers.md) | nao | ~260
+- [Sanjiv Das](sanjiv-das.md) | nao | ~261
+- [Scott J. Weisbenner](scott-j-weisbenner.md) | nao | ~227
+- [Sheridan D. Titman](sheridan-d-titman.md) | nao | ~320
+- [Shlomo Benartzi](shlomo-benartzi.md) | nao | ~497
+- [Stephen J. Brown](stephen-j-brown.md) | nao | ~312
+- [Stephen P. Zeldes](stephen-p-zeldes.md) | nao | ~330
+- [Steve Schullo](steve-schullo.md) | nao | ~464
+- [Steven N. Kaplan](steven-n-kaplan.md) | nao | ~344
+- [Terrance Odean](terrance-odean.md) | nao | ~290
+- [Tong Yao](tong-yao.md) | nao | ~211
+- [Tong Yu](tong-yu.md) | nao | ~215
+- [Wade Pfau](wade-pfau.md) | nao | ~415
+- [Walter L. Morgan](walter-l-morgan.md) | nao | ~1006
+- [Wayne Ferson](wayne-ferson.md) | nao | ~286
+- [Wei Jiang](wei-jiang.md) | nao | ~268
+- [William F. Sharpe](william-f-sharpe.md) | nao | ~409
+- [William N. Goetzmann](william-n-goetzmann.md) | nao | ~534
+- [Yong Chen](yong-chen.md) | nao | ~247
+- [Zvi Bodie](zvi-bodie.md) | nao | ~648
