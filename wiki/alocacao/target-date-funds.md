@@ -71,7 +71,7 @@ Drilling down into other allocation components, using Vanguard Target Date 2025 
 
 Below is a graphic from [Morningstar](https://www.morningstar.com/funds/target-date-funds-retirement-income-closer-look) comparing the [glide path](glide-paths.md) of Vanguard Target date funds to others and the industry average:
 
-****Figure 1: Target date glidepaths****
+**Figure 1: Target date glidepaths**
 
 Source: Morningstar.
 

@@ -21,7 +21,7 @@ The principle parties involved in security lending are the lender, the borrower,
 
 *Borrowers* are typically large financial institutions, such as investment banks, market makers and broker dealers. Hedge funds are among the largest borrowers of securities, but they will borrow through investment banks or broker dealers rather than directly from the investor.[^1]
 
-****Who lends and who borrows**[^1]**
+**Who lends and who borrows[^1]**
 
 \|
 

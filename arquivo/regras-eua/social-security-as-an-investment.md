@@ -30,7 +30,7 @@ For most taxpayers, there are no legal ways to avoid payroll taxes. Payroll taxe
 
 The [internal rate of return](https://en.wikipedia.org/wiki/Internal_rate_of_return) for Social Security benefits is calculated below for a variety of situations. Social Security benefits are calculated based on the sum of the taxpayer's top 35 years of earnings, adjusted for inflation and capped at the Social Security wage base each year. The sum, divided by 420 (35 years x 12 months) is the taxpayer's Average Indexed Monthly Earnings (AIME). The taxpayer's Primary Insurance Amount (PIA), their monthly retirement benefit when filing at Full Retirement Age (FRA), is calculated based on AIME using a progressive formula. AIME up to the first *bend point*, \$1,286 in 2026, contributes 90% to PIA. AIME from this value up to the second bend point, \$7,749 in 2026, contributes 32% to PIA. AIME beyond the second bend point contributes 15% to PIA. The three "brackets" of Social Security benefits are summarized in the following table:
 
-*****Social Security PIA Brackets (2026)*****
+***Social Security PIA Brackets (2026)***
 
 | | **PIA per AIME** | **Average Monthly Earnings** / **Start** | **Average Monthly Earnings** / **End** | **Average Annual Earnings** / **Start** | **Average Annual Earnings** / **End** | **Lifetime Earnings** / **Start** | **Lifetime Earnings** / **End** |
 |---|---|---|---|---|---|---|---|
@@ -49,8 +49,6 @@ The taxpayer's Social Security bracket is the primary factor affecting the rate 
 
 Figures 1 to 4 show charts for four potential combinations of cases, of taxpayers paying either the employee half or both halves of payroll tax, and with or without the spouse receiving a 50% benefit.[^3]
 
-<File:BothHalvesNoSpouse.png>\|**Figure 1.** FICA Tax Rate of Return vs. Age, Both Halves Paid, No Spousal Benefits <File:BothHalvesSpouse.png>\|**Figure 2.** FICA Tax Rate of Return vs. Age, Both Halves Paid, 50% Spousal Benefits <File:EmployeeHalfNoSpouse.png>\|**Figure 3.** FICA Tax Rate of Return vs. Age, Employee Half Paid, No Spousal Benefits <File:EmployeeHalfSpouse.png>\|**Figure 4.** FICA Tax Rate of Return vs. Age, Employee Half Paid, 50% Spousal Benefits
-
 Assumptions for these charts:
 
 - Both Social Security and Medicare taxes are included, because both have to be paid to get an AIME credit (but the Additional Medicare Tax is excluded)
@@ -65,7 +63,7 @@ Assumptions for these charts:
 
 The *payback rate* is an alternative measure of the performance, defined as the ratio of the [Net Present Value (NPV)](https://www.investopedia.com/terms/n/npv.asp) of future payments to the payroll tax cost today. It gives an idea of whether the tax payments have more of a character of an investment (payback rate of \~100% or greater) or an ordinary tax (payback rate close to 0). The payback rate is calculated for two [discount rates](https://www.investopedia.com/terms/d/discountrate.asp).
 
-*****Payroll Tax Payback Rate, 0% Real Discount Rate*****
+***Payroll Tax Payback Rate, 0% Real Discount Rate***
 
 | | | **90% PIA Bracket** / **Male** | **90% PIA Bracket** / **Female** | **32% PIA Bracket** / **Male** | **32% PIA Bracket** / **Female** | **15% PIA Bracket** / **Male** | **15% PIA Bracket** / **Female** |
 |---|---|---|---|---|---|---|---|
@@ -74,7 +72,7 @@ The *payback rate* is an alternative measure of the performance, defined as the 
 | **Spouse** | **Both Halves** | 352 - 479% | 352 - 479% | 126 - 172% | 126 - 172% | 50 - 69% | 50 - 69% |
 | **Spouse** | **Employee Half** | 668 - 911% | 668 - 911% | 238 - 324% | 238 - 324% | 89 - 121% | 89 - 121% |
 
-*****Payroll Tax Payback Rate, 1.5% Real Discount Rate*****
+***Payroll Tax Payback Rate, 1.5% Real Discount Rate***
 
 | | | **90% PIA Bracket** / **Male** | **90% PIA Bracket** / **Female** | **32% PIA Bracket** / **Male** | **32% PIA Bracket** / **Female** | **15% PIA Bracket** / **Male** | **15% PIA Bracket** / **Female** |
 |---|---|---|---|---|---|---|---|

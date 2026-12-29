@@ -1,4 +1,4 @@
-# wiki/referencia: 40 artigos, ~83322 tokens
+# wiki/referencia: 40 artigos, ~83272 tokens
 
 artigo | uso no Brasil | tokens | sobre o que é
 
@@ -6,7 +6,7 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [All About Asset Allocation](all-about-asset-allocation.md) | direto | ~1283 | All About Asset Allocation is a book which focuses on asset allocation and portfolio construction
 - [Bogleheads' Guide To Investing](bogleheads-guide-to-investing.md) | direto | ~2315 | Bogleheads' Guide To Investing is an easy to read, comprehensive guide to investing
 - [Book recommendations and reviews](book-recommendations-and-reviews.md) | direto | ~2507 | Book recommendations and reviews offers suggestions for recommended reading, for both new and experienced investors
-- [Calculating personal returns](calculating-personal-returns.md) | direto | ~1807 | Some investors like to calculate their personal returns
+- [Calculating personal returns](calculating-personal-returns.md) | direto | ~1804 | Some investors like to calculate their personal returns
 - [Callan periodic table of investment returns](callan-periodic-table-of-investment-returns.md) | direto | ~1862 | The Callan periodic table of investment returns is patterned after Mendeleev's periodic table of the elements, and features well-known, industry-standard market...
 - [Classic Bernstein](classic-bernstein.md) | direto | ~520 | Classic Bernstein is a series of 12 forum posts which highlight the classic investing insights of William Bernstein, by forum member Simplegift
 - [Common Sense Investing](common-sense-investing.md) | direto | ~1495 | Common Sense Investing (full title: *Common Sense Investing: Ten Simple Rules to Finance Your Dreams*) is an introduction to the Bogleheads® investment philosophy
@@ -24,7 +24,7 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Live It Up Without Outliving Your Money](live-it-up-without-outliving-your-money.md) | direto | ~1932 | "Completely expanded and updated, Live it Up Without Outliving Your Money! Second Edition is the financial roadmap that people are looking for
 - [Only Investment Guide](only-investment-guide.md) | direto | ~914 | Only Investment Guide (full title: *The Only Investment Guide You'll Ever Need: How to Manage Your Money In Today's Economy*) is an easy to read book that gives a...
 - [Outline of reference material](outline-of-reference-material.md) | direto | ~641 | Reference material is background information that relates to or supports other wiki articles
-- [Percentage gain and loss](percentage-gain-and-loss.md) | direto | ~2624 | When an investment changes value, the dollar amount needed to return to its initial (starting) value is the same as the dollar amount of the change - but opposite in sign
+- [Percentage gain and loss](percentage-gain-and-loss.md) | direto | ~2612 | When an investment changes value, the dollar amount needed to return to its initial (starting) value is the same as the dollar amount of the change - but opposite in sign
 - [Retirement Income Redesigned](retirement-income-redesigned.md) | direto | ~1121 | Retirement Income Redesigned (full title: *Retirement Income Redesigned: Master Plans for Distribution*) is a collection of articles all of which deal in one way or...
 - [Rick Ferri](rick-ferri.md) | direto | ~722 | Rick Ferri is a bogleheads.org reading list author
 - [Security](security.md) | direto | ~153 | Security may refer to one of the following:
@@ -36,7 +36,7 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Taylor Larimore](taylor-larimore.md) | direto | ~1805 | Taylor Larimore was a bogleheads.org reading list author
 - [Taylor Larimore's Investment Gems](taylor-larimore-s-investment-gems.md) | direto | ~5783 | This article provides links to the forum postings of author Taylor Larimore's Investment Gems
 - [The New Savage Number](the-new-savage-number.md) | direto | ~1574 | The New Savage Number (full title: *The New Savage Number: How Much Money Do You Really Need to Retire?*)
-- [Tools and calculators](tools-and-calculators.md) | conceito | ~7705 | Tools and calculators lists applications and utilities for investing and personal finance
+- [Tools and calculators](tools-and-calculators.md) | conceito | ~7670 | Tools and calculators lists applications and utilities for investing and personal finance
 - [Using a spreadsheet to maintain a portfolio](using-a-spreadsheet-to-maintain-a-portfolio.md) | conceito | ~3899 | You should look at all of your accounts as a unified portfolio to construct a portfolio that is low cost, well diversified, and tax efficient
 - [Using open source software for portfolio analysis](using-open-source-software-for-portfolio-analysis.md) | direto | ~4421 | Using open source software for portfolio analysis is a compilation of open source software used to analyze portfolios
 - [Variance drain](variance-drain.md) | direto | ~1841 | Variance drain, also called volatility drag, operates under the theory that between two portfolios with the same beginning and same average return, the one with the...

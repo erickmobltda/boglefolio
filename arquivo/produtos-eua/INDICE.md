@@ -1,18 +1,18 @@
-# arquivo/produtos-eua: 76 artigos, ~148274 tokens
+# arquivo/produtos-eua: 76 artigos, ~148267 tokens
 
 Conteúdo arquivado: não aplicar a residente no Brasil.
 
 - [7702 private pension](7702-private-pension.md) | nao | ~1045
-- [Accounts for children](accounts-for-children.md) | nao | ~3162
+- [Accounts for children](accounts-for-children.md) | nao | ~3160
 - [Approximating total international stock market](approximating-total-international-stock-market.md) | nao | ~3233
 - [Approximating total stock market](approximating-total-stock-market.md) | nao | ~2484
-- [Approximating Vanguard target date funds](approximating-vanguard-target-date-funds.md) | nao | ~5661
+- [Approximating Vanguard target date funds](approximating-vanguard-target-date-funds.md) | nao | ~5659
 - [Auto insurance](auto-insurance.md) | nao | ~186
-- [BlackRock iShares](blackrock-ishares.md) | nao | ~2095
+- [BlackRock iShares](blackrock-ishares.md) | nao | ~2094
 - [Charles Schwab](charles-schwab.md) | nao | ~1267
 - [Compare Vanguard international funds](compare-vanguard-international-funds.md) | nao | ~603
 - [Credit cards](credit-cards.md) | nao | ~4471
-- [Credit freeze](credit-freeze.md) | nao | ~4157
+- [Credit freeze](credit-freeze.md) | nao | ~4156
 - [Credit score](credit-score.md) | nao | ~3501
 - [Custodial account](custodial-account.md) | nao | ~2127
 - [Depository Trust & Clearing Corporation](depository-trust-and-clearing-corporation.md) | nao | ~261
@@ -29,7 +29,7 @@ Conteúdo arquivado: não aplicar a residente no Brasil.
 - [Freddie Mac](freddie-mac.md) | nao | ~702
 - [GNMA](gnma.md) | nao | ~572
 - [HIFO](hifo.md) | nao | ~235
-- [I Bonds vs TIPS](i-bonds-vs-tips.md) | nao | ~2010
+- [I Bonds vs TIPS](i-bonds-vs-tips.md) | nao | ~2009
 - [Insurance float](insurance-float.md) | nao | ~162
 - [John Hancock Funds](john-hancock-funds.md) | nao | ~1885
 - [List of US ETFs](list-of-us-etfs.md) | nao | ~8991

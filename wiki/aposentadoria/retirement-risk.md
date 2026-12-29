@@ -81,14 +81,14 @@ One technique to incorporate these events is to plan for a "risk-free" retiremen
 
 ### Risk events
 
-****Risk Events That Apply to Both Pre- and Post-Retirement****
+**Risk Events That Apply to Both Pre- and Post-Retirement**
 
 \|
 
 - One or both spouses become disabled
 - One spouse dies
 
-****Pre-retirement Risk Events****
+**Pre-retirement Risk Events**
 
 \| Pre-retirement risks affect your ability to save for retirement.
 
@@ -96,7 +96,7 @@ One technique to incorporate these events is to plan for a "risk-free" retiremen
 - Health/medical crisis
 - Unanticipated expenses for children or parents
 
-****Post-retirement Risk Events****
+**Post-retirement Risk Events**
 
 | | |
 |---|---|
@@ -104,14 +104,14 @@ One technique to incorporate these events is to plan for a "risk-free" retiremen
 
 ### Risk management strategies
 
-****Strategies for Managing Financial Risks**[^18]**
+**Strategies for Managing Financial Risks[^18]**
 
 | | |
 |---|---|
 | Invest in stocks or stock mutual funds; Cut back on spending; Increase savings; Eliminate all consumer debt, such as by paying off credit cards and loans; Completely pay off your mortgage; Move assets to increasingly conservative investments as you get older | Buy real estate or invest in property; Buy a product or choose an employer plan option that will provide you with guaranteed income for life; Work longer; Move to a smaller home or less expensive area; Postpone taking Social Security |
 | Caveat: The above investment recommendations (stocks, real estate, annuities, etc.) should be evaluated against your specific portfolio needs. If unsure, ask in the forum for advice. | |
 
-****Strategies for Managing Health Risks**[^19]**
+**Strategies for Managing Health Risks[^19]**
 
 \|
 

@@ -73,7 +73,7 @@ If the children have earned income then:
 
 Figure 1 shows the conditions which allow you to attach [Form 8814](https://www.irs.gov/forms-pubs/about-form-8814) to your tax return (numbers are from 2020, but otherwise the rules are the same):
 
-****Figure 1. Can You Include Your Child's Income on Your Tax Return?[^8]****
+**Figure 1. Can You Include Your Child's Income on Your Tax Return?[^8]**
 
 \|
 
@@ -83,7 +83,7 @@ Figure 1 shows the conditions which allow you to attach [Form 8814](https://www.
 
 Figure 2 shows the conditions which allow you to attach Form 8615 (numbers are from 2020, but otherwise the rules are the same)
 
-****Figure 2. Does Your Child Have To Use Form 8615 To Figure Their Tax?[^8]****
+**Figure 2. Does Your Child Have To Use Form 8615 To Figure Their Tax?[^8]**
 
 \|
 

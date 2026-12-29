@@ -237,9 +237,9 @@ There are a number of ways to characterize interest rate risk, such as [duration
 
 Morningstar (interest rate sensitivity) and Vanguard (maturity) provide fixed income fund *style boxes*. Either format can be used to compare funds, but compare using the same methodology. When comparing *only* Vanguard funds, Vanguard's style box is valid. Otherwise, if no Vanguard style box is available, use Morningstar's style box for all funds. Vanguard funds will be shown on Morningstar's site using the Morningstar style box.[^14]
 
-****Bond fund style box comparison****
+**Bond fund style box comparison**
 
-****Morningstar Style Box™**[^15]**
+**Morningstar Style Box™[^15]**
 
 | | | | |
 |---|---|---|---|
@@ -249,7 +249,7 @@ Morningstar (interest rate sensitivity) and Vanguard (maturity) provide fixed in
 |   |   |   | Medium (BBB- to less than AA-) |
 |   |   |   | Low (less than BBB-) |
 
-****Vanguard domestic bond fund style box**[^16]**
+**Vanguard domestic bond fund style box[^16]**
 
 | | | | |
 |---|---|---|---|

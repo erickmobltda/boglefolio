@@ -351,6 +351,4 @@ If an investment is taxable, the [taxable equivalent yield](../../arquivo/regras
 
 [^5]: You must currently have enough credits to qualify for benefits. You cannot be currently receiving benefits on your own Social Security record, be waiting for a decision about your Social Security or Medicare application, or be 62 or older and receiving benefits on another Social Security record. You can enter multiple ages to stop work with the "Add a New Estimate" button; future earnings will stop and benefits will start at that age. Benefit filing and stop-work ages cannot be entered separately, but future earnings can be entered as zero. If you enter a stop-work age of less than 62, benefits will be estimated starting at 62, the first year of eligibility. Examples of the new estimate input and output forms are shown below (click on the image for full size):
 
-    <File:Retirement_Estimator_1.png%7CRetirement> Estimator Input Form <File:Retirement_Estimator_2.png%7CRetirement> Estimator Output Form
-
 [^6]: As of 2026, requires a "recent" version of Microsoft Windows, support for Mac OS is patchy, and Linux is not supported.

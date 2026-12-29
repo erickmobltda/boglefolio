@@ -104,13 +104,13 @@ Using annual reports of the most traded funds from iShares and Vanguard, the fol
 
 | ETF | Inception date | 2011 | 2012 | 2013 | 2014 | Average |
 |---|---|---|---|---|---|---|
-| Vanguard FTSE Developed World UCITS ETF (VEVE) | 30 Sep 2014\|\|-\|\|-\|\|- | 12.3% | **12.3%** | | | |
-| Vanguard FTSE Developed Europe UCITS ETF (VEUR) | 21 May 2013\|\|-\|\|-\|\|- | 5.5% | **5.5%** | | | |
-| Vanguard FTSE Emerging Markets UCITS ETF (VFEM) | 22 May 2012\|\|-\|\|- | 9.8% | 9.0% | **9.4%** | | |
-| Vanguard FTSE All-World UCITS ETF (VWRL) | 22 May 2012\|\|-\|\|- | 10.7% | 9.8% | **10.3%** | | |
+| Vanguard FTSE Developed World UCITS ETF (VEVE) | 30 Sep 2014 | \- | \- | \- | 12.3% | **12.3%** |
+| Vanguard FTSE Developed Europe UCITS ETF (VEUR) | 21 May 2013 | \- | \- | \- | 5.5% | **5.5%** |
+| Vanguard FTSE Emerging Markets UCITS ETF (VFEM) | 22 May 2012 | \- | \- | 9.8% | 9.0% | **9.4%** |
+| Vanguard FTSE All-World UCITS ETF (VWRL) | 22 May 2012 | \- | \- | 10.7% | 9.8% | **10.3%** |
 | iShares Core MSCI World UCITS (IWDA) | 25 Sep 2009 | 12.6% | 12.2% | 11.9% | 11.6% | **12.1%** |
 | iShares MSCI Emerging Markets UCITS ETF (IDEM) | 18 Nov 2005 | 11.4% | 10.0% | 10.1% | 11.4% | **10.7%** |
-| iShares US Aggregate Bond UCITS ETF (IUAG) | 13 Sep 2011\|\|-\|\|- | 0.0% | 0.0% | **0.0%** | | |
+| iShares US Aggregate Bond UCITS ETF (IUAG) | 13 Sep 2011 | \- | \- | 0.0% | 0.0% | **0.0%** |
 | iShares \$ Corporate Bond UCITS ETF (LQDE) | 16 May 2003 | 0.0% | 0.0% | 0.0% | 0.1% | **0.0%** |
 | iShares US Property Yield UCITS ETF (IUSP) | 3 Nov 2006 | 12.6% | 12.7% | 13.6% | 13.4% | **13.1%** |
 

@@ -21,7 +21,7 @@ This page describes the approximate order of accounts (and debts) into which you
 
 Here is a general account funding priority that often works well for many people[^1][^2][^3] (not all points will apply to everyone). Refer to Figure 1.
 
-****Figure 1. Investment priority****
+**Figure 1. Investment priority**
 
 \|
 

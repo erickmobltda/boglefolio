@@ -37,7 +37,7 @@ If you choose matching contributions, you must match each employee's contributio
 
 The employee contribution can be up to 100% of compensation (earned income, for self-employed individuals), up to the following limits:
 
-*****Contribution limits***[^8]**
+***Contribution limits*[^8]**
 
 | Year | Under age 50 | Age 50 or older |
 |---|---|---|

@@ -1,4 +1,4 @@
-# wiki/nao-americanos: 24 artigos, ~111560 tokens
+# wiki/nao-americanos: 24 artigos, ~111554 tokens
 
 artigo | uso no Brasil | tokens | sobre o que é
 
@@ -19,7 +19,7 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Non-US frequently asked questions](non-us-frequently-asked-questions.md) | direto | ~3938 | Non-US frequently asked questions organises non-US wiki articles as a series of Frequently Asked Questions (FAQs)
 - [Non-US investor's guide to navigating US tax traps](non-us-investor-s-guide-to-navigating-us-tax-traps.md) | direto | ~13908 | US tax laws contain multiple traps for unwary investors based outside the US and for non-US citizens living in the US. US nonresident aliens, US citizens or green...
 - [Non-US investors and ETF currencies](non-us-investors-and-etf-currencies.md) | direto | ~4835 | Among the considerations for non-US investors investing through ETFs (exchange-traded funds) is the effect of currency risk on returns
-- [Nonresident alien investors and Ireland domiciled ETFs](nonresident-alien-investors-and-ireland-domiciled-etfs.md) | direto | ~8609 | This page shows why it is better for a non-US investor who is a US nonresident alien (commonly abbreviated to NRA) with poor or no coverage from a US income tax tax...
+- [Nonresident alien investors and Ireland domiciled ETFs](nonresident-alien-investors-and-ireland-domiciled-etfs.md) | direto | ~8603 | This page shows why it is better for a non-US investor who is a US nonresident alien (commonly abbreviated to NRA) with poor or no coverage from a US income tax tax...
 - [Nonresident alien taxation](nonresident-alien-taxation.md) | direto | ~7780 | Nonresident alien taxation summarizes how the US applies its taxes to a non-US investor (specifically, a US nonresident alien) holding assets such as US stocks, US...
 - [Nonresident alien's ETF domicile decision table](nonresident-alien-s-etf-domicile-decision-table.md) | direto | ~6205 | Using a Nonresident alien's ETF domicile decision table helps non-US investors decide whether to use US domiciled or non-US domiciled ETFs
 - [Outline of non-US domiciles](outline-of-non-us-domiciles.md) | direto | ~3249 | This wiki section contains articles about Bogleheads® investing for people living in countries other than the United States (US)

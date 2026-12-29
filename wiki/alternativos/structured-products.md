@@ -43,7 +43,7 @@ The only advantage of a structured note is customized payouts and exposures. Dis
 
 The most common type of structured note is the Buffered Return-Enhanced Note (BREN). *Buffered* means it offers incomplete downside protection. *Return-Enhanced* means it [leverages](../alocacao/leverage.md) market returns on the upside. The BREN is pitched as being ideal for investors forecasting a weak positive market performance but also worried about the market falling.[^14]
 
-****Buffered Return-Enhanced Note concepts****
+**Buffered Return-Enhanced Note concepts**
 
 \|
 

@@ -1,8 +1,8 @@
-# wiki/aposentadoria: 36 artigos, ~156331 tokens
+# wiki/aposentadoria: 36 artigos, ~156302 tokens
 
 artigo | uso no Brasil | tokens | sobre o que é
 
-- [Accumulation-dynamic decumulation](accumulation-dynamic-decumulation.md) | direto | ~3481 | Accumulation-dynamic decumulation (ADD) is a percentage withdrawal method that reduces the risk of withdrawal volatility
+- [Accumulation-dynamic decumulation](accumulation-dynamic-decumulation.md) | direto | ~3480 | Accumulation-dynamic decumulation (ADD) is a percentage withdrawal method that reduces the risk of withdrawal volatility
 - [Amortization based withdrawal](amortization-based-withdrawal.md) | direto | ~5370 | Amortization based withdrawal (ABW) uses amortization techniques to calculate portfolio withdrawals during retirement
 - [Amortization based withdrawal formulas](amortization-based-withdrawal-formulas.md) | direto | ~1218 | These are the formulas used for Amortization based withdrawal
 - [Annuity](annuity.md) | conceito | ~1206 | An Annuity is a contract with an insurance company that turns one or more payments of money into one or more future payments, either guaranteed or based on market...
@@ -26,15 +26,15 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Replacement rate models of retirement spending](replacement-rate-models-of-retirement-spending.md) | conceito | ~10368 | Replacement rates are a simple way to estimate your spending needs in retirement
 - [Retiree Portfolio Model](retiree-portfolio-model.md) | conceito | ~1538 | The Retiree Portfolio Model is a downloadable Excel spreadsheet created by a retiree for retirees
 - [Retirement calculators and spending](retirement-calculators-and-spending.md) | conceito | ~5478 | Retirement calculators and spending groups retirement calculators by the type(s) of retirement spending models they use
-- [Retirement draw-down priority](retirement-draw-down-priority.md) | conceito | ~7435 | You may have a choice about *where* to withdraw money from in retirement; for example, a taxable account, a 401(k), or an IRA. Knowing which assets to draw down...
+- [Retirement draw-down priority](retirement-draw-down-priority.md) | conceito | ~7434 | You may have a choice about *where* to withdraw money from in retirement; for example, a taxable account, a 401(k), or an IRA. Knowing which assets to draw down...
 - [Retirement policy statement](retirement-policy-statement.md) | conceito | ~4189 | A Retirement Policy Statement (RPS) is a document designed to clearly lay out your retirement plans, strategies, and the tools which will help you over the next 30 years
-- [Retirement risk](retirement-risk.md) | direto | ~3027 | There are many retirement risk factors to consider when retirement planning
+- [Retirement risk](retirement-risk.md) | direto | ~3022 | There are many retirement risk factors to consider when retirement planning
 - [Retirement spending](retirement-spending.md) | conceito | ~1191 | This article is the entry point for the Retirement spending topic
 - [Safe withdrawal rates](safe-withdrawal-rates.md) | conceito | ~5059 | A safe withdrawal rate (SWR) is the quantity of money, expressed as a percentage of the initial investment, which you can withdraw per year from a portfolio, for a...
-- [Surveys of retirement spending](surveys-of-retirement-spending.md) | direto | ~10063 | Surveys of retirement spending data describing typical retiree spending patterns are an important resource for the retirement planning process
+- [Surveys of retirement spending](surveys-of-retirement-spending.md) | direto | ~10058 | Surveys of retirement spending data describing typical retiree spending patterns are an important resource for the retirement planning process
 - [Systematic withdrawal](systematic-withdrawal.md) | direto | ~381 | Systematic withdrawal is a way to withdraw funds from an annuity account in specified amounts for a specified payment frequency
 - [Total portfolio allocation and withdrawal](total-portfolio-allocation-and-withdrawal.md) | direto | ~2415 | Total portfolio allocation and withdrawal (TPAW) is a free and open-source financial planning tool which uses the "total portfolio" approach to asset allocation and...
 - [Trinity study update](trinity-study-update.md) | conceito | ~3624 | The original Trinity Study authors have updated their results through 2009
-- [Variable annuity](variable-annuity.md) | conceito | ~6461 | A variable annuity (VA) is an insurance contract that delays payments of income (periodic or systematic withdrawals, or annuitized payouts) until the investor elects...
-- [Variable percentage withdrawal](variable-percentage-withdrawal.md) | direto | ~3713 | Variable percentage withdrawal (VPW) is a method which adapts portfolio withdrawal amounts to the retiree's retirement horizon, asset allocation, and portfolio...
-- [Withdrawal methods](withdrawal-methods.md) | conceito | ~5524 | When it comes time to start taking withdrawals from your retirement portfolio, there are several withdrawal methods you can use
+- [Variable annuity](variable-annuity.md) | conceito | ~6458 | A variable annuity (VA) is an insurance contract that delays payments of income (periodic or systematic withdrawals, or annuitized payouts) until the investor elects...
+- [Variable percentage withdrawal](variable-percentage-withdrawal.md) | direto | ~3709 | Variable percentage withdrawal (VPW) is a method which adapts portfolio withdrawal amounts to the retiree's retirement horizon, asset allocation, and portfolio...
+- [Withdrawal methods](withdrawal-methods.md) | conceito | ~5514 | When it comes time to start taking withdrawals from your retirement portfolio, there are several withdrawal methods you can use

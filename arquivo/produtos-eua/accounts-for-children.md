@@ -21,7 +21,7 @@ There are two distinct account types that parents could use: savings accounts, a
 
 The table below summarizes the key differences between a Joint Savings Account and a Custodial Savings account:
 
-**Savings account differences'''**
+**Savings account differences**
 
 | Feature | Joint account | Custodial account |
 |---|---|---|
@@ -35,7 +35,7 @@ Other features of the account, such as electronics fund transfer (EFT) access, m
 
 Custodial Savings accounts and Custodial Roth IRA accounts differ in many of the same ways as non-custodial savings accounts differ from Roth accounts. However, there are some additional differences that a parent needs to know about before choosing one account over the other.
 
-****Custodial account differences****
+**Custodial account differences**
 
 | Feature | Custodial savings account | Custodial Roth IRA account |
 |---|---|---|

@@ -1,4 +1,4 @@
-# wiki/renda-fixa: 50 artigos, ~212414 tokens
+# wiki/renda-fixa: 50 artigos, ~212340 tokens
 
 artigo | uso no Brasil | tokens | sobre o que é
 
@@ -7,9 +7,9 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Asset-backed securities](asset-backed-securities.md) | direto | ~3475 | Asset-backed securities (ABS) are financial securities backed by a loan, lease, or receivables against assets other than real estate and mortgage-backed securities
 - [Banker's acceptance](banker-s-acceptance.md) | direto | ~1163 | A Banker's acceptance (BA) is a short-term debt security created "when a time draft drawn on a bank, usually to finance the shipment or temporary storage of goods, is...
 - [Bloomberg US Aggregate Bond Index](bloomberg-us-aggregate-bond-index.md) | conceito | ~907 | The Bloomberg US Aggregate Bond Index (ticker: LBUSTRUU), formerly known as the Lehman Aggregate Bond Index and the Barclays US Aggregate Index, was created in 1986...
-- [Bond basics](bond-basics.md) | conceito | ~7198 | A bond is a debt investment
+- [Bond basics](bond-basics.md) | conceito | ~7195 | A bond is a debt investment
 - [Bond market indexing](bond-market-indexing.md) | direto | ~743 | Bond market indexing started in the early 1970s as a way to measure bond performance
-- [Bond pricing](bond-pricing.md) | direto | ~5779 | Bonds contain a number of different characteristics that depend on the issuer, priority, coupon rate, and redemption features
+- [Bond pricing](bond-pricing.md) | direto | ~5774 | Bonds contain a number of different characteristics that depend on the issuer, priority, coupon rate, and redemption features
 - [Bond yield](bond-yield.md) | direto | ~2512 | Bond yield shows how to calculate several common types of bond yield
 - [Bonds: advanced topics](bonds-advanced-topics.md) | direto | ~3017 | Bonds: advanced topics discusses topics that are intended for experienced investors
 - [Cash equivalent](cash-equivalent.md) | direto | ~298 | A cash equivalent is one of three main asset classes, the other two being stocks and bonds
@@ -43,7 +43,7 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Rolling ladders versus bond funds](rolling-ladders-versus-bond-funds.md) | conceito | ~8509 | The major factors in deciding between owning a bond fund versus individual bonds are: diversification, convenience, costs, and control over maturity
 - [SEC yield](sec-yield.md) | conceito | ~3834 | The SEC yield of a fund is a standardized calculation of the fund's yield; this allows investors to compare funds from different issuers
 - [Short-term](short-term.md) | direto | ~296 | Usually, short-term savings are invested in bank accounts, money market mutual funds, Treasury bills, and certain very-short-term bond funds and ETFs
-- [The 2008 money market crisis](the-2008-money-market-crisis.md) | direto | ~5478 | The 2008 financial crisis triggered a money market crisis that included the failure of the original and oldest U.S. money fund, the $62 billion Reserve Primary Fund,...
+- [The 2008 money market crisis](the-2008-money-market-crisis.md) | direto | ~5412 | The 2008 financial crisis triggered a money market crisis that included the failure of the original and oldest U.S. money fund, the $62 billion Reserve Primary Fund,...
 - [Treasury bill](treasury-bill.md) | conceito | ~1714 | In the U.S., Treasury bills (T-bills) are short term debt instruments issued and backed by the "full faith and credit" of the U.S. Treasury
 - [Treasury bond](treasury-bond.md) | conceito | ~655 | Treasury bonds and Treasury notes are two types of marketable United States Treasury securities
 - [Treasury Inflation Protected Security](treasury-inflation-protected-security.md) | conceito | ~6710 | Treasury Inflation-Protected Securities (TIPS) are one type of the notes and bonds issued by the U.S. Treasury

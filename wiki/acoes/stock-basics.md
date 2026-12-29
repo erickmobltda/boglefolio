@@ -125,7 +125,7 @@ Style boxes are based on the [Fama and French three-factor model](fama-and-frenc
 
 For equities (stocks and stock funds), securities are classified by [market capitalization](../fundos-e-etfs/market-capitalization.md) ("market cap") on the vertical axis, and value and growth factors on the horizontal axis.
 
-****Stock and stock fund style box****
+**Stock and stock fund style box**
 
 | | | | |
 |---|---|---|---|

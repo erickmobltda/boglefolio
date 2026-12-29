@@ -55,7 +55,7 @@ The methodology for the Consumer Expenditure (CE) Survey is described in chapter
 
 General data for retirement age spending can be gleaned from the CE survey Expenditure Tables which organize the data by age ranges.[^7] Key information from these tables for 2007 (pre-recession) and 2009 (late-recession) is summarized in the table below. Spending data for the "pre-retirement" age group 55-64 have been added for comparison. Spending in the sub-categories is shown as a percentage of the total.
 
-****Average Household Spending by Age Range****
+**Average Household Spending by Age Range**
 
 | | | | | | | |
 |---|---|---|---|---|---|---|
@@ -90,7 +90,7 @@ Key observations on spending for the average person in these age ranges are:
 
 The BLS also publishes "Cross-tabulated" tables.[^10] Using these it is possible to examine how spending patterns change according to retiree income.[^11] Although the CE Expenditure Tables separate retirees into two age groups (ages 65-74 and ages 75+), the cross tabulated tables lump together spending for all person 65 and over. The following table shows the spending data from the combined 2006-2007 (pre-recession) surveys.
 
-****Distribution of Household Spending (2006-2007) for Age 65+****
+**Distribution of Household Spending (2006-2007) for Age 65+**
 
 | | | | | | |
 |---|---|---|---|---|---|
@@ -172,7 +172,7 @@ To simplify their data analysis, Butrica *et.al*. subdivided the survey spending
 
 Using the 8 spending categories tabulated above, Butrica *et.al* performed a wide range of data analyses with the goal of identifying spending trends from pre-retirement through the later years of life. As shown in the following table, the spending data for the "Median Retiree" were grouped into three age ranges and were expressed as a percentage of total spending. The spending data were further subdivided by marital status, since this turned out to be a significant variable.
 
-****Median *Per Capita* Spending (2001) by Marital Status and Age****
+**Median *Per Capita* Spending (2001) by Marital Status and Age**
 
 | | | | | | | |
 |---|---|---|---|---|---|---|
@@ -229,7 +229,7 @@ A regression analysis of a subset of the HRS data for 2001, 2003 and 2005 that s
 
 The same survey data can be looked at from a different perspective by grouping them according to the absolute level of *per capita* spending. The following two tables show how retiree spending changes when moving from a very low spending sub-population (5^(th) – 15^(th) percentile range) to a very high spending sub-population (85^(th) – 95^(th) percentile range). The data for married and non-married persons are grouped into separate tables to highlight the differences between these groups. Note that the Total Spending row shows 2001 dollar amounts.
 
-****Distribution of *Per Capita* Spending (2001) for Married Adults Age 65+****
+**Distribution of *Per Capita* Spending (2001) for Married Adults Age 65+**
 
 | | | | | | |
 |---|---|---|---|---|---|
@@ -245,7 +245,7 @@ The same survey data can be looked at from a different perspective by grouping t
 | Gifts | 7% | 9% | 10% | 8% | 15% |
 | Other Durable | 2% | 3% | 4% | 13% | 14% |
 
-****Distribution of *Per Capita* Spending (2001) for Non-married Adults Age 65+****
+**Distribution of *Per Capita* Spending (2001) for Non-married Adults Age 65+**
 
 | | | | | | |
 |---|---|---|---|---|---|

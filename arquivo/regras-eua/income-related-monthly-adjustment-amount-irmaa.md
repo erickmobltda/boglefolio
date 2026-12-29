@@ -19,7 +19,7 @@ IRMAA affects about five million Medicare beneficiaries, around 10% of total. In
 
 For a given year, IRMAA surcharges are based on the Medicare recipient's [Modified Adjusted Gross Income (MAGI)](../produtos-eua/modified-adjusted-gross-income.md) *two years prior*. For example, IRMAA for 2024 Medicare premiums is based on MAGI in 2022. Medicare recipients will receive an initial IRMAA determination from the Social Security Administration (SSA)[^3] based on tax data automatically supplied to the SSA by the IRS, and a determination will be reissued each year if warranted by income. The brackets are adjusted for inflation each year (rounded to the nearest \$1,000). For joint filers, the bracket numbers are twice the bracket numbers for single filers (except for the top bracket which is 1.5 times the top single bracket). The IRMAA tiers for single, Married Filing Jointly (MFJ), and Married Filing Separately (MFS) Medicare recipients in 2024 are listed in Tables 1, 2, and 3 below. The single IRMAA tiers also apply to Head of Household and Qualified Widow(er) with Dependent Child.
 
-****Table 1. Single filer IRMAA tiers (2026)**[^4][^5]**
+**Table 1. Single filer IRMAA tiers (2026)[^4][^5]**
 
 | **Description** | **Lower 2026 MAGI** | **Upper 2026 MAGI** | **Part B monthly premium** | **Part D monthly premium *increase*** | **Marginal annual cost compared to next lower tier** | **Marginal tax rate for traversing entire tier** / **Up to higher tier** | **Marginal tax rate for traversing entire tier** / **Down to lower tier**'' |
 |---|---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@ For a given year, IRMAA surcharges are based on the Medicare recipient's [Modifi
 | 4th IRMAA tier | \$205,000 | \$500,000 | \$649.20 | \$83.30 | \$1,735.20 | 0.20% | 0.59% |
 | 5th IRMAA tier | \$500,000 | no limit | \$689.90 | \$91.00 | \$580.80 | N/A | undefined |
 
-****Table 2. Married Filing Jointly (MFJ) IRMAA tiers (2026)**[^4][^5]**
+**Table 2. Married Filing Jointly (MFJ) IRMAA tiers (2026)[^4][^5]**
 
 | **Description** | **Lower 2026 MAGI** | **Upper 2026 MAGI** | **Part B monthly premium** | **Part D monthly premium *increase*** | **Marginal annual cost compared to next lower tier** | **Marginal tax rate for traversing entire tier** / **Up to higher tier** | **Marginal tax rate for traversing entire tier** / **Down to lower tier**'' |
 |---|---|---|---|---|---|---|---|
@@ -41,7 +41,7 @@ For a given year, IRMAA surcharges are based on the Medicare recipient's [Modifi
 | 4th IRMAA tier | \$410,000 | \$750,000 | \$649.20 | \$83.30 | \$3,470.40 | 0.34% | 1.02% |
 | 5th IRMAA tier | \$750,000 | no limit | \$689.90 | \$91.00 | \$1,161.60 | N/A | undefined\|- |
 
-****Table 3. Married Filing Separately (MFS) IRMAA tiers (2026)**[^4][^5]**
+**Table 3. Married Filing Separately (MFS) IRMAA tiers (2026)[^4][^5]**
 
 | **Description** | **Lower 2026 MAGI** | **Upper 2026 MAGI** | **Part B monthly premium** | **Part D monthly premium *increase*** | **Marginal annual cost compared to next lower tier** | **Marginal tax rate for traversing entire tier** / **Up to higher tier** | **Marginal tax rate for traversing entire tier** / **Down to lower tier**'' |
 |---|---|---|---|---|---|---|---|

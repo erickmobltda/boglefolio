@@ -40,7 +40,7 @@ where
 
 The graph below shows the general idea. The slope of the line depends on the interest rate (i) and the number of payments (N).
 
-****Equate future prices to the present****
+**Equate future prices to the present**
 
 \|
 
@@ -50,7 +50,7 @@ The first important property of *present value* is that the higher the interest 
 
 The higher the interest rate, the less that you have to invest today to achieve the same value in the future.
 
-****Increasing the interest rate lowers the price.****
+**Increasing the interest rate lowers the price.**
 
 \|
 
@@ -60,7 +60,7 @@ The second important property of *present value* is that for a given interest ra
 
 Longer term investments have more time for the interest to accumulate, meaning that you need to invest fewer dollars.
 
-****The longer the investment time, the lower the price.****
+**The longer the investment time, the lower the price.**
 
 \|
 
@@ -97,7 +97,7 @@ A cash flow diagram is a graphical representation of the timing and direction of
 
 Vertical arrows depict the exchange of money in a problem. An arrow pointing up from the point in the time line when the transaction occurs represents money you receive is represented by; an arrow pointing down represents money you pay out.
 
-****Cash flow diagram****
+**Cash flow diagram**
 
 \|
 
@@ -143,13 +143,13 @@ When working with periodic payments, it is important to know whether the payment
 
 Calculations involving payments in advance give different results from calculations involving payments in arrears.
 
-****Cash flow diagram****
+**Cash flow diagram**
 
 \|
 
 ## Comparing interest rates
 
-****Compare the offered price to the present value.****
+**Compare the offered price to the present value.**
 
 \|
 
@@ -165,7 +165,7 @@ If the investor wants a 5.5% interest rate, is this a good investment?[^14][^15]
 
 The cash flow diagram looks like this:
 
-****Cash flow diagram****
+**Cash flow diagram**
 
 \|
 
@@ -193,7 +193,7 @@ An investing opportunity offers to pay \$100 per year for the next 5 years and a
 
 If the investor wants a 6.25% interest rate, is this a good investment?[^16][^15]
 
-****Cash flow diagram****
+**Cash flow diagram**
 
 \|
 
@@ -269,7 +269,7 @@ If you can get more than 4.7% for your investment now, take the \$15,000.
 
 ## Comparing interest rates and maturity dates
 
-****Compare with different interest rates and maturity dates.****
+**Compare with different interest rates and maturity dates.**
 
 \|
 

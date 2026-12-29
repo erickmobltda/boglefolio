@@ -82,7 +82,7 @@ Some amount of group life insurance is often "guaranteed issue" to eligible memb
 
 This worksheet assumes that both spouses are working and will continue to work if one partner dies prematurely. Replacing 100% of your after-tax income may be a good starting place. This should leave the survivor with the same standard of living. Some expenses go down when one partner dies but other expenses, such as childcare, usually go up.
 
-****Family Life Insurance Needs Analysis**[^2]**
+**Family Life Insurance Needs Analysis[^2]**
 
 | | | |
 |---|---|---|

@@ -81,25 +81,25 @@ The COLA (Cost-of-Living Adjustment) cell is a very important feature of the spr
 
 The COLA entry was designed to let you look into the future to see what will happen when the cost of living goes up, but it can also be used to give rough estimates of historical representations of the system. The Social Security Administration publishes a list of yearly Index Factors that can be used to convert historical dollars into today’s dollars. The index factor for 1983, the year that the first Social Security taxability amendment was passed, is 3.05. Using this Index Factor in reverse, a COLA factor of -67% can be used to change today’s dollars into 1983 dollars.
 
-****1983****
+**1983**
 
 \|
 
 Note how the orange income values are now 33% of today’s incomes. Also note that the adjusted orange Upper Middle Class gross income tick mark in 1983 is considerably less than the start of the 50% taxation point created in 1983 which is represented by the dotted green line.
 
-****1993****
+**1993**
 
 \|
 
 Ten years later when the 85% taxation bracket was added by the 1993 amendment the index factor was now 2.01, an inflationary increase of about 33% over the 1983 value, but since the \$25,000 taxability point for the 50% level did not change, an Upper Middle Class income was now close to making a portion of your Social Security benefit taxable.
 
-****2008****
+**2008**
 
 \|
 
 World War II ended in Europe on May 8, 1945 which caused the baby boom generation to start in 1946. Those born in 1946 reached their early Social Security retirement age of 62 in 2008. The index factor for 2008 was 1.12 making the COLA adjustment about -10%. The base \$63,000 Middle Class Income we are using is now well into the 85% taxability bracket and nearly into the hump.
 
-****2020****
+**2020**
 
 \|
 
@@ -115,7 +115,7 @@ This is a married couple who wants to have a \$100,000 after tax income during r
 
 Note that their tax hump is bigger because their Social Security is higher but the higher Social Security also pushed the start of their Tax Hump further down their gross income stream. Note also that their effective tax rate is considerably lower. A special note here: The \[Singles\] tab has a third line above the graph that is the sum of the two yellow lines. This is designed so the tab can be used to compare the What If situation for a single individual and also used by a non-married couple who is planning to share expenses during retirement.
 
-****Tax savings if they wait****
+**Tax savings if they wait**
 
 \|
 
@@ -135,7 +135,7 @@ A [Roth IRA](../regras-eua/roth-ira.md) account is an excellent source of non-ta
 - If you can convert the funds at 25% today to avoid the 27.75% marginal bracket in retirement, 15% at the 85% taxation level, your financial gain will be 2.75%.
 - If you can convert funds at 25% or 28% today to avoid the 46.25% or 55.5% marginal brackets in retirement your financial gains will be substantial.
 
-****Roth IRA Conversion****
+**Roth IRA Conversion**
 
 \|
 

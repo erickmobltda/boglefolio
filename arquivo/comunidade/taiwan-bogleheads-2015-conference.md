@@ -23,13 +23,9 @@ The conference announcement was made in a February 17, 2015 posting on the Green
 
 The conference included a pre-registration power point demonstration, the registration, five speaker presentations, coffee breaks, and a question and answer session. The conference room and registration desk are pictured below.
 
-<File:Taiwanconferenceroom.jpg%7CConference> room <File:Taiwanregistrationdesk.jpg%7CRegistration> desk
-
 ### Pre-registration and registration
 
 Before the meeting began, a powerpoint file of thirty slides was displayed. The slide presentation explored the history of [index funds](../../wiki/fundos-e-etfs/index-fund.md), the origin of [Vanguard](../produtos-eua/the-vanguard-group.md), and the pioneers of index investing-[John Bogle](../../wiki/referencia/john-bogle.md), Charles Ellis and Paul Samuelson.
-
-<File:Taiwanpowerpoint.jpg%7CPowerpoint> session <File:TaiwanBogleBrennan.jpg%7CPowerpoint> session
 
 ### The speakers
 
@@ -57,15 +53,11 @@ Mr. Xiao shared with the audience how to design a retirement portfolio. The main
 
 The third speaker was Mr. Chang. He has over twenty years of investing experience. At first, he used active funds. After learning the idea of indexing, he converted to the passive camp. He shared with the audience the transition of his thinking, and explained how to suppress the desire for above-market returns.
 
-<File:Firstspeaker.jpg%7CMr>. Chen addressing the conference. <File:Secondspeaker.jpg%7CMr>. Xiao speaking at the conference. <File:Thirdspeaker.jpg%7CMr>. Chang at the conference
-
 #### Vanguard representatives
 
 After the coffee break, the fourth speaker, Jackson Loi, Vanguard's Head of Institutional Business, Hong Kong and Taiwan, gave a speech about the “Vanguard Case for Indexing in Asia.” Mr. Jackson stated that the principles of indexing work in every market, Asian markets are no exception. Index funds are a powerful tool for investors everywhere. He explained the global operation of Vanguard, its burgeoning business and the massive assets gathered by index funds and ETFs in recent years.
 
 The fifth speaker was Brian Roberts, the Senior Products Manager of Portfolio Review Department at Vanguard. He talked about the disciplined approach Vanguard employs to evaluate active managers. Low-costs and a long-term perspective are principles that apply both to active and passive investing. Vanguard does a good job in managing these active assets.
-
-<File:MrJackson.jpg> \| Jackson Loi <File:Mr.Roberts.jpg> \|Brian Roberts
 
 ## Coffee breaks, gift signings, and Q&A session
 
@@ -75,13 +67,9 @@ The last session was a Q&A. Five speakers took questions from the audience.
 
 ### Gallery: coffee breaks and question and answers
 
-<File:Discusssionatcoffeebreak.jpg%7CCoffee> break <File:Deserts.jpg>\| Desserts‎ <File:Signingcards.jpg%7CSigning> cards <File:Questionsandanswers.jpg%7CQuestion> and answer session
-
 ### Gallery: memorabilia
 
 This year we distributed thermos bottles to each attendee. On the surface of the bottle is the inscription “In Indexing We Trust”, which we use as the slogan of this event.
-
-<File:Thermos.jpg%7CGift> thermos jug ‎ <File:Inscription.jpg%7CInscription>
 
 ## See also
 

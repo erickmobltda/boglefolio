@@ -125,7 +125,7 @@ Understand the tax consequences of holding each of your chosen investment assets
 
 Fill your *tax-advantaged* accounts with your least efficient funds. Exhaust these accounts before putting these funds into your taxable account; if you run out of room, consider more tax-efficient alternatives, such as a stock index fund rather than an active fund or a muni bond fund rather than a total-market bond fund. An example portfolio with three asset classes (a total market US stock market index fund; a total market international stock market index fund, and an intermediate taxable bond fund,) is shown below. *Note that in this scenario, we assume bond interest rates have a higher tax cost than stock investments.*
 
-****An example using three asset classes****
+**An example using three asset classes**
 
 \|
 
@@ -133,7 +133,7 @@ Fill your *tax-advantaged* accounts with your least efficient funds. Exhaust the
 
 It is sometimes possible to get tax credit for foreign taxes paid from international stock funds, but you lose this opportunity in tax-advantaged accounts. If all else is equal, the existence of the credit may make it advantageous to prioritize these funds in the taxable account. Whether the foreign tax credit is enough depends on factors such as the percentage of the fund's foreign source income component, the foreign tax rate, the percentage of the foreign dividends that are qualified, and your US marginal tax bracket.
 
-****(Example) Consider foreign tax credit****
+**(Example) Consider foreign tax credit**
 
 \|
 
@@ -141,7 +141,7 @@ It is sometimes possible to get tax credit for foreign taxes paid from internati
 
 If all else is equal (and it often is not, because you may have different options in your 401(k) and your Roth IRA), it is slightly better to have the fund with the highest expected return in your Roth account or HSA, because these accounts are free from Required Minimum Distributions (RMDs),[^7] are not counted as income for making Social Security taxable, and probably are less subject to the risk of changing tax rates.[^8]
 
-****(Example) High growth stock fund placement****
+**(Example) High growth stock fund placement**
 
 \|
 
@@ -149,7 +149,7 @@ If all else is equal (and it often is not, because you may have different option
 
 Tax-efficient funds are fine in any account. It is particularly easy to regularly [rebalance](../../wiki/alocacao/rebalancing.md) your stock/bond ratio if you have enough room in your tax-advantaged accounts to hold some of your tax-efficient stock fund, because the stocks and bonds can be exchanged without tax consequence. Rebalancing in a taxable account is often best done by investing new money so that you can avoid capital gains.
 
-****(Example) Tax efficient fund placement****
+**(Example) Tax efficient fund placement**
 
 \|
 

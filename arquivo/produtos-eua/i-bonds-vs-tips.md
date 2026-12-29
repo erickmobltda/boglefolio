@@ -13,7 +13,7 @@ categorias: ["asset allocation", "bonds"]
 
 **I Bonds vs TIPS** compares [I savings bonds](../regras-eua/i-savings-bonds.md) and [Treasury Inflation Protected Securities](../../wiki/renda-fixa/treasury-inflation-protected-security.md) (TIPS). Both instruments offer inflation protection. The Treasury Department has an excellent [comparison table](http://treasurydirect.gov/indiv/products/prod_tipsvsibonds.htm), shown below, but their language is difficult to understand. This article elaborates and explains the comparison in more detail.
 
-****Comparison of TIPS and Series I Savings Bonds**[^1]**
+**Comparison of TIPS and Series I Savings Bonds[^1]**
 
 | | TIPS | I-Bonds |
 |---|---|---|

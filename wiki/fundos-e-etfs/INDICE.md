@@ -1,4 +1,4 @@
-# wiki/fundos-e-etfs: 67 artigos, ~128005 tokens
+# wiki/fundos-e-etfs: 67 artigos, ~127972 tokens
 
 artigo | uso no Brasil | tokens | sobre o que é
 
@@ -9,12 +9,12 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Bid/ask spread](bid-ask-spread.md) | direto | ~505 | In a liquid market, such as those for stocks and bonds, there are many buyers and sellers willing to pay and accept different prices
 - [Block trade](block-trade.md) | direto | ~121 | A block trade is an order or trade submitted for sale or purchase of a large quantity of securities such as stocks or bonds
 - [Broker](broker.md) | conceito | ~2503 | A broker (also known as a stockbroker) is a regulated professional individual, usually associated with a brokerage firm or broker-dealer, who buys and sells...
-- [Closed-end funds](closed-end-funds.md) | conceito | ~4011 | Closed-end funds are registered investment companies
-- [Comparing investments](comparing-investments.md) | direto | ~7588 | Comparing investments shows you how to compare the *past performance* of two investments
+- [Closed-end funds](closed-end-funds.md) | conceito | ~4010 | Closed-end funds are registered investment companies
+- [Comparing investments](comparing-investments.md) | direto | ~7579 | Comparing investments shows you how to compare the *past performance* of two investments
 - [Cost matters hypothesis](cost-matters-hypothesis.md) | direto | ~379 | John Bogle coined the term cost matters hypothesis
 - [Cross trade](cross-trade.md) | direto | ~504 | Cross trades are permitted in very selective situations, such as when both the buyer and the seller are clients of the same asset manager
 - [Dividend weighted indices](dividend-weighted-indices.md) | conceito | ~918 | `(Figure, image not included: Dividend Weighted Index Strategy Box) `
-- [Effect of expenses on a portfolio](effect-of-expenses-on-a-portfolio.md) | direto | ~273 | This spreadsheet shows the effect of expenses on your portfolio value over time
+- [Effect of expenses on a portfolio](effect-of-expenses-on-a-portfolio.md) | direto | ~272 | This spreadsheet shows the effect of expenses on your portfolio value over time
 - [Equal weighted indices](equal-weighted-indices.md) | conceito | ~1274 | `(Figure, image not included: Equal Weight Index Index Strategy Box) `
 - [ETFs for Bogleheads](etfs-for-bogleheads.md) | conceito | ~4260 | Exchange-traded funds (ETFs) have become increasingly popular due to their low barrier to entry
 - [ETFs vs mutual funds](etfs-vs-mutual-funds.md) | conceito | ~3518 | Exchange-traded funds (ETFs) and mutual funds are two different investment products that you can use to hold a diversified portfolio of stocks, bonds or other assets
@@ -34,7 +34,7 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Interactive Brokers](interactive-brokers.md) | direto | ~2331 | Interactive Brokers (IBKR) is an online discount brokerage firm founded in 1993
 - [Investment adviser](investment-adviser.md) | conceito | ~3519 | Investment Advisers (IA) are people or firms who are paid to give advice on investing in securities such as stocks, bonds, mutual funds, or exchange-traded funds (ETFs)
 - [Investment management company](investment-management-company.md) | direto | ~348 | The SEC describes an Investment management company in the following way:
-- [Leveraged and inverse ETFs](leveraged-and-inverse-etfs.md) | direto | ~4668 | Leveraged and inverse ETFs (Exchange-traded funds) are ETF structures intended to provide returns that are positive or negative multiples of an equivalent ETF benchmark
+- [Leveraged and inverse ETFs](leveraged-and-inverse-etfs.md) | direto | ~4665 | Leveraged and inverse ETFs (Exchange-traded funds) are ETF structures intended to provide returns that are positive or negative multiples of an equivalent ETF benchmark
 - [Management fees and fund distributions](management-fees-and-fund-distributions.md) | conceito | ~1472 | This article describes the overall process for calculating fund management fees and distributions to shareholders
 - [Market capitalization](market-capitalization.md) | direto | ~523 | Market capitalization, also referred to as "market cap", is the total value of all outstanding shares of a publicly traded company multiplied by the stock price
 - [MSCI](msci.md) | direto | ~214 | MSCI Inc. (formerly Morgan Stanley Capital International and then MSCI Barra), is a US-based provider of stock market indexes and fixed income indexes
@@ -55,17 +55,17 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Prospectus](prospectus.md) | direto | ~456 | Mutual funds must provide a copy of the fund’s prospectus to shareholders after they purchase shares, but investors can – *and should* – request and read the fund’s...
 - [Purchase fee](purchase-fee.md) | conceito | ~1120 | A few Vanguard funds (and some non-Vanguard funds) which trade assets with high trading costs charge purchase fees
 - [Redemption fee](redemption-fee.md) | conceito | ~1153 | Some Vanguard funds (and non-Vanguard funds as well) charge redemption fees to discourage short-term trading or to compensate long-term holders for the expenses...
-- [Robo-adviser](robo-adviser.md) | conceito | ~5024 | A Robo-adviser is an online application that provides automated investment advice
+- [Robo-adviser](robo-adviser.md) | conceito | ~5023 | A Robo-adviser is an online application that provides automated investment advice
 - [S&P 500 index](s-and-p-500-index.md) | direto | ~338 | The S&P 500 index is a float-adjusted market cap weighted index of 500 U.S. stocks (actually, 504 stocks as of 2025)
 - [S&P Global Broad Market Index](s-and-p-global-broad-market-index.md) | direto | ~202 | The S&P Global Broad Market Index is a float-adjusted market cap weighted index, launched on December 31, 1992
-- [Securities lending](securities-lending.md) | direto | ~1558 | Securities lending is a transfer of securities (such as stocks or bonds) to a borrower, who gives the lender collateral (which can be shares, bonds or cash)
+- [Securities lending](securities-lending.md) | direto | ~1557 | Securities lending is a transfer of securities (such as stocks or bonds) to a borrower, who gives the lender collateral (which can be shares, bonds or cash)
 - [Social responsibility indices](social-responsibility-indices.md) | conceito | ~1355 | `(Figure, image not included: Social Responsibility Index strategy box) `
 - [SPIVA scorecards](spiva-scorecards.md) | direto | ~1053 | S&P Indices Versus Active (SPIVA®) are semiannual reports published by S&P Dow Jones Indices that compare the performance of active equity and fixed income mutual...
 - [SRI](sri.md) | direto | ~151 | SRI is an abbreviation for "Socially Responsible Investing." Socially responsible investing is an approach to investing that takes corporate responsibility and...
-- [Survivorship bias](survivorship-bias.md) | direto | ~3985 | Survivorship bias, also known as "survivor bias", is the tendency for mutual funds or hedge funds that have produced poor performance or low asset accumulations to be...
+- [Survivorship bias](survivorship-bias.md) | direto | ~3970 | Survivorship bias, also known as "survivor bias", is the tendency for mutual funds or hedge funds that have produced poor performance or low asset accumulations to be...
 - [Swing pricing](swing-pricing.md) | direto | ~658 | Swing pricing is the process of adjusting an open-end mutual fund’s net asset value (“NAV”) per share to pass on to purchasing or redeeming shareholders certain of...
 - [Synthetic ETF](synthetic-etf.md) | direto | ~1156 | A synthetic ETF is a fund that mimics the behavior of an exchange-traded fund (ETF) by using derivatives such as swaps
-- [Telltale chart](telltale-chart.md) | direto | ~1904 | The Telltale chart is a term popularized by John Bogle for a chart which compares the performance of one security to another
+- [Telltale chart](telltale-chart.md) | direto | ~1902 | The Telltale chart is a term popularized by John Bogle for a chart which compares the performance of one security to another
 - [Tracking error](tracking-error.md) | direto | ~821 | Tracking error is the difference between the behavior of an asset's price and its benchmark price
 - [Unit investment trusts](unit-investment-trusts.md) | conceito | ~2852 | A unit investment trust, commonly referred to as a "UIT," is one of three basic types of U.S. investment companies
 - [Why did my fund unexpectedly drop in value](why-did-my-fund-unexpectedly-drop-in-value.md) | conceito | ~1687 | Why did my fund unexpectedly drop in value? Posts asking why

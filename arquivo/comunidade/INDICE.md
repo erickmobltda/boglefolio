@@ -1,4 +1,4 @@
-# arquivo/comunidade: 50 artigos, ~119051 tokens
+# arquivo/comunidade: 50 artigos, ~118579 tokens
 
 Conteúdo arquivado: não aplicar a residente no Brasil.
 
@@ -27,24 +27,24 @@ Conteúdo arquivado: não aplicar a residente no Brasil.
 - [Cowles Commission](cowles-commission.md) | nao | ~707
 - [FAQ on The Bogleheads® Facebook page](faq-on-the-bogleheads-facebook-page.md) | nao | ~1467
 - [Gummy-stuff](gummy-stuff.md) | nao | ~270
-- [Household budget](household-budget.md) | nao | ~219
+- [Household budget](household-budget.md) | nao | ~218
 - [How to use Morningstar growth charts](how-to-use-morningstar-growth-charts.md) | nao | ~636
 - [Index to important posts on Morningstar](index-to-important-posts-on-morningstar.md) | nao | ~7497
 - [List of historical anniversaries](list-of-historical-anniversaries.md) | nao | ~7085
 - [List of John C. Bogle academic papers and articles](list-of-john-c-bogle-academic-papers-and-articles.md) | nao | ~1340
-- [List of John C. Bogle forum posts](list-of-john-c-bogle-forum-posts.md) | nao | ~1329
+- [List of John C. Bogle forum posts](list-of-john-c-bogle-forum-posts.md) | nao | ~1255
 - [List of John C. Bogle op-eds](list-of-john-c-bogle-op-eds.md) | nao | ~1181
 - [List of John C. Bogle speeches](list-of-john-c-bogle-speeches.md) | nao | ~10523
-- [Madsinger monthly reports](madsinger-monthly-reports.md) | nao | ~4128
+- [Madsinger monthly reports](madsinger-monthly-reports.md) | nao | ~4078
 - [Main Page](main-page.md) | nao | ~1447
 - [News and blogs](news-and-blogs.md) | nao | ~553
 - [Outline of academics](outline-of-academics.md) | nao | ~1302
 - [Posting FAQ for the Bogleheads® forum](posting-faq-for-the-bogleheads-forum.md) | nao | ~1900
 - [Posting images in the Bogleheads forum](posting-images-in-the-bogleheads-forum.md) | nao | ~2611
-- [Social Security tax impact calculator](social-security-tax-impact-calculator.md) | nao | ~4788
+- [Social Security tax impact calculator](social-security-tax-impact-calculator.md) | nao | ~4782
 - [SSRN blog](ssrn-blog.md) | nao | ~132
-- [Taiwan Bogleheads 2013 conference](taiwan-bogleheads-2013-conference.md) | nao | ~884
-- [Taiwan Bogleheads 2015 conference](taiwan-bogleheads-2015-conference.md) | nao | ~1962
+- [Taiwan Bogleheads 2013 conference](taiwan-bogleheads-2013-conference.md) | nao | ~724
+- [Taiwan Bogleheads 2015 conference](taiwan-bogleheads-2015-conference.md) | nao | ~1781
 - [The Finance Buff](the-finance-buff.md) | nao | ~504
 - [The White Coat Investor](the-white-coat-investor.md) | nao | ~935
 - [Ticker symbol lookup](ticker-symbol-lookup.md) | nao | ~685

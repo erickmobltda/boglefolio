@@ -71,8 +71,6 @@ So, a "three-fund portfolio" might consist of 42% Total Stock Market Index, 18% 
 
 Of course, you could use [ETFs](../fundos-e-etfs/exchange-traded-fund.md) rather than mutual funds. For example, you could use Total Stock Market ETF (VTI),[^1] Vanguard Total International Stock Index Fund (VXUS)[^2] for international, and Vanguard Total Bond Market ETF (BND).
 
-<File:8020threefund-150x150.png%7C64/16/20> allocation <File:6040threefund-150x150.png%7C48/12/40> allocation <File:Threefundequal.png%7C34/33/33> allocation <File:4060threefund-150x150.png%7C32/8/60> allocation <File:2080threefund-150x150.png%7C14/6/80> allocation
-
 #### Other than Vanguard, Boglehead-style
 
 The building blocks of Boglehead-style investing are low-[expense-ratio](../fundos-e-etfs/expense-ratios.md) [index](../fundos-e-etfs/indexing.md) mutual funds and/or [ETFs](../fundos-e-etfs/exchange-traded-fund.md). Vanguard fans would suggest that Vanguard has the best and most complete lineup of such funds, and that the most convenient place to hold Vanguard mutual funds is directly at Vanguard. As a result, the Bogleheads forum and Wiki tends to be Vanguard-oriented. But investing according to the [Boglehead philosophy](../filosofia/bogleheads-investment-philosophy.md) certainly does not require you to invest at Vanguard or use Vanguard products. Here are some suggestions on how to do it with other funds. (Refer to the associated wiki article for additional information.)

@@ -53,8 +53,6 @@ John Bogle died on January 16, 2019. The following topics on the Bogleheads® Fo
 
 ## Gallery of conference portraits
 
-StoweBogleDHII.jpg \| Diehards II BogleDHVI.jpg \| Diehards VI John Bogle at BH 9.jpg\| Bogleheads 9 John Bogle at BH11.jpg\| Bogleheads 11 John Bogle at BH13.jpg\| Bogleheads 13 John Bogle at BH14.jpg\| Bogleheads 14 John Bogle at BH15.jpg\| Bogleheads 15 John Bogle at BH16.jpg\| Bogleheads 16
-
 ## See also
 
 - [List of John C. Bogle books](../../wiki/referencia/list-of-john-c-bogle-books.md)

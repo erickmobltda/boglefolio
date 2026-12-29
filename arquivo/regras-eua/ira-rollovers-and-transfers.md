@@ -70,7 +70,7 @@ Rollovers have the following characteristics:
 
 This IRS chart summarizes which types of retirement plan distributions can be rolled over and the destinations to which they may be moved.
 
-****Rollover chart**[^5]**
+**Rollover chart[^5]**
 
 \|\
 :¹Roth IRAs include Roth IRAs that receive employer contributions from a SEP plan.\

@@ -35,7 +35,7 @@ The spreadsheet is relatively large. It may take a while to load, up to five min
 
 ## Screenshots
 
-****Screenshot****
+**Screenshot**
 
 ## Reserve
 

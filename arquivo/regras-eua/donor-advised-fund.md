@@ -52,7 +52,7 @@ It has been said that donating from a DAF "is basically as simple as online bill
 - [Vanguard Charitable](https://www.vanguardcharitable.org/) (Also see [this wiki page](vanguard-charitable-endowment-program.md))
 - [Daffy](https://www.daffy.org/) - A newer option with lower overall fees. Offers cryptocurrency portfolios.
 
-*****Comparison of Selected Donor-Advised Funds (Individual Accounts)*****
+***Comparison of Selected Donor-Advised Funds (Individual Accounts)***
 
 | | | | | | | |
 |---|---|---|---|---|---|---|

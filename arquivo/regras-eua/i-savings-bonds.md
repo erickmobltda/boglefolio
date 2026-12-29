@@ -232,8 +232,6 @@ Since I Bonds earn the full month's interest if you own them on the last day of 
 
 You may find the images below useful when it comes to recognizing a paper I Bond. These images could prove helpful to beneficiaries for identifying a deceased person's assets.
 
-<File:Ibond50.gif>\| \$50 Ibond (Helen Keller) <File:Ibond75.gif>\| \$75 Ibond (Dr. Hector P. Garcia) <File:Ibond100.gif>\| \$100 Ibond (Dr. Martin Luther King Jr.) <File:Ibond200.gif>\| \$200 Ibond (Chief Joseph) <File:Ibond500.gif>\| \$500 Ibond (Gen. George C. Marshall) <File:Ibond1000.gif>\| \$1000 Ibond (Albert Einstein) <File:Ibond5000.gif>\| \$5000 Ibond (Marian Anderson) <File:Ibond10k.gif>\| \$10000 Ibond (Spark M. Matsunaga)
-
 ## See also
 
 - [I Bonds vs TIPS](../produtos-eua/i-bonds-vs-tips.md)

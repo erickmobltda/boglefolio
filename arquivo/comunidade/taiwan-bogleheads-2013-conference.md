@@ -25,25 +25,17 @@ The third speaker was Mr. Liu. He works in the insurance business and builds his
 
 The conference was held on the third floor of a coffeehouse in Taipei.
 
-<File:Taiwanconference2.JPG> \| *Conference room* <File:Taiwanconference3.JPG> \|*Registration desk* <File:Taiwanconference4.JPG> \|*First floor*
-
 ### Conference speakers
 
 Three speakers addressed the assembled attendees.
-
-<File:Taiwanconference7.JPG>\| *Mr. Chen addressing index investing* <File:Taiwanconference8.JPG>\| *Mr. Xiao on retirement planning* <File:Taiwanconference9.JPG>\| *Mr. Lui discussing insurance*
 
 ### Conference sessions
 
 Each session provided for a question and answer period. There was also a coffee break.
 
-<File:Taiwanconference6.JPG>\| *Conference agenda* <File:Taiwanconference11.JPG>\| *Q&A session* <File:Taiwanconference10.JPG>\| *Refreshments*
-
 ### Memorabilia
 
 The conference attendees signed a card in honor of Mr. Bogle, and distributed buttons.
-
-<File:Taiwanconference12.JPG>\| *Card for Mr. Bogle* <File:Taiwanconference13.JPG>\| *Signed card* <File:Taiwanconference14.JPG>\| *Conference buttons*
 
 ## See also
 

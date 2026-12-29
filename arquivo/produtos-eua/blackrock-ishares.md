@@ -33,7 +33,7 @@ A timeline of the history of what is now BlackRock iShares:[^1][^2][^3][^4][^5]
 
 The extensive lineup of iShares ETFs allows investors to implement a wide variety of low cost indexed portfolios. In October 2012, iShares introduced a package of ten low expense ETFs (six existing funds plus four new issues) designed and marketed for investors to implement strategic asset allocations.[^6] In March 2021, iShares reduced the ER of its Morningstar style-box ETFs.[^7] The Core funds are shown in the figure below, with the lowest ER fund for each asset class listed in the table.
 
-****iShares Core Funds****
+**iShares Core Funds**
 
 | ETF | Ticker | Expense ratio | Inception | Fund link | Morningstar link |
 |---|---|---|---|---|---|

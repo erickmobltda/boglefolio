@@ -130,7 +130,7 @@ In addition Malta applies the following:
 
 Below is a list of countries which offer alternative tax regimes that may be beneficial to non-citizens.
 
-****Optimal Tax Locations****
+**Optimal Tax Locations**
 
 | Country | Features |
 |---|---|

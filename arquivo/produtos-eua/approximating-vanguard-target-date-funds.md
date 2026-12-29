@@ -151,7 +151,7 @@ The table below shows the complete list of fund choices and expense ratios:
 
 The following examples use an asset allocation of 60% / 40% stocks to bonds. By design, Vanguard allocates 28% of a target date fund's stock allocation to international stocks and allocates 20% of a portfolio's bond allocation to international bonds. The \[0682 Vanguard Target Retirement 2020 Fund (VTWNX)\] is the closest match and holds the following total market index funds:[^6]
 
-****Vanguard Target Retirement 2020 Fund (VTWNX), as of August 31, 2013****
+**Vanguard Target Retirement 2020 Fund (VTWNX), as of August 31, 2013**
 
 | | | | | |
 |---|---|---|---|---|
@@ -166,7 +166,7 @@ The last two columns show which funds are categorized as stocks or bonds. Asset 
 
 The following Google spreadsheet documents the scenarios below:
 
-****Approximating a Vanguard Target Date Fund****
+**Approximating a Vanguard Target Date Fund**
 
 *(Embedded table or spreadsheet: not included in the export, see the source.)*\
 *(Embedded table or spreadsheet: not included in the export, see the source.)*

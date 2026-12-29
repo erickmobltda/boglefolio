@@ -72,7 +72,7 @@ Firms that provide advisory services in the U.S. are typically registered as inv
 
 Like traditional investment advisers, robo-advisers are also required to file a Form ADV.[^5] Robo-advisers may also offer certain information about their advisory business on their websites or in communications with clients. Check the robo-adviser’s website regularly to see if there is any updated information.
 
-**Table 1. **Representative SEC Filing Information****
+**Table 1. Representative SEC Filing Information**
 
 | Robo-adviser | Website info | FINRA BrokerCheck®\* | SEC | Fees\*\* |
 |---|---|---|---|---|

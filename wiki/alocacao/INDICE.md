@@ -1,9 +1,9 @@
-# wiki/alocacao: 40 artigos, ~133400 tokens
+# wiki/alocacao: 40 artigos, ~133146 tokens
 
 artigo | uso no Brasil | tokens | sobre o que é
 
 - [Assessing risk tolerance](assessing-risk-tolerance.md) | direto | ~3959 | Assessing risk tolerance is a critical step in determining the appropriate trade off between the risk and expected return of a portfolio
-- [Asset allocation](asset-allocation.md) | conceito | ~8203 | Asset allocation means dividing an investment portfolio among different asset classes
+- [Asset allocation](asset-allocation.md) | conceito | ~8138 | Asset allocation means dividing an investment portfolio among different asset classes
 - [Asset allocation in multiple accounts](asset-allocation-in-multiple-accounts.md) | conceito | ~10651 | Asset allocation in multiple accounts is careful design of a portfolio that meets your asset allocation when considering all the accounts in the portfolio as a whole
 - [Asset class](asset-class.md) | direto | ~275 | An asset class is a group of securities that exhibit similar characteristics, behave similarly in the marketplace, and are subject to the same laws and regulations
 - [Asset Dedication](asset-dedication.md) | direto | ~1653 | Asset Dedication (full title: *Asset Dedication: How to Grow Wealthy with the Next Generation of Asset Allocation*) presents another version of the "multiple buckets...
@@ -16,11 +16,11 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Glide paths](glide-paths.md) | conceito | ~5021 | In investing, a glide path describes how a target date fund gradually changes its mix of investments over time
 - [Graham 75-25 rule](graham-75-25-rule.md) | direto | ~937 | `(Figure, image not included: Benjamin Graham (1984 - 1976)) `
 - [Historical and expected returns](historical-and-expected-returns.md) | conceito | ~2360 | Historical and expected returns provides historical market data as well as estimates of future market returns
-- [How to build a lazy portfolio](how-to-build-a-lazy-portfolio.md) | conceito | ~6327 | This article discusses how you can use the investment options in employer retirement plans to create a lazy portfolio
+- [How to build a lazy portfolio](how-to-build-a-lazy-portfolio.md) | conceito | ~6325 | This article discusses how you can use the investment options in employer retirement plans to create a lazy portfolio
 - [Investing with a medium-term timeline](investing-with-a-medium-term-timeline.md) | direto | ~2525 | Investing with a medium-term timeline has some specific challenges
 - [Investment risk management](investment-risk-management.md) | direto | ~1760 | Investment risk management discusses management of risk in a portfolio
 - [Lazy portfolios](lazy-portfolios.md) | conceito | ~5757 | Lazy portfolios are widely used by investors who want a simple, low-cost, and diversified investment plan
-- [Leverage](leverage.md) | direto | ~3006 | Leverage (sometimes referred to as gearing) is borrowing someone else's money to increase your returns
+- [Leverage](leverage.md) | direto | ~2992 | Leverage (sometimes referred to as gearing) is borrowing someone else's money to increase your returns
 - [Lump-sum investing](lump-sum-investing.md) | direto | ~1243 | Lump-sum investing looks at your options when you receive a windfall, such as an inheritance, bonus payment, or sale of a small business
 - [Matching strategy](matching-strategy.md) | conceito | ~1330 | Matching strategies help someone saving for retirement meet specific financial goals with a high level of certainty
 - [Outline of asset classes](outline-of-asset-classes.md) | direto | ~1798 | The three main asset classes are stocks, bonds, and cash
@@ -34,10 +34,10 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Slice and dice international](slice-and-dice-international.md) | conceito | ~917 | As an alternative to investing in a foreign total market fund, it is possible to slice and dice international allocations by holding separate regional funds: emerging...
 - [Systematic investing](systematic-investing.md) | conceito | ~1923 | Systematic investing is when investors make regular, equal payments into a mutual fund, trading account or retirement account, such as a 401(k)
 - [Tactical asset allocation](tactical-asset-allocation.md) | direto | ~691 | Tactical asset allocation is an active investment strategy that adjusts a portfolio's asset class weightings according to short term forecasts of expected returns
-- [Target date funds](target-date-funds.md) | conceito | ~6196 | Target date funds are all-in-one funds that automatically adjust the asset mix of stocks, bonds and cash according to a selected time frame
+- [Target date funds](target-date-funds.md) | conceito | ~6195 | Target date funds are all-in-one funds that automatically adjust the asset mix of stocks, bonds and cash according to a selected time frame
 - [Tax-adjusted asset allocation](tax-adjusted-asset-allocation.md) | conceito | ~3824 | If you have accounts with different tax treatment (taxable, traditional IRA or 401(k), Roth IRA or 401(k)), equal dollar amounts in those accounts have different...
-- [Three-fund portfolio](three-fund-portfolio.md) | conceito | ~7798 | A three-fund portfolio is a portfolio which uses only basic asset classes — usually a domestic stock "total market" index fund, an international stock "total market"...
-- [Two-fund portfolio](two-fund-portfolio.md) | conceito | ~1679 | Investors who want a simple asset allocation portfolio often use a two-fund portfolio
+- [Three-fund portfolio](three-fund-portfolio.md) | conceito | ~7732 | A three-fund portfolio is a portfolio which uses only basic asset classes — usually a domestic stock "total market" index fund, an international stock "total market"...
+- [Two-fund portfolio](two-fund-portfolio.md) | conceito | ~1573 | Investors who want a simple asset allocation portfolio often use a two-fund portfolio
 - [Value averaging](value-averaging.md) | direto | ~1787 | Value averaging uses a formula, shown below, to guide how much you invest into a given investment at a specific time
 - [Value tilting - stock](value-tilting-stock.md) | direto | ~2031 | Financial experts often recommend that investors should use index mutual funds to invest in entire markets, or, invest in funds that approximate the total market
 - [Vanguard four fund portfolio](vanguard-four-fund-portfolio.md) | conceito | ~825 | On February 6, 2013 Vanguard announced the creation of four fund portfolios by adding a strategic allocation of international hedged bonds to the firm's series of...

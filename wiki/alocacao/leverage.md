@@ -79,12 +79,12 @@ Leverage has not only magnified your gain from 10% to 20%, it magnified your los
 | Available cash | 10,000 | 5,000 | 5,000 |
 | Borrowed on margin | | 5,000 | 5,000 |
 | Total stock purchased | 10,000 | 10,000 | 10,000 |
-| Stock gain or loss | 1,000 | 1,000\|\|-1,000 | |
+| Stock gain or loss | 1,000 | 1,000 | -1,000 |
 | Sale price | 11,000 | 11,000 | 9,000 |
-| Margin repaid | 0\|\|-5,000\|\|-5,000 | | |
+| Margin repaid | 0 | -5,000 | -5,000 |
 | Remaining cash | 11,000 | 6,000 | 4,000 |
-| Profit or Loss | 1,000 | 1,000\|\|-1,000 | |
-| Profit or loss % | 10% | 20%\|\|-20% | |
+| Profit or Loss | 1,000 | 1,000 | -1,000 |
+| Profit or loss % | 10% | 20% | -20% |
 
 ### Cavorite refining corporation
 
@@ -111,11 +111,11 @@ However... Just before you sell, the supply of Cavorite unexpectedly disappears 
 | Total shares | 1,000 | 1,000 | 10,000 | 10,000 | 10,000 |
 | Sale price / share | 60 | 40 | 60 | 45 | 40 |
 | Total Sale | 60,000 | 40,000 | 600,000 | 450,000 | 400,000 |
-| Cash repaid to lender | 0 | 0\|\|-450,000\|\|-450,000\|\|-450,000 | | | |
-| Resulting cash | 60,000 | 40,000 | 150,000 | 0\|\|-50,000 | |
-| Net profit or loss | 10,000\|\|-10,000 | 100,000\|\|-50,000\|\|-100,000 | | | |
-| Stock change % | 20\|\|-20 | 20\|\|-10\|\|-20 | | | |
-| Net profit or loss % | 20\|\|-20 | 200\|\|-100\|\|-200 | | | |
+| Cash repaid to lender | 0 | 0 | -450,000 | -450,000 | -450,000 |
+| Resulting cash | 60,000 | 40,000 | 150,000 | 0 | -50,000 |
+| Net profit or loss | 10,000 | -10,000 | 100,000 | -50,000 | -100,000 |
+| Stock change % | 20 | -20 | 20 | -10 | -20 |
+| Net profit or loss % | 20 | -20 | 200 | -100 | -200 |
 
 As shown in this example, the effects of leverage can be dramatic. Without leverage, the losses experienced are limited to the amount of your investment. While a 20% drop is significant (2), it is still a much less significant impact than if leverage was used.
 

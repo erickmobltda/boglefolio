@@ -1,10 +1,10 @@
-# arquivo/outros-paises: 30 artigos, ~138862 tokens
+# arquivo/outros-paises: 30 artigos, ~138859 tokens
 
 Conteúdo arquivado: não aplicar a residente no Brasil.
 
-- [Canadian versions of lazy portfolios](canadian-versions-of-lazy-portfolios.md) | nao | ~2040
+- [Canadian versions of lazy portfolios](canadian-versions-of-lazy-portfolios.md) | nao | ~2038
 - [Cash equivalents for EU investors](cash-equivalents-for-eu-investors.md) | nao | ~7776
-- [EU non-habitual residence](eu-non-habitual-residence.md) | nao | ~3852
+- [EU non-habitual residence](eu-non-habitual-residence.md) | nao | ~3851
 - [FTSE UK indexes](ftse-uk-indexes.md) | nao | ~1036
 - [Investing from Australia](investing-from-australia.md) | nao | ~7009
 - [Investing from Belgium](investing-from-belgium.md) | nao | ~8208

@@ -19,8 +19,6 @@ categorias: ["alternate asset classes", "asset allocation"]
 
 Examples of popular bullion coins minted by the United States, Canada, and South Africa are illustrated below.
 
-<File:American-Gold-Eagle-.jpg%7C1> oz. American Gold Eagle[^1] <File:1oz-gold-maple-leaf> 3.png\|1 oz. Maple Leaf[^2] <File:1> oz kruggerand.jpg\|1 oz. Krugerrand[^3]
-
 ### Exchange traded funds
 
 - [SPDR Gold Shares (GLD)](http://www.spdrgoldshares.com/sites/us/prospectus/) (Company shares)
@@ -37,11 +35,11 @@ Gold Bullion and gold bullion ETFs are subject to the maximum 28% capital gains 
 
 ## Gold prices
 
-Before 1968, the price of gold was relatively stable, with few major fluctuations. From 1968-1978 fundamental changes were made to the global monetary system and gold's treatment in the United States, potentially changing gold's role as an asset class.[^4]
+Before 1968, the price of gold was relatively stable, with few major fluctuations. From 1968-1978 fundamental changes were made to the global monetary system and gold's treatment in the United States, potentially changing gold's role as an asset class.[^1]
 
-In 1968, the "gold pool" system, where central banks traded on the private market to control the price of gold, was ended, resulting in the price of gold diverging from the official price. The United States stopped allowing the convertibility of the dollar to gold in 1971 and officially ended it in 1973.[^4]
+In 1968, the "gold pool" system, where central banks traded on the private market to control the price of gold, was ended, resulting in the price of gold diverging from the official price. The United States stopped allowing the convertibility of the dollar to gold in 1971 and officially ended it in 1973.[^1]
 
-Gold was re-legalized for Americans to own and trade in 1975. In 1978, the official price of gold was finally removed. During and after these changes, the real price of gold has been highly volatile.[^4]
+Gold was re-legalized for Americans to own and trade in 1975. In 1978, the official price of gold was finally removed. During and after these changes, the real price of gold has been highly volatile.[^1]
 
 ## External links
 
@@ -63,10 +61,4 @@ Gold was re-legalized for Americans to own and trade in 1975. In 1978, the offic
 - James Ross McCown, and John R. Zimmerman, "[Analysis of the Investment Potential and Inflation-Hedging Ability of Precious Metals](https://ssrn.com/abstract=1002966)" (July 23, 2007). Available at SSRN.
 - Gary O'Callaghan, "[The Structure and Operation of the World Gold Market](https://ssrn.com/abstract=885158)" (December 1991). Available at SSRN.
 
-[^1]: [The United States Mint American Eagle Bullion Coins](http://www.usmint.gov/mint_programs/american_eagles/index.cfm?action=american_eagle_bullion)
-
-[^2]: [The Royal Canadian Mint Maple Leaf Bullion Coins](http://www.mint.ca/store/mint/about-the-mint/our-products-1200028)
-
-[^3]: [The South Africa Mint Kruggerrand Bullion Coins](http://www.samint.co.za/2011%20Coins/Krugerrand%20Series.aspx)
-
-[^4]: [Re: Suggestions for the Wiki](https://www.bogleheads.org/forum/viewtopic.php?p=4878884)
+[^1]: [Re: Suggestions for the Wiki](https://www.bogleheads.org/forum/viewtopic.php?p=4878884)

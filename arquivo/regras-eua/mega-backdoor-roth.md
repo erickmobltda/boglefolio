@@ -15,7 +15,7 @@ categorias: ["employer provided retirement plans", "pages requiring annual tax u
 
 It is possible to fund a [Roth account](https://www.bogleheads.org/wiki/Roth) far above normal contribution limits[^1][^2] through a strategy known informally as the **mega-backdoor Roth**. This process is available only through select [employer plans](401-k.md), and the rules for these plans may vary considerably from one company to another. As shown in the figure below, the strategy involves two steps:
 
-****Mega-backdoor Roth strategy****
+**Mega-backdoor Roth strategy**
 
 \|
 

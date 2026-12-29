@@ -25,7 +25,7 @@ Refer to the figure below. Someone who wants to sell a stock short first finds a
 
 While a stock is on loan, the lender invests the collateral and receives interest on this investment. Generally, the lender returns part of the interest to the borrower in the form of a negotiated rebate rate. Therefore, rather than fees, the primary cost to the borrower is the difference between the current market interest rate and the rebate rate the lender pays the borrower on the collateral.[^3]
 
-****Short sale loan structure****
+**Short sale loan structure**
 
 \|
 

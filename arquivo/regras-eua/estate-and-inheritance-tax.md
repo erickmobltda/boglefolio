@@ -35,12 +35,12 @@ In addition to assets included in a person's [net worth](../../wiki/filosofia/ne
 | US savings bonds | 100% | 50% | 100% | Proportionate interest |
 | Personal effects | 100% | \- | \- | \- |
 | Automobiles, boats, planes | 100% | 50% | 100% | Proportionate interest |
-| Monies owed to you | 100% | \- \|\|- | \- | |
+| Monies owed to you | 100% | \- | \- | \- |
 | Life insurance^(Note (d)) | 100% | \- | \- | \- |
 | Retirement accounts^(Note (e)) | 100% | \- | \- | \- |
 | Closely held business interests^(Note (f)) | 100% | \- | \- | \- |
 | Real estate | 100% | 50% | 100% | Proportionate interest |
-| Taxable lifetime gifts | 100% \|\|- | \- | \- | |
+| Taxable lifetime gifts | 100% | \- | \- | \- |
 | Note (a): Solely owned: If the account is in your sole name (including payable on death accounts) or in your Revocable Living Trust, the entire value is included. Note (b): Joint survivorship (with non-spouse): 100% of the value is included unless it can be proven that the other account owners made contributions to the account. Note (c): Investment Accounts - Including brokerage accounts and mutual funds. Note (d): Life Insurance: If you own the policy on your own life, 100% of the proceeds are included; if you own the policy on someone else's life, only the cash value is included. Life insurance owned by you and transferred into an Irrevocable Life Insurance Trust within 3 years of your date of death is included in your estate. Note (e): Retirement Account: includes Roth and Traditional IRAs; Simple and SEP IRAs; 401(k)s; 403(b)s and annuities; 100% of the value is included. Note (f): Closely Held Business Interests: includes sole proprietorships, partnerships, limited liability companies and stock held in closely held corporations. The value of your ownership interest is included. | | | | |
 
 ### 529 plan estate benefits
@@ -137,7 +137,7 @@ In most states with an estate tax, the exemption is **not** [portable](#Portabil
 
 The states imposing estate taxes are summarized in the tables below. Because estate and inheritance taxes are subject to frequent change, a link to each state's most relevant estate tax website is provided. Also included are links to a summary of each state's estate and inheritance tax, courtesy of the Nolo legal site. Note that there are nuances to how these taxes are applied, such as how the exact calculation is made, whether the exemption is portable between spouses, exclusions for certain types of property, and how states handle [gift tax](gift-tax.md).
 
-****State estate taxes****
+**State estate taxes**
 
 | State \[links\] | Exemption | Portable? | Tax rates | Comments |
 |---|---|---|---|---|
@@ -176,7 +176,7 @@ Although inheritance taxes are technically owed by the heir, not the estate, the
 
 Like state estate taxes, the details of state inheritance taxes vary by the state and can change frequently, so if you live in a state with an inheritance tax, consult that state's taxing authority for details. The table below summarizes states that currently assess an inheritance tax:
 
-****State inheritance taxes****
+**State inheritance taxes**
 
 | State \[links\] | Exemption | Tax rates | Comments |
 |---|---|---|---|

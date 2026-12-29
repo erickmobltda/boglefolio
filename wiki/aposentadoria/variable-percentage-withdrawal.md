@@ -66,7 +66,7 @@ A detailed illustration of how to use the *VPW Accumulation And Retirement Works
 
 (Note: Information about how percentages were calculated can be found in [VPW Table construction](https://www.bogleheads.org/forum/viewtopic.php?p=7471071).)
 
-****Variable Percentage Withdrawal Rates Based on Age and Asset Allocation****
+**Variable Percentage Withdrawal Rates Based on Age and Asset Allocation**
 
 | Age | Withdrawals | 30% Stocks 70% Bonds | 40% Stocks 60% Bonds | 50% Stocks 50% Bonds | 60% Stocks 40% Bonds | 70% Stocks 30% Bonds |
 |---|---|---|---|---|---|---|
@@ -194,11 +194,11 @@ The spreadsheet is developed using the open-source *LibreOffice Calc* software, 
 
 ## Screenshots
 
-****VPW Accumulation And Retirement Worksheet Screenshot 1****
+**VPW Accumulation And Retirement Worksheet Screenshot 1**
 
-****VPW Accumulation And Retirement Worksheet Screenshot 2****
+**VPW Accumulation And Retirement Worksheet Screenshot 2**
 
-****VPW Backtesting Spreadsheet Screenshot****
+**VPW Backtesting Spreadsheet Screenshot**
 
 ## Support
 

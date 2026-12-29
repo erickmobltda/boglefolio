@@ -160,10 +160,11 @@ def tabelas(s):
             continue
         if prof and x.startswith("|+"):
             atrib, sep, resto = x[2:].partition("|")
-            out.append("|+" + (resto if sep and ATRIB.match(atrib) else x[2:])); continue
+            out.append("|+" + (resto if sep and ATRIB.match(atrib) else x[2:]).replace("'''", "")); continue
         if prof and x[:1] in ("!", "|"):
             cab = x[0] == "!"
-            l = "|" + "||".join(celula(c, cab) for c in re.split(r"!!|\|\|" if cab else r"\|\|", x[1:]))
+            l = "|" + "||".join(" " + c if c[:1] in ("-", "+", "}") else c  # "||-5%" viraria nova linha da tabela
+                                for c in (celula(c, cab) for c in re.split(r"!!|\|\|" if cab else r"\|\|", x[1:])))
         out.append(l)
     return "\n".join(out)
 
@@ -178,7 +179,7 @@ def figura(m):
 
 
 def limpar(texto, titulo):
-    texto = re.sub(r"<!--.*?-->|<includeonly>.*?</includeonly>", "", texto, flags=re.S)
+    texto = re.sub(r"<!--.*?-->|<includeonly>.*?</includeonly>|<gallery\b.*?</gallery>", "", texto, flags=re.S | re.I)
     cod = mw.parse(texto)
     for _ in range(8):
         ts = [t for t in cod.filter_templates() if not any(p.value.filter_templates() for p in t.params)]

@@ -40,7 +40,7 @@ The following sample portfolios depict two different asset allocation plans. For
 
 The [three-fund portfolio](three-fund-portfolio.md) attempts to simplify the investing process by using three total market [index](../fundos-e-etfs/indexing.md) funds holding broadly diversified stock and bond investments. The portfolio is meant to be a buy-hold-and [rebalance](rebalancing.md) portfolio. The three asset classes required for this portfolio are listed below:[^2] (*Extended illustration in footnotes*).
 
-****Three-fund portfolio****
+**Three-fund portfolio**
 
 | Ranking by Percentage | Fund | Percentage |
 |---|---|---|
@@ -60,7 +60,7 @@ The [three-fund portfolio](three-fund-portfolio.md) attempts to simplify the inv
 
 The [Coffeehouse Portfolio](lazy-portfolios.md) is a ["slice and dice"](slice-and-dice.md) portfolio which uses seven index funds allocated in a 60% stocks / 40% bonds allocation. The portfolio is meant to be a buy-hold-and rebalance portfolio.[^3] (*Extended illustration in footnotes*).
 
-****Coffeehouse Portfolio target allocations****
+**Coffeehouse Portfolio target allocations**
 
 | Ranking by Percentage | Fund | Percentage |
 |---|---|---|

@@ -51,12 +51,12 @@ The first table below shows the returns of various stock/bond allocations from 2
 
 | | |
 |---|---|
-| 80% stock / 20% bond\|\|-34.35% | |
-| 70% stock / 30% bond\|\|-25.81% | |
-| 60% stock / 40% bond\|\|-19.99% | |
-| 50% stock / 50% bond\|\|-13.87% | |
-| 40% stock / 60% bond\|\|-7.46% | |
-| 30% stock / 70% bond\|\|-0.74% | |
+| 80% stock / 20% bond | -34.35% |
+| 70% stock / 30% bond | -25.81% |
+| 60% stock / 40% bond | -19.99% |
+| 50% stock / 50% bond | -13.87% |
+| 40% stock / 60% bond | -7.46% |
+| 30% stock / 70% bond | -0.74% |
 | 20% stock / 80% bond | +6.29% |
 
 **Projected 10 year Cumulative return after inflation stock return 8% yearly, bond return 4.5% yearly, inflation 3% yearly[^7]**
@@ -129,8 +129,6 @@ Strategic asset allocation strategies range from simple to complex. [Lazy portfo
 - A widely held portfolio among Bogleheads Forum members is the [three fund portfolio](https://www.bogleheads.org/wiki/three_fund_portfolio). This allocates investments among a U.S. Total market stock market portfolio; a Total International stock market portfolio, and a U.S Total bond market portfolio. Members frequently expand this portfolio to include a fourth asset class, [U.S. inflation-indexed bonds](../renda-fixa/treasury-inflation-protected-security.md).
 
 - Some strategic asset allocation funds add additional asset classes or sub-asset classes to the asset mix. For equity investments these additions can include [value stock](value-tilting-stock.md) funds, real estate funds ([U.S.](../alternativos/real-estate-investment-trust.md) and [international](../alternativos/international-reits.md)), [gold](../alternativos/gold.md), and [commodity](../alternativos/commodities.md) futures funds. Additional fixed income asset classes include [U.S high yield bond](../renda-fixa/high-yield-bonds.md) funds, international [developed market bond](../renda-fixa/developed-market-bonds.md) funds, and [emerging market bond](../renda-fixa/emerging-market-bonds.md) funds. Depending on your risk tolerance preferences or tax situation, you might restrict your bond market allocations to [U.S treasury bonds](../renda-fixa/treasury-bond.md) or investment grade [municipal bonds](../../arquivo/produtos-eua/municipal-bonds.md).
-
-<File:Lazy3.PNG%7CThree> fund portfolio <File:Core_Four_60_40.PNG%7CFerri> Core four portfolio <File:CoffeeHouse_Portfolio.PNG> \|Schultheis Coffeehouse portfolio <File:Armstrong_Ideal_Index_Portfolio.PNG%7CArmstrong> Ideal Index portfolio
 
 ## Funds that implement target asset allocations
 

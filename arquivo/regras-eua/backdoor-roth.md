@@ -19,7 +19,7 @@ If you have already made a Roth contribution but now realize your income is too 
 
 Shown in the figure below, you do the backdoor Roth as follows:
 
-****Backdoor Roth strategy****
+**Backdoor Roth strategy**
 
 \|
 
@@ -115,7 +115,7 @@ TF = 100 × ( ND / SB )
 
 The examples use graphics to illustrate the pro rata rule. This color key shows the tax status of the various portions of the money.
 
-****Color Key for the following examples****
+**Color Key for the following examples**
 
 \|
 
@@ -131,7 +131,7 @@ Ann has no traditional IRAs. She knows she will pay the same amount of tax on \$
   
 TF = 100 × \[6,000 / 6,000 \] which is 100%.
 
-****Example 1****
+**Example 1**
 
 \|
 
@@ -147,7 +147,7 @@ If she converts it all, she will pay taxes on 1% of the conversion amount (\$60)
 
 If she only converts the \$6,000, 99% of the \$6,000 basis (\$5,940) will go with the converted amount and 1% of the basis (\$60) will remain behind. So she would still need to pay taxes on the \$60 that was converted but was not tax-free. Next year, she can convert the remaining \$60 tax-free since it has a \$60 basis, assuming there is no growth meanwhile. To keep things simple, she decides to convert all of it now.
 
-****Example 1a****
+**Example 1a**
 
 \|
 
@@ -161,7 +161,7 @@ TF = 100 × \[6,000 / 5,940 \] which is 101%.
 
 Because the tax-free percentage cannot be more than 100%, it resets to 100%. If she converts it all, she will pay no taxes on the conversion. What happens with the remaining basis (\$60) is unclear. Leaving a dollar in the account and converting \$5,939 *might* make it more likely she will retain \$61 basis instead of losing \$60 basis. This will be useful if she has future growth (or a deductible contribution of at least \$61) in her traditional IRA because she will be able to convert \$61 of it tax-free. For more discussion, see [Is form 8606 TIRA basis lost after backdoor roth?](https://www.bogleheads.org/forum/viewtopic.php?p=1597605).
 
-****Example 1b****
+**Example 1b**
 
 \|
 
@@ -181,7 +181,7 @@ TF = 100 × \[6,000 / (32,000 + 0 + 28,000) \] = 100 × \[6,000 / 60,000 \] whic
 
 This makes 10% of his \$28,000 conversion (\$2,800) be tax free and \$25,200 (\$28,000 - \$2,800) will be taxed. It also leaves \$3,200 of his basis unused (\$6,000 - \$2,800).
 
-****Example 2a****
+**Example 2a**
 
 \|
 
@@ -197,7 +197,7 @@ This makes 24.21% of his \$4,800 withdrawal (\$1,162) and 24.21% of his \$27,200
 
 Note that the IRS is still holding the entire \$4,800 to apply to his tax liability although part of that withholding is not taxed (that is, \$1,162). That is just like the Roth holding the entire \$33,200 (\$27,200 + 6,000) even though some of it is not taxed (that is, \$8,038).
 
-****Example 2b****
+**Example 2b**
 
 \|
 
@@ -217,7 +217,7 @@ TF = 100 × \[5,000 / (10,000 + 0 + 10,000) \] = 100 × \[5,000 / 20,000 \] = wh
 
 This makes 25% of her \$10,000 conversion (\$2,500) be tax-free and \$7,500 (\$10,000 - \$2,500) will be taxed. It also leaves \$2,500 of her basis (\$5,000 - \$2,500) left for a future year.
 
-****Example 3a****
+**Example 3a**
 
 \|
 
@@ -231,7 +231,7 @@ TF = 100 × \[20,000 / (20,000 + 40,000 + 0) \] = 100 × \[20,000 / 60,000 \] = 
 
 This makes 33.33% of her \$40,000 withdrawal (\$13,333) be tax-free and \$26,667 (\$40,000 - \$13,333) will be taxed. It also leaves \$6,667 of her basis (\$20,000 - \$13,333) left for a future year.
 
-****Example 3b****
+**Example 3b**
 
 \|
 

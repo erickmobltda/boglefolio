@@ -11,7 +11,7 @@ categorias: ["google docs.spreadsheets"]
 
 This spreadsheet shows the effect of expenses on your portfolio value over time. Scroll right to see the charts.
 
-****Savings / withdrawals over time****
+**Savings / withdrawals over time**
 
 *(Embedded table or spreadsheet: not included in the export, see the source.)*
 

@@ -37,13 +37,13 @@ Telltale charts were originally used by John Bogle to illustrate his strong beli
 
 Here is a *growth chart* comparing US Total Stock Market (TSM), [US REITs](../alternativos/real-estate-investment-trust.md), Total-International, and US Total-Bonds (TBM) from 1972 to 2016, using historical total returns from Vanguard funds and corresponding indices. The investments start with an initial value of \$100. Note that the vertical scale uses a log scale, which is more appropriate for displaying absolute (growing on average) performance.
 
-****Figure 1. Growth Chart Comparison of Several Funds****
+**Figure 1. Growth Chart Comparison of Several Funds**
 
 We can clearly see that REITs overall performance was impressive, while TBM and International lagged, and that TBM displayed a steady (albeit lackluster) growth. This might lead a casual observer to jump to conclusions, though.
 
 Here is the same information, but using a telltale chart with the US Total Stock Market (TSM) as a benchmark (baseline). This chart displays US Real Estate Investment Trusts (REITs), Total-International (ex-US), and US Total-Bonds (TBM) from 1972 to 2016, using the same returns as for the growth chart. Note that the vertical scale uses a linear scale, not logarithmic, which is more appropriate for displaying relative performance.
 
-****Figure 2. Telltale Chart - Comparison to the US Total Stock Market****
+**Figure 2. Telltale Chart - Comparison to the US Total Stock Market**
 
 First, let's get acquainted with the mechanics of a telltale chart.
 

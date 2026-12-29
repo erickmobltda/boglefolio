@@ -23,7 +23,7 @@ The advantage of this method is that your withdrawals are predictable and consta
 
 You might prefer this method if you have relatively high fixed expenses, and you want the predictability of a constant 'paycheck.'
 
-****Figure 1: Graph of constant-dollar yearly withdrawals and remaining portfolio value.****
+**Figure 1: Graph of constant-dollar yearly withdrawals and remaining portfolio value.**
 
 ## Constant-percentage
 
@@ -33,7 +33,7 @@ Annual withdrawals are not automatically increased for inflation; instead, this 
 
 The advantage of this method is its simplicity - just multiply your portfolio balance each year by your withdrawal percentage. Your portfolio still might decrease in value, depending on market conditions and the rate of withdrawal you choose, but you will never run out of money. The disadvantage is your withdrawal amounts will always fluctuate with your portfolio’s value. You'll have to spend less in years when your portfolio value drops, and unless portfolio returns are good, you may not have enough in later years to keep up with inflation. You might prefer this method if you have lower fixed expenses - that is, year-to-year flexibility in spending.
 
-****Figure 2: Graph of constant-percentage yearly withdrawals and remaining portfolio value.****
+**Figure 2: Graph of constant-percentage yearly withdrawals and remaining portfolio value.**
 
 ## Variable-percentage
 
@@ -43,7 +43,7 @@ The [Variable percentage withdrawal](variable-percentage-withdrawal.md) spreadsh
 
 The advantage of this method is its ability to let you spend most of your portfolio, but with the assurance of never running out of money before the end of the selected depletion period. It is also very simple to use: just multiply your portfolio balance each year by that year's withdrawal percentage. The disadvantage is your withdrawal amounts will always fluctuate with your portfolio’s value. You'll have to spend less in years when your portfolio value drops. But, as you are spending an increasing percentage of your portfolio each year, you'll have more than if you had selected a constant-percentage withdrawal. You might prefer this method if you have year-to-year flexibility in spending, and you have no bequest motives.
 
-****Figure 3. Graph of variable-percentage yearly withdrawals and remaining portfolio value.****
+**Figure 3. Graph of variable-percentage yearly withdrawals and remaining portfolio value.**
 
 ## Spend only the dividends
 
@@ -51,7 +51,7 @@ If you wish to keep your principal investment amount intact, you might consider 
 
 The advantage is clear, but like the constant percentage method, it may result in fluctuating income amounts as dividend and interest income rates for your investments change. Also, while having a large bond percentage will increase your interest income with this method, having too few growth investments exposes you to the risk of not keeping up with inflation over the long term. You might prefer this method if your expenses are small in relation to your portfolio size, and if you wish to leave a large amount to your heirs.
 
-****Figure 4. Graph of dividends-only yearly withdrawals and remaining portfolio value.****
+**Figure 4. Graph of dividends-only yearly withdrawals and remaining portfolio value.**
 
 ## Asset allocation during withdrawal
 
@@ -65,7 +65,7 @@ Let’s look at how changing your allocation each year would work, and particula
 
 Look at the Figure 5 below and compare it to the first constant-dollar graph, Figure 1 above. You can see the effect from changing the stock/bond allocation each year to be equal to the person's age. The graph shows this change for ages 55-90.
 
-****Figure 5: Graph of constant-dollar yearly withdrawals and remaining portfolio value. Bond percentage adjusted each year to equal age.****
+**Figure 5: Graph of constant-dollar yearly withdrawals and remaining portfolio value. Bond percentage adjusted each year to equal age.**
 
 Again, the advantage is that your withdrawals are predictable and constant in real dollar terms - always equal to your first withdrawal, and then adjusted each year for inflation. But a new disadvantage is that your overall portfolio value will decline at a faster rate, especially during the later years. The reason is because each year you are increasing your withdrawals at the same time you are reducing the growth part of the portfolio - stocks. Therefore, you have to use a greater portion of your principal in the later years to keep up with inflation. On average, the more in bonds you hold each year the lower will be your overall returns. If you do not intend to leave a lot on the table for your heirs and you would rather not deal with market volatility in your final years, this might be a good approach.
 
@@ -75,7 +75,7 @@ Next, let’s use the same age-in-bonds approach just demonstrated for the Const
 
 Look at the Figure 6 below and compare it to the first constant-percentage graph, Figure 2 above. You can see the effect from changing the stock/bond allocation each year to be equal to the person's age. The graph shows this change for ages 55-90.
 
-****Figure 6: Graph of constant-percentage yearly withdrawals and remaining portfolio value. Bond percentage adjusted each year to equal age.****
+**Figure 6: Graph of constant-percentage yearly withdrawals and remaining portfolio value. Bond percentage adjusted each year to equal age.**
 
 Again, your annual withdrawals aren't automatically increased for inflation; instead, this method counts on long-term portfolio growth to take care of inflation. Since the portfolio allocation becomes more conservative each year, its growth in total value will be less since you have a higher bond allocation each year based on age. However, the year-to-year portfolio withdrawal differences are also minimized because the increased bond allocation improved the stability of returns. Look at the down market of 2000-2002. In this chart example, the person was older and had a larger allocation to bonds. When you combine Constant-Percentage with age-in-bonds, changes in your annual withdrawal amounts are more smoothed than if you use Constant-Percentage alone.
 
@@ -103,7 +103,7 @@ Alternative: Smooth fluctuations by having yearly withdrawals be an average of 7
 
 Using this particular example alternative withdrawal method, 7½ years worth of withdrawals are held in bonds, the rest of the portfolio in stocks. Refer to Figure 6. As an example, to match up initial withdrawals and initial portfolio allocations with the graphs relating to the other methods, we will start with a \$1,000,000 portfolio. The initial allocation being 70% stocks and 30% bonds. The initial yearly withdrawal being \$40,000 (or 4% of initial portfolio value). The 30% in bonds would equate to \$300,000 of the portfolio, which would be 7½ years worth of withdrawals, assuming \$40,000 being withdrawn each year (\$300,000 divided by \$40,000 = 7½).
 
-****Figure 7: Graph of the alternative combination method Galeno Strategy yearly withdrawals and remaining portfolio value.****
+**Figure 7: Graph of the alternative combination method Galeno Strategy yearly withdrawals and remaining portfolio value.**
 
 In subsequent years, 6% of the stock allocation of the remaining portfolio is sold and moved to the bond allocation. This is done each and every year, and will result in a differing amount being moved each year depending on stock market performance. This is the part of the method that is an alternative to the constant-dollar method not taking into fluctuating account value.
 
@@ -117,11 +117,11 @@ As mentioned above in the [asset allocation during withdrawal](#Asset_allocation
 
 Figure 8 below shows a graph comparing the *(100-age)* stock allocation and the *Log(100-age)-1* glide-path allocation. The blue (100-age) line is linear, changing the allocation by 1% each year. The glide-path allocation changes more slowly in the earlier years, presumably allowing for more portfolio growth during the accumulation years, and then turns quicker towards a more conservative allocation during the retirement years, eventually becoming more conservative and following a 100% bond allocation for age 90 and later.
 
-****Figure 8: Graph of the standard *(100-age)* stock allocation versus a glide-path *Log(100-age)-1* stock allocation.****
+**Figure 8: Graph of the standard *(100-age)* stock allocation versus a glide-path *Log(100-age)-1* stock allocation.**
 
 As with the similar *bonds equal age* method in Figure 5 [above](#Constant-percentage_(age_in_bonds), following a glide-path stock/bond allocation allows the overall portfolio to become more conservative each year. The results, shown in Figure 9 below, are similar to the bonds equal age method, but in the time-period shown in the graph, the slower transition to bonds allowed the overall portfolio to grow a bit more, resulting in slightly more money being withdrawn from the portfolio, while retaining a similar volatility.
 
-****Figure 9: Graph of constant-percentage yearly withdrawals and remaining portfolio value. Stock percentage decreased each year according to a *Log(100-age)-1* glide-path.****
+**Figure 9: Graph of constant-percentage yearly withdrawals and remaining portfolio value. Stock percentage decreased each year according to a *Log(100-age)-1* glide-path.**
 
 ### 1/N withdrawal amounts
 
@@ -133,7 +133,7 @@ A 1/N withdrawal method is similar to this. 'N' being equal to the number of yea
 
 The N number is readjusted each year, meaning that for a portfolio that you wish to draw from for 20 years would allow a 1/20th of the total portfolio value to be withdrawn the first year, 1/19th the second, and so on. Figure 9 shows a graph of withdrawals over a 37-year period that is the same as shown in the other graphs in this article. One big difference you may notice in this graph is that while the amounts withdrawn are similar to other methods in the early years, the amounts grow rapidly and huge as time goes on. This is because with a known expiration date of the portfolio, larger and larger percentages are withdrawn. In order to keep the same Y-axis size as the other graphs in this article, Figure 9 also shows yearly withdrawals only up to \$400,000, but in actuality, over the time period in Figure 9, the last eight years all allowed for withdrawals over \$400,000, and, in fact, ended in the last year with a withdrawal amount of nearly \$600,000, clearly the highest of any method, albeit at the expense of leaving no remaining portfolio.
 
-****Figure 10: Graph of *1/N* of portfolio value yearly withdrawals and remaining portfolio value. Stock percentage decreased each year according to a *Log(100-age)-1* glide-path.****
+**Figure 10: Graph of *1/N* of portfolio value yearly withdrawals and remaining portfolio value. Stock percentage decreased each year according to a *Log(100-age)-1* glide-path.**
 
 Now you may have noticed in the last paragraph the one potential monkey-wrench in a 1/N withdrawal method - the N number (i.e. how long you will live) can't be forecast with perfect accuracy. It's all well and good to plan on needing to withdraw from your portfolio for 27 years, but if you spend it all down in that time and then happen to live 28 years, that's certainly going to be a problem! This problem can be solved by considering the 1/N withdrawal amount to be a maximum for the particular year, as in "I can withdraw *up to* 1/N this year". Since the withdrawal amounts using this method, or any similar method which uses up the portfolio, can become so large, it is quite easy to spend less than the full amount, thus preserving a portion of the portfolio for potential years beyond 'N'. So while this method, like the others, still involves making some assumptions about the future, it can result in your being able to withdraw much more from your portfolio during retirement, as long as you don't plan on leaving a large legacy.
 

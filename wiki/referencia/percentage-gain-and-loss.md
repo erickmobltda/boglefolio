@@ -28,7 +28,7 @@ The impact of percentage changes on the value of a \$1,000 investment is listed 
 
 | If the value changes by''' / Percent | If the value changes by''' / Gain or loss | If the value changes by''' / New value | Getting back to the initial value requires a / Change of | Getting back to the initial value requires a / Gain or loss |
 |---|---|---|---|---|
-| -100% | Loss | \$0.00 \|\|-\|\|- | | |
+| -100% | Loss | \$0.00 | \- | \- |
 | -90% | Loss | \$100.00 | 900% | Gain |
 | -80% | Loss | \$200.00 | 400% | Gain |
 | -70% | Loss | \$300.00 | 233% | Gain |
@@ -39,16 +39,16 @@ The impact of percentage changes on the value of a \$1,000 investment is listed 
 | -20% | Loss | \$800.00 | 25% | Gain |
 | -10% | Loss | \$900.00 | 11% | Gain |
 | 0% | No change | \$1,000.00 | 0% | No change |
-| 10% | Gain | \$1,100.00 \|\|-9% | Loss | |
-| 20% | Gain | \$1,200.00 \|\|-17% | Loss | |
-| 30% | Gain | \$1,300.00 \|\|-23% | Loss | |
-| 40% | Gain | \$1,400.00 \|\|-29% | Loss | |
-| 50% | Gain | \$1,500.00 \|\|-33% | Loss | |
-| 60% | Gain | \$1,600.00 \|\|-38% | Loss | |
-| 70% | Gain | \$1,700.00 \|\|-41% | Loss | |
-| 80% | Gain | \$1,800.00 \|\|-44% | Loss | |
-| 90% | Gain | \$1,900.00 \|\|-47% | Loss | |
-| 100% | Gain | \$2,000.00 \|\|-50% | Loss | |
+| 10% | Gain | \$1,100.00 | -9% | Loss |
+| 20% | Gain | \$1,200.00 | -17% | Loss |
+| 30% | Gain | \$1,300.00 | -23% | Loss |
+| 40% | Gain | \$1,400.00 | -29% | Loss |
+| 50% | Gain | \$1,500.00 | -33% | Loss |
+| 60% | Gain | \$1,600.00 | -38% | Loss |
+| 70% | Gain | \$1,700.00 | -41% | Loss |
+| 80% | Gain | \$1,800.00 | -44% | Loss |
+| 90% | Gain | \$1,900.00 | -47% | Loss |
+| 100% | Gain | \$2,000.00 | -50% | Loss |
 
 - With a loss of 10%, you need a gain of about 11% to recover. (A market correction)[^1]
 - With a loss of 20%, you need a gain of 25% to recover. (A bear market)
@@ -59,7 +59,7 @@ The impact of percentage changes on the value of a \$1,000 investment is listed 
 
 Here is the same equation shown as a graph. Showing gains and losses in percentages alone does not need the actual value of the investment.
 
-****Figure 1. Percentage gain and loss****
+**Figure 1. Percentage gain and loss**
 
 \|
 

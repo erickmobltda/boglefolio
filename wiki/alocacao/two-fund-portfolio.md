@@ -26,8 +26,6 @@ You can adjust Rick Ferri's two-fund portfolio to reflect any stock/bond allocat
 
 **Global two-fund portfolio allocations**
 
-<File:80> 20.png\|80/20 allocation <File:60> 40.png\|60/40 allocation <File:40> 60.png\|40/60 allocation <File:20> 80.png\|20/80 allocation
-
 ## US-only two-fund portfolios
 
 Both [John Bogle](../referencia/john-bogle.md) and Warren Buffett have recommended portfolios for investors who want to invest in US domestic stocks and bonds.
@@ -37,8 +35,6 @@ Both [John Bogle](../referencia/john-bogle.md) and Warren Buffett have recommend
 [John Bogle](../referencia/john-bogle.md) has often suggested that an investor can use one total US stock market index fund and one total US bond index fund.[^1] He has also suggested that an intermediate-term bond index fund, or a low-cost intermediate municipal bond fund can be used for fixed income allocations. You can allocate the portfolio in various stock/bond allocations, as shown in the charts below.
 
 **John Bogle's two-fund portfolio allocations**
-
-<File:80> 20 Bogle two-fund portfolio.png\|John Bogle 80/20 allocation <File:60> 40 Bogle two-fund portfolio.png\|John Bogle 60/40 allocation <File:40> 60 Bogle two-fund portfolio.png\|John Bogle 40/60 allocation <File:20> 80 Bogle two-fund portfolio.png\|John Bogle 20/80 allocation
 
 ### Warren Buffett's two-fund portfolio
 

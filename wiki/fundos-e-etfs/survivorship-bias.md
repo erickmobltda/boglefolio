@@ -30,7 +30,7 @@ The following table, reproduced from the paper, shows survivorship bias results 
 | 1-index alpha | 0.3199 | 0.0274 |
 | 3-index alpha | 0.9069 | 0.7336 |
 | Raw Return | 1.8430 | 2.2817 |
-| Raw Return minus S&P | 0.3908\|\|-0.4190 | |
+| Raw Return minus S&P | 0.3908 | -0.4190 |
 | Panel B. Follow the money approach | Common stock at beginning | Common stock throughout |
 | 1-index alpha | 0.7344 | 0.6802 |
 | 3-index alpha | 0.7716 | 0.7055 |
@@ -55,13 +55,13 @@ A Savant Capital Management Zero Alpha Group study examining Morningstar mutual 
 
 | Asset class | Value | Blend | Growth |
 |---|---|---|---|
-| US Large\|\|-1.00%\|\|-1.90%\|\|-0.06% | | | |
-| US Mid\|\|-2.00%\|\|-2.40%\|\|-1.40% | | | |
-| US Large\|\|-1.10% | 0.40%\|\|-1.50% | | |
-| Foreign | \|\|-2.00% | | |
-| Europe | \|\|-2.90% | | |
-| Diversified Pacific | \|\|-2.40% | | |
-| Emerging Market | \|\|-1.00% | | |
+| US Large | -1.00% | -1.90% | -0.06% |
+| US Mid | -2.00% | -2.40% | -1.40% |
+| US Large | -1.10% | 0.40% | -1.50% |
+| Foreign | | -2.00% | |
+| Europe | | -2.90% | |
+| Diversified Pacific | | -2.40% | |
+| Emerging Market | | -1.00% | |
 
 The following table reports the study findings of survivorship bias for Morningstar bond mutual fund returns data over the period 1995-2004.
 
@@ -69,12 +69,12 @@ The following table reports the study findings of survivorship bias for Mornings
 
 | Asset class | Index | Survivorship bias |
 |---|---|---|
-| US Treasury Long | Lehman Brothers Long Treasury\|\|-0.70% | |
-| US Treasury Intermediate | Lehman Brothers Intermediate Treasury\|\|-0.20% | |
-| US Treasury Short | Lehman Brothers 1 -3 Year Government\|\|-0.20% | |
-| Muni National Long | Lehman Brothers Municipal 15 Year\|\|-0.20% | |
-| Muni National Intermediate | Lehman Brothers Municipal 7 Year\|\|-0.20% | |
-| Muni National Short | Lehman Brothers Municipal 3 Year\|\|-0.10% | |
+| US Treasury Long | Lehman Brothers Long Treasury | -0.70% |
+| US Treasury Intermediate | Lehman Brothers Intermediate Treasury | -0.20% |
+| US Treasury Short | Lehman Brothers 1 -3 Year Government | -0.20% |
+| Muni National Long | Lehman Brothers Municipal 15 Year | -0.20% |
+| Muni National Intermediate | Lehman Brothers Municipal 7 Year | -0.20% |
+| Muni National Short | Lehman Brothers Municipal 3 Year | -0.10% |
 
 In 2007, Morningstar revised its methodology to remove the effects of survivorship bias on mutual funds.[^7]
 

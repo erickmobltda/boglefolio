@@ -72,7 +72,7 @@ Since **I** is in the denominator of the bond price equation, increasing **I** w
 
 As yields change in the marketplace, the only variable that can compensate for these changes is *price* (sum of PV).[^5] This why bond charts show price and yield- they are the only 2 variables that are not set by the bond. Change one and the other follows.
 
-****Bond price/yield relationship****
+**Bond price/yield relationship**
 
 \|
 
@@ -82,7 +82,7 @@ Notice how the price of a bond follows the basic property of *present value* - a
 
 As shown below, when the required yield is equal to the coupon rate, the price of the bond is equal to the par value. In this case, a 20-year, \$1,000 par value, 9% coupon bond has a price of \$1,000 when the required yield is 9%.[^8]
 
-****Premium / discount price regions****
+**Premium / discount price regions**
 
 \|
 
@@ -119,13 +119,13 @@ The path of a bond over time (required yield does not change) is one of three fu
 
 For example, the price over time of a 20-year, 9% coupon rate, \$1,000 par value bond:
 
-****Bond price over time (required yield does not change)****
+**Bond price over time (required yield does not change)**
 
 \|
 
 Note that, while this graph shows the path through time as a smooth line, the path of a coupon-paying bond appears more sawtooth-shaped, as accrued interest builds until a coupon payment is made, then the value drops by the amount of the coupon that was disbursed (see [example below](#Dirty_price_vs._clean_price)).
 
-****Bond price over time****
+**Bond price over time**
 
 | | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|
@@ -270,7 +270,7 @@ The convention is to quote a bond's clean price, but the buyer will pay the dirt
 
 As the interest accumulates in-between coupon periods, the price acquires a saw-tooth shape when the accumulated interest drops to zero at the next coupon payment. An example using a 20-year, 3% coupon, 4% required yield bond is shown below for the first 4 years of the bond.[^27][^28]
 
-****Separation of dirty price, clean price, and accrued interest****
+**Separation of dirty price, clean price, and accrued interest**
 
 \|
 

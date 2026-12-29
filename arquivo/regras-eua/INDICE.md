@@ -1,4 +1,4 @@
-# arquivo/regras-eua: 174 artigos, ~644670 tokens
+# arquivo/regras-eua: 174 artigos, ~644303 tokens
 
 Conteúdo arquivado: não aplicar a residente no Brasil.
 
@@ -18,7 +18,7 @@ Conteúdo arquivado: não aplicar a residente no Brasil.
 - [Asset titling in the United States](asset-titling-in-the-united-states.md) | nao | ~6037
 - [ATRA phaseout taxes](atra-phaseout-taxes.md) | nao | ~1314
 - [Backdoor American Opportunity Tax Credit (AOTC)](backdoor-american-opportunity-tax-credit-aotc.md) | nao | ~2768
-- [Backdoor Roth](backdoor-roth.md) | nao | ~7414
+- [Backdoor Roth](backdoor-roth.md) | nao | ~7405
 - [Capital gains distribution](capital-gains-distribution.md) | nao | ~763
 - [Charitable gift annuity](charitable-gift-annuity.md) | nao | ~4354
 - [Charitable lead trust](charitable-lead-trust.md) | nao | ~283
@@ -36,15 +36,15 @@ Conteúdo arquivado: não aplicar a residente no Brasil.
 - [Dental insurance](dental-insurance.md) | nao | ~194
 - [Disability insurance](disability-insurance.md) | nao | ~4491
 - [Donating appreciated securities](donating-appreciated-securities.md) | nao | ~1067
-- [Donor advised fund](donor-advised-fund.md) | nao | ~4978
+- [Donor advised fund](donor-advised-fund.md) | nao | ~4977
 - [Early withdrawal](early-withdrawal.md) | nao | ~4141
 - [Earthquake insurance](earthquake-insurance.md) | nao | ~185
-- [EE savings bonds](ee-savings-bonds.md) | nao | ~2604
+- [EE savings bonds](ee-savings-bonds.md) | nao | ~2496
 - [Employee Retirement Income Security Act](employee-retirement-income-security-act.md) | nao | ~547
 - [Employee stock purchase plan](employee-stock-purchase-plan.md) | nao | ~3272
 - [Employer matching contributions](employer-matching-contributions.md) | nao | ~2300
 - [Employer retirement plans overview](employer-retirement-plans-overview.md) | nao | ~9370
-- [Estate and inheritance tax](estate-and-inheritance-tax.md) | nao | ~8642
+- [Estate and inheritance tax](estate-and-inheritance-tax.md) | nao | ~8638
 - [Estate planning](estate-planning.md) | nao | ~15907
 - [Estimated tax](estimated-tax.md) | nao | ~2823
 - [Expected Family Contribution](expected-family-contribution.md) | nao | ~2212
@@ -66,32 +66,32 @@ Conteúdo arquivado: não aplicar a residente no Brasil.
 - [How to campaign for a better 403(b) plan](how-to-campaign-for-a-better-403-b-plan.md) | nao | ~2403
 - [HSA veterans benefits](hsa-veterans-benefits.md) | nao | ~1794
 - [I Fund](i-fund.md) | nao | ~1343
-- [I savings bonds](i-savings-bonds.md) | nao | ~6394
+- [I savings bonds](i-savings-bonds.md) | nao | ~6284
 - [Income in respect of a decedent](income-in-respect-of-a-decedent.md) | nao | ~771
-- [Income-Related Monthly Adjustment Amount (IRMAA)](income-related-monthly-adjustment-amount-irmaa.md) | nao | ~5022
+- [Income-Related Monthly Adjustment Amount (IRMAA)](income-related-monthly-adjustment-amount-irmaa.md) | nao | ~5019
 - [Individual Retirement Annuity](individual-retirement-annuity.md) | nao | ~2294
 - [Individual Retirement Arrangement](individual-retirement-arrangement.md) | nao | ~7342
 - [Inheriting a Roth IRA](inheriting-a-roth-ira.md) | nao | ~6115
 - [Inheriting an IRA](inheriting-an-ira.md) | nao | ~7596
 - [IRA recharacterization](ira-recharacterization.md) | nao | ~1627
-- [IRA rollovers and transfers](ira-rollovers-and-transfers.md) | nao | ~2727
+- [IRA rollovers and transfers](ira-rollovers-and-transfers.md) | nao | ~2726
 - [IRS tax statistics](irs-tax-statistics.md) | nao | ~417
 - [Keogh plan](keogh-plan.md) | nao | ~623
-- [Kiddie tax](kiddie-tax.md) | nao | ~2287
+- [Kiddie tax](kiddie-tax.md) | nao | ~2285
 - [Landlords' insurance](landlords-insurance.md) | nao | ~316
 - [Letter of instruction](letter-of-instruction.md) | nao | ~3079
 - [Liability insurance](liability-insurance.md) | nao | ~169
 - [List of estate planning terms](list-of-estate-planning-terms.md) | nao | ~1451
 - [List of state departments of revenue](list-of-state-departments-of-revenue.md) | nao | ~444
 - [Long-term care insurance](long-term-care-insurance.md) | nao | ~4702
-- [Marginal tax rate](marginal-tax-rate.md) | nao | ~6706
+- [Marginal tax rate](marginal-tax-rate.md) | nao | ~6705
 - [Master limited partnership](master-limited-partnership.md) | nao | ~1477
 - [Medical spending in retirement](medical-spending-in-retirement.md) | nao | ~8944
 - [Medicare](medicare.md) | nao | ~7929
-- [Mega-backdoor Roth](mega-backdoor-roth.md) | nao | ~8013
+- [Mega-backdoor Roth](mega-backdoor-roth.md) | nao | ~8012
 - [Military finances](military-finances.md) | nao | ~4986
 - [Net unrealized appreciation](net-unrealized-appreciation.md) | nao | ~1394
-- [Non-deductible traditional IRA](non-deductible-traditional-ira.md) | nao | ~9074
+- [Non-deductible traditional IRA](non-deductible-traditional-ira.md) | nao | ~9073
 - [Non-qualified dividends](non-qualified-dividends.md) | nao | ~776
 - [Non-qualified retirement plan](non-qualified-retirement-plan.md) | nao | ~411
 - [Outline of state 529 plans](outline-of-state-529-plans.md) | nao | ~184
@@ -128,10 +128,10 @@ Conteúdo arquivado: não aplicar a residente no Brasil.
 - [Self directed brokerage account](self-directed-brokerage-account.md) | nao | ~756
 - [SEP](sep.md) | nao | ~2233
 - [Setting up a 401(k) plan](setting-up-a-401-k-plan.md) | nao | ~8309
-- [SIMPLE IRA](simple-ira.md) | nao | ~2127
+- [SIMPLE IRA](simple-ira.md) | nao | ~2126
 - [Social Security](social-security.md) | nao | ~9137
 - [Social Security - computing a Primary Insurance Amount](social-security-computing-a-primary-insurance-amount.md) | nao | ~2036
-- [Social Security as an investment](social-security-as-an-investment.md) | nao | ~4102
+- [Social Security as an investment](social-security-as-an-investment.md) | nao | ~3981
 - [Social Security payment deductions](social-security-payment-deductions.md) | nao | ~3434
 - [Social Security: member contributions](social-security-member-contributions.md) | nao | ~1082
 - [Solo 401(k) plan](solo-401-k-plan.md) | nao | ~5082
@@ -147,7 +147,7 @@ Conteúdo arquivado: não aplicar a residente no Brasil.
 - [Tax gain harvesting](tax-gain-harvesting.md) | nao | ~2072
 - [Tax loss harvesting](tax-loss-harvesting.md) | nao | ~6085
 - [Tax news sources](tax-news-sources.md) | nao | ~379
-- [Tax-efficient fund placement](tax-efficient-fund-placement.md) | nao | ~9702
+- [Tax-efficient fund placement](tax-efficient-fund-placement.md) | nao | ~9698
 - [Tax-managed fund comparison](tax-managed-fund-comparison.md) | nao | ~2205
 - [Taxable account](taxable-account.md) | nao | ~7175
 - [Taxable equivalent yield](taxable-equivalent-yield.md) | nao | ~2021

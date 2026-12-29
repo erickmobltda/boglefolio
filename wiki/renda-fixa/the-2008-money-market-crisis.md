@@ -192,8 +192,6 @@ The SEC’s final rules[^47] "... require a floating net asset value (NAV) for i
 
 [^35]: The following charts show the amount of commercial paper outstanding in 2000 - 2013.
 
-    <File:Commercialpaper.png> \|Commercial Paper <File:Assetbackedcommercialpaper.png>\| Asset-backed Commercial Paper <File:Financialcommercialpaper.png>\| Financial Commercial Paper <File:Domesticnonfinancialcommercialpaper.png>\| Non-financial Commercial Paper
-
 [^36]: [`FEDS Abstract 2010-51`](https://www.federalreserve.gov/pubs/feds/2010/201051/201051abs.html)`, Federal Reserve Board`
 
 [^38]: [FEDS Abstract 2010-51](https://www.federalreserve.gov/pubs/feds/2010/201051/201051abs.html), Federal Reserve Board

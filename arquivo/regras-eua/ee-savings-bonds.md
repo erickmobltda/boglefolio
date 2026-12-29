@@ -90,8 +90,6 @@ An ideal use \[in a portfolio\] is to help you to defer taking [Social Security]
 
 You may find the images below useful when it comes to recognizing a paper EEbond. These images could prove helpful to beneficiaries for identifying a deceased person's assets.
 
-<File:EEbond50.gif>\| \$50 EEbond (George Washington) <File:EEbond75.gif>\| \$75 EEbond (John Adams) <File:EEbond100.gif>\| \$100 EEbond (Thomas Jefferson) <File:EEbond200.gif>\| \$200 EEbond (James Madison) <File:EEbond500.gif>\| \$500 EEbond (Alexander Hamilton) <File:EEbond1000.gif>\| \$1000 EEbond (Benjamin Franklin) <File:EEbond5000.gif>\| \$5000 EEbond (Paul Revere) <File:EEbond10k.gif>\| \$10000 EEbond (James Wilson)
-
 ## See also
 
 - [I savings bonds](i-savings-bonds.md)

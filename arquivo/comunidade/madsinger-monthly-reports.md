@@ -27,8 +27,6 @@ The monthly returns reports include year-to-date return, and annualized returns 
 
 Returns for benchmark funds include the Vanguard S&P 500 index fund, the Vanguard LifeStrategy Growth (LS G), Moderate Growth (LS MG), and Conservative Growth (LS CG) funds. Active balanced funds, such as Vanguard Wellington, Vanguard Wellesley, and Vanguard Star are also included.
 
-<File:Threefund503020.png%7CThree> fund portfolio <File:Sliceanddice.png%7CSlice> and dice portfolio <File:CoffeeHouse> Portfolio.PNG\|The Coffeehouse Portfolio <File:ShelteredSam.png%7CSheltered> Sam
-
 ## Reports for 2010 to 2020
 
 **Madsinger monthly reports 2010 - 2020**

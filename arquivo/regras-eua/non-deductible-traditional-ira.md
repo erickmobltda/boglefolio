@@ -38,7 +38,7 @@ If you are eligible to deduct contributions to a traditional IRA (subject to the
 
 A [taxable account](taxable-account.md) has key similarities to a non-deductible traditional IRA: contributions are made after-tax, and upon withdrawal, growth is taxable, whereas basis is returned tax-free. Any yield (interest, dividends, capital gains distributions) from investments within a taxable account are taxable in the year they are earned, whereas a Traditional IRA is fully tax-deferred. However, a taxable account has several important advantages. [Qualified dividends](qualified-dividend.md) and long-term capital gains are taxed at a reduced rate (as low as 0%) compared to ordinary income. Taxable accounts also have no contribution limits and no withdrawal restrictions; a Traditional IRA is a retirement account with a low annual contribution limit, and withdrawals before age 59½ are assessed a 10% penalty, if certain exceptions do not apply. The following table summarizes the differences between a non-deductible Traditional IRA and a taxable account.
 
-****Comparison between non-deductible traditional IRA and taxable account****
+**Comparison between non-deductible traditional IRA and taxable account**
 
 | | **Non-deductible traditional IRA** | **Taxable account** | **Advantage** |
 |---|---|---|---|

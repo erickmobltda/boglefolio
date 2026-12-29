@@ -23,7 +23,7 @@ Also note that assets that generate significant taxes when tapped - especially p
 
 This list focuses on meeting your income requirements for the current year. Once you have met that, consider other tax-planning transactions (such as [Roth conversions](../../arquivo/regras-eua/roth-conversion.md) and [tax gain harvesting](../../arquivo/regras-eua/tax-gain-harvesting.md)) that will increase your future spendable income.
 
-****Figure 1. Asset draw-down priority in retirement****
+**Figure 1. Asset draw-down priority in retirement**
 
 \|
 

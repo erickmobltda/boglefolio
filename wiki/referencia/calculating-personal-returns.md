@@ -44,11 +44,11 @@ Read the following instructions **before** clicking on the link!
 
 ## Screenshots
 
-****Trailing Returns****
+**Trailing Returns**
 
-****Growth of \$10,000 Chart****
+**Growth of \$10,000 Chart**
 
-****Data Entry****
+**Data Entry**
 
 ## Using the spreadsheet
 

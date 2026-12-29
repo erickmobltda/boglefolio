@@ -50,7 +50,7 @@ The Fair Credit Reporting Act (15 U.S.C. 1681c–1) was changed on May 24, 2018.
 
 Below is a short list of credit reporting companies.
 
-****Credit reporting companies****
+**Credit reporting companies**
 
 | Agency | Website |
 |---|---|

@@ -73,9 +73,33 @@ Now, compare your *Total income* (left column) to *Total expenses* (right column
 
 Otherwise, you should revise your budget and reconsider whether you are ready to invest.
 
-**Monthly income and expenses worksheet**\| My income \|\| My expense \|- \|Wages \$3,200\|\|**Fixed expenses**\|- \|Interest/Dividends \$100\|\| Rent/Mortgage \$1,000 \|- \|Social Security \$\|\|Property taxes/Insurance \$200 \|- \|Other \$\|\|Cable \$75 \|- \| \|\|Internet \$50 \|- \| \|\|Car Payments \$500 \|- \| \|\| Car Insurance \$100 \|- \| \|\| Other loan payments \$200 \|- \| \|\| Health insurance \$200 \|- \| \|\|  \|- \| \|\|**Flexible expenses**\|- \| \|\| Savings \$100 \|- \| \|\| Gas/Oil Heating \$40 \|- \| \|\| Electricity \$50 \|- \| \|\| Water \$50 \|- \| \|\| Cell phone \$100 \|- \| \|\| Food \$400 \|- \| \|\| Fuel/Transportation \$150 \|- \| \|\| Car maintenance \$50 \|- \| \|\| Personal expenses \$50 \|- \| \|\|  \|- \|**Total income \$3,300**\|\|**Total expenses \$3,115'''**
+**Monthly income and expenses worksheet**
 
-- Remember to plan for income and expenses that do not occur on a monthly basis.
+| My income | My expense |
+|---|---|
+| Wages \$3,200 | **Fixed expenses** |
+| Interest/Dividends \$100 | Rent/Mortgage \$1,000 |
+| Social Security \$ | Property taxes/Insurance \$200 |
+| Other \$ | Cable \$75 |
+| | Internet \$50 |
+| | Car Payments \$500 |
+| | Car Insurance \$100 |
+| | Other loan payments \$200 |
+| | Health insurance \$200 |
+| |   |
+| | **Flexible expenses** |
+| | Savings \$100 |
+| | Gas/Oil Heating \$40 |
+| | Electricity \$50 |
+| | Water \$50 |
+| | Cell phone \$100 |
+| | Food \$400 |
+| | Fuel/Transportation \$150 |
+| | Car maintenance \$50 |
+| | Personal expenses \$50 |
+| |   |
+| **Total income \$3,300** | **Total expenses \$3,115** |
+| Remember to plan for income and expenses that do not occur on a monthly basis. | |
 
 ## Example household budget
 

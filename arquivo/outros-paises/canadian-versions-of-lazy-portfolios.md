@@ -53,7 +53,7 @@ If you do not want to open a brokerage account, a four index fund portfolio is a
 
 Simple index portfolios with four index funds include Canadian equities, US equities, EAFE Equities, and Canadian bonds. The following table is an example of a simple index portfolio built with ["FPX Balanced"](https://www.finiki.org/wiki/Benchmarks) allocations, using four [TD e-funds](https://www.tdcanadatrust.com/products-services/investing/mutual-funds/td-eseries-funds.jsp) as a example of low-cost index mutual funds:
 
-****FPX balanced four-index funds portfolio****
+**FPX balanced four-index funds portfolio**
 
 | Asset class | ETF | Amount |
 |---|---|---|
@@ -70,7 +70,7 @@ Model portfolios maintained by [Canadian Couch Potato](https://canadiancouchpota
 
 Simple index portfolios with four ETFs include Canadian equities; US equities; EAFE Equities; and Canadian bonds. Sticking with a 50:50 mix of equities and fixed income, using the FPX Balanced index to allocate equities, and using BMO ETFs for illustration purposes, produces:
 
-****FPX balanced four-ETF portfolio****
+**FPX balanced four-ETF portfolio**
 
 | Asset Class | ETF | Amount |
 |---|---|---|

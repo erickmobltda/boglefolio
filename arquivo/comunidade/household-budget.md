@@ -15,7 +15,7 @@ categorias: ["google docs.spreadsheets"]
 
 This spreadsheet is a *descriptive* budget, in that it tracks the current household's expenses.
 
-****Current Descriptive Budget****
+**Current Descriptive Budget**
 
 *(Embedded table or spreadsheet: not included in the export, see the source.)*
 

@@ -32,7 +32,7 @@ Here are several example ETF descriptions:
 
 Let's look at the 4th example fund provider, Direxion. Notice that Direxion itself[^8] says these funds are for "short-term trading." This is not a detail or a pro forma disclaimer - it is explicitly displayed in the figure below.
 
-****Direxion fund categories****
+**Direxion fund categories**
 
 \|
 
@@ -84,7 +84,7 @@ To illustrate the potential impact, let's ask: "**How much is that in dollars?**
 
 "Differ in amount" means that the "2X" fund might not deliver twice the return of the index. For example, ProShares Ultra S&P 500 ETF, SSO began in 6/2007. \$10,000 invested in the Vanguard 500 Index fund would have gained a total of \$6,966 in total return since that time (6/20/2006 to 12/31/2013). Did the Ultra fund earn twice that (\$13,932)?
 
-****Comparison of ProShares Ultra S&P 500 (SSO) to Vanguard 500 Index (VFINX)****
+**Comparison of ProShares Ultra S&P 500 (SSO) to Vanguard 500 Index (VFINX)**
 
 \|
 
@@ -113,7 +113,7 @@ c\) ProShares UltraShort S&P (SDS), "two times the inverse (-2x) of the daily pe
 
 Over this time period, you could have been right about the *direction* of the S&P but still lost money. And this isn't just a matter of a few percent or an expense ratio difference, *the loss is more than 4.8 times the amount of an unleveraged direct investment*.[^16]
 
-****Comparison of ProShares Ultra S&P (SSO), ProShares Ultra S&P 500 (SDS) and Vanguard 500 Index (VFINX)****
+**Comparison of ProShares Ultra S&P (SSO), ProShares Ultra S&P 500 (SDS) and Vanguard 500 Index (VFINX)**
 
 \|
 

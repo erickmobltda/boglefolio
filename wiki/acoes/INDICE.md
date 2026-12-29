@@ -1,4 +1,4 @@
-# wiki/acoes: 23 artigos, ~51739 tokens
+# wiki/acoes: 23 artigos, ~51737 tokens
 
 artigo | uso no Brasil | tokens | sobre o que é
 
@@ -9,7 +9,7 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Factors (finance)](factors-finance.md) | direto | ~703 | A factoris a common characteristic among a group of assets
 - [Fama and French five-factor model](fama-and-french-five-factor-model.md) | direto | ~847 | As described by Eugene F. Fama and Kenneth R. French, there are five common risk factors in the return on stocks and bonds
 - [Fama and French three-factor model](fama-and-french-three-factor-model.md) | direto | ~4782 | The Fama and French three-factor model is used to explain differences in the returns of diversified equity portfolios
-- [Fama-French three-factor model analysis](fama-french-three-factor-model-analysis.md) | direto | ~4277 | Fama-French three-factor model analysis describes aspects of Fama and French three-factor model loading (weighting) factors which determine the expected return of a...
+- [Fama-French three-factor model analysis](fama-french-three-factor-model-analysis.md) | direto | ~4276 | Fama-French three-factor model analysis describes aspects of Fama and French three-factor model loading (weighting) factors which determine the expected return of a...
 - [Frontier market stocks](frontier-market-stocks.md) | direto | ~3199 | In 1992, Farida Khambata, an official at the International Finance Corporation, coined the term frontier markets for nations with smaller market capitalization and...
 - [International small cap](international-small-cap.md) | conceito | ~2542 | Because US large-cap stocks and international large-cap stocks have high correlation, some investors look for international small cap mutual funds and ETFs to further...
 - [Mean reversion](mean-reversion.md) | direto | ~913 | Mean reversion in finance has a different meaning from regression to the mean in statistics
@@ -22,6 +22,6 @@ artigo | uso no Brasil | tokens | sobre o que é
 - [Passively managing individual stocks](passively-managing-individual-stocks.md) | conceito | ~9447 | Bogleheads generally accept that the best portfolios use passive management, low costs, wide diversification and aim for tax efficiency
 - [Regression to the mean](regression-to-the-mean.md) | direto | ~772 | Regression to the mean is a term used in statistics
 - [Small caps](small-caps.md) | conceito | ~2490 | Stocks may be classified by the size of the corporation
-- [Stock basics](stock-basics.md) | direto | ~3320 | A stock share (also known as an equity share) represents ownership in a corporation
+- [Stock basics](stock-basics.md) | direto | ~3319 | A stock share (also known as an equity share) represents ownership in a corporation
 - [Stock market indexing](stock-market-indexing.md) | direto | ~5579 | The growing popularity of index-based investing through mutual funds and exchange-traded funds (ETFs) has led to a large increase in index providers
 - [US small cap value](us-small-cap-value.md) | conceito | ~724 | This page presents a selection of US small cap value index funds and exchange traded funds

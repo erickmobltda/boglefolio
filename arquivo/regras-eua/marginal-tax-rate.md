@@ -23,7 +23,7 @@ Marginal tax rates are useful in many contexts for making decisions, because the
 
 Assuming that your marginal tax rate is equal to your tax bracket, calculated using your taxable income (Adjusted Gross Income minus deductions), is often correct. However, due to the complexity of the tax code, the actual marginal rate can be much different. Income can also phase out benefits and phase in additional taxes. For a single filer with \$10K long term capital gains (LTCG), if nominally in the 12% bracket but an additional dollar of ordinary income pushes a dollar of LTCG from its 0% bracket to its 15% bracket, the marginal rate on that ordinary income is 27% as shown below. The 27% is the sum of 12% on the ordinary income dollar, plus the 15% on the LTCG dollar.
 
-****Ordinary income marginal tax rate when causing LTCGs to be taxed**[^10]**
+**Ordinary income marginal tax rate when causing LTCGs to be taxed[^10]**
 
 For visual learners, charts such as the one above may be generated for individual households using the [personal finance toolbox](https://www.bogleheads.org/wiki/Tools_and_calculators#Personal_finance_toolbox) Excel spreadsheet.[^10], which handles most common tax situations.
 

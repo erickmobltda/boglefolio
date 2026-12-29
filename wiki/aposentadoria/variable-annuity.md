@@ -21,7 +21,7 @@ A **variable annuity** (VA) is an insurance contract that delays payments of inc
 
 Investments in a variable annuity are placed in what is termed a Separate Account, which is an account segregated from an insurer's general account and is exempt from the insurer's creditors. The assets in the account are thus safe from an insurer's default. Investors are provided with a menu of subaccounts, pooled investment vehicles analogous to mutual funds, offering access to stocks, bonds, and money market instruments. The annuity investor's capital will fluctuate with the returns of the underlying subaccount investments. The terminology used in connection with a subaccount, along with the analogous mutual fund terminology is provided in the following table:[^2]
 
-****Variable Annuity Terminology****
+**Variable Annuity Terminology**
 
 | **Variable Annuity** | **Mutual Fund** |
 |---|---|
@@ -82,7 +82,7 @@ The fees associated with a variable annuity include the following charges.
 
 :\***Premium taxes**: Some states assess a regulatory tax on each variable annuity investment payment; other states assess a tax on accumulated annuity values which are annuitized and not taken as a lump sum.[^2]
 
-****States With A Premium Tax on VA Investment****
+**States With A Premium Tax on VA Investment**
 
 | **State** | **Qualifying** | **Non-Qualifying** |
 |---|---|---|
@@ -90,7 +90,7 @@ The fees associated with a variable annuity include the following charges.
 | South Dakota | 0.00% | 1.25% |
 | Wyoming | 0.00% | 1.00% |
 
-****States With A Premium Tax on Annuitized Contracts****
+**States With A Premium Tax on Annuitized Contracts**
 
 | **State** | **Qualifying** | **Non-Qualifying** |
 |---|---|---|

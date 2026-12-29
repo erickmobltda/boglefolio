@@ -64,7 +64,7 @@ Configuration:[^7]
 - Dependent variable ("Y-axis"): $`(r_{it}-r_{ft})`$
 - Independent variables ("X-axis"): $`(r_{mt}-r_{ft})`$, $`{SMB}_t`$, $`{HML}_t`$
 
-****Fama-French parameters**[^8][^7]**
+**Fama-French parameters[^8][^7]**
 
 | **Parameter** | **Description** | **Regression Input / Output** |
 |---|---|---|

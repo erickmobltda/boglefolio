@@ -67,7 +67,7 @@ The effect of buying a fund at a premium to net asset value, and having the fund
 |---|---|---|---|
 | Net Asset Value | 10.50 | 8.50 | -19.05% |
 | Market price | 12.50 | 7.50 | -40.00% |
-| Premium/discount | 19.05% \|\|-11.76% | | |
+| Premium/discount | 19.05% | -11.76% | |
 
 ### Expenses
 
