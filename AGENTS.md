@@ -35,7 +35,7 @@ Ensinar e explicar não exige perfil. Sugerir, sim.
 Siga a skill `analisar-carteira`, em `.claude/skills/analisar-carteira/SKILL.md`. No Claude Code ela carrega sozinha, ou com `/analisar-carteira`. Outro agente deve ler o arquivo e seguir os passos. Em resumo:
 
 1. Leia `perfil/meu-perfil.md` e `perfil/carteira.csv`. Se não existirem, crie a partir dos modelos em `perfil/`.
-2. Entreviste a pessoa, **poucas perguntas por vez**. As essenciais: idade, prazo e objetivo, reserva de emergência, dívidas, estabilidade da renda, a maior perda que aguentaria sem vender, modelo de declaração do IR.
+2. Entreviste a pessoa, **uma pergunta por vez**, com opções e espaço para digitar se houver uma ferramenta de perguntas. As essenciais: idade, prazo e objetivo, reserva de emergência, dívidas, estabilidade da renda, a maior perda que aguentaria sem vender, modelo de declaração do IR.
 3. Se não puder gravar arquivos, faça as perguntas na conversa.
 4. Confirme a alocação-alvo com a pessoa **antes** de recomendar mudanças.
 5. Faça as contas com `ferramentas/carteira.py`, não de cabeça.
