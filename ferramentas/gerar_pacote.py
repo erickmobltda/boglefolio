@@ -47,7 +47,8 @@ def montar():
     instr = ("COLE ESTE TEXTO NAS INSTRUCOES DO PROJETO NO CLAUDE.AI\n\n"
              "Neste projeto a base esta em arquivos .txt: brasil/ = 1-brasil.txt; wiki/nao-americanos/ = 2-nao-americanos.txt; "
              "wiki/ = 3-nucleo-da-filosofia.txt e os arquivos wiki-*.txt, se tiverem sido enviados. arquivo/ nao faz parte do pacote. "
-             "O perfil da pessoa fica em meu-perfil, se ela tiver enviado; se nao, pergunte na conversa.\n\n" + regras + "\n")
+             "O perfil da pessoa fica em meu-perfil, se ela tiver enviado; se nao, pergunte na conversa. "
+             "A skill analisar-carteira e as ferramentas nao fazem parte deste pacote: siga o resumo abaixo e mostre as contas.\n\n" + regras + "\n")
     out = {"0-instrucoes-do-projeto.txt": instr,
            "1-brasil.txt": junta("BASE BRASIL (fonte principal)", [R / "brasil" / n for n in ordem]),
            "2-nao-americanos.txt": junta("WIKI: INVESTIDOR FORA DOS EUA\n" + licenca, sorted(x for x in (R / "wiki/nao-americanos").glob("*.md") if x.name != "INDICE.md")),

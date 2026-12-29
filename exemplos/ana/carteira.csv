@@ -1,0 +1,8 @@
+# Pessoa ficticia
+ativo;tipo;valor;onde;moeda;custo;data_compra;taxa_adm;indexador;taxa;vencimento;emissor;liquidez;objetivo;classe;domicilio
+Tesouro Selic 2029;tesouro_selic;48.300,00;NuInvest;;41.000,00;10/01/2024;;;;01/03/2029;;diaria;reserva;;
+VWRA11;etf;232.400,00;NuInvest;;171.000,00;15/12/2023;0,44;;;;;;aposentadoria;acoes_globais;BR
+BBOV11;etf;11.200,00;NuInvest;;10.100,00;15/03/2024;0,03;;;;;;aposentadoria;acoes_brasil;BR
+ITUB4;acao;9.600,00;NuInvest;;2.300,00;01/06/2012;;;;;;;aposentadoria;acoes_brasil;BR
+Tesouro IPCA+ 2045;tesouro_ipca;121.500,00;NuInvest;;108.000,00;15/12/2023;;ipca;6,1;15/05/2045;;;aposentadoria;;
+Fundo de pensao do orgao (IPCA+);outro;74.900,00;Fundo de pensao;;;;0,3;ipca;;;;;aposentadoria;ipca;

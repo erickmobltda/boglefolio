@@ -113,6 +113,19 @@ class Resumo(unittest.TestCase):
         with self.assertRaises(c.Erro): c.ler_meta("ipca=50")
 
 
+class Comandos(unittest.TestCase):
+    def test_nao_compara_com_a_meta_sem_todas_as_classes(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "c.csv"; p.write_text(CAB + "XPTO11;etf;1000;X;;;;;;;;\nT;tesouro_ipca;1000;X;;;;;;;;\n")
+            for comando in (["resumo", str(p), "--meta", "ipca=100"], ["aporte", str(p), "--meta", "ipca=100", "--valor", "10"]):
+                with self.assertRaisesRegex(c.Erro, "XPTO11"): c.principal(comando)
+
+    def test_exemplos_do_repositorio_abrem(self):
+        for p in sorted((R / "exemplos").glob("*/carteira.csv")):
+            self.assertEqual(c.ler(p)[1], [], p)
+        self.assertEqual(len(list((R / "exemplos").glob("*/carteira.csv"))), 2)
+
+
 class Aporte(unittest.TestCase):
     META = {"acoes_globais": 50, "acoes_brasil": 10, "ipca": 40}
 

@@ -318,8 +318,10 @@ def tabela(titulo, cabecalho, linhas):
 
 
 def mostra_resumo(r):
-    print(f"Total: {reais(r['total'])} | longo prazo: {reais(r['longo_prazo'])} | acoes: {pct(r['acoes_pct'])} do longo prazo"
-          f" | Brasil nas acoes: {pct(r['brasil_nas_acoes_pct'])}" + (f" | FGTS: {reais(r['fgts'])}" if r["fgts"] else ""))
+    sem_classe = r["classes"].get("?")
+    if sem_classe: print(f"ATENCAO: {pct(sem_classe['pct'])} do longo prazo esta sem classe. As porcentagens de acoes so valem depois de preencher: {', '.join(r['falta_classificar'])}\n")
+    print(f"Total: {reais(r['total'])} | longo prazo: {reais(r['longo_prazo'])}" + ("" if sem_classe else f" | acoes: {pct(r['acoes_pct'])} do longo prazo"
+          f" | Brasil nas acoes: {pct(r['brasil_nas_acoes_pct'])}") + (f" | FGTS: {reais(r['fgts'])}" if r["fgts"] else ""))
     tabela("Por objetivo", ("Objetivo", "Valor"), [(o, reais(v)) for o, v in r["por_objetivo"].items()])
     tabela("Classes (so longo prazo)", ("Classe", "Valor", "Peso"), [(c, reais(x["valor"]), pct(x["pct"])) for c, x in r["classes"].items()])
     if "meta" in r:
@@ -338,7 +340,7 @@ def mostra_resumo(r):
     tabela("Ganho ou perda", ("Ativo", "Valor", "Ganho", "Desde"), [(g["ativo"], reais(g["valor"]), reais(g["ganho"]), g["desde"]) for g in r["ganhos"]])
     tabela("Vencimentos", ("Data", "Ativo", "Valor"), [(v["vencimento"], v["ativo"], reais(v["valor"])) for v in r["vencimentos"]])
     tabela("Por instituicao", ("Onde", "Valor"), [(o, reais(v)) for o, v in r["por_instituicao"].items()])
-    for chave, texto in (("falta_classificar", "Falta a classe"), ("sem_taxa_informada", "Falta a taxa_adm"), ("falta_domicilio", "Falta o domicilio")):
+    for chave, texto in (("sem_taxa_informada", "Falta a taxa_adm"), ("falta_domicilio", "Falta o domicilio")):
         if r[chave]: print(f"\n{texto}: {', '.join(r[chave])}")
 
 
@@ -370,6 +372,7 @@ def principal(argv=None):
         if erros: raise Erro("corrija o arquivo antes:\n  " + "\n  ".join(erros))
         cambio, alvo = cambios(o.cambio), ler_meta(o.meta)
         r = resumo(em_reais(posicoes, cambio), alvo, cambio)
+        if alvo and r["falta_classificar"]: raise Erro(f"preencha a classe antes de comparar com a meta: {', '.join(r['falta_classificar'])}")
         if o.comando == "aporte":
             classes = {c: x["valor"] for c, x in r["classes"].items()}
             r = {"divisao": dividir_aporte(o.valor, classes, alvo), "meses_ate_a_faixa": meses_ate_a_faixa(classes, alvo, o.valor)}

@@ -12,9 +12,21 @@ Não é recomendação de investimento, nem substitui contador ou advogado.
 | **Projeto no claude.ai** | Cole `pacote-claude-ai/0-instrucoes-do-projeto.txt` nas instruções do projeto e envie `1-brasil.txt`, `2-nao-americanos.txt` e `3-nucleo-da-filosofia.txt`. Os `wiki-*.txt` são opcionais, para planos pagos |
 | **Outro agente** | Aponte para `AGENTS.md` |
 
-Para receber sugestões, e não só explicações, peça: *"monte meu perfil"*. O agente entrevista você e grava em `perfil/meu-perfil.md`, que **não vai para o git**.
+## Analisar a sua carteira (Claude Code)
 
-Perguntas para começar:
+1. Copie `perfil/modelo-carteira.csv` para `perfil/carteira.csv` e preencha uma linha por investimento. Só quatro colunas são obrigatórias: `ativo`, `tipo`, `valor` e `onde`. O arquivo explica as outras.
+2. Abra o Claude Code nesta pasta e digite `/analisar-carteira`.
+3. Responda às perguntas sobre objetivo, orçamento, imposto e risco. "Não sei" vale.
+4. Confirme a alocação sugerida e receba a análise: o que está de acordo com a filosofia, o que não está, o que mudar, quanto custa e por quê.
+
+Sem CSV também funciona: conte o que você tem, aponte um extrato, ou comece do zero. Serve ainda para uma pergunta só: `/analisar-carteira tenho R$ 10 mil, onde aporto?`
+
+Para testar sem dados seus: `/analisar-carteira exemplos/bruno/carteira.csv`.
+
+**Privacidade.** Carteira, perfil e análises ficam em `perfil/`, que o git ignora. O conteúdo é lido pelo modelo de IA que você usa, como tudo o que se escreve na conversa. Não escreva CPF, senha nem número de conta. A ferramenta não acessa corretora e não executa ordens.
+
+## Perguntas para começar
+
 - Por onde começo? Tenho R$ 1.000 por mês.
 - LCA comprada em fevereiro de 2027 paga imposto?
 - VT ou VWRA para quem mora no Brasil?
@@ -27,9 +39,11 @@ Perguntas para começar:
 | `brasil/` | Guias em português: impostos de 2027, renda fixa, ETFs, exterior, previdência, carteiras, sucessão. **Fonte principal** |
 | `wiki/` | 341 artigos da wiki Bogleheads, em inglês, por tema |
 | `arquivo/` | Regras dos EUA, outros países, biografias e textos vencidos |
-| `perfil/` | Modelo de perfil do investidor |
+| `perfil/` | Modelos de perfil e de carteira. Os seus ficam aqui, fora do git |
+| `.claude/skills/analisar-carteira/` | O roteiro da análise: entrevista, critérios e relatório |
+| `exemplos/` | Duas pessoas fictícias, com perfil e carteira |
 | `pacote-claude-ai/` | A base em poucos arquivos, gerada por script |
-| `ferramentas/` | Conversão, geração do pacote e verificação |
+| `ferramentas/` | Contas da carteira, conversão, geração do pacote e verificação |
 
 ## Manter em dia
 
@@ -40,6 +54,7 @@ O que já tem data para mudar: teto do INSS (janeiro de 2027) e regras da declar
 ```bash
 python3 ferramentas/gerar_pacote.py   # depois de editar brasil/ ou AGENTS.md
 python3 ferramentas/verificar.py      # tem de terminar com zero erros
+python3 ferramentas/teste_carteira.py # testes das contas
 ```
 
 Para reconverter a wiki a partir de um export novo (Special:Export), veja o topo de `ferramentas/converter_xml.py`. Ele apaga e recria `wiki/` e `arquivo/`; não edite essas pastas à mão. A pasta de cada artigo é decidida em `ferramentas/classificacao.tsv`.

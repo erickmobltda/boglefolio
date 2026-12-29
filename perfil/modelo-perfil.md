@@ -1,6 +1,8 @@
 # Perfil do investidor (modelo)
 
-Copie para `perfil/meu-perfil.md`, que o git ignora. Deixe em branco o que não souber. **Não escreva** CPF, senhas nem números de conta.
+Copie para `perfil/meu-perfil.md`, que o git ignora, ou rode `/analisar-carteira` e responda às perguntas. Deixe em branco o que não souber. **Não escreva** CPF, senhas nem números de conta.
+
+Os investimentos ficam em outro arquivo: `perfil/carteira.csv`, a partir de `perfil/modelo-carteira.csv`.
 
 Preenchido em: ____-__-__
 
@@ -12,46 +14,47 @@ Preenchido em: ____-__-__
 - Dependentes e idades:
 - Residente fiscal só no Brasil? Cidadania americana ou green card?
 
+## Objetivos
+
+- Idade em que quer parar de trabalhar:
+- Quanto quer gastar por mês depois, em reais de hoje:
+
+| Outros objetivos | Valor em reais de hoje | Quando | Prioridade |
+|---|---|---|---|
+| | | | |
+
 ## Renda e gastos
 
 - Renda líquida por mês:
 - Tipo de renda (CLT, servidor, autônomo, empresa própria) e estabilidade:
 - Despesas por mês:
 - Quanto consegue investir por mês:
-- Contribui para o INSS? Sobre quanto?
-- Previdência da empresa com contrapartida?
 - Declaração do IR: completa ou simplificada? Alíquota mais alta:
+
+## Previdência
+
+- Contribui para o INSS ou regime próprio? Sobre quanto?
+- Benefício previsto na simulação do Meu INSS:
+- Previdência da empresa com contrapartida? Usa toda?
 
 ## Dívidas
 
-| Dívida | Saldo | Juros ao ano | Prazo |
+| Dívida | Saldo | Juros (ao mês ou ao ano) | Prazo |
 |---|---|---|---|
 | | | | |
 
-## Patrimônio
-
-- Reserva de emergência (meses de despesas e onde está):
-
-| Investimento | Onde | Valor | Taxa ou custo | Vencimento |
-|---|---|---|---|---|
-| | | | | |
+## Patrimônio fora do CSV
 
 - Imóveis:
 - Prejuízos acumulados em bolsa a compensar:
 
-## Objetivos
-
-| Objetivo | Valor em reais de hoje | Quando | Prioridade |
-|---|---|---|---|
-| Aposentadoria (gasto mensal desejado) | | | |
-| | | | |
-
 ## Risco
 
+- A partir de qual perda em um ano venderia tudo (−10%, −20%, −30%, não venderia):
 - Já passou por uma queda grande? O que fez?
-- Se a carteira caísse 40% em um ano: vende tudo, vende parte, não mexe, compra mais?
 - Conhecimento: iniciante, intermediário, avançado:
-- Restrições (religiosas, setores que não quer, quer ou não ter conta fora):
+- Tem ou aceita conta fora do país?
+- Restrições (o que não quer ter, o que não quer vender):
 
 ## Plano escolhido
 
