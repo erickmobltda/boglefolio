@@ -43,10 +43,10 @@ O original está em `arquivo/desatualizado/investing-from-brazil.md`. Quase todo
 | Inflação | 2,3% | 5,2% esperados para 2026 (Focus) |
 | Tesouro IPCA+ | 2,4% de juro real | Cerca de 7,2% |
 | Poupança | 1,4% ao ano | 0,5% ao mês mais TR |
-| Custódia do Tesouro | 0,3% | 0,20%, isenta até R$ 10 mil no Tesouro Selic |
+| Custódia do Tesouro | 0,3% | 0,20%, isenta até R$ 10 mil no Tesouro Selic *(secundária)* |
 | Investidores na bolsa | 2,5 milhões | Cresceu; não conferido |
 | BOVA11 | 0,30% | 0,10% |
-| Isenção mensal de IR | R$ 1.903,98 | Imposto zero até R$ 5.000 |
+| Primeira faixa isenta do IR | R$ 1.903,98 (o artigo cita como limite para aposentados de 65 anos ou mais) | R$ 2.428,80, com imposto zero até R$ 5.000 pela redução |
 
 ## O que continua valendo
 
@@ -57,7 +57,7 @@ O original está em `arquivo/desatualizado/investing-from-brazil.md`. Quase todo
 - Come-cotas em maio e novembro. *(O artigo cita só maio.)*
 - 15% sobre lucro com ações e 20% em day trade.
 - Renda fixa de 22,5% a 15% conforme o prazo.
-- Interactive Brokers como caminho para ETFs irlandeses.
+- Interactive Brokers como caminho para ações globais. O artigo não diz que o ideal lá é o ETF irlandês.
 - O diagnóstico geral: brasileiro concentra em poupança e renda fixa, e paga taxas altas em banco.
 
 ## O que o artigo não cobria

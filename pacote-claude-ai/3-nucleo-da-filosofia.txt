@@ -2242,9 +2242,9 @@ By size
 
 | Category | Ticker | ETF name | ER | Index tracked | No. of holdings  |
 |---|---|---|---|---|---|
-| Large-Cap | VOO | Vanguard S&P 500 ETF | 0.03% | S&P 500 | \~ 500 |
-| Large-Cap | SCHX | Schwab U.S. Large-Cap ETF | 0.03% | Dow Jones US Large-Cap | \~ 800 |
-| Large-Cap | ILCB | iShares Morningstar U.S. Equity ETF | 0.03% | Morningstar US Large-Mid Cap | \~ 800 |
+| Large-Cap  | VOO | Vanguard S&P 500 ETF | 0.03% | S&P 500 | \~ 500 |
+| Large-Cap  | SCHX | Schwab U.S. Large-Cap ETF | 0.03% | Dow Jones US Large-Cap | \~ 800 |
+| Large-Cap  | ILCB | iShares Morningstar U.S. Equity ETF | 0.03% | Morningstar US Large-Mid Cap | \~ 800 |
 | Extended Market | VXF | Vanguard Extended Market ETF | 0.05% | S&P Completion | \~ 3500 |
 | Mid-Cap | VO | Vanguard Mid-Cap ETF | 0.04% | CRSP US Mid Cap | \~ 400 |
 | Mid-Cap | SCHM | Schwab U.S. Mid-Cap ETF | 0.04% | Dow Jones US Mid-Cap | \~ 500 |

@@ -3,7 +3,7 @@ titulo: "ETFs e ações na B3"
 resumo: "ETFs de índice disponíveis na B3 para uma carteira passiva, com taxa, o que há por dentro, imposto e como comprar."
 verificado_em: "2026-12-29"
 revisar_em: "2027-06-30"
-fontes: ["https://marcelofayh.com.br/lista-de-etfs-da-b3/", "https://marcelofayh.com.br/etf-ibovespa-bova11-bovv11-bbov11/", "https://marcelofayh.com.br/etf-sp-500-ivvb11-spxi11/", "https://www.investoetf.com/etf/wrld11/", "https://www.investoetf.com/etf/vwra11/", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm"]
+fontes: ["https://marcelofayh.com.br/lista-de-etfs-da-b3/", "https://marcelofayh.com.br/etf-ibovespa-bova11-bovv11-bbov11/", "https://marcelofayh.com.br/etf-sp-500-ivvb11-spxi11/", "https://www.investoetf.com/etf/wrld11/", "https://www.investoetf.com/etf/vwra11/", "https://www.etfsbrasil.com.br/etfs/vwra11", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm"]
 ---
 
 # ETFs e ações na B3
@@ -16,13 +16,13 @@ fontes: ["https://marcelofayh.com.br/lista-de-etfs-da-b3/", "https://marcelofayh
 
 | ETF | Por dentro | Taxa ao ano | Patrimônio |
 |---|---|---|---|
-| **WRLD11** | Vanguard VT (EUA), cerca de 10 mil ações | 0,36% | R$ 1,49 bi |
-| **VWRA11** | Vanguard FTSE All-World irlandês (UCITS) | 0,52%, em conflito: outra fonte diz 0,44% | R$ 192 mi |
+| **VWRA11** | Vanguard FTSE All-World irlandês (UCITS) | 0,44% no total: 0,30% do ETF e 0,14% do fundo de dentro | R$ 192 mi |
+| **WRLD11** | Vanguard VT (EUA), cerca de 10 mil ações | 0,36% no total: 0,30% do ETF e 0,06% do fundo de dentro | R$ 1,49 bi |
 | ACWI11 | Países desenvolvidos e emergentes | 0,62% | R$ 359 mi |
 
-A taxa do fundo de fora (VT ou VWRA) pode vir **somada**. A gestora informa 0,14% para o fundo irlandês dentro do VWRA11.
+Sites ainda mostram 0,49% ou 0,52% para o VWRA11. O número é anterior à queda da taxa do fundo irlandês para 0,14%. *(A divisão é a leitura mais provável das fontes; confirme a taxa global na gestora.)*
 
-**WRLD11 ou VWRA11?** O WRLD11 é maior e cobra menos. O VWRA11 perde menos imposto por dentro: 15% de retenção americana sobre dividendos, contra 30%. Pela estimativa de [investir-no-exterior.md](investir-no-exterior.md), essa diferença vale cerca de 0,4% ao ano, o que tende a compensar a taxa maior. Os dois servem. Escolha um.
+**Qual escolher: VWRA11 como padrão.** Somando a taxa e o imposto retido por dentro sobre dividendos, ele sai por cerca de **0,65% ao ano, contra 0,98% do WRLD11** (conta em [investir-no-exterior.md](investir-no-exterior.md)). O WRLD11 é razoável para quem prefere um fundo maior e mais negociado, ou inclui pequenas empresas. Não tenha os dois.
 
 ### Estados Unidos (S&P 500)
 

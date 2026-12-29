@@ -29,7 +29,7 @@ Conceito: [produtos estruturados](../wiki/alternativos/structured-products.md).
 
 ## Frases que devem acender o alerta
 
-- **"É isento de imposto."** Compare o rendimento **líquido**. Desde 2027, LCI e LCA novas nem isentas são.
+- **"É isento de imposto."** Compare o rendimento **líquido**. A partir de 2027, LCI e LCA novas nem isentas são.
 - **"O FGC garante."** Só até o limite, só para alguns produtos, e com espera.
 - **"Rende 1% ao mês."** Em 2026 isso era menos que a Selic.
 - **"Capital garantido."** Em reais nominais.

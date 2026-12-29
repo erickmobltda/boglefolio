@@ -3,15 +3,15 @@ titulo: "Investir fora do Brasil: ETF irlandês, americano ou via B3"
 resumo: "Compara os caminhos para ter ações globais, com imposto sobre dividendos, imposto de herança dos EUA, IOF, custos e quando cada um compensa."
 verificado_em: "2026-12-29"
 revisar_em: "2027-06-30"
-fontes: ["https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm", "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns", "https://www.irs.gov/businesses/small-businesses-self-employed/estate-gift-tax-treaties-international", "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z", "https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens", "https://www.justetf.com/en/etf-profile.html?isin=IE00BK5BQT80", "https://www.contabeis.com.br/legislacao/5990/ato-declaratorio-srf-28-2000/"]
+fontes: ["https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm", "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns", "https://www.irs.gov/businesses/small-businesses-self-employed/estate-gift-tax-treaties-international", "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z", "https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens", "https://www.justetf.com/en/etf-profile.html?isin=IE00BK5BQT80", "https://www.contabeis.com.br/legislacao/5990/ato-declaratorio-srf-28-2000/", "https://www.bogleheads.org/wiki/Nonresident_alien_investors_and_Ireland_domiciled_ETFs"]
 ---
 
 # Investir fora do Brasil: ETF irlandês, americano ou via B3
 
 ## Resposta curta
 
-- **Pouco dinheiro ou quer simplicidade:** ETF global na B3 (WRLD11 ou VWRA11).
-- **Patrimônio maior e horizonte longo:** corretora no exterior com **ETF irlandês que acumula** (VWRA ou similar).
+- **Para começar, ou para quem quer simplicidade:** ETF global na B3. **VWRA11** é o padrão.
+- **Prazo de 10 anos ou mais e disposição para declarar todo ano:** corretora no exterior com **ETF irlandês que acumula** (VWRA ou similar). O ganho sobre o VWRA11 é pequeno, cerca de 0,3% ao ano.
 - **ETF americano (VT, VTI, VOO):** quase nunca é o melhor para quem mora no Brasil. Paga 30% sobre dividendos e expõe a família ao imposto de herança dos EUA acima de US$ 60 mil.
 
 Base: [tabela de domicílio](../wiki/nao-americanos/nonresident-alien-s-etf-domicile-decision-table.md) e [ETFs irlandeses](../wiki/nao-americanos/nonresident-alien-investors-and-ireland-domiciled-etfs.md).
@@ -22,7 +22,7 @@ Base: [tabela de domicílio](../wiki/nao-americanos/nonresident-alien-s-etf-domi
 |---|---|---|---|---|
 | Exemplo | VWRA, FWRA, IMID | VT, VTI + VXUS | WRLD11, VWRA11 | BDRs de ETFs da iShares |
 | Retenção dos EUA sobre dividendos | 15%, dentro do fundo | 30%, na sua conta | 30% ou 15% dentro do fundo, conforme o que ele compra | 30% |
-| IR brasileiro sobre dividendo | Nenhum, se acumula | 15% menos o crédito dos 30%: na prática zero | Nenhum, se reinveste | Tabela progressiva |
+| IR brasileiro sobre dividendo | Nenhum, se acumula | 15% menos o crédito dos 30%: na prática zero (interpretação) | Nenhum, se reinveste | Tabela progressiva, segundo a Receita *(secundária)* |
 | IR brasileiro na venda | 15%, na declaração anual | 15%, na declaração anual | 15%, DARF mensal | 15%, DARF mensal |
 | Imposto de herança dos EUA | Não atinge, na leitura usual | **Até 40% acima de US$ 60 mil** | Não atinge a pessoa, na leitura usual | Idem |
 | IOF e câmbio | 1,1% mais spread | 1,1% mais spread | Sem IOF direto | Sem IOF direto |
@@ -41,7 +41,7 @@ Hipóteses: dividendos de 1,3% nos EUA e 2,8% no resto do mundo, EUA com 62% da 
 | Irlandês que acumula (VWRA) | cerca de 0,21% |
 | **Diferença** | **cerca de 0,41% ao ano** |
 
-Em 20 anos, isso tira perto de 8% do patrimônio. O VT cobra taxa um pouco menor, o que devolve só uma parte.
+A wiki chega ao mesmo resultado com outras premissas: 0,623% contra 0,206%. Somando as taxas (VT 0,06%, fundo irlandês 0,14%), o custo total é de **0,68% contra 0,35%**. A diferença líquida, de 0,33% ao ano, tira 6% do patrimônio em 20 anos.
 
 ## B3 ou corretora no exterior?
 
@@ -50,10 +50,20 @@ Enviar dinheiro custa uma vez: 1,1% de IOF mais o spread do câmbio. Manter na B
 | | Custo anual aproximado (taxa + retenção) | Custo de entrada |
 |---|---|---|
 | VWRA direto | 0,14% + 0,21% = **0,35%** | 1,1% + spread |
-| VWRA11 | 0,52% a 0,66% + 0,21% = **0,73% a 0,87%** | Corretagem, em geral zero |
-| WRLD11 | 0,36% a 0,43% + 0,62% = **0,98% a 1,05%** | Corretagem, em geral zero |
+| VWRA11 | 0,44% + 0,21% = **0,65%** | Corretagem, em geral zero |
+| WRLD11 | 0,36% + 0,62% = **0,98%** | Corretagem, em geral zero |
 
-Com spread de 1% (hipótese), a entrada custa 2,1% e **se paga em 3 a 6 anos**. Abaixo disso, ou se o valor for pequeno, a B3 ganha pela simplicidade. Refaça a conta com o spread real da corretora.
+**Em quanto tempo sair da B3 se paga?** Contando ida (1,1% de IOF) e volta (0,38%), mais o spread nas duas pontas:
+
+| Spread do câmbio, cada ponta | Contra o VWRA11 | Contra o WRLD11 |
+|---|---|---|
+| 0,25% | 7 anos | 3 anos |
+| 0,5% | 8 anos | 4 anos |
+| 1% | 12 anos | 6 anos |
+
+Conta: `(1,48% + 2 × spread) ÷ diferença de custo anual` (0,30% ou 0,63%). É aproximação: não inclui corretagem, diferença entre compra e venda, nem o desvio do ETF da B3 em relação ao fundo de dentro.
+
+**Conclusão:** com VWRA11 na B3, o caminho externo só ganha em prazo longo e com câmbio barato. Outros motivos para ir para fora: mais opções de fundos e dinheiro fora do sistema brasileiro. Motivos para ficar: declaração mais simples, inventário só aqui, prejuízo compensa com ações.
 
 ## Imposto de herança dos EUA: o risco esquecido
 
@@ -64,11 +74,12 @@ Com spread de 1% (hipótese), a entrada custa 2,1% e **se paga em 3 a 6 anos**. 
 |---|---|---|
 | US$ 60 mil | 0 | 0% |
 | US$ 100 mil | US$ 10.800 | 11% |
+| US$ 150 mil | US$ 25.800 | 17% |
 | US$ 200 mil | US$ 41.800 | 21% |
 | US$ 500 mil | US$ 142.800 | 29% |
 | US$ 1 milhão | US$ 332.800 | 33% |
 
-*(Tabela americana progressiva menos o crédito de US$ 13 mil, sem deduções. Ordem de grandeza.)*
+*(Tabela americana progressiva, de 18% a 40%, menos o crédito de US$ 13 mil, sem deduções. Ordem de grandeza. As faixas não foram conferidas no IRS nesta revisão.)*
 
 Corretora voltada para brasileiros que guarda ativos nos EUA **não muda isso**. O que conta é o domicílio do ativo, não o idioma do aplicativo. Detalhes em [sucessao.md](sucessao.md).
 

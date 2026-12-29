@@ -69,7 +69,7 @@ Adaptação de [prioritizing investments](../wiki/filosofia/prioritizing-investm
 2. **Contrapartida da empresa** na previdência, se existir. Se ela põe R$ 1 para cada R$ 1 seu, nada rende mais. Confira a regra de vesting.
 3. **Quitar dívida cara:** cartão, cheque especial, crédito pessoal.
 4. **Completar a reserva:** 3 a 12 meses de despesas. Mais para autônomo, menos para servidor estável. Veja [renda-fixa.md](renda-fixa.md).
-5. **PGBL até 12%** da renda tributável, só se: declara no modelo completo, contribui para o INSS, e o plano tem taxa baixa. Veja [previdencia-e-aposentadoria.md](previdencia-e-aposentadoria.md).
+5. **PGBL até 12%** da renda tributável, só se cumprir as cinco condições: modelo completo, contribuição ao INSS com alíquota perto de 27,5%, plano barato, prazo acima de 10 anos e restituição reinvestida. Veja [previdencia-e-aposentadoria.md](previdencia-e-aposentadoria.md).
 6. **Dívida média** (financiamento, consignado): compare a taxa com o rendimento **líquido** do Tesouro. Se a dívida custa mais, amortize.
 7. **Carteira de longo prazo** em ETFs e Tesouro. Veja [carteiras-modelo.md](carteiras-modelo.md).
 
@@ -80,7 +80,7 @@ Se um artigo citar estes itens, o conceito pode ajudar, mas a instrução não s
 | Na wiki | No Brasil |
 |---|---|
 | 401(k), 403(b), TSP | Previdência da empresa (PGBL ou fundo de pensão), com regras próprias |
-| IRA, Roth IRA | Não existe equivalente. Residente no Brasil sem renda nos EUA não contribui |
+| IRA, Roth IRA | Não existe equivalente. Exige renda do trabalho sujeita às regras dos EUA; quem só mora e trabalha no Brasil não contribui |
 | HSA, 529 | Não existem |
 | Social Security | INSS |
 | TIPS, I Bonds | Tesouro IPCA+, RendA+, Educa+ |

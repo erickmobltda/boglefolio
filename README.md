@@ -25,7 +25,7 @@ Perguntas para começar:
 | Pasta | Conteúdo |
 |---|---|
 | `brasil/` | Guias em português: impostos de 2027, renda fixa, ETFs, exterior, previdência, carteiras, sucessão. **Fonte principal** |
-| `wiki/` | 342 artigos da wiki Bogleheads, em inglês, por tema |
+| `wiki/` | 341 artigos da wiki Bogleheads, em inglês, por tema |
 | `arquivo/` | Regras dos EUA, outros países, biografias e textos vencidos |
 | `perfil/` | Modelo de perfil do investidor |
 | `pacote-claude-ai/` | A base em poucos arquivos, gerada por script |

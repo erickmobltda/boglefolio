@@ -15,7 +15,7 @@ São **pontos de partida para conversa**, não recomendação pessoal. Antes de 
 É a decisão que mais pesa. Três perguntas:
 
 - **Capacidade:** quando precisa do dinheiro? A renda é estável? Há reserva?
-- **Disposição:** em 2008 várias bolsas caíram 50%. Se R$ 200 mil virassem R$ 120 mil, você venderia?
+- **Disposição:** em 2008 várias bolsas caíram 50%. Com 60% em ações, R$ 200 mil virariam R$ 140 mil. Você venderia?
 - **Necessidade:** precisa do retorno das ações para chegar à meta? Com juro real de 7%, muitos precisam de menos risco do que imaginam.
 
 **Vale a menor das três.** Veja [tolerância a risco](../wiki/alocacao/risk-tolerance.md).
@@ -52,7 +52,7 @@ A wiki registra estudos a favor de alguma inclinação para casa e outros a favo
 
 | Parte | B3 | Exterior |
 |---|---|---|
-| Ações globais | WRLD11 ou VWRA11 | VWRA, FWRA ou IMID |
+| Ações globais | VWRA11 (ou WRLD11) | VWRA, FWRA ou IMID |
 | Renda fixa | Tesouro IPCA+ ou ETF de IPCA+ | Continua no Brasil |
 
 É a mais simples que funciona. **Se estiver em dúvida, é esta.**
@@ -61,7 +61,7 @@ A wiki registra estudos a favor de alguma inclinação para casa e outros a favo
 
 | Parte | Produto | Exemplo 60/40 |
 |---|---|---|
-| Ações globais | WRLD11, VWRA11 ou VWRA | 50% |
+| Ações globais | VWRA11, ou VWRA no exterior | 50% |
 | Ações Brasil | BBOV11 ou BOVV11 | 10% |
 | Renda fixa em IPCA+ | Tesouro IPCA+ ou IMAB11 | 40% |
 

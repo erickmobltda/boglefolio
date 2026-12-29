@@ -14,7 +14,7 @@ Este arquivo ajuda a fazer as perguntas certas. Testamento, regime de bens e inv
 
 **Em lei** (LC 227/2026):
 - Alíquotas progressivas obrigatórias, aplicadas por faixa, sobre o valor de mercado que cada herdeiro recebe.
-- Teto fixado pelo Senado, hoje 8%.
+- Teto fixado pelo Senado, hoje 8% *(valor: secundária)*.
 - Quem paga é o herdeiro ou donatário.
 - Bens no exterior: imposto devido no estado de domicílio do falecido. Se ele morava fora, no do herdeiro.
 - **Previdência complementar e seguro não pagam.**
@@ -56,7 +56,7 @@ SP, PR, ES, RR e MG ainda tinham alíquota única, o que a lei complementar não
 | ETF irlandês (VWRA, CSPX), mesmo em corretora americana | Não, na leitura usual |
 | ETF na B3 (IVVB11, WRLD11) | Não atinge a pessoa, na leitura usual |
 
-**Como evitar:** ETF irlandês, e saldo em dinheiro abaixo de US$ 60 mil.
+**Como evitar:** ETF irlandês no lugar do americano. O limite de US$ 60 mil vale para a **soma** de todos os ativos americanos, inclusive o dinheiro parado na corretora.
 
 **Processo.** A corretora estrangeira congela a conta e pede documentos traduzidos. Pergunte **antes**: aceita inventário brasileiro? Oferece conta conjunta com sobrevivência ou indicação de beneficiário para não americanos? No Brasil, a conta conjunta no exterior não elimina ITCMD nem inventário.
 

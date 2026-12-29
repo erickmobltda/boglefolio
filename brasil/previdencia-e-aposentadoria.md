@@ -43,7 +43,7 @@ A tabela com todas as regras de transição está em [regras-2027.md](regras-202
 | Imposto na saída | Sobre **tudo** | Só sobre o **rendimento** |
 | Para quem | Declara no modelo completo **e** contribui para INSS ou regime próprio | Modelo simplificado, isento, ou já usou os 12% |
 | Come-cotas | Não tem | Não tem |
-| Herança | Fora do inventário e do ITCMD | Igual |
+| Herança | Fora do inventário e, por lei e pelo STF, do ITCMD | Igual |
 
 **Em lei:** a dedução exige contribuir também para a previdência oficial (Lei 9.532, art. 11).
 
@@ -72,7 +72,7 @@ Aportar mais de 12% em PGBL é erro: o excedente não deduz e ainda paga imposto
 | 8 a 10 | 15% |
 | Acima de 10 | **10%** |
 
-**Em lei** (Lei 14.803/2024): a escolha pode ficar para o momento do primeiro resgate ou do benefício, e é irrevogável. Não decida na contratação.
+**Em lei** (Lei 11.053, art. 1º, §6º, na redação da Lei 14.803/2024): a escolha pode ficar para o momento do primeiro resgate ou do benefício, e é irrevogável. Não decida na contratação.
 
 A progressiva ganha para quem terá renda baixa na aposentadoria. Com a isenção até R$ 5 mil por mês (Lei 15.270), isso ficou mais comum. **Interpretação:** benefício mensal pequeno na progressiva pode sair com imposto zero.
 
@@ -108,10 +108,13 @@ Exemplo: despesa de R$ 120 mil por ano, INSS de R$ 48 mil. Faltam R$ 72 mil. Com
 
 O resultado é o **inverso** do americano: mais ações, menos retirada segura.
 
+**Por que os números são tão baixos.** O estudo só chama de sustentável a taxa que sobrevive em **todas** as simulações. O americano aceita cerca de 5% de fracasso: é daí que saem os 4%. O estudo também **não desconta impostos nem taxas**, o que puxa o resultado real para baixo.
+
 **Não conclua que basta ficar 100% em Selic.** Os próprios autores chamam o juro brasileiro de anomalia que pode diminuir. O modelo parte de um período de juro muito alto, e uma simulação não cobre calote, confisco ou inflação fora de controle, que já aconteceram aqui.
 
 **Uso prático desta base** (julgamento, não consenso):
-- Horizonte de 30 anos ou mais: planeje com **3% a 3,5%**, com 4% como limite otimista.
+- Horizonte de cerca de 30 anos: planeje com **3% a 3,5%**. Fica acima dos 2% do estudo porque aceita uma chance pequena de precisar cortar gastos, supõe um piso garantido (abaixo) e saques ajustáveis. Quem não pode cortar nada deve usar 2% a 3%.
+- Horizonte de 40 anos ou mais: **até 3%**.
 - Monte um **piso** com INSS mais Tesouro IPCA+ ou RendA+ para as despesas essenciais. Com 7% de juro real no fim de 2026, travar parte do piso ficou barato.
 - Mantenha ações globais para o crescimento e para o risco Brasil.
 - Ajuste o saque à carteira em vez de seguir número fixo.
@@ -132,4 +135,4 @@ O resultado é o **inverso** do americano: mais ações, menos retirada segura.
 
 ## Aposentadoria antecipada
 
-Quem para aos 45 não tem INSS até os 62 ou 65 e precisa de horizonte de 45 anos ou mais. Use 3% ou menos, continue contribuindo ao INSS como facultativo se fizer sentido, e some plano de saúde, que sobe acima da inflação. Conceito: [early retirement](../wiki/aposentadoria/early-retirement.md).
+Quem para aos 45 não tem INSS até os 62 ou 65 e precisa de horizonte de 45 anos ou mais. Use até 3%, continue contribuindo ao INSS como facultativo se fizer sentido, e some plano de saúde, que sobe acima da inflação. Conceito: [early retirement](../wiki/aposentadoria/early-retirement.md).

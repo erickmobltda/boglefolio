@@ -92,10 +92,23 @@ A wiki está em inglês. Procure o termo em português aqui, abra o artigo e res
 | COE | Structured product | [structured-products](../wiki/alternativos/structured-products.md) |
 | FII | REIT | [real-estate-investment-trust](../wiki/alternativos/real-estate-investment-trust.md) |
 | Fundo multimercado | Hedge fund | [hedge-fund](../wiki/alternativos/hedge-fund.md) |
+| Bitcoin, cripto | Bitcoin | [bitcoin](../wiki/alternativos/bitcoin.md) |
 | Ouro | Gold | [gold](../wiki/alternativos/gold.md) |
 | Mercado em baixa | Bear market | [bear-market](../wiki/comportamento/bear-market.md) |
 | Tentar adivinhar o mercado | Market timing | [market-timing](../wiki/comportamento/market-timing.md) |
 | Vieses de comportamento | Behavioral pitfalls | [behavioral-pitfalls](../wiki/comportamento/behavioral-pitfalls.md) |
+
+## Termos americanos que não se aplicam aqui
+
+| Termo | O que é | No Brasil |
+|---|---|---|
+| 401(k), 403(b) | Previdência do empregador | Previdência da empresa, com regras próprias |
+| IRA, Roth IRA | Conta individual com vantagem fiscal | Não existe; o mais próximo é o PGBL |
+| HSA, 529 | Contas para saúde e faculdade | Não existem |
+| RMD | Saque mínimo obrigatório | Não existe |
+| Wash sale | Regra contra venda e recompra para gerar prejuízo | Não há regra igual na lei lida |
+
+Mais em [filosofia-no-brasil.md](filosofia-no-brasil.md).
 
 ## Siglas brasileiras
 

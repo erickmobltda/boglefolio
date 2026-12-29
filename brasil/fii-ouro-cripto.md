@@ -15,7 +15,7 @@ fontes: ["https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.ht
 **O que é.** O parente brasileiro do REIT. Distribui quase todo o resultado, em geral por mês. Há fundos de **tijolo** (imóveis) e de **papel** (CRI, ou seja, crédito).
 
 **Imposto** (em lei, [regras-2027.md](regras-2027.md)):
-- Rendimento mensal isento se o fundo tem 100 cotistas ou mais, negocia só em bolsa ou balcão, e você tem menos de 10%.
+- Rendimento mensal isento se o fundo tem 100 cotistas ou mais, negocia só em bolsa ou balcão, você tem menos de 10% das cotas e a família menos de 30%.
 - Lucro na venda: **20%**, sem isenção, DARF mensal. Prejuízo só compensa com FII e Fiagro.
 - **Novo em 2027:** o fundo paga 5% sobre CRI, LCI e semelhantes emitidos a partir de 2027. Atinge mais os fundos de papel, aos poucos, conforme trocam a carteira.
 - IBS e CBS: os FIIs listados e pulverizados tendem a ficar fora.
@@ -29,7 +29,7 @@ fontes: ["https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.ht
 - "Dividend yield" alto muitas vezes devolve o seu próprio capital ou mostra risco.
 - FII avulso concentra em poucos imóveis e inquilinos.
 
-**Se for incluir:** XFIX11 (índice de FIIs) cobra 0,29% e reinveste, mas é pequeno (R$ 52 milhões) e o reinvestimento abre mão do rendimento isento. A alternativa é uma cesta de 10 ou mais FIIs grandes, o que dá trabalho. Limite de 5% a 10% da carteira.
+**Se for incluir:** XFIX11 (índice de FIIs) cobra 0,29% e reinveste, mas é pequeno (R$ 52 milhões), o reinvestimento abre mão do rendimento isento, e a venda paga 20%, com DARF *(secundária: B3)*. A alternativa é uma cesta de 10 ou mais FIIs grandes, o que dá trabalho. Limite de 5% a 10% da carteira.
 
 Conceito: [REITs para não americanos](../wiki/nao-americanos/real-estate-investment-trusts-for-non-us-investors.md). Imóvel próprio já é exposição imobiliária.
 
@@ -41,7 +41,7 @@ Conceito: [REITs para não americanos](../wiki/nao-americanos/real-estate-invest
 
 **Como:** GOLX11 (0,20%, segue futuro de ouro da B3) ou GOLD11 (0,55%). Imposto de 15% na venda, sem isenção. Evite barra, moeda e joia pelo custo e pela guarda.
 
-**Posição Bogleheads:** Bogle era contra. Há minoria que usa de 5% a 10%. Veja [gold](../wiki/alternativos/gold.md).
+**Posição Bogleheads:** não faz parte da carteira básica. Algumas carteiras conhecidas usam ouro, como a Permanent Portfolio e a Golden Butterfly: veja [variações para não americanos](../wiki/nao-americanos/stock-asset-allocation-for-non-us-investors.md). Sobre o ativo: [gold](../wiki/alternativos/gold.md).
 
 ## Cripto
 
@@ -49,7 +49,7 @@ Conceito: [REITs para não americanos](../wiki/nao-americanos/real-estate-invest
 
 **Imposto** *(secundária)*:
 - Corretora brasileira: isento se vender até R$ 35 mil no mês, somando todas as moedas. Acima, 15% a 22,5% sobre todo o lucro do mês.
-- Corretora no exterior ou carteira própria mantida fora: 15% na declaração anual, sem isenção.
+- Corretora no exterior: 15% na declaração anual, sem isenção (em lei, Lei 14.754). Carteira própria: tratamento **em aberto** nesta base.
 - Operações sem corretora brasileira acima de R$ 35 mil no mês exigem informar pela **DeCripto**.
 - A MP 1.303, que acabaria com a isenção, caducou em outubro de 2025.
 

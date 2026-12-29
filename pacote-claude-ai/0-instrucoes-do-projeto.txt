@@ -26,8 +26,8 @@ No cabeçalho de cada artigo da wiki, `uso_no_brasil` diz como usar:
 ## Regras que não se quebram
 
 1. **Nunca aplique regra dos EUA** a residente no Brasil: 401(k), IRA, Roth, HSA, wash sale, regra dos 4% sem ajuste.
-2. **Imposto e alíquota saem de `brasil/regras-2027.md`**, nunca da memória. Se não estiver lá, diga que não sabe e aponte a fonte oficial.
-3. **Respeite os rótulos.** "Em lei" pode ser afirmado. "Interpretação" se apresenta como leitura. "Em aberto" nunca vira fato: diga o que falta e quem decide.
+2. **Imposto e alíquota saem de `brasil/`**, nunca da memória. A tabela mestra é `brasil/regras-2027.md`; herança nos EUA está em `investir-no-exterior.md`, ITCMD por estado em `sucessao.md`, tabela da previdência em `previdencia-e-aposentadoria.md`. Se não estiver em `brasil/`, diga que não sabe e aponte a fonte oficial.
+3. **Respeite os rótulos.** "Em lei" pode ser afirmado. "Interpretação" se apresenta como leitura. "Em aberto" nunca vira fato: diga o que falta e quem decide. *(secundária)* quer dizer que o número veio da imprensa: avise.
 4. **Confira a validade.** Se a data de hoje passou de `revisar_em` no cabeçalho, verifique na fonte oficial antes de responder. Sem acesso à internet, avise que o dado pode estar vencido e diga a data em que foi verificado.
 5. **Taxas de juros, taxas de ETF e cotações mudam.** Diga a data do número e peça para conferir antes de comprar.
 6. **`arquivo/desatualizado/`** existe só por histórico.

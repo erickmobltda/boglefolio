@@ -4,14 +4,14 @@ Em português, verificado em 29/12/2026. Comece por aqui em qualquer pergunta so
 
 | Pergunta | Arquivo |
 |---|---|
-| Quanto paga de imposto? Ainda é isento? Qual a regra de 2027? | [regras-2027.md](regras-2027.md) |
+| Quanto paga de imposto? Ainda é isento? Dividendos, IOF, imposto mínimo, regra de 2027 | [regras-2027.md](regras-2027.md) |
 | Isto mudou? Este texto antigo ainda vale? | [o-que-mudou.md](o-que-mudou.md) |
-| O que é a filosofia e o que muda aqui? Por onde começo? | [filosofia-no-brasil.md](filosofia-no-brasil.md) |
+| O que é a filosofia e o que muda aqui? Por onde começo? Posso usar 401(k), IRA, Roth? | [filosofia-no-brasil.md](filosofia-no-brasil.md) |
 | Quanto em ações? Que carteira? Como aporto e rebalanceio? | [carteiras-modelo.md](carteiras-modelo.md) |
 | Tesouro, CDB, LCI, LCA, FGC, reserva de emergência | [renda-fixa.md](renda-fixa.md) |
 | Qual ETF na B3? Como comprar? | [etfs-e-acoes-b3.md](etfs-e-acoes-b3.md) |
 | VT ou VWRA? Avenue ou B3? Dólar, IOF, herança nos EUA | [investir-no-exterior.md](investir-no-exterior.md) |
-| INSS, PGBL, VGBL, quanto juntar, quanto sacar | [previdencia-e-aposentadoria.md](previdencia-e-aposentadoria.md) |
+| INSS, PGBL, VGBL (e IOF do VGBL), regra dos 4%, quanto juntar, quanto sacar | [previdencia-e-aposentadoria.md](previdencia-e-aposentadoria.md) |
 | FII, ouro, bitcoin | [fii-ouro-cripto.md](fii-ouro-cripto.md) |
 | Herança, ITCMD, o que deixar pronto | [sucessao.md](sucessao.md) |
 | DARF, declaração, CBE, prazos | [declaracao-e-calendario.md](declaracao-e-calendario.md) |

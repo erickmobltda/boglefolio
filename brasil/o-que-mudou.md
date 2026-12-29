@@ -2,7 +2,7 @@
 titulo: "O que mudou de 2019 a 2027"
 resumo: "Linha do tempo das normas que afetam o investidor pessoa física, com o que cada uma alterou e o que caiu."
 verificado_em: "2026-12-29"
-revisar_em: "2027-03-31"
+revisar_em: "2027-01-31"
 fontes: ["https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm", "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm", "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm", "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm", "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"]
 ---
 
@@ -20,7 +20,7 @@ Use este arquivo para saber se um texto antigo ainda vale. Os números atuais es
 | Dez/2024 | STF, Tema 1.214 | VGBL e PGBL pagos por morte do titular não sofrem ITCMD |
 | Mai a jul/2025 | Decretos do IOF | Câmbio para investir fora foi a 1,1% e as demais saídas a 3,5%. Congresso sustou, STF restabeleceu a maior parte |
 | Out/2025 | MP 1.303/2025 **caducou** | Previa 17,5% uniformes, fim de isenções e mudanças em cripto. **Nada disso vale.** Textos de meados de 2025 que citam essa MP estão errados |
-| Jan/2026 | Lei 15.270/2025 | Imposto zero até R$ 5 mil por mês; 10% na fonte sobre dividendos acima de R$ 50 mil por mês por empresa; imposto mínimo acima de R$ 600 mil por ano |
+| Jan/2026 | Lei 15.270/2025 | Imposto zero até R$ 5 mil por mês; 10% na fonte sobre **todo** o dividendo do mês quando a mesma empresa paga mais de R$ 50 mil; imposto mínimo acima de R$ 600 mil por ano |
 | Jan/2026 | LC 224/2025 | JCP de 15% para 17,5% |
 | 2026 | LC 227/2026 | ITCMD progressivo obrigatório, a depender de lei estadual. Ajustes no tratamento de FII e Fiagro em IBS e CBS |
 | Mai/2026 | Tesouro Reserva | Novo título do Tesouro para reserva de emergência, 100% da Selic |

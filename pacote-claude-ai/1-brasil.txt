@@ -1,7 +1,7 @@
 BASE BRASIL (fonte principal)
 
 ================================================================================
-arquivo: regras-2027.md | verificado em 2026-12-29 | revisar em 2027-03-31
+arquivo: regras-2027.md | verificado em 2026-12-29 | revisar em 2027-01-31
 ================================================================================
 
 # Regras de imposto e previdência em vigor para 2027
@@ -12,7 +12,7 @@ Vale para **pessoa física residente fiscal no Brasil**. Não residente e empres
 
 | Rótulo | Significado |
 |---|---|
-| **em lei** | Está na norma citada. Salvo aviso, o texto foi lido no Planalto em 29/12/2026 |
+| **em lei** | Está na norma citada. Salvo aviso, o texto foi lido em página oficial em 29/12/2026 |
 | **interpretação** | Leitura razoável da norma, sem ato oficial que a confirme aqui |
 | **em aberto** | Norma omissa, disputada, ou ainda não publicada. Nunca responder como fato |
 | *(secundária)* | O número veio de imprensa, escritório ou blog, não da norma |
@@ -22,25 +22,27 @@ Vale para **pessoa física residente fiscal no Brasil**. Não residente e empres
 | Produto | Imposto de renda | Quem recolhe | Isenção | Perda compensa? | Rótulo |
 |---|---|---|---|---|---|
 | Tesouro Direto, CDB, RDB | 22,5% até 180 dias; 20% de 181 a 360; 17,5% de 361 a 720; 15% acima de 720 | Fonte | Não há | Não | em lei (Lei 11.033, art. 1º) |
-| **LCI, LCA, CRI, CRA, LIG emitidos em 2027 ou depois** | **5%** | Fonte | Acabou para estes | Não | em lei (Lei 15.588, art. 36) |
+| **LCI, LCA, CRI, CRA, LIG emitidos em 2027 ou depois** | **5%** | Fonte | Acabou para estes | Não | em lei (Lei 15.588, art. 36); retificação não lida, ver seção 2 |
 | LCI, LCA, CRI, CRA, LIG **emitidos e integralizados até 31/12/2026** | Isento, mesmo se comprado depois no mercado secundário | – | Sim | – | em lei (Lei 15.588, art. 38) |
-| Debênture incentivada, LCD, CPR financeira, CDA, WA, CDCA, letra hipotecária | Isento | – | Sim | – | em lei; a Lei 15.588 não os incluiu nos 5% |
-| Poupança | Isento | – | Sim | – | em lei |
+| Debênture incentivada, LCD, CPR financeira, CDA, WA, CDCA, letra hipotecária | Isento | – | Sim | – | em lei (Lei 12.431, art. 2º, para debêntures; Lei 11.033, art. 3º, para os demais). A Lei 15.588 não os incluiu nos 5% |
+| Poupança | Isento | – | Sim | – | em lei (norma não lida nesta revisão) |
 | Fundo de renda fixa ou multimercado | Come-cotas de 15% (longo prazo) ou 20% (curto prazo) em maio e novembro; ajuste no resgate | Fonte | Não há | Só entre fundos, no mesmo administrador | em lei (Lei 14.754, art. 17) |
 | Fundo de ações (FIA) | 15% só no resgate, sem come-cotas | Fonte | Não há | Só entre fundos | em lei (Lei 14.754, arts. 18 e seguintes) |
 | **ETF de renda fixa** | 25%, 20% ou 15%, pelo prazo médio **da carteira** (até 180 dias; 181 a 720; acima de 720). Não importa quanto tempo você segura | Fonte, só na venda, resgate ou distribuição | Não há; sem come-cotas | Não | em lei (Lei 13.043, art. 2º) |
 | Ações na B3 | 15%; day trade 20% | Você, por DARF mensal | Vendas de até R$ 20 mil no mês (só ações, não day trade) | Sim, sem prazo | em lei (Lei 11.033, arts. 2º e 3º) |
-| **ETF de ações, de índice global ou de ouro na B3** | 15%; day trade 20% | Você, por DARF mensal | **Não tem** a isenção de R$ 20 mil | Sim, com ações e outros ETFs de renda variável | em lei: a isenção só cita "ações" |
+| **ETF de ações, de índice global ou de ouro na B3** | 15%; day trade 20% | Você, por DARF mensal | **Não tem** a isenção de R$ 20 mil | Sim, com ações e outros ETFs de renda variável | interpretação consolidada: a isenção (Lei 11.033, art. 3º, I) cita só ações e ouro ativo financeiro |
+| ETF de cripto na B3 | 15%; day trade 20% | Você, por DARF mensal | Não há | Como ETF de renda variável | *(secundária: B3)* |
+| ETF de FII na B3 (XFIX11) | 20% na venda, inclusive day trade | Você, por DARF mensal | Não há. O fundo reinveste, então o rendimento que seria isento no FII vira ganho taxado na venda | Só com FII e outros ETFs de FII | *(secundária: B3)* |
 | BDR (inclusive de ETF) | Venda: 15%, sem isenção. Dividendo: tabela progressiva (carnê-leão) | Você | Não há | Sim, na venda | interpretação da Receita *(secundária)* |
 | FII e Fiagro: rendimento mensal | Isento se: cotas só em bolsa ou balcão, fundo com 100 cotistas ou mais, você com menos de 10% das cotas, e família com menos de 30% | – | Sim | – | em lei (Lei 11.033, art. 3º, III e §1º) |
 | FII e Fiagro: lucro na venda | 20% | Você, por DARF mensal | Não há | Só com FII e Fiagro | em lei (Lei 8.668, arts. 18 e 20-D) |
-| Dividendos de empresa brasileira | Isento até R$ 50 mil por mês **da mesma empresa**. Passou, 10% **sobre o total** | Fonte | Lucros até 2025 com distribuição aprovada até 31/12/2025 | – | em lei (Lei 15.270) |
+| Dividendos de empresa brasileira | Isento até R$ 50 mil por mês **da mesma empresa**. Passou, 10% **sobre o total** | Fonte | Lucros até 2025 com distribuição aprovada até 31/12/2025 | – | em lei (Lei 15.270). Quem somar menos de R$ 600 mil no ano pode receber os 10% de volta: ver seção 4 |
 | JCP | 17,5% desde 01/01/2026 (era 15%) | Fonte | Não há | – | em lei (LC 224/2025, art. 8º) |
 | **Aplicações no exterior** (ETF, ação, bond, fundo, conta remunerada) | **15%** sobre o ganho em reais, inclusive a variação cambial | Você, uma vez por ano, na declaração | Não há | Sim, com outras aplicações no exterior, sem prazo | em lei (Lei 14.754, arts. 2º, 3º e 9º) |
 | Cripto em corretora brasileira | 15% a 22,5% | Você, mensal | Vendas de até R$ 35 mil no mês | – | *(secundária)* |
 | Cripto em corretora no exterior | 15% na declaração anual | Você | Não há | Como exterior | em lei (Lei 14.754) |
 | PGBL | Sobre **todo** o resgate. Tabela regressiva de 35% (até 2 anos) a 10% (acima de 10 anos), ou progressiva | Fonte | Aporte deduz até 12% da renda tributável | – | em lei (Lei 11.053; Lei 9.532, art. 11) |
-| VGBL | Só sobre o **rendimento**, nas mesmas tabelas | Fonte | Sem dedução | – | em lei |
+| VGBL | Só sobre o **rendimento**, nas mesmas tabelas | Fonte | Sem dedução | – | em lei (Lei 11.053, art. 1º, §1º, II, e art. 3º, II) |
 
 **IOF na renda fixa:** resgate antes de 30 dias paga IOF sobre o rendimento, em escala que cai até zero no 30º dia.
 
@@ -50,7 +52,7 @@ O que está **em lei** (Lei 15.588, de 15/12/2026):
 
 - Alíquota de 5%, retida na fonte, sobre rendimentos recebidos por pessoa física (art. 36).
 - O papel antigo só escapa se foi **emitido e integralizado** até 31/12/2026. As duas condições juntas. Revender no secundário não tira a isenção (art. 38).
-- O FII e o Fiagro passam a pagar 5% dentro do fundo sobre esses papéis novos. A isenção do cotista foi preservada (art. 36, parágrafo único). Efeito esperado: fundos de papel rendem um pouco menos.
+- O FII e o Fiagro passam a pagar 5% dentro do fundo sobre esses papéis novos. A isenção do cotista foi preservada (art. 36, parágrafo único). *Consequência provável, não texto da lei:* fundos de papel passam a render um pouco menos.
 
 O que está **em aberto**:
 
@@ -58,22 +60,28 @@ O que está **em aberto**:
 - Se o rendimento taxado a 5% continua fora da base do imposto mínimo (seção 4). A Lei 15.270 exclui LCI, LCA, CRI, CRA e LIG pelo nome, o que favorece a exclusão. A Receita ainda não se manifestou.
 - A lei foi retificada no DOU de 17/12/2026. Não consegui ler a retificação.
 
-**Quanto um CDB precisa pagar para empatar** (% do CDI, mesma liquidez e mesmo risco):
+**Quanto um CDB precisa pagar para empatar com uma LCI ou LCA** (% do CDI; CDI de 13,75% ao ano, juros compostos, mesmo risco e liquidez):
 
-| LCI/LCA | Isenta: CDB acima de 720 dias | Com 5%: CDB acima de 720 dias | Com 5%: CDB de 361 a 720 dias | Com 5%: CDB de 181 a 360 dias |
-|---|---|---|---|---|
-| 85% | 100,0% | 95,0% | 97,9% | 100,9% |
-| 90% | 105,9% | 100,6% | 103,6% | 106,9% |
-| 95% | 111,8% | 106,2% | 109,4% | 112,8% |
+| LCI/LCA | Prazo | Se paga os 5% (nova) | Se é isenta (antiga) |
+|---|---|---|---|
+| 85% | 9 meses | 101% | 107% |
+| 85% | 1,5 ano | 97,5% | 102,5% |
+| 85% | 2,5 anos | 94% | 99% |
+| 90% | 9 meses | 107% | 113% |
+| 90% | 1,5 ano | 103% | 108,5% |
+| 90% | 2,5 anos | 99,6% | 104% |
+| 90% | 5 anos | 98% | 102% |
+| 95% | 9 meses | 113% | 119% |
+| 95% | 2,5 anos | 105% | 110% |
 
-Conta: `taxa da LCI × 0,95 ÷ (1 − alíquota do CDB)`. Para papel isento, troque 0,95 por 1.
+Atalho para conferir de cabeça: `taxa da LCI × 0,95 ÷ (1 − alíquota do CDB)`. Ele ignora os juros compostos e **exagera a favor da LCI** em prazos longos: para 90% e 5 anos dá 100,6%, quando o certo é 98%. A tabela supõe que os 5% sejam definitivos, ponto ainda em aberto.
 
 ## 3. Aplicações no exterior
 
 **Em lei** (Lei 14.754/2023, sem mudança encontrada para 2027):
 
 - 15% fixos, na Declaração de Ajuste Anual, separados do salário e sem deduções (art. 2º).
-- Só se paga quando o dinheiro é **recebido**: dividendo, juros, venda, resgate, vencimento (art. 3º, §2º). Um ETF que **acumula** dividendos só gera imposto na venda.
+- Só se paga quando o dinheiro é **recebido**: dividendo, juros, venda, resgate, vencimento (art. 3º, §2º).
 - O ganho é medido em reais. A alta do dólar entra na conta (art. 3º, §1º, II).
 - Conta-corrente no exterior **sem remuneração** não gera imposto sobre a variação cambial (art. 2º, §3º). Dólar em espécie: isento até US$ 5 mil em vendas por ano (art. 2º, §4º).
 - Prejuízo compensa ganho de outras aplicações no exterior no mesmo ano; a sobra passa para os anos seguintes, sem prazo (art. 9º). Não compensa com a B3.
@@ -81,12 +89,13 @@ Conta: `taxa da LCI × 0,95 ÷ (1 − alíquota do CDB)`. Para papel isento, tro
 
 **Interpretação:**
 
+- Um ETF que **acumula** dividendos só gera imposto na venda. Decorre do art. 3º, §2º, porque nada é recebido antes; a lei não cita esse caso pelo nome.
 - A isenção de ganho de capital de até R$ 35 mil por mês **não vale** para aplicação financeira no exterior desde 2024. A lei tirou essas aplicações do regime mensal.
 - Os 30% retidos nos EUA sobre dividendos podem abater os 15% brasileiros. Brasil e EUA não têm tratado, mas o Ato Declaratório SRF 28/2000 reconhece reciprocidade para imposto federal. Resultado prático: nada a pagar aqui sobre esse dividendo, e os 15% que sobram se perdem. *(ato lido em fonte secundária; vigência a confirmar)*
 
 ## 4. Renda, dividendos altos e imposto mínimo (Lei 15.270/2025)
 
-**Tabela mensal** (em lei; não achei mudança para 2027):
+**Tabela mensal** (em lei: Lei 15.191/2025, página da Receita para 2026; não achei mudança para 2027):
 
 | Base de cálculo | Alíquota | Parcela a deduzir |
 |---|---|---|
@@ -96,7 +105,17 @@ Conta: `taxa da LCI × 0,95 ÷ (1 − alíquota do CDB)`. Para papel isento, tro
 | Até R$ 4.664,68 | 22,5% | R$ 675,49 |
 | Acima | 27,5% | R$ 908,73 |
 
-**Redução mensal** (em lei): renda tributável de até R$ 5.000 fica com imposto zero. De R$ 5.000,01 a R$ 7.350, abate-se `978,62 − 0,133145 × renda`. Exemplo com R$ 6.000: redução de R$ 179,75. Acima de R$ 7.350, nada.
+**Redução mensal** (em lei): renda tributável de até R$ 5.000 fica com imposto zero. De R$ 5.000,01 a R$ 7.350, abate-se `978,62 − 0,133145 × renda`. Acima de R$ 7.350, nada.
+
+A conta só fecha com o **desconto simplificado mensal**, de até R$ 607,20 (tabela da Receita para 2026), que se tira antes de aplicar a tabela:
+
+| Renda do mês | Base (menos R$ 607,20) | Imposto pela tabela | Redução | Imposto final |
+|---|---|---|---|---|
+| R$ 5.000 | R$ 4.392,80 | R$ 312,89 | R$ 312,89 | **zero** |
+| R$ 6.000 | R$ 5.392,80 | R$ 574,29 | R$ 179,75 | **R$ 394,54** |
+| R$ 7.000 | R$ 6.392,80 | R$ 849,29 | R$ 46,60 | **R$ 802,69** |
+
+Quem tem INSS e dependentes acima de R$ 607,20 usa as deduções reais.
 
 **Redução anual** (em lei, a partir da declaração de 2027): zera até R$ 60.000; de R$ 60.000,01 a R$ 88.200, abate-se `8.429,73 − 0,095575 × renda`.
 
@@ -106,7 +125,8 @@ Conta: `taxa da LCI × 0,95 ÷ (1 − alíquota do CDB)`. Para papel isento, tro
 - Alíquota: `renda ÷ 60.000 − 10`, em %, até o teto de 10% a partir de R$ 1,2 milhão.
 - Abate-se o que já foi pago: imposto do ajuste, imposto exclusivo na fonte, imposto do exterior e os 10% retidos sobre dividendos.
 - Exemplo: renda de R$ 900 mil dá alíquota de 5%, ou R$ 45 mil. Se você já pagou R$ 60 mil, não deve nada a mais.
-- **Fora da base:** poupança; LCI, LCA, CRI, CRA, LIG, LCD, LH, CDA, WA, CDCA e CPR; papéis de infraestrutura da Lei 12.431 e os fundos deles; FII e Fiagro negociados em bolsa ou balcão com 100 cotistas ou mais; ganho de capital fora da bolsa; doação em adiantamento de herança.
+- **Fora da base:** poupança; LCI, LCA, CRI, CRA e LIG (para os papéis novos, taxados a 5%, **em aberto**: ver seção 2); LCD, LH, CDA, WA, CDCA e CPR; papéis de infraestrutura da Lei 12.431 e os fundos deles; FII e Fiagro negociados em bolsa ou balcão com 100 cotistas ou mais; ganho de capital fora da bolsa; doação em adiantamento de herança.
+- **Os 10% retidos voltam?** Quem recebeu R$ 60 mil de uma empresa em um mês e somou menos de R$ 600 mil no ano pode receber a retenção de volta na declaração (Receita, Perguntas e Respostas sobre altas rendas, dezembro de 2025).
 - **Dentro da base:** CDB, Tesouro, ganho com ações e ETFs na bolsa, dividendos, aplicações no exterior.
 
 ## 5. IOF
@@ -114,8 +134,8 @@ Conta: `taxa da LCI × 0,95 ÷ (1 − alíquota do CDB)`. Para papel isento, tro
 | Operação | Alíquota | Rótulo |
 |---|---|---|
 | Câmbio para **investir** no exterior | 1,1% | em lei (Decreto 6.306, art. 15-B, com o Decreto 12.499/2025) |
-| Câmbio para conta própria no exterior sem finalidade de investimento, espécie, cartão | 3,5% | em lei, com disputa entre decretos, Congresso e STF em 2025 *(valor vigente confirmado em fontes secundárias)* |
-| Dinheiro que volta ao Brasil | 0,38% | em lei, com a mesma disputa |
+| Câmbio para conta própria no exterior sem finalidade de investimento, espécie, cartão | 3,5% | *(secundária)*: o texto do decreto no Planalto traz anotações conflitantes após a disputa de 2025 entre Congresso e STF |
+| Dinheiro que volta ao Brasil | 0,38% | Decreto 6.306, com as mesmas anotações conflitantes; confirme com a corretora |
 | VGBL | 5% sobre o que passar de R$ 600 mil por ano, por CPF (regra de 2026) | **em aberto para 2027** |
 
 A finalidade declarada no contrato de câmbio define a alíquota: confirme com a corretora que a remessa sai como **investimento**.
@@ -125,30 +145,34 @@ A finalidade declarada no contrato de câmbio define a alíquota: confirme com a
 ## 6. Herança e doação (ITCMD)
 
 - **Em lei** (LC 227/2026): alíquotas **progressivas** são obrigatórias, limitadas ao teto do Senado, hoje 8% *(teto: secundária)*. A base é o valor de mercado.
-- **Em lei:** o imposto é estadual. Cada estado precisa ajustar a própria lei. São Paulo seguia com 4% fixos em dezembro de 2026 *(secundária)*.
-- **Em lei:** benefício de previdência complementar e de seguro não paga ITCMD (LC 227, art. 150, III). O STF já havia decidido o mesmo para VGBL e PGBL na morte do titular (Tema 1.214, dezembro de 2024).
+- **Em lei:** o imposto é estadual. Cada estado precisa ajustar a própria lei. *(Secundária: São Paulo seguia com 4% fixos em dezembro de 2026.)*
+- **Em lei:** benefício de previdência complementar e de seguro não paga ITCMD (LC 227, art. 150, III). O STF já havia decidido o mesmo para VGBL e PGBL na morte do titular (Tema 1.214, dezembro de 2024). Na prática, alguns estados ainda tentam cobrar.
 - **Em lei:** bens no exterior pagam no estado de domicílio do falecido ou doador (art. 158, II).
-- **Em aberto:** a partir de quando cada estado cobra pela regra nova. Dois escritórios divergem.
+- **Em aberto:** a partir de quando cada estado cobra pela regra nova. Dois escritórios (Barbieri e Ramos Valverde) divergem.
 
 Detalhes em sucessao.md.
 
 ## 7. INSS em 2027
 
-| Regra | Mulher | Homem | Fonte |
+Fontes: EC 103/2019 (Planalto) e INSS, novembro de 2026. Os valores de 2027 aplicam o aumento anual que a emenda prevê: 1 ponto e 6 meses de idade por ano.
+
+| Regra | Mulher | Homem | Rótulo |
 |---|---|---|---|
-| Quem entrou depois de 13/11/2019 | 62 anos e 15 de contribuição | 65 anos e 20 de contribuição | INSS |
-| Transição por idade | 62 anos e 15 de contribuição | 65 anos e 15 de contribuição | INSS |
-| Transição por pontos | **94 pontos** e 30 de contribuição | **104 pontos** e 35 de contribuição | INSS |
-| Idade mínima progressiva | **60 anos** e 30 de contribuição | **65 anos** e 35 de contribuição | INSS |
-| Pedágio de 100% | 57 anos, 30 de contribuição, mais o tempo que faltava em 13/11/2019 | 60 anos, 35 de contribuição, mais o tempo que faltava | INSS |
-| Pedágio de 50% | Mais de 28 anos de contribuição em 13/11/2019, mais 50% do que faltava | Mais de 33 anos, mais 50% do que faltava | INSS |
+| Quem entrou depois de 13/11/2019 | 62 anos e 15 de contribuição | 65 anos e 20 de contribuição | em lei (art. 19) |
+| Transição por idade | 62 anos e 15 de contribuição | 65 anos e 15 de contribuição | em lei (art. 18) |
+| Transição por pontos | **94 pontos** e 30 de contribuição | **104 pontos** e 35 de contribuição | em lei (art. 15) |
+| Idade mínima progressiva | **60 anos** e 30 de contribuição | **65 anos** e 35 de contribuição | em lei (art. 16) |
+| Pedágio de 100% | 57 anos, 30 de contribuição, mais o tempo que faltava em 13/11/2019 | 60 anos, 35 de contribuição, mais o tempo que faltava | em lei (art. 20) |
+| Pedágio de 50%, sem idade mínima | Só para quem tinha mais de 28 anos de contribuição em 13/11/2019. Completa 30 e paga mais 50% do que faltava | Só para quem tinha mais de 33. Completa 35 e paga mais 50% do que faltava | em lei (art. 17) |
+
+**Direito adquirido** (em lei, art. 3º): quem cumpriu todos os requisitos de uma regra antiga até 13/11/2019 pode usá-la a qualquer tempo.
 
 - **Salário mínimo de 2027:** R$ 1.743 (Decreto 13.219, de 23/12/2026).
 - **Teto do INSS:** R$ 8.475,55 em 2026. O de 2027 **ainda não saiu**; costuma vir em portaria de janeiro.
 
 ## 8. FII e a reforma do consumo (IBS e CBS)
 
-**Em lei** (LC 214/2025, art. 26, com a LC 227/2026): fundos de investimento não pagam IBS nem CBS. O FII e o Fiagro com imóveis ficam fora se tiverem cotas negociadas só em bolsa ou balcão, pelo menos 100 cotistas, nenhuma pessoa física com 20% ou mais, parentes somando menos de 40%, e empresas com no máximo 50%. Os grandes FIIs listados tendem a cumprir. Quem não cumprir vira contribuinte.
+**Em lei** (LC 214/2025, art. 26, com a LC 227/2026): fundos de investimento não pagam IBS nem CBS. O FII e o Fiagro com imóveis ficam fora se tiverem cotas negociadas só em bolsa ou balcão, pelo menos 100 cotistas, nenhuma pessoa física com 20% ou mais, parentes somando menos de 40%, e empresas com no máximo 50%. Quem não cumprir vira contribuinte. *(Avaliação desta base: os grandes FIIs listados tendem a cumprir.)*
 
 **Em aberto:** a partir de que volume uma pessoa física que aluga imóvel próprio vira contribuinte. A lei fala em atividade "habitual", sem número no trecho lido.
 
@@ -165,7 +189,7 @@ A história de cada mudança está em o-que-mudou.md.
 
 
 ================================================================================
-arquivo: o-que-mudou.md | verificado em 2026-12-29 | revisar em 2027-03-31
+arquivo: o-que-mudou.md | verificado em 2026-12-29 | revisar em 2027-01-31
 ================================================================================
 
 # O que mudou de 2019 a 2027
@@ -182,7 +206,7 @@ Use este arquivo para saber se um texto antigo ainda vale. Os números atuais es
 | Dez/2024 | STF, Tema 1.214 | VGBL e PGBL pagos por morte do titular não sofrem ITCMD |
 | Mai a jul/2025 | Decretos do IOF | Câmbio para investir fora foi a 1,1% e as demais saídas a 3,5%. Congresso sustou, STF restabeleceu a maior parte |
 | Out/2025 | MP 1.303/2025 **caducou** | Previa 17,5% uniformes, fim de isenções e mudanças em cripto. **Nada disso vale.** Textos de meados de 2025 que citam essa MP estão errados |
-| Jan/2026 | Lei 15.270/2025 | Imposto zero até R$ 5 mil por mês; 10% na fonte sobre dividendos acima de R$ 50 mil por mês por empresa; imposto mínimo acima de R$ 600 mil por ano |
+| Jan/2026 | Lei 15.270/2025 | Imposto zero até R$ 5 mil por mês; 10% na fonte sobre **todo** o dividendo do mês quando a mesma empresa paga mais de R$ 50 mil; imposto mínimo acima de R$ 600 mil por ano |
 | Jan/2026 | LC 224/2025 | JCP de 15% para 17,5% |
 | 2026 | LC 227/2026 | ITCMD progressivo obrigatório, a depender de lei estadual. Ajustes no tratamento de FII e Fiagro em IBS e CBS |
 | Mai/2026 | Tesouro Reserva | Novo título do Tesouro para reserva de emergência, 100% da Selic |
@@ -276,7 +300,7 @@ Adaptação de prioritizing investments. É ponto de partida.
 2. **Contrapartida da empresa** na previdência, se existir. Se ela põe R$ 1 para cada R$ 1 seu, nada rende mais. Confira a regra de vesting.
 3. **Quitar dívida cara:** cartão, cheque especial, crédito pessoal.
 4. **Completar a reserva:** 3 a 12 meses de despesas. Mais para autônomo, menos para servidor estável. Veja renda-fixa.md.
-5. **PGBL até 12%** da renda tributável, só se: declara no modelo completo, contribui para o INSS, e o plano tem taxa baixa. Veja previdencia-e-aposentadoria.md.
+5. **PGBL até 12%** da renda tributável, só se cumprir as cinco condições: modelo completo, contribuição ao INSS com alíquota perto de 27,5%, plano barato, prazo acima de 10 anos e restituição reinvestida. Veja previdencia-e-aposentadoria.md.
 6. **Dívida média** (financiamento, consignado): compare a taxa com o rendimento **líquido** do Tesouro. Se a dívida custa mais, amortize.
 7. **Carteira de longo prazo** em ETFs e Tesouro. Veja carteiras-modelo.md.
 
@@ -287,7 +311,7 @@ Se um artigo citar estes itens, o conceito pode ajudar, mas a instrução não s
 | Na wiki | No Brasil |
 |---|---|
 | 401(k), 403(b), TSP | Previdência da empresa (PGBL ou fundo de pensão), com regras próprias |
-| IRA, Roth IRA | Não existe equivalente. Residente no Brasil sem renda nos EUA não contribui |
+| IRA, Roth IRA | Não existe equivalente. Exige renda do trabalho sujeita às regras dos EUA; quem só mora e trabalha no Brasil não contribui |
 | HSA, 529 | Não existem |
 | Social Security | INSS |
 | TIPS, I Bonds | Tesouro IPCA+, RendA+, Educa+ |
@@ -315,7 +339,7 @@ São **pontos de partida para conversa**, não recomendação pessoal. Antes de 
 É a decisão que mais pesa. Três perguntas:
 
 - **Capacidade:** quando precisa do dinheiro? A renda é estável? Há reserva?
-- **Disposição:** em 2008 várias bolsas caíram 50%. Se R$ 200 mil virassem R$ 120 mil, você venderia?
+- **Disposição:** em 2008 várias bolsas caíram 50%. Com 60% em ações, R$ 200 mil virariam R$ 140 mil. Você venderia?
 - **Necessidade:** precisa do retorno das ações para chegar à meta? Com juro real de 7%, muitos precisam de menos risco do que imaginam.
 
 **Vale a menor das três.** Veja tolerância a risco.
@@ -352,7 +376,7 @@ A wiki registra estudos a favor de alguma inclinação para casa e outros a favo
 
 | Parte | B3 | Exterior |
 |---|---|---|
-| Ações globais | WRLD11 ou VWRA11 | VWRA, FWRA ou IMID |
+| Ações globais | VWRA11 (ou WRLD11) | VWRA, FWRA ou IMID |
 | Renda fixa | Tesouro IPCA+ ou ETF de IPCA+ | Continua no Brasil |
 
 É a mais simples que funciona. **Se estiver em dúvida, é esta.**
@@ -361,7 +385,7 @@ A wiki registra estudos a favor de alguma inclinação para casa e outros a favo
 
 | Parte | Produto | Exemplo 60/40 |
 |---|---|---|
-| Ações globais | WRLD11, VWRA11 ou VWRA | 50% |
+| Ações globais | VWRA11, ou VWRA no exterior | 50% |
 | Ações Brasil | BBOV11 ou BOVV11 | 10% |
 | Renda fixa em IPCA+ | Tesouro IPCA+ ou IMAB11 | 40% |
 
@@ -453,7 +477,7 @@ Alíquotas: regras-2027.md. Conceitos: bond basics e bond basics para não ameri
 |---|---|---|
 | Reserva de emergência | Tesouro Selic, Tesouro Reserva ou CDB de liquidez diária a 100% do CDI em banco sólido | Quase não oscila e sai rápido |
 | Gasto com data certa em até 3 anos | Tesouro Selic ou Prefixado que vença na data | Sem surpresa na data |
-| Gasto com data certa depois disso | Tesouro IPCA+ que vença perto da data | Protege o poder de compra |
+| Gasto com data certa depois disso | Tesouro IPCA+ que vença **na data ou pouco antes**. Se só houver vencimento posterior, aceite a oscilação da venda antecipada ou complete com Selic | Protege o poder de compra |
 | Parte segura da aposentadoria | Tesouro IPCA+ (escada) ou ETF de IPCA+ | É o "TIPS" do brasileiro |
 | Renda mensal na aposentadoria | Tesouro RendA+ ou escada de IPCA+ | Paga em 240 parcelas corrigidas |
 | Faculdade | Tesouro Educa+ | Mesmo princípio, 60 parcelas |
@@ -468,7 +492,7 @@ Casar o vencimento com o gasto é a matching strategy.
 
 ## Taxas de referência (fim de dezembro de 2026)
 
-Mudam todo dia. Servem de ordem de grandeza. *(imprensa)*
+Mudam todo dia. Servem de ordem de grandeza. A lista é parcial: veja os vencimentos disponíveis no site do Tesouro. *(imprensa)*
 
 | Título | Taxa |
 |---|---|
@@ -478,7 +502,7 @@ Mudam todo dia. Servem de ordem de grandeza. *(imprensa)*
 | Tesouro IPCA+ 2050 | IPCA + 7,17% |
 | Tesouro Prefixado 2032 | 13,79% |
 
-Expectativa do Focus (28/12/2026): IPCA de 5,38% e Selic de 12,75% no fim de 2027.
+Expectativa do Focus (28/12/2026): IPCA de 5,21% em 2026 e de 5,38% em 2027; Selic de 12,75% no fim de 2027.
 
 **O que sobra depois do imposto.** O IR incide sobre o ganho **nominal**, inclusive a parte que é só inflação. Um IPCA + 7,2%, com IPCA de 5%, custódia de 0,2% e 15% de IR no fim:
 
@@ -509,7 +533,7 @@ Regras práticas:
 - Taxa muito acima do mercado significa banco que precisa muito do dinheiro. Na liquidação do Banco Master, em 2025, quem estava dentro do limite recebeu, mas esperou.
 - LCI e LCA têm carência mínima, em geral de 6 meses. **Não servem de reserva de emergência.**
 
-**Depois da Lei 15.588.** LCI e LCA emitidas a partir de 01/01/2027 pagam 5%. Isso não as torna ruins. Exige comparar: uma LCA nova de 90% do CDI empata com um CDB de 100,6% do CDI acima de dois anos, ou de 106,9% entre 6 meses e 1 ano. Tabela completa em regras-2027.md.
+**Depois da Lei 15.588.** LCI e LCA emitidas a partir de 01/01/2027 pagam 5%. Isso não as torna ruins. Exige comparar: uma LCA nova de 90% do CDI empata com um CDB de cerca de 107% do CDI em 9 meses, mas de só 99,6% em 2 anos e meio. (Supõe os 5% definitivos, ponto em aberto.) Tabela completa em regras-2027.md.
 
 **Papel antigo, ainda isento, no mercado secundário.** Continua isento mesmo comprado em 2027, se foi emitido **e integralizado** até 31/12/2026. Peça a data de emissão. O preço já deve embutir a vantagem.
 
@@ -569,13 +593,13 @@ arquivo: etfs-e-acoes-b3.md | verificado em 2026-12-29 | revisar em 2027-06-30
 
 | ETF | Por dentro | Taxa ao ano | Patrimônio |
 |---|---|---|---|
-| **WRLD11** | Vanguard VT (EUA), cerca de 10 mil ações | 0,36% | R$ 1,49 bi |
-| **VWRA11** | Vanguard FTSE All-World irlandês (UCITS) | 0,52%, em conflito: outra fonte diz 0,44% | R$ 192 mi |
+| **VWRA11** | Vanguard FTSE All-World irlandês (UCITS) | 0,44% no total: 0,30% do ETF e 0,14% do fundo de dentro | R$ 192 mi |
+| **WRLD11** | Vanguard VT (EUA), cerca de 10 mil ações | 0,36% no total: 0,30% do ETF e 0,06% do fundo de dentro | R$ 1,49 bi |
 | ACWI11 | Países desenvolvidos e emergentes | 0,62% | R$ 359 mi |
 
-A taxa do fundo de fora (VT ou VWRA) pode vir **somada**. A gestora informa 0,14% para o fundo irlandês dentro do VWRA11.
+Sites ainda mostram 0,49% ou 0,52% para o VWRA11. O número é anterior à queda da taxa do fundo irlandês para 0,14%. *(A divisão é a leitura mais provável das fontes; confirme a taxa global na gestora.)*
 
-**WRLD11 ou VWRA11?** O WRLD11 é maior e cobra menos. O VWRA11 perde menos imposto por dentro: 15% de retenção americana sobre dividendos, contra 30%. Pela estimativa de investir-no-exterior.md, essa diferença vale cerca de 0,4% ao ano, o que tende a compensar a taxa maior. Os dois servem. Escolha um.
+**Qual escolher: VWRA11 como padrão.** Somando a taxa e o imposto retido por dentro sobre dividendos, ele sai por cerca de **0,65% ao ano, contra 0,98% do WRLD11** (conta em investir-no-exterior.md). O WRLD11 é razoável para quem prefere um fundo maior e mais negociado, ou inclui pequenas empresas. Não tenha os dois.
 
 ### Estados Unidos (S&P 500)
 
@@ -654,8 +678,8 @@ arquivo: investir-no-exterior.md | verificado em 2026-12-29 | revisar em 2027-06
 
 ## Resposta curta
 
-- **Pouco dinheiro ou quer simplicidade:** ETF global na B3 (WRLD11 ou VWRA11).
-- **Patrimônio maior e horizonte longo:** corretora no exterior com **ETF irlandês que acumula** (VWRA ou similar).
+- **Para começar, ou para quem quer simplicidade:** ETF global na B3. **VWRA11** é o padrão.
+- **Prazo de 10 anos ou mais e disposição para declarar todo ano:** corretora no exterior com **ETF irlandês que acumula** (VWRA ou similar). O ganho sobre o VWRA11 é pequeno, cerca de 0,3% ao ano.
 - **ETF americano (VT, VTI, VOO):** quase nunca é o melhor para quem mora no Brasil. Paga 30% sobre dividendos e expõe a família ao imposto de herança dos EUA acima de US$ 60 mil.
 
 Base: tabela de domicílio e ETFs irlandeses.
@@ -666,7 +690,7 @@ Base: tabela de domicílio e ETFs irlandeses.
 |---|---|---|---|---|
 | Exemplo | VWRA, FWRA, IMID | VT, VTI + VXUS | WRLD11, VWRA11 | BDRs de ETFs da iShares |
 | Retenção dos EUA sobre dividendos | 15%, dentro do fundo | 30%, na sua conta | 30% ou 15% dentro do fundo, conforme o que ele compra | 30% |
-| IR brasileiro sobre dividendo | Nenhum, se acumula | 15% menos o crédito dos 30%: na prática zero | Nenhum, se reinveste | Tabela progressiva |
+| IR brasileiro sobre dividendo | Nenhum, se acumula | 15% menos o crédito dos 30%: na prática zero (interpretação) | Nenhum, se reinveste | Tabela progressiva, segundo a Receita *(secundária)* |
 | IR brasileiro na venda | 15%, na declaração anual | 15%, na declaração anual | 15%, DARF mensal | 15%, DARF mensal |
 | Imposto de herança dos EUA | Não atinge, na leitura usual | **Até 40% acima de US$ 60 mil** | Não atinge a pessoa, na leitura usual | Idem |
 | IOF e câmbio | 1,1% mais spread | 1,1% mais spread | Sem IOF direto | Sem IOF direto |
@@ -685,7 +709,7 @@ Hipóteses: dividendos de 1,3% nos EUA e 2,8% no resto do mundo, EUA com 62% da 
 | Irlandês que acumula (VWRA) | cerca de 0,21% |
 | **Diferença** | **cerca de 0,41% ao ano** |
 
-Em 20 anos, isso tira perto de 8% do patrimônio. O VT cobra taxa um pouco menor, o que devolve só uma parte.
+A wiki chega ao mesmo resultado com outras premissas: 0,623% contra 0,206%. Somando as taxas (VT 0,06%, fundo irlandês 0,14%), o custo total é de **0,68% contra 0,35%**. A diferença líquida, de 0,33% ao ano, tira 6% do patrimônio em 20 anos.
 
 ## B3 ou corretora no exterior?
 
@@ -694,10 +718,20 @@ Enviar dinheiro custa uma vez: 1,1% de IOF mais o spread do câmbio. Manter na B
 | | Custo anual aproximado (taxa + retenção) | Custo de entrada |
 |---|---|---|
 | VWRA direto | 0,14% + 0,21% = **0,35%** | 1,1% + spread |
-| VWRA11 | 0,52% a 0,66% + 0,21% = **0,73% a 0,87%** | Corretagem, em geral zero |
-| WRLD11 | 0,36% a 0,43% + 0,62% = **0,98% a 1,05%** | Corretagem, em geral zero |
+| VWRA11 | 0,44% + 0,21% = **0,65%** | Corretagem, em geral zero |
+| WRLD11 | 0,36% + 0,62% = **0,98%** | Corretagem, em geral zero |
 
-Com spread de 1% (hipótese), a entrada custa 2,1% e **se paga em 3 a 6 anos**. Abaixo disso, ou se o valor for pequeno, a B3 ganha pela simplicidade. Refaça a conta com o spread real da corretora.
+**Em quanto tempo sair da B3 se paga?** Contando ida (1,1% de IOF) e volta (0,38%), mais o spread nas duas pontas:
+
+| Spread do câmbio, cada ponta | Contra o VWRA11 | Contra o WRLD11 |
+|---|---|---|
+| 0,25% | 7 anos | 3 anos |
+| 0,5% | 8 anos | 4 anos |
+| 1% | 12 anos | 6 anos |
+
+Conta: `(1,48% + 2 × spread) ÷ diferença de custo anual` (0,30% ou 0,63%). É aproximação: não inclui corretagem, diferença entre compra e venda, nem o desvio do ETF da B3 em relação ao fundo de dentro.
+
+**Conclusão:** com VWRA11 na B3, o caminho externo só ganha em prazo longo e com câmbio barato. Outros motivos para ir para fora: mais opções de fundos e dinheiro fora do sistema brasileiro. Motivos para ficar: declaração mais simples, inventário só aqui, prejuízo compensa com ações.
 
 ## Imposto de herança dos EUA: o risco esquecido
 
@@ -708,11 +742,12 @@ Com spread de 1% (hipótese), a entrada custa 2,1% e **se paga em 3 a 6 anos**. 
 |---|---|---|
 | US$ 60 mil | 0 | 0% |
 | US$ 100 mil | US$ 10.800 | 11% |
+| US$ 150 mil | US$ 25.800 | 17% |
 | US$ 200 mil | US$ 41.800 | 21% |
 | US$ 500 mil | US$ 142.800 | 29% |
 | US$ 1 milhão | US$ 332.800 | 33% |
 
-*(Tabela americana progressiva menos o crédito de US$ 13 mil, sem deduções. Ordem de grandeza.)*
+*(Tabela americana progressiva, de 18% a 40%, menos o crédito de US$ 13 mil, sem deduções. Ordem de grandeza. As faixas não foram conferidas no IRS nesta revisão.)*
 
 Corretora voltada para brasileiros que guarda ativos nos EUA **não muda isso**. O que conta é o domicílio do ativo, não o idioma do aplicativo. Detalhes em sucessao.md.
 
@@ -800,7 +835,7 @@ A tabela com todas as regras de transição está em regras-2027.md, seção 7. 
 | Imposto na saída | Sobre **tudo** | Só sobre o **rendimento** |
 | Para quem | Declara no modelo completo **e** contribui para INSS ou regime próprio | Modelo simplificado, isento, ou já usou os 12% |
 | Come-cotas | Não tem | Não tem |
-| Herança | Fora do inventário e do ITCMD | Igual |
+| Herança | Fora do inventário e, por lei e pelo STF, do ITCMD | Igual |
 
 **Em lei:** a dedução exige contribuir também para a previdência oficial (Lei 9.532, art. 11).
 
@@ -829,7 +864,7 @@ Aportar mais de 12% em PGBL é erro: o excedente não deduz e ainda paga imposto
 | 8 a 10 | 15% |
 | Acima de 10 | **10%** |
 
-**Em lei** (Lei 14.803/2024): a escolha pode ficar para o momento do primeiro resgate ou do benefício, e é irrevogável. Não decida na contratação.
+**Em lei** (Lei 11.053, art. 1º, §6º, na redação da Lei 14.803/2024): a escolha pode ficar para o momento do primeiro resgate ou do benefício, e é irrevogável. Não decida na contratação.
 
 A progressiva ganha para quem terá renda baixa na aposentadoria. Com a isenção até R$ 5 mil por mês (Lei 15.270), isso ficou mais comum. **Interpretação:** benefício mensal pequeno na progressiva pode sair com imposto zero.
 
@@ -865,10 +900,13 @@ Exemplo: despesa de R$ 120 mil por ano, INSS de R$ 48 mil. Faltam R$ 72 mil. Com
 
 O resultado é o **inverso** do americano: mais ações, menos retirada segura.
 
+**Por que os números são tão baixos.** O estudo só chama de sustentável a taxa que sobrevive em **todas** as simulações. O americano aceita cerca de 5% de fracasso: é daí que saem os 4%. O estudo também **não desconta impostos nem taxas**, o que puxa o resultado real para baixo.
+
 **Não conclua que basta ficar 100% em Selic.** Os próprios autores chamam o juro brasileiro de anomalia que pode diminuir. O modelo parte de um período de juro muito alto, e uma simulação não cobre calote, confisco ou inflação fora de controle, que já aconteceram aqui.
 
 **Uso prático desta base** (julgamento, não consenso):
-- Horizonte de 30 anos ou mais: planeje com **3% a 3,5%**, com 4% como limite otimista.
+- Horizonte de cerca de 30 anos: planeje com **3% a 3,5%**. Fica acima dos 2% do estudo porque aceita uma chance pequena de precisar cortar gastos, supõe um piso garantido (abaixo) e saques ajustáveis. Quem não pode cortar nada deve usar 2% a 3%.
+- Horizonte de 40 anos ou mais: **até 3%**.
 - Monte um **piso** com INSS mais Tesouro IPCA+ ou RendA+ para as despesas essenciais. Com 7% de juro real no fim de 2026, travar parte do piso ficou barato.
 - Mantenha ações globais para o crescimento e para o risco Brasil.
 - Ajuste o saque à carteira em vez de seguir número fixo.
@@ -889,7 +927,7 @@ O resultado é o **inverso** do americano: mais ações, menos retirada segura.
 
 ## Aposentadoria antecipada
 
-Quem para aos 45 não tem INSS até os 62 ou 65 e precisa de horizonte de 45 anos ou mais. Use 3% ou menos, continue contribuindo ao INSS como facultativo se fizer sentido, e some plano de saúde, que sobe acima da inflação. Conceito: early retirement.
+Quem para aos 45 não tem INSS até os 62 ou 65 e precisa de horizonte de 45 anos ou mais. Use até 3%, continue contribuindo ao INSS como facultativo se fizer sentido, e some plano de saúde, que sobe acima da inflação. Conceito: early retirement.
 
 
 ================================================================================
@@ -905,7 +943,7 @@ arquivo: fii-ouro-cripto.md | verificado em 2026-12-29 | revisar em 2027-06-30
 **O que é.** O parente brasileiro do REIT. Distribui quase todo o resultado, em geral por mês. Há fundos de **tijolo** (imóveis) e de **papel** (CRI, ou seja, crédito).
 
 **Imposto** (em lei, regras-2027.md):
-- Rendimento mensal isento se o fundo tem 100 cotistas ou mais, negocia só em bolsa ou balcão, e você tem menos de 10%.
+- Rendimento mensal isento se o fundo tem 100 cotistas ou mais, negocia só em bolsa ou balcão, você tem menos de 10% das cotas e a família menos de 30%.
 - Lucro na venda: **20%**, sem isenção, DARF mensal. Prejuízo só compensa com FII e Fiagro.
 - **Novo em 2027:** o fundo paga 5% sobre CRI, LCI e semelhantes emitidos a partir de 2027. Atinge mais os fundos de papel, aos poucos, conforme trocam a carteira.
 - IBS e CBS: os FIIs listados e pulverizados tendem a ficar fora.
@@ -919,7 +957,7 @@ arquivo: fii-ouro-cripto.md | verificado em 2026-12-29 | revisar em 2027-06-30
 - "Dividend yield" alto muitas vezes devolve o seu próprio capital ou mostra risco.
 - FII avulso concentra em poucos imóveis e inquilinos.
 
-**Se for incluir:** XFIX11 (índice de FIIs) cobra 0,29% e reinveste, mas é pequeno (R$ 52 milhões) e o reinvestimento abre mão do rendimento isento. A alternativa é uma cesta de 10 ou mais FIIs grandes, o que dá trabalho. Limite de 5% a 10% da carteira.
+**Se for incluir:** XFIX11 (índice de FIIs) cobra 0,29% e reinveste, mas é pequeno (R$ 52 milhões), o reinvestimento abre mão do rendimento isento, e a venda paga 20%, com DARF *(secundária: B3)*. A alternativa é uma cesta de 10 ou mais FIIs grandes, o que dá trabalho. Limite de 5% a 10% da carteira.
 
 Conceito: REITs para não americanos. Imóvel próprio já é exposição imobiliária.
 
@@ -931,7 +969,7 @@ Conceito: REITs para não americanos. Imóvel próprio já é exposição imobil
 
 **Como:** GOLX11 (0,20%, segue futuro de ouro da B3) ou GOLD11 (0,55%). Imposto de 15% na venda, sem isenção. Evite barra, moeda e joia pelo custo e pela guarda.
 
-**Posição Bogleheads:** Bogle era contra. Há minoria que usa de 5% a 10%. Veja gold.
+**Posição Bogleheads:** não faz parte da carteira básica. Algumas carteiras conhecidas usam ouro, como a Permanent Portfolio e a Golden Butterfly: veja variações para não americanos. Sobre o ativo: gold.
 
 ## Cripto
 
@@ -939,7 +977,7 @@ Conceito: REITs para não americanos. Imóvel próprio já é exposição imobil
 
 **Imposto** *(secundária)*:
 - Corretora brasileira: isento se vender até R$ 35 mil no mês, somando todas as moedas. Acima, 15% a 22,5% sobre todo o lucro do mês.
-- Corretora no exterior ou carteira própria mantida fora: 15% na declaração anual, sem isenção.
+- Corretora no exterior: 15% na declaração anual, sem isenção (em lei, Lei 14.754). Carteira própria: tratamento **em aberto** nesta base.
 - Operações sem corretora brasileira acima de R$ 35 mil no mês exigem informar pela **DeCripto**.
 - A MP 1.303, que acabaria com a isenção, caducou em outubro de 2025.
 
@@ -966,7 +1004,7 @@ Este arquivo ajuda a fazer as perguntas certas. Testamento, regime de bens e inv
 
 **Em lei** (LC 227/2026):
 - Alíquotas progressivas obrigatórias, aplicadas por faixa, sobre o valor de mercado que cada herdeiro recebe.
-- Teto fixado pelo Senado, hoje 8%.
+- Teto fixado pelo Senado, hoje 8% *(valor: secundária)*.
 - Quem paga é o herdeiro ou donatário.
 - Bens no exterior: imposto devido no estado de domicílio do falecido. Se ele morava fora, no do herdeiro.
 - **Previdência complementar e seguro não pagam.**
@@ -1008,7 +1046,7 @@ SP, PR, ES, RR e MG ainda tinham alíquota única, o que a lei complementar não
 | ETF irlandês (VWRA, CSPX), mesmo em corretora americana | Não, na leitura usual |
 | ETF na B3 (IVVB11, WRLD11) | Não atinge a pessoa, na leitura usual |
 
-**Como evitar:** ETF irlandês, e saldo em dinheiro abaixo de US$ 60 mil.
+**Como evitar:** ETF irlandês no lugar do americano. O limite de US$ 60 mil vale para a **soma** de todos os ativos americanos, inclusive o dinheiro parado na corretora.
 
 **Processo.** A corretora estrangeira congela a conta e pede documentos traduzidos. Pergunte **antes**: aceita inventário brasileiro? Oferece conta conjunta com sobrevivência ou indicação de beneficiário para não americanos? No Brasil, a conta conjunta no exterior não elimina ITCMD nem inventário.
 
@@ -1025,7 +1063,7 @@ Base: armadilhas fiscais dos EUA e tributação de não residentes.
 
 
 ================================================================================
-arquivo: declaracao-e-calendario.md | verificado em 2026-12-29 | revisar em 2027-03-31
+arquivo: declaracao-e-calendario.md | verificado em 2026-12-29 | revisar em 2027-03-01
 ================================================================================
 
 # Declaração de imposto e calendário do investidor
@@ -1034,8 +1072,8 @@ arquivo: declaracao-e-calendario.md | verificado em 2026-12-29 | revisar em 2027
 
 | Quando | O quê | Situação |
 |---|---|---|
-| Todo mês, até o último dia útil | DARF 6015 do lucro do mês anterior com ETFs, ações acima de R$ 20 mil, FII, BDR | em lei |
-| Todo mês, até o último dia útil | Carnê-leão, se houver dividendo de BDR ou aluguel de pessoa física | em lei |
+| Todo mês, até o último dia útil | DARF 6015 do lucro do mês anterior com ETFs, ações (se vendeu mais de R$ 20 mil), FII, BDR | em lei; BDR por interpretação da Receita |
+| Todo mês, até o último dia útil | Carnê-leão, se houver aluguel de pessoa física ou dividendo de BDR | em lei; BDR por interpretação da Receita |
 | Janeiro | Teto do INSS e faixas de 2027. Atualize o plano | aguardando portaria |
 | Fim de fevereiro | Bancos e corretoras entregam os informes de rendimentos | prática anual |
 | 15/02 a 05/04 | **CBE** ao Banco Central, se tinha **US$ 1 milhão ou mais** fora em 31/12/2026 | regra geral; confirme no BC |
@@ -1054,6 +1092,8 @@ As regras de 2027 **não saíram** até 27/12/2026. Referência de 2026 *(secund
 - Vendas em bolsa acima de R$ 40 mil no ano, ou qualquer lucro tributável.
 - Rendimento ou perda de aplicação financeira no exterior.
 
+**Tenho só um ETF que acumula, não vendi nada e não me encaixo em nenhum item.** Pela lista de 2026, não há obrigação só por isso. Declarar mesmo assim é o mais prudente: registra o custo em reais, que será a base do imposto na venda. **Confirme na regra de 2027.**
+
 **Isenção de imposto não é dispensa de declarar.** Quem ganha até R$ 5 mil por mês pode não pagar nada e ainda ser obrigado a declarar por outro item.
 
 ## Onde cada coisa entra
@@ -1065,7 +1105,7 @@ As regras de 2027 **não saíram** até 27/12/2026. Referência de 2026 *(secund
 | **LCI, LCA, CRI, CRA de 2027** | Idem | **em aberto**: só na declaração de 2028. Aguarde o programa |
 | Ações e ETFs da B3 | Quantidade e **custo de compra**, nunca o preço de mercado | Lucro ou prejuízo em renda variável, mês a mês |
 | FII | Custo de compra | Rendimento em isentos; venda na ficha própria de FII |
-| Dividendos brasileiros | – | Isentos; os com 10% retidos, conforme o informe |
+| Dividendos brasileiros | – | Isentos; os com 10% retidos, conforme o informe. Quem somou menos de R$ 600 mil no ano pode receber a retenção de volta |
 | JCP | – | Tributação exclusiva |
 | ETF, ação ou conta no exterior | Custo em reais, com os campos de **lucro ou prejuízo** e de **imposto pago no exterior** no próprio bem | O programa apura os 15% |
 | PGBL | Não entra em bens; o aporte vai em pagamentos efetuados | Resgate conforme a tabela escolhida |
@@ -1076,7 +1116,7 @@ As regras de 2027 **não saíram** até 27/12/2026. Referência de 2026 *(secund
 1. Guarde cada compra com data, valor em dólar e cotação. A referência usual é a PTAX de venda do Banco Central.
 2. Some por ano: dividendos recebidos, imposto retido, lucro e prejuízo das vendas, tudo em reais.
 3. Lance no bem correspondente. O programa junta tudo e compensa os prejuízos.
-4. ETF que acumula, sem venda no ano: só repita o custo. **Não há imposto, mas precisa declarar.**
+4. ETF que acumula, sem venda no ano: só repita o custo. **Não há imposto, mas o bem entra na declaração** de quem está obrigado a entregá-la.
 5. Sobrou prejuízo? Informe, para levar aos anos seguintes.
 
 ## DARF de renda variável, passo a passo
@@ -1126,7 +1166,7 @@ Conceito: produtos estruturados.
 
 ## Frases que devem acender o alerta
 
-- **"É isento de imposto."** Compare o rendimento **líquido**. Desde 2027, LCI e LCA novas nem isentas são.
+- **"É isento de imposto."** Compare o rendimento **líquido**. A partir de 2027, LCI e LCA novas nem isentas são.
 - **"O FGC garante."** Só até o limite, só para alguns produtos, e com espera.
 - **"Rende 1% ao mês."** Em 2026 isso era menos que a Selic.
 - **"Capital garantido."** Em reais nominais.
@@ -1251,10 +1291,23 @@ A wiki está em inglês. Procure o termo em português aqui, abra o artigo e res
 | COE | Structured product | structured-products |
 | FII | REIT | real-estate-investment-trust |
 | Fundo multimercado | Hedge fund | hedge-fund |
+| Bitcoin, cripto | Bitcoin | bitcoin |
 | Ouro | Gold | gold |
 | Mercado em baixa | Bear market | bear-market |
 | Tentar adivinhar o mercado | Market timing | market-timing |
 | Vieses de comportamento | Behavioral pitfalls | behavioral-pitfalls |
+
+## Termos americanos que não se aplicam aqui
+
+| Termo | O que é | No Brasil |
+|---|---|---|
+| 401(k), 403(b) | Previdência do empregador | Previdência da empresa, com regras próprias |
+| IRA, Roth IRA | Conta individual com vantagem fiscal | Não existe; o mais próximo é o PGBL |
+| HSA, 529 | Contas para saúde e faculdade | Não existem |
+| RMD | Saque mínimo obrigatório | Não existe |
+| Wash sale | Regra contra venda e recompra para gerar prejuízo | Não há regra igual na lei lida |
+
+Mais em filosofia-no-brasil.md.
 
 ## Siglas brasileiras
 
@@ -1318,10 +1371,10 @@ O original está em `arquivo/desatualizado/investing-from-brazil.md`. Quase todo
 | Inflação | 2,3% | 5,2% esperados para 2026 (Focus) |
 | Tesouro IPCA+ | 2,4% de juro real | Cerca de 7,2% |
 | Poupança | 1,4% ao ano | 0,5% ao mês mais TR |
-| Custódia do Tesouro | 0,3% | 0,20%, isenta até R$ 10 mil no Tesouro Selic |
+| Custódia do Tesouro | 0,3% | 0,20%, isenta até R$ 10 mil no Tesouro Selic *(secundária)* |
 | Investidores na bolsa | 2,5 milhões | Cresceu; não conferido |
 | BOVA11 | 0,30% | 0,10% |
-| Isenção mensal de IR | R$ 1.903,98 | Imposto zero até R$ 5.000 |
+| Primeira faixa isenta do IR | R$ 1.903,98 (o artigo cita como limite para aposentados de 65 anos ou mais) | R$ 2.428,80, com imposto zero até R$ 5.000 pela redução |
 
 ## O que continua valendo
 
@@ -1332,7 +1385,7 @@ O original está em `arquivo/desatualizado/investing-from-brazil.md`. Quase todo
 - Come-cotas em maio e novembro. *(O artigo cita só maio.)*
 - 15% sobre lucro com ações e 20% em day trade.
 - Renda fixa de 22,5% a 15% conforme o prazo.
-- Interactive Brokers como caminho para ETFs irlandeses.
+- Interactive Brokers como caminho para ações globais. O artigo não diz que o ideal lá é o ETF irlandês.
 - O diagnóstico geral: brasileiro concentra em poupança e renda fixa, e paga taxas altas em banco.
 
 ## O que o artigo não cobria

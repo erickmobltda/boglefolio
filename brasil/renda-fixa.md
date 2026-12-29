@@ -18,7 +18,7 @@ Alíquotas: [regras-2027.md](regras-2027.md). Conceitos: [bond basics](../wiki/r
 |---|---|---|
 | Reserva de emergência | Tesouro Selic, Tesouro Reserva ou CDB de liquidez diária a 100% do CDI em banco sólido | Quase não oscila e sai rápido |
 | Gasto com data certa em até 3 anos | Tesouro Selic ou Prefixado que vença na data | Sem surpresa na data |
-| Gasto com data certa depois disso | Tesouro IPCA+ que vença perto da data | Protege o poder de compra |
+| Gasto com data certa depois disso | Tesouro IPCA+ que vença **na data ou pouco antes**. Se só houver vencimento posterior, aceite a oscilação da venda antecipada ou complete com Selic | Protege o poder de compra |
 | Parte segura da aposentadoria | Tesouro IPCA+ (escada) ou ETF de IPCA+ | É o "TIPS" do brasileiro |
 | Renda mensal na aposentadoria | Tesouro RendA+ ou escada de IPCA+ | Paga em 240 parcelas corrigidas |
 | Faculdade | Tesouro Educa+ | Mesmo princípio, 60 parcelas |
@@ -33,7 +33,7 @@ Casar o vencimento com o gasto é a [matching strategy](../wiki/alocacao/matchin
 
 ## Taxas de referência (fim de dezembro de 2026)
 
-Mudam todo dia. Servem de ordem de grandeza. *(imprensa)*
+Mudam todo dia. Servem de ordem de grandeza. A lista é parcial: veja os vencimentos disponíveis no site do Tesouro. *(imprensa)*
 
 | Título | Taxa |
 |---|---|
@@ -43,7 +43,7 @@ Mudam todo dia. Servem de ordem de grandeza. *(imprensa)*
 | Tesouro IPCA+ 2050 | IPCA + 7,17% |
 | Tesouro Prefixado 2032 | 13,79% |
 
-Expectativa do Focus (28/12/2026): IPCA de 5,38% e Selic de 12,75% no fim de 2027.
+Expectativa do Focus (28/12/2026): IPCA de 5,21% em 2026 e de 5,38% em 2027; Selic de 12,75% no fim de 2027.
 
 **O que sobra depois do imposto.** O IR incide sobre o ganho **nominal**, inclusive a parte que é só inflação. Um IPCA + 7,2%, com IPCA de 5%, custódia de 0,2% e 15% de IR no fim:
 
@@ -74,7 +74,7 @@ Regras práticas:
 - Taxa muito acima do mercado significa banco que precisa muito do dinheiro. Na liquidação do Banco Master, em 2025, quem estava dentro do limite recebeu, mas esperou.
 - LCI e LCA têm carência mínima, em geral de 6 meses. **Não servem de reserva de emergência.**
 
-**Depois da Lei 15.588.** LCI e LCA emitidas a partir de 01/01/2027 pagam 5%. Isso não as torna ruins. Exige comparar: uma LCA nova de 90% do CDI empata com um CDB de 100,6% do CDI acima de dois anos, ou de 106,9% entre 6 meses e 1 ano. Tabela completa em [regras-2027.md](regras-2027.md).
+**Depois da Lei 15.588.** LCI e LCA emitidas a partir de 01/01/2027 pagam 5%. Isso não as torna ruins. Exige comparar: uma LCA nova de 90% do CDI empata com um CDB de cerca de 107% do CDI em 9 meses, mas de só 99,6% em 2 anos e meio. (Supõe os 5% definitivos, ponto em aberto.) Tabela completa em [regras-2027.md](regras-2027.md).
 
 **Papel antigo, ainda isento, no mercado secundário.** Continua isento mesmo comprado em 2027, se foi emitido **e integralizado** até 31/12/2026. Peça a data de emissão. O preço já deve embutir a vantagem.
 
