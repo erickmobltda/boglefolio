@@ -3,7 +3,7 @@ titulo: "Regras de imposto e previdência em vigor para 2027"
 resumo: "Tabela mestra: alíquota, quem recolhe, isenção e compensação por produto, para pessoa física residente no Brasil. Os outros arquivos citam este."
 verificado_em: "2026-12-29"
 revisar_em: "2027-01-31"
-fontes: ["https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm", "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm", "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm", "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13043.htm", "https://www.planalto.gov.br/ccivil_03/leis/l8668.htm", "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm", "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm", "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11053.htm", "https://www.planalto.gov.br/ccivil_03/leis/l9532.htm", "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12431.htm", "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026", "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/receita-federal-lanca-perguntas-e-respostas-sobre-tributacao-de-altas-rendas-consideracoes-sobre-lucros-e-dividendos/manual_padrao_rfb_per_tributacao_sutri_v2.pdf", "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm", "https://www.contabeis.com.br/legislacao/5990/ato-declaratorio-srf-28-2000/", "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm", "https://www.gov.br/inss/pt-br/noticias/inss-2027-conheca-as-novas-regras-para-se-aposentar", "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm", "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/etfs/tributacao-etf-e-bdr/", "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/criptoativos/7-coisas-que-voce-precisa-saber-antes-de-investir-em-etfs-de-criptoativos/"]
+fontes: ["https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm", "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026", "https://www.planalto.gov.br/ccivil_03/leis/l9250.htm", "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm", "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm", "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13043.htm", "https://www.planalto.gov.br/ccivil_03/leis/l8668.htm", "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm", "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm", "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11053.htm", "https://www.planalto.gov.br/ccivil_03/leis/l9532.htm", "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12431.htm", "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026", "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/receita-federal-lanca-perguntas-e-respostas-sobre-tributacao-de-altas-rendas-consideracoes-sobre-lucros-e-dividendos/manual_padrao_rfb_per_tributacao_sutri_v2.pdf", "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm", "https://www.contabeis.com.br/legislacao/5990/ato-declaratorio-srf-28-2000/", "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm", "https://www.gov.br/inss/pt-br/noticias/inss-2027-conheca-as-novas-regras-para-se-aposentar", "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm", "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/etfs/tributacao-etf-e-bdr/", "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/criptoativos/7-coisas-que-voce-precisa-saber-antes-de-investir-em-etfs-de-criptoativos/"]
 ---
 
 # Regras de imposto e previdência em vigor para 2027
@@ -118,6 +118,31 @@ A conta só fecha com o **desconto simplificado mensal**, de até R$ 607,20 (tab
 | R$ 7.000 | R$ 6.392,80 | R$ 849,29 | R$ 46,60 | **R$ 802,69** |
 
 Quem tem INSS e dependentes acima de R$ 607,20 usa as deduções reais.
+
+**Tabela anual** (página da Receita, lida em 30/12/2026: exercício 2027, renda de 2026; o texto legal da tabela anual não foi lido):
+
+| Base de cálculo no ano | Alíquota | Parcela a deduzir |
+|---|---|---|
+| Até R$ 29.145,60 | 0 | 0 |
+| Até R$ 33.919,80 | 7,5% | R$ 2.185,92 |
+| Até R$ 45.012,60 | 15% | R$ 4.729,91 |
+| Até R$ 55.976,16 | 22,5% | R$ 8.105,85 |
+| Acima | 27,5% | R$ 10.904,66 |
+
+**Modelo simplificado ou completo?** Vale o que der menos imposto, e o programa da Receita mostra os dois. O 13º e a PLR ficam fora desta conta: têm imposto exclusivo na fonte.
+
+| O que abate da renda tributável | Quanto por ano | Modelo |
+|---|---|---|
+| Desconto simplificado | 20% da renda, até R$ 17.640,00. Troca todas as linhas abaixo | Simplificado |
+| INSS ou regime próprio | Tudo o que foi pago | Completo |
+| Dependente | R$ 2.275,08 cada | Completo |
+| Educação | Até R$ 3.561,50 por pessoa | Completo |
+| Saúde | Sem limite, com recibo | Completo |
+| PGBL | Até 12% da renda tributável | Completo |
+
+Em lei: Lei 9.250/1995, arts. 8º e 10, na redação da Lei 15.270/2025; PGBL, Lei 9.532/1997, art. 11. O desconto simplificado era de até R$ 16.754,34 para a renda de 2015 a 2025: vale na declaração entregue em 2026.
+
+`python3 ferramentas/carteira.py imposto` lê estas tabelas e compara os modelos, com e sem PGBL.
 
 **Redução anual** (em lei, a partir da declaração de 2027): zera até R$ 60.000; de R$ 60.000,01 a R$ 88.200, abate-se `8.429,73 − 0,095575 × renda`.
 

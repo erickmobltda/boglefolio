@@ -8,7 +8,7 @@ fontes: ["https://www.bogleheads.org/wiki/Asset_allocation", "https://www.bogleh
 
 # Carteiras-modelo para quem mora no Brasil
 
-São **pontos de partida para conversa**, não recomendação pessoal. Antes de sugerir uma, o agente precisa do perfil em `perfil/meu-perfil.md`.
+São **pontos de partida para conversa**, não recomendação pessoal. Antes de sugerir uma, o agente precisa do perfil da pessoa, em `perfil/<nome>/perfil.md`.
 
 ## Passo 1: quanto em ações
 

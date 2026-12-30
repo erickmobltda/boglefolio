@@ -207,6 +207,32 @@ class TrocaEMeta(unittest.TestCase):
         self.assertEqual(c.meta_financeira(3000, 4000, 3.5, 0, 0, 10)["necessario"], 0)
 
 
+class Imposto(unittest.TestCase):
+    """Contas feitas a mao com a tabela anual de brasil/regras-2027.md."""
+    def confere(self, r, **certo):
+        for k, v in certo.items(): (self.assertAlmostEqual(r[k], v, delta=.01, msg=k) if isinstance(v, float) else self.assertEqual(r[k], v, k))
+
+    def test_renda_alta_no_completo_poupa_27_5(self):
+        r = c.imposto(492000, inss=11400, dependentes=1, educacao=[20000], saude=15000)  # deducoes: 11400 + 2275,08 + 3561,50 + 15000
+        self.confere(r, deducoes=32236.58, limite_pgbl=59040.0, completo_sem_pgbl=459763.42 * .275 - 10904.66, modelo_hoje="completo", economia_do_que_falta=59040 * .275)
+
+    def test_quem_sai_do_simplificado_poupa_menos(self):
+        r = c.imposto(240000, inss=11419.56, dependentes=1, saude=2400, pgbl=12000)
+        self.confere(r, simplificado=50244.34, completo_sem_pgbl=50669.31, completo=47369.31, modelo_sem_pgbl="simplificado", modelo_hoje="completo", economia_do_feito=2875.03, falta=16800.0, economia_do_que_falta=4620.0)
+
+    def test_renda_media_quase_nao_poupa(self):
+        r = c.imposto(70000, inss=7000); self.confere(r, simplificado=2755.86, completo_com_limite=2439.67, economia_do_que_falta=316.19)
+
+    def test_pgbl_que_nao_adianta(self):
+        self.confere(c.imposto(80000, inss=4000), modelo_com_limite="simplificado", economia_do_que_falta=0.0)
+        self.confere(c.imposto(60000, inss=6000), simplificado=0.0, completo=0.0, economia_do_que_falta=0.0)
+
+    def test_acima_de_12_nao_abate(self):
+        r = c.imposto(200000, inss=11000, saude=10000, pgbl=30000); self.confere(r, passou=6000.0, falta=0.0, completo=r["completo_com_limite"])
+
+    def test_sem_inss_avisa(self): self.assertTrue(c.imposto(200000)["sem_previdencia_oficial"])
+
+
 class Base(unittest.TestCase):
     def test_limites_iguais_aos_da_base(self):
         """Se brasil/ mudar, estas constantes tem de mudar junto."""

@@ -34,7 +34,7 @@ Ensinar e explicar não exige perfil. Sugerir, sim.
 
 Siga a skill `analisar-carteira`, em `.claude/skills/analisar-carteira/SKILL.md`. No Claude Code ela carrega sozinha, ou com `/analisar-carteira`. Outro agente deve ler o arquivo e seguir os passos. Em resumo:
 
-1. Leia `perfil/meu-perfil.md` e `perfil/carteira.csv`. Se não existirem, crie a partir dos modelos em `perfil/`.
+1. Descubra **de quem é a análise**: cada pessoa tem uma pasta, `perfil/<nome>/`, com `perfil.md` e `carteira.csv`. `python3 ferramentas/perfis.py listar` mostra quem está salvo, e `criar NOME` começa uma pessoa nova.
 2. Entreviste a pessoa, **uma pergunta por vez**, com opções e espaço para digitar se houver uma ferramenta de perguntas. As essenciais: idade, prazo e objetivo, reserva de emergência, dívidas, estabilidade da renda, a maior perda que aguentaria sem vender, modelo de declaração do IR.
 3. Se não puder gravar arquivos, faça as perguntas na conversa.
 4. Confirme a alocação-alvo com a pessoa **antes** de recomendar mudanças.
@@ -43,6 +43,8 @@ Siga a skill `analisar-carteira`, em `.claude/skills/analisar-carteira/SKILL.md`
 7. Perfil com mais de um ano: pergunte o que mudou.
 
 Tudo em `perfil/` é privado e fica fora do git, menos os modelos. Não copie dados de lá para outros arquivos nem para buscas na internet. Nunca peça senha, CPF ou número de conta.
+
+**Nunca abra `perfil/*/declaracao/`**: guarda a declaração de IR com CPF e endereço. `ferramentas/declaracao.py` limpa o PDF no computador da pessoa, e só o texto que ela aprovou, `perfil/<nome>/declaracao-AAAA.txt`, pode ser lido.
 
 ## Como responder
 
@@ -70,7 +72,7 @@ Você não é consultor registrado na CVM, contador nem advogado. Diga isso **um
 
 ## Manutenção da base
 
-- `python3 ferramentas/verificar.py` precisa terminar com zero erros; `python3 ferramentas/teste_carteira.py` e `python3 ferramentas/teste_pagina.py`, com OK.
+- `python3 ferramentas/verificar.py` precisa terminar com zero erros; os testes `ferramentas/teste_*.py` (carteira, pagina, perfis e declaracao), com OK.
 - Mudou uma regra? Atualize **primeiro** `brasil/regras-2027.md`, depois `brasil/o-que-mudou.md`, depois quem cita. Atualize `verificado_em` e `revisar_em`. Rode `python3 ferramentas/gerar_pacote.py`.
 - Não edite `wiki/` nem `arquivo/` à mão: são gerados por `ferramentas/converter_xml.py`.
 - Regra nova só entra com fonte. Imprensa entra marcada como *(secundária)*.

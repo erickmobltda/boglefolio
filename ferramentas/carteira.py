@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Contas da skill analisar-carteira. Le perfil/carteira.csv; so usa a biblioteca padrao.
+"""Contas da skill analisar-carteira. Le perfil/maria/carteira.csv; so usa a biblioteca padrao.
 
-  python3 ferramentas/carteira.py resumo perfil/carteira.csv --cambio USD=5.40 --gasto 9000 --cdi 13.65 --ipca 5 --meta acoes_globais=50,acoes_brasil=10,ipca=40
-  python3 ferramentas/carteira.py aporte perfil/carteira.csv --valor 3000 --meses 6 --meta ...
+  python3 ferramentas/carteira.py resumo perfil/maria/carteira.csv --cambio USD=5.40 --gasto 9000 --cdi 13.65 --ipca 5 --meta acoes_globais=50,acoes_brasil=10,ipca=40
+  python3 ferramentas/carteira.py aporte perfil/maria/carteira.csv --valor 3000 --meses 6 --meta ...
+  python3 ferramentas/carteira.py imposto --renda 240000 --inss 11400 --dependentes 1 --educacao 9000 --saude 5000 --pgbl 0
   python3 ferramentas/carteira.py queda --patrimonio 450000 --acoes 40,55,60
   python3 ferramentas/carteira.py troca --valor 80000 --custo 50000 --aliquota 15 --taxa-atual 2 --taxa-nova 0.3
   python3 ferramentas/carteira.py meta --gasto 10000 --outras-rendas 4000 --retirada 3.5 --patrimonio 300000 --aporte 3000 --anos 20 --anos-sem-renda 5
@@ -11,6 +12,8 @@ O formato do CSV esta em perfil/modelo-carteira.csv. Aliquotas de imposto nao fi
 """
 import argparse, collections, csv, datetime, io, json, math, re, sys, unicodedata
 from pathlib import Path
+
+REGRAS = Path(__file__).resolve().parent.parent / "brasil/regras-2027.md"
 
 # Iguais aos da base; teste_carteira.py acusa se brasil/ mudar.
 LIMITE_FGC = 250_000        # brasil/renda-fixa.md
@@ -349,6 +352,36 @@ def meta_financeira(gasto, outras_rendas, retirada, patrimonio, aporte, anos, re
 
 # ---- Saida ----
 
+def regras_do_ir():
+    """Tabela anual e deducoes, lidas de brasil/regras-2027.md: imposto nao fica escrito no codigo."""
+    t = REGRAS.read_text(encoding="utf-8"); trecho = t[t.index("**Tabela anual**"):t.index("**Imposto mínimo")]
+    v = lambda x: float(x.replace(".", "").replace(",", "."))
+    linha = lambda nome: v(re.search(rf"^\| {nome} \|.*?R\$ ([\d.]+,\d\d)", trecho, re.M)[1])
+    faixas = [(v(teto or "0") or float("inf"), v(aliq or "0"), v(ded or "0")) for teto, aliq, ded in
+              re.findall(r"^\| (?:Até R\$ ([\d.,]+)|Acima) \| ([\d,]+)%? \| (?:R\$ )?([\d.,]+) \|", trecho, re.M)]
+    zera, some, a, b = map(v, re.search(r"zera até R\$ ([\d.]+);.*? a R\$ ([\d.]+), abate-se `([\d.,]+) − ([\d,]+)", trecho).groups())
+    if len(faixas) != 5: raise Erro("nao consegui ler a tabela anual em brasil/regras-2027.md")
+    return {"faixas": faixas, "simplificado_ate": linha("Desconto simplificado"), "dependente": linha("Dependente"), "educacao": linha("Educação"), "reducao": (zera, some, a, b), "simplificado_pct": 20, "pgbl_pct": 12}
+
+
+def imposto(renda, inss=0, dependentes=0, educacao=(), saude=0, outras=0, pgbl=0, regras=None):
+    """Compara os modelos da declaracao, com e sem PGBL. A economia do PGBL e contra o melhor modelo sem ele."""
+    r = regras or regras_do_ir()
+    def devido(base):
+        teto, aliq, ded = next(f for f in r["faixas"] if base <= f[0]); bruto = max(0, base * aliq / 100 - ded)
+        zera, some, a, b = r["reducao"]
+        return 0.0 if renda <= zera else max(0, bruto - (a - b * renda if renda <= some else 0))
+    limite = renda * r["pgbl_pct"] / 100
+    deducoes = inss + dependentes * r["dependente"] + sum(min(x, r["educacao"]) for x in educacao) + saude + outras
+    completo = lambda p: devido(max(0, renda - deducoes - min(p, limite)))
+    simplificado = devido(renda - min(renda * r["simplificado_pct"] / 100, r["simplificado_ate"]))
+    sem, feito, cheio = completo(0), completo(pgbl), completo(limite)
+    melhor = lambda x: min(simplificado, x)
+    return {"limite_pgbl": limite, "pgbl_feito": pgbl, "falta": max(0, limite - pgbl), "passou": max(0, pgbl - limite), "deducoes": deducoes, "simplificado": simplificado, "completo_sem_pgbl": sem,
+            "completo": feito, "completo_com_limite": cheio, "modelo_sem_pgbl": "completo" if sem < simplificado else "simplificado", "modelo_hoje": "completo" if feito < simplificado else "simplificado",
+            "modelo_com_limite": "completo" if cheio < simplificado else "simplificado", "economia_do_feito": melhor(sem) - melhor(feito), "economia_do_que_falta": melhor(feito) - melhor(cheio), "sem_previdencia_oficial": not inss}
+
+
 def reais(v):
     return "–" if v is None else ("-" if v < -0.5 else "") + "R$ " + f"{abs(v):,.0f}".replace(",", ".")
 
@@ -415,6 +448,9 @@ def principal(argv=None):
     c = s.add_parser("meta")
     for n in ("gasto", "retirada", "patrimonio", "aporte", "anos"): c.add_argument(f"--{n}", type=float, required=True)
     c.add_argument("--outras-rendas", type=float, default=0); c.add_argument("--anos-sem-renda", type=float, default=0, help="entre parar de trabalhar e comecar o INSS"); c.add_argument("--retornos", default="2,4,6")
+    c = s.add_parser("imposto"); c.add_argument("--renda", type=float, required=True, help="tributavel no ano, bruta, sem 13o nem PLR")
+    for n, ajuda in (("inss", "INSS ou regime proprio pago no ano"), ("saude", "medico, dentista, plano"), ("outras", "pensao judicial, por exemplo"), ("pgbl", "ja aplicado em PGBL no ano, sem VGBL")): c.add_argument(f"--{n}", type=float, default=0, help=ajuda)
+    c.add_argument("--dependentes", type=int, default=0); c.add_argument("--educacao", default="", help="um valor por pessoa: 8000,3000")
     for c in s.choices.values(): c.add_argument("--json", action="store_true")
     o = a.parse_args(argv)
     if o.comando in ("resumo", "aporte"):
@@ -429,6 +465,7 @@ def principal(argv=None):
             r = {"divisoes": calendario(classes, alvo, o.valor, max(1, o.meses)), "meses_ate_a_faixa": meses_ate_a_faixa(classes, alvo, o.valor)}
     elif o.comando == "troca": r = troca(o.valor, o.custo, o.aliquota, o.taxa_atual, o.taxa_nova, o.retorno, o.aliquota_final)
     elif o.comando == "queda": r = queda(o.patrimonio, [float(x) for x in o.acoes.split(",")])
+    elif o.comando == "imposto": r = imposto(o.renda, o.inss, o.dependentes, [float(x) for x in o.educacao.split(",") if x], o.saude, o.outras, o.pgbl)
     else: r = meta_financeira(o.gasto, o.outras_rendas, o.retirada, o.patrimonio, o.aporte, o.anos, tuple(map(float, o.retornos.split(","))), o.anos_sem_renda)
 
     if o.json: print(json.dumps(r, ensure_ascii=False, indent=1))
@@ -443,6 +480,15 @@ def principal(argv=None):
         tabela("Proximos aportes (precos parados)", ("Mes", *usadas), [(n, *(reais(d.get(c, 0)) for c in usadas)) for n, d in enumerate(r["divisoes"], 1)])
         m = r["meses_ate_a_faixa"]
         print("\nSo com aportes, a carteira nao volta para a faixa da meta. Veja tambem os vencimentos, no resumo." if m is None else "\nJa esta na faixa da meta." if m == 0 else f"\nSo com aportes, volta para a faixa da meta em {m} meses (precos parados).")
+    elif o.comando == "imposto":
+        tabela("Imposto do ano (regras da declaracao de 2027)", ("Modelo", "Imposto"), [("Simplificado", reais(r["simplificado"])), ("Completo, sem PGBL", reais(r["completo_sem_pgbl"]))]
+               + ([(f"Completo, com os {reais(r['pgbl_feito'])} de PGBL ja feitos", reais(r["completo"]))] if r["pgbl_feito"] else []) + [(f"Completo, com PGBL no limite de {reais(r['limite_pgbl'])}", reais(r["completo_com_limite"]))])
+        print(f"\nHoje o melhor modelo e o {r['modelo_hoje']}.", f"O PGBL ja feito poupa {reais(r['economia_do_feito'])}." if r["pgbl_feito"] else "")
+        if r["passou"]: print(f"PASSOU do limite em {reais(r['passou'])}: essa parte nao abate, e ainda paga imposto na saida.")
+        if r["sem_previdencia_oficial"]: print("SEM INSS ou regime proprio informado: a lei so deixa abater PGBL de quem contribui.")
+        elif r["falta"] < 1: print("O limite de 12% ja foi usado.")
+        elif r["economia_do_que_falta"] < 1: print("Mais PGBL NAO reduz o imposto deste ano: o simplificado continua melhor, ou ja nao ha imposto.")
+        else: print(f"Aplicar os {reais(r['falta'])} que faltam poupa {reais(r['economia_do_que_falta'])}: {pct(100 * r['economia_do_que_falta'] / r['falta'])} do valor, no modelo {r['modelo_com_limite']}.")
     elif o.comando == "troca":
         n = r["anos_ate_compensar"]
         print(f"Imposto hoje: {reais(r['imposto_hoje'])} | sobra: {reais(r['recebe'])} | economia no primeiro ano: {reais(r['economia_no_primeiro_ano'])}")

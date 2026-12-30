@@ -117,6 +117,31 @@ A conta só fecha com o **desconto simplificado mensal**, de até R$ 607,20 (tab
 
 Quem tem INSS e dependentes acima de R$ 607,20 usa as deduções reais.
 
+**Tabela anual** (página da Receita, lida em 30/12/2026: exercício 2027, renda de 2026; o texto legal da tabela anual não foi lido):
+
+| Base de cálculo no ano | Alíquota | Parcela a deduzir |
+|---|---|---|
+| Até R$ 29.145,60 | 0 | 0 |
+| Até R$ 33.919,80 | 7,5% | R$ 2.185,92 |
+| Até R$ 45.012,60 | 15% | R$ 4.729,91 |
+| Até R$ 55.976,16 | 22,5% | R$ 8.105,85 |
+| Acima | 27,5% | R$ 10.904,66 |
+
+**Modelo simplificado ou completo?** Vale o que der menos imposto, e o programa da Receita mostra os dois. O 13º e a PLR ficam fora desta conta: têm imposto exclusivo na fonte.
+
+| O que abate da renda tributável | Quanto por ano | Modelo |
+|---|---|---|
+| Desconto simplificado | 20% da renda, até R$ 17.640,00. Troca todas as linhas abaixo | Simplificado |
+| INSS ou regime próprio | Tudo o que foi pago | Completo |
+| Dependente | R$ 2.275,08 cada | Completo |
+| Educação | Até R$ 3.561,50 por pessoa | Completo |
+| Saúde | Sem limite, com recibo | Completo |
+| PGBL | Até 12% da renda tributável | Completo |
+
+Em lei: Lei 9.250/1995, arts. 8º e 10, na redação da Lei 15.270/2025; PGBL, Lei 9.532/1997, art. 11. O desconto simplificado era de até R$ 16.754,34 para a renda de 2015 a 2025: vale na declaração entregue em 2026.
+
+`python3 ferramentas/carteira.py imposto` lê estas tabelas e compara os modelos, com e sem PGBL.
+
 **Redução anual** (em lei, a partir da declaração de 2027): zera até R$ 60.000; de R$ 60.000,01 a R$ 88.200, abate-se `8.429,73 − 0,095575 × renda`.
 
 **Imposto mínimo, o IRPFM** (em lei, a partir da declaração de 2027, sobre a renda de 2026):
@@ -206,7 +231,7 @@ Use este arquivo para saber se um texto antigo ainda vale. Os números atuais es
 | Dez/2024 | STF, Tema 1.214 | VGBL e PGBL pagos por morte do titular não sofrem ITCMD |
 | Mai a jul/2025 | Decretos do IOF | Câmbio para investir fora foi a 1,1% e as demais saídas a 3,5%. Congresso sustou, STF restabeleceu a maior parte |
 | Out/2025 | MP 1.303/2025 **caducou** | Previa 17,5% uniformes, fim de isenções e mudanças em cripto. **Nada disso vale.** Textos de meados de 2025 que citam essa MP estão errados |
-| Jan/2026 | Lei 15.270/2025 | Imposto zero até R$ 5 mil por mês; 10% na fonte sobre **todo** o dividendo do mês quando a mesma empresa paga mais de R$ 50 mil; imposto mínimo acima de R$ 600 mil por ano |
+| Jan/2026 | Lei 15.270/2025 | Imposto zero até R$ 5 mil por mês; 10% na fonte sobre **todo** o dividendo do mês quando a mesma empresa paga mais de R$ 50 mil; imposto mínimo acima de R$ 600 mil por ano; desconto simplificado anual de R$ 16.754,34 para R$ 17.640 |
 | Jan/2026 | LC 224/2025 | JCP de 15% para 17,5% |
 | 2026 | LC 227/2026 | ITCMD progressivo obrigatório, a depender de lei estadual. Ajustes no tratamento de FII e Fiagro em IBS e CBS |
 | Mai/2026 | Tesouro Reserva | Novo título do Tesouro para reserva de emergência, 100% da Selic |
@@ -332,7 +357,7 @@ arquivo: carteiras-modelo.md | verificado em 2026-12-29 | revisar em 2027-06-30
 
 # Carteiras-modelo para quem mora no Brasil
 
-São **pontos de partida para conversa**, não recomendação pessoal. Antes de sugerir uma, o agente precisa do perfil em `perfil/meu-perfil.md`.
+São **pontos de partida para conversa**, não recomendação pessoal. Antes de sugerir uma, o agente precisa do perfil da pessoa, em `perfil/<nome>/perfil.md`.
 
 ## Passo 1: quanto em ações
 
@@ -854,7 +879,7 @@ A tabela com todas as regras de transição está em regras-2027.md, seção 7. 
 
 Precisa cumprir **todos**:
 
-1. Modelo completo na declaração.
+1. Modelo completo na declaração. Confira se ele ganha do simplificado com `python3 ferramentas/carteira.py imposto`: quem está no simplificado e só passa para o completo por causa do PGBL economiza menos do que 27,5%.
 2. Alíquota marginal de 27,5%, ou perto disso.
 3. Plano com taxa de administração baixa (referência: até uns 0,5% ao ano em renda fixa) e **sem taxa de carregamento**.
 4. Dinheiro parado por mais de 10 anos, para chegar aos 10% da tabela regressiva.

@@ -51,7 +51,7 @@ A tabela com todas as regras de transição está em [regras-2027.md](regras-202
 
 Precisa cumprir **todos**:
 
-1. Modelo completo na declaração.
+1. Modelo completo na declaração. Confira se ele ganha do simplificado com `python3 ferramentas/carteira.py imposto`: quem está no simplificado e só passa para o completo por causa do PGBL economiza menos do que 27,5%.
 2. Alíquota marginal de 27,5%, ou perto disso.
 3. Plano com taxa de administração baixa (referência: até uns 0,5% ao ano em renda fixa) e **sem taxa de carregamento**.
 4. Dinheiro parado por mais de 10 anos, para chegar aos 10% da tabela regressiva.
