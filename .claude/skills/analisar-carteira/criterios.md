@@ -34,6 +34,11 @@ Dívida cara **e** nenhuma reserva, com investimentos líquidos ao lado: resolva
 | 12 | **Renda fixa de longo prazo** | Maior parte em IPCA+ | Quase tudo em Selic ou CDI com mais de 10 anos pela frente | Prefixado longo como peça principal | Consenso | [renda-fixa](../../../brasil/renda-fixa.md) |
 | 13 | **Simplicidade** | 2 a 4 fundos no longo prazo (ação herdada e fundo de pensão não contam), sem repetição | 5 a 10, ou dois que fazem o mesmo papel | Mais de 10, ou a pessoa não sabe dizer para que serve cada um | Consenso; os números são julgamento | [carteiras-modelo](../../../brasil/carteiras-modelo.md) |
 
+**Para informar, sem virar mudança por si só:**
+
+- **Zero em ações globais:** diga que todo o dinheiro depende de um país só e mostre [o risco Brasil](../../../brasil/renda-fixa.md). Reserva e dinheiro com data continuam no Brasil. O alvo segue o método abaixo: não aumente ações além do que a pessoa aguenta por causa disso.
+- **Fundo de desenvolvidos e fundo de emergentes de famílias diferentes** (MSCI com FTSE): a Coreia sobra ou falta. É fato, com efeito pequeno. Corrige-se nos aportes: veja [investir-no-exterior](../../../brasil/investir-no-exterior.md).
+
 ## C. Os produtos
 
 | # | Critério | De acordo | Fora | Peso | Base |
@@ -46,15 +51,16 @@ Dívida cara **e** nenhuma reserva, com investimentos líquidos ao lado: resolva
 | 19 | **Domicílio nos EUA** | Soma abaixo do limite de isenção, ou ETF irlandês | Soma acima do limite: risco de imposto de herança | Regra | [investir-no-exterior](../../../brasil/investir-no-exterior.md) |
 | 20 | **Previdência certa** | PGBL só com as cinco condições **e** economia no comando `imposto`; VGBL barato e com motivo | PGBL na declaração simplificada ou acima de 12% da renda; plano caro. **Não** vale para o plano com contrapartida | Regra (dedução); consenso (custo) | [previdência](../../../brasil/previdencia-e-aposentadoria.md) |
 | 21 | **BDR como peça da carteira** | Não usa | Usa, com ETF equivalente na B3 | Julgamento | [etfs](../../../brasil/etfs-e-acoes-b3.md) |
+| 22 | **ETF de fator** (pequenas empresas, valor, momentum, qualidade) | Não usa, ou até 15% das ações, com o motivo escrito | Mais de 15% das ações, ou comprado pelo retorno recente | 15% é de [Bogle](../../../wiki/alocacao/value-tilting-stock.md); o resto é julgamento | [carteiras-modelo](../../../brasil/carteiras-modelo.md) |
 
 ## D. O caminho
 
 | # | Critério | De acordo | Fora | Peso | Base |
 |---|---|---|---|---|---|
-| 22 | **A meta fecha?** | O cenário central do `meta` chega perto de 100% | Nem o cenário bom chega: falta aporte, prazo ou gasto menor, **não** mais risco | Consenso | [previdência](../../../brasil/previdencia-e-aposentadoria.md) |
-| 23 | **Plano escrito** | Existe e a carteira o segue | Não existe | Consenso | [carteiras-modelo](../../../brasil/carteiras-modelo.md) |
-| 24 | **Comportamento** | Aporta todo mês, não olha manchete | Trocou de fundo por rentabilidade, espera a queda, faz day trade | Consenso | [armadilhas](../../../brasil/armadilhas.md) |
-| 25 | **Família e sucessão** | Beneficiários em dia, alguém sabe onde está cada conta. Com dependentes e pouco patrimônio, seguro de vida temporário | Tem dependentes e nada disso | Consenso | [sucessão](../../../brasil/sucessao.md) |
+| 23 | **A meta fecha?** | O cenário central do `meta` chega perto de 100% | Nem o cenário bom chega: falta aporte, prazo ou gasto menor, **não** mais risco | Consenso | [previdência](../../../brasil/previdencia-e-aposentadoria.md) |
+| 24 | **Plano escrito** | Existe e a carteira o segue | Não existe | Consenso | [carteiras-modelo](../../../brasil/carteiras-modelo.md) |
+| 25 | **Comportamento** | Aporta todo mês, não olha manchete | Trocou de fundo por rentabilidade, espera a queda, faz day trade | Consenso | [armadilhas](../../../brasil/armadilhas.md) |
+| 26 | **Família e sucessão** | Beneficiários em dia, alguém sabe onde está cada conta. Com dependentes e pouco patrimônio, seguro de vida temporário | Tem dependentes e nada disso | Consenso | [sucessão](../../../brasil/sucessao.md) |
 
 ## Alocação-alvo
 

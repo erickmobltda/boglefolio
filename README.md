@@ -294,3 +294,5 @@ Os artigos de `wiki/` e `arquivo/` vêm de https://www.bogleheads.org/wiki/, exp
 Alterações feitas: conversão para Markdown, tabelas simplificadas, imagens e modelos da wiki retirados, aviso de uso no Brasil, reorganização em pastas. Foram excluídos 242 artigos que a wiki já havia esvaziado e 29 páginas administrativas. Ficou de fora "ChatGPT in the Bogleheads forum", com erro de formatação na origem.
 
 Os textos de `brasil/` são originais e derivam em parte da wiki; seguem a mesma licença.
+
+A revisão de 30/12/2026 partiu de temas levantados em dois guias de u/JoaoBogle, do r/BogleheadsBrasil: o [guia geral](https://docs.google.com/document/d/1AYQPkE1IrYnVGZUHj6nTxcCnayZjL4fbetX-AS2pTVY/mobilebasic) e o [de ETFs irlandeses](https://docs.google.com/document/d/1NQHFSnYH0VzZInQzx072fNB4JpSKQEPbBPcrPjqzDXg/mobilebasic). Nenhum texto deles foi copiado. **São de 2023:** a isenção de R$ 35 mil por mês no exterior, base do guia geral, acabou em 2024.

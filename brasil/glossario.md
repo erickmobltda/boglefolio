@@ -40,6 +40,7 @@ A wiki está em inglês. Procure o termo em português aqui, abra o artigo e res
 | Carteiras preguiçosas | Lazy portfolios | [lazy-portfolios](../wiki/alocacao/lazy-portfolios.md) |
 | Carteiras simples fora dos EUA | Simple non-US portfolios | [simple-non-us-portfolios](../wiki/nao-americanos/simple-non-us-portfolios.md) |
 | Diferença entre compra e venda | Bid-ask spread | [bid-ask-spread](../wiki/fundos-e-etfs/bid-ask-spread.md) |
+| ETF de fator, inclinar a carteira (valor, pequenas empresas) | Factor, tilting | [value-tilting-stock](../wiki/alocacao/value-tilting-stock.md) |
 | Erro de acompanhamento | Tracking error | [tracking-error](../wiki/fundos-e-etfs/tracking-error.md) |
 | ETF, fundo de índice negociado em bolsa | Exchange-traded fund | [exchange-traded-fund](../wiki/fundos-e-etfs/exchange-traded-fund.md) |
 | Fundo ativo contra índice | Active vs passive | [spiva-scorecards](../wiki/fundos-e-etfs/spiva-scorecards.md) |

@@ -3,7 +3,7 @@ titulo: "Renda fixa no Brasil: a parte segura da carteira"
 resumo: "Qual título para qual objetivo, Tesouro, CDB, LCI e LCA depois da lei nova, FGC, ETFs de renda fixa e o rendimento líquido."
 verificado_em: "2026-12-29"
 revisar_em: "2027-03-31"
-fontes: ["https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm", "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13043.htm", "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-28122026/", "https://blog.daycoval.com.br/taxa-de-custodia-2/", "https://edicoes.alocacaodeativos.com/p/edicao-086", "https://marcelofayh.com.br/lista-de-etfs-da-b3/", "https://borainvestir.b3.com.br/colunistas/professor-mira/o-que-muda-no-fgc-a-partir-de-2026-e-como-isso-afeta-seus-investimentos/"]
+fontes: ["https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm", "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13043.htm", "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-28122026/", "https://blog.daycoval.com.br/taxa-de-custodia-2/", "https://edicoes.alocacaodeativos.com/p/edicao-086", "https://marcelofayh.com.br/lista-de-etfs-da-b3/", "https://borainvestir.b3.com.br/colunistas/professor-mira/o-que-muda-no-fgc-a-partir-de-2026-e-como-isso-afeta-seus-investimentos/", "https://diariodocomercio.com.br/politica/lula-4-crivo-agencias/", "https://www.planalto.gov.br/ccivil_03/leis/l8024.htm", "https://www.etfsbrasil.com.br/etfs/bndx11", "https://assetfront.arquivosparceiros.cloud.itau.com.br/FND/ITAUTSA68443_IT_NOW_SP_TESOURO_10.pdf"]
 ---
 
 # Renda fixa no Brasil: a parte segura da carteira
@@ -29,7 +29,31 @@ Casar o vencimento com o gasto é a [matching strategy](../wiki/alocacao/matchin
 
 1. **Inflação.** Prefixado longo perde se a inflação subir. IPCA+ não.
 2. **Oscilação antes do vencimento** (marcação a mercado). IPCA+ e Prefixado longos podem cair 20% ou mais se o juro subir. Só importa se você vender antes. Quem leva até o fim recebe o contratado.
-3. **Calote.** Desprezível no Tesouro para títulos em reais, coberto até o limite do FGC em bancos, por sua conta em debêntures, CRI e CRA.
+3. **Calote.** Baixo no Tesouro, mas não zero: veja a seção seguinte. Coberto até o limite do FGC em bancos, por sua conta em debêntures, CRI e CRA.
+
+## O risco Brasil, e por que a renda fixa fica aqui mesmo assim
+
+**Os fatos.** Quem tem tudo em renda fixa brasileira não está sem risco: emprestou quase tudo a um país só.
+
+- Em dezembro de 2026, o Brasil estava abaixo do grau de investimento: BB na S&P e na Fitch (dois degraus) e Ba1 na Moody's (um degrau). *(secundária: Diário do Comércio, 20/12/2026)*
+- Já houve bloqueio. Em 1990, a Lei 8.024 reteve o que passava de NCz$ 50 mil em conta e em poupança, e parte de CDBs, debêntures e fundos. A devolução seria em 12 parcelas, a partir de setembro de 1991.
+
+**O que a filosofia diz:**
+
+- A parte indexada à inflação deve ser do **seu** país, porque a inflação que importa é a sua. Se o mercado local for pequeno ou ruim, serve um fundo global, de preferência com proteção para a **sua** moeda ([filosofia para não americanos](../wiki/nao-americanos/bogleheads-investment-philosophy-for-non-us-investors.md)).
+- Ela também pede renda fixa com nota de crédito alta, e a do Brasil é baixa. Aqui, as duas orientações puxam para lados opostos.
+- Um estudo do blog Bogleheads com 16 países desenvolvidos (o Brasil não está nele) mostrou que ter tudo em casa pode acabar em décadas de perda, em ações **e** em títulos. Boa parte em ações globais, ainda com algumas ações locais e a renda fixa toda local, já reduzia o risco de estar no país perdedor ([resumo](../wiki/nao-americanos/stock-asset-allocation-for-non-us-investors.md)).
+
+**A escolha desta base** *(julgamento)*: renda fixa no Brasil, em IPCA+ e Selic, com as **ações globais** como contrapeso. Suas despesas são em reais, e o Tesouro IPCA+ existe em prazos longos. Quem investe para o longo prazo sem nenhuma ação global fica sem esse contrapeso, por mais seguro que o extrato pareça.
+
+**Se quiser título de fora, "com hedge" no nome não basta. Veja para qual moeda:**
+
+| ETF | O que tem | O que acontece para você |
+|---|---|---|
+| BNDX11 (0,32%) *(secundária)* | Títulos do mundo fora dos EUA, com proteção para o **dólar** | Oscila com o dólar. A wiki avisa que essa proteção pode não servir a quem não gasta em dólar ([nota 4](../wiki/nao-americanos/simple-non-us-portfolios.md)) |
+| T10R11 (até 0,25%, gestora, 30/11/2026) | Futuros do Tesouro americano de 10 anos, sem dólar | Muda o risco de juro, mas o dinheiro fica em caixa aqui: não reduz o risco Brasil *(interpretação)* |
+
+Nenhum dos dois é necessário.
 
 ## Taxas de referência (fim de dezembro de 2026)
 

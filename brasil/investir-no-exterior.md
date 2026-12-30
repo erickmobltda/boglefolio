@@ -3,7 +3,7 @@ titulo: "Investir fora do Brasil: ETF irlandês, americano ou via B3"
 resumo: "Compara os caminhos para ter ações globais, com imposto sobre dividendos, imposto de herança dos EUA, IOF, custos e quando cada um compensa."
 verificado_em: "2026-12-29"
 revisar_em: "2027-06-30"
-fontes: ["https://arquivos-site.investoetf.com.br/documentos/mund11-lamina.pdf", "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1333523", "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm", "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns", "https://www.irs.gov/businesses/small-businesses-self-employed/estate-gift-tax-treaties-international", "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z", "https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens", "https://www.justetf.com/en/etf-profile.html?isin=IE00BK5BQT80", "https://www.contabeis.com.br/legislacao/5990/ato-declaratorio-srf-28-2000/", "https://www.bogleheads.org/wiki/Nonresident_alien_investors_and_Ireland_domiciled_ETFs"]
+fontes: ["https://arquivos-site.investoetf.com.br/documentos/mund11-lamina.pdf", "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1333523", "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm", "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns", "https://www.irs.gov/businesses/small-businesses-self-employed/estate-gift-tax-treaties-international", "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z", "https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens", "https://www.justetf.com/en/etf-profile.html?isin=IE00BK5BQT80", "https://www.contabeis.com.br/legislacao/5990/ato-declaratorio-srf-28-2000/", "https://www.bogleheads.org/wiki/Nonresident_alien_investors_and_Ireland_domiciled_ETFs", "https://www.justetf.com/en/etf-profile.html?isin=IE00BFY0GT14", "https://www.justetf.com/en/etf-profile.html?isin=IE00BKM4GZ66", "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/country-classification/ftse-country-classification-update-2026.pdf", "https://www.cnbc.com/2026/06/24/msci-south-korea-emerging-market-indonesia-review-extended.html"]
 ---
 
 # Investir fora do Brasil: ETF irlandês, americano ou via B3
@@ -99,6 +99,18 @@ Dados do justETF, dezembro de 2026. Todos acumulam dividendos.
 | CSPX, SPYL | S&P 500 | Só EUA | 0,07% e 0,03% |
 
 **Um fundo basta.** VWRA e FWRA são equivalentes. IMID e VALU são mais amplos. VALU é o mais barato, mas tem poucos meses de vida: confira se a sua corretora oferece e qual o spread.
+
+**Dois fundos no lugar de um** (desenvolvidos + emergentes) era o jeito de pagar menos. Hoje quase não muda: 85% em SWRD (0,12%) e 15% em EIMI (0,18%) custam 0,13%, contra 0,14% do VWRA. São uns R$ 11 por ano a cada R$ 100 mil.
+
+**Já tem dois? Veja se são da mesma família de índice.** A Coreia do Sul é emergente na MSCI e desenvolvida na FTSE (revisões de junho e de setembro de 2026).
+
+| Combinação | O que acontece |
+|---|---|
+| SWRD ou IWDA + EIMI (só MSCI), VHVE + VFEA (só FTSE) | Coreia uma vez, certo |
+| SWRD ou IWDA (MSCI) + VFEA (FTSE) | Fica sem Coreia |
+| VHVE (FTSE) + EIMI (MSCI) | Coreia duas vezes |
+
+É ajuste fino, não erro grave. A Coreia era 19% do EIMI em outubro de 2026, ou perto de 3% das ações com 15% nele, e a wiki diz que [pesos aproximados bastam](../wiki/nao-americanos/simple-non-us-portfolios.md). Corrija nos próximos aportes; não venda pagando imposto só por isso.
 
 Lista maior: [ETFs com domicílio fora dos EUA](../wiki/nao-americanos/list-of-non-us-domiciled-etfs.md). Acumular ou distribuir: [comparação](../wiki/nao-americanos/comparison-of-accumulating-etfs-and-distributing-etfs.md). No Brasil, **acumular ganha**: dividendo recebido paga 15% no ano; dividendo acumulado só paga na venda.
 

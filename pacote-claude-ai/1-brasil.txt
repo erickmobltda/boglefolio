@@ -309,7 +309,7 @@ R$ 2.000 por mês durante 30 anos, com retorno real de 5% ao ano antes de custos
 - Juro alto é também **prêmio de risco**: fiscal, inflação, instabilidade. Não é presente.
 - Pode cair. Quem só tem Selic perde a renda quando ela cai; quem tem IPCA+ longo trava a taxa até o vencimento.
 
-**2. A renda fixa segura é em reais.** Suas despesas são em reais. A wiki recomenda títulos do próprio país, ou com proteção cambial, e indexados à **sua** inflação. O Tesouro IPCA+ é o equivalente direto dos TIPS. Veja títulos para não americanos.
+**2. A renda fixa segura é em reais.** Suas despesas são em reais. A wiki recomenda títulos do próprio país, ou com proteção cambial, e indexados à **sua** inflação. O Tesouro IPCA+ é o equivalente direto dos TIPS. Veja títulos para não americanos. O preço disso é depender de um país só: veja o risco Brasil.
 
 **3. Ações globais, sem proteção cambial.** A recomendação comum para ações é não pagar por hedge. Para o brasileiro há um motivo extra: em crises locais o dólar costuma subir, o que amortece a carteira. Costuma, não sempre.
 
@@ -328,6 +328,19 @@ Adaptação de prioritizing investments. É ponto de partida.
 5. **PGBL até 12%** da renda tributável, só se cumprir as cinco condições: modelo completo, contribuição ao INSS com alíquota perto de 27,5%, plano barato, prazo acima de 10 anos e restituição reinvestida. Veja previdencia-e-aposentadoria.md.
 6. **Dívida média** (financiamento, consignado): compare a taxa com o rendimento **líquido** do Tesouro. Se a dívida custa mais, amortize.
 7. **Carteira de longo prazo** em ETFs e Tesouro. Veja carteiras-modelo.md.
+
+## O primeiro investimento, passo a passo
+
+Adaptação do guia de início para não americanos.
+
+1. **Arrume a base:** itens 1 a 6 da lista acima, os que valerem para você.
+2. **Escreva o plano:** para que é o dinheiro, quando vai usar e quanto em ações. Há um modelo em carteiras-modelo.md.
+3. **Escolha os fundos:** um de ações globais e um de renda fixa bastam.
+4. **Abra a conta na corretora, transfira e compre** nas proporções do plano. Veja como comprar em etfs-e-acoes-b3.md.
+5. **Todo mês,** ponha o aporte no que está mais abaixo da meta.
+6. **Uma vez por ano,** confira as proporções, rebalanceie se precisar e releia o plano.
+
+**O que você não precisa fazer:** acompanhar notícias, olhar a carteira todo dia ou procurar o melhor fundo do ano. São os princípios 6 e 10: carteira simples pede pouco tempo, e mexer por causa da manchete costuma custar caro.
 
 ## O que não se transporta da wiki
 
@@ -430,6 +443,13 @@ A **reserva de emergência fica fora** desses percentuais.
 
 FII, ouro e cripto não são necessários. Se quiser, limite a soma a 10% e veja fii-ouro-cripto.md.
 
+**ETF de fator** também é opcional. Ele compra só ações com uma característica em comum: empresas pequenas, ações baratas ("valor"), ações que subiram há pouco ("momentum") ou empresas de contas sólidas ("qualidade"). É apostar que esse grupo vai render mais que o mercado.
+
+- **O que a filosofia diz:** inclinar a carteira é desvio **de propósito** do método, e a wiki não recomenda a iniciantes. Há evidência histórica a favor de valor e pequenas empresas, mas essas carteiras já perderam do mercado por dez anos ou mais (inclinar para valor, variações).
+- **O limite de Bogle:** ele duvidava da vantagem, mas aceitava até 15% das ações: 10% em valor e 5% em pequenas empresas.
+- **Momentum e qualidade:** a wiki só descreve momentum, e não achei nela recomendação para nenhum dos dois.
+- **Padrão desta base** *(julgamento)*: nenhum. O fundo global já tem essas ações, no peso de mercado. Se quiser mesmo assim, fique nos 15%, escreva o motivo no plano e só entre se aguentaria dez anos atrás do índice. Retorno recente não é motivo.
+
 ## Onde colocar cada coisa
 
 | Conta | O que pôr | Motivo |
@@ -513,7 +533,31 @@ Casar o vencimento com o gasto é a matching strategy.
 
 1. **Inflação.** Prefixado longo perde se a inflação subir. IPCA+ não.
 2. **Oscilação antes do vencimento** (marcação a mercado). IPCA+ e Prefixado longos podem cair 20% ou mais se o juro subir. Só importa se você vender antes. Quem leva até o fim recebe o contratado.
-3. **Calote.** Desprezível no Tesouro para títulos em reais, coberto até o limite do FGC em bancos, por sua conta em debêntures, CRI e CRA.
+3. **Calote.** Baixo no Tesouro, mas não zero: veja a seção seguinte. Coberto até o limite do FGC em bancos, por sua conta em debêntures, CRI e CRA.
+
+## O risco Brasil, e por que a renda fixa fica aqui mesmo assim
+
+**Os fatos.** Quem tem tudo em renda fixa brasileira não está sem risco: emprestou quase tudo a um país só.
+
+- Em dezembro de 2026, o Brasil estava abaixo do grau de investimento: BB na S&P e na Fitch (dois degraus) e Ba1 na Moody's (um degrau). *(secundária: Diário do Comércio, 20/12/2026)*
+- Já houve bloqueio. Em 1990, a Lei 8.024 reteve o que passava de NCz$ 50 mil em conta e em poupança, e parte de CDBs, debêntures e fundos. A devolução seria em 12 parcelas, a partir de setembro de 1991.
+
+**O que a filosofia diz:**
+
+- A parte indexada à inflação deve ser do **seu** país, porque a inflação que importa é a sua. Se o mercado local for pequeno ou ruim, serve um fundo global, de preferência com proteção para a **sua** moeda (filosofia para não americanos).
+- Ela também pede renda fixa com nota de crédito alta, e a do Brasil é baixa. Aqui, as duas orientações puxam para lados opostos.
+- Um estudo do blog Bogleheads com 16 países desenvolvidos (o Brasil não está nele) mostrou que ter tudo em casa pode acabar em décadas de perda, em ações **e** em títulos. Boa parte em ações globais, ainda com algumas ações locais e a renda fixa toda local, já reduzia o risco de estar no país perdedor (resumo).
+
+**A escolha desta base** *(julgamento)*: renda fixa no Brasil, em IPCA+ e Selic, com as **ações globais** como contrapeso. Suas despesas são em reais, e o Tesouro IPCA+ existe em prazos longos. Quem investe para o longo prazo sem nenhuma ação global fica sem esse contrapeso, por mais seguro que o extrato pareça.
+
+**Se quiser título de fora, "com hedge" no nome não basta. Veja para qual moeda:**
+
+| ETF | O que tem | O que acontece para você |
+|---|---|---|
+| BNDX11 (0,32%) *(secundária)* | Títulos do mundo fora dos EUA, com proteção para o **dólar** | Oscila com o dólar. A wiki avisa que essa proteção pode não servir a quem não gasta em dólar (nota 4) |
+| T10R11 (até 0,25%, gestora, 30/11/2026) | Futuros do Tesouro americano de 10 anos, sem dólar | Muda o risco de juro, mas o dinheiro fica em caixa aqui: não reduz o risco Brasil *(interpretação)* |
+
+Nenhum dos dois é necessário.
 
 ## Taxas de referência (fim de dezembro de 2026)
 
@@ -802,6 +846,18 @@ Dados do justETF, dezembro de 2026. Todos acumulam dividendos.
 | CSPX, SPYL | S&P 500 | Só EUA | 0,07% e 0,03% |
 
 **Um fundo basta.** VWRA e FWRA são equivalentes. IMID e VALU são mais amplos. VALU é o mais barato, mas tem poucos meses de vida: confira se a sua corretora oferece e qual o spread.
+
+**Dois fundos no lugar de um** (desenvolvidos + emergentes) era o jeito de pagar menos. Hoje quase não muda: 85% em SWRD (0,12%) e 15% em EIMI (0,18%) custam 0,13%, contra 0,14% do VWRA. São uns R$ 11 por ano a cada R$ 100 mil.
+
+**Já tem dois? Veja se são da mesma família de índice.** A Coreia do Sul é emergente na MSCI e desenvolvida na FTSE (revisões de junho e de setembro de 2026).
+
+| Combinação | O que acontece |
+|---|---|
+| SWRD ou IWDA + EIMI (só MSCI), VHVE + VFEA (só FTSE) | Coreia uma vez, certo |
+| SWRD ou IWDA (MSCI) + VFEA (FTSE) | Fica sem Coreia |
+| VHVE (FTSE) + EIMI (MSCI) | Coreia duas vezes |
+
+É ajuste fino, não erro grave. A Coreia era 19% do EIMI em outubro de 2026, ou perto de 3% das ações com 15% nele, e a wiki diz que pesos aproximados bastam. Corrija nos próximos aportes; não venda pagando imposto só por isso.
 
 Lista maior: ETFs com domicílio fora dos EUA. Acumular ou distribuir: comparação. No Brasil, **acumular ganha**: dividendo recebido paga 15% no ano; dividendo acumulado só paga na venda.
 
@@ -1277,6 +1333,7 @@ A wiki está em inglês. Procure o termo em português aqui, abra o artigo e res
 | Carteiras preguiçosas | Lazy portfolios | lazy-portfolios |
 | Carteiras simples fora dos EUA | Simple non-US portfolios | simple-non-us-portfolios |
 | Diferença entre compra e venda | Bid-ask spread | bid-ask-spread |
+| ETF de fator, inclinar a carteira (valor, pequenas empresas) | Factor, tilting | value-tilting-stock |
 | Erro de acompanhamento | Tracking error | tracking-error |
 | ETF, fundo de índice negociado em bolsa | Exchange-traded fund | exchange-traded-fund |
 | Fundo ativo contra índice | Active vs passive | spiva-scorecards |
