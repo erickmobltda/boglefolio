@@ -3,7 +3,7 @@
 O relatório é uma página que abre no navegador. Você escreve **um arquivo de dados**, e `ferramentas/pagina.py` confere, calcula e monta a página:
 
 ```bash
-python3 ferramentas/pagina.py perfil/analises/AAAA-MM-DD.json --abrir
+python3 ferramentas/pagina.py perfil/maria/analises/AAAA-MM-DD.json --abrir
 ```
 
 Exemplo completo, para copiar a forma: [analise.json](../../../exemplos/bruno/analise.json). Não edite o `.html`: ele é refeito a cada vez.
@@ -25,10 +25,10 @@ Exemplo completo, para copiar a forma: [analise.json](../../../exemplos/bruno/an
 
 | Campo | O que é |
 |---|---|
-| `data`, `carteira`, `cambio` | AAAA-MM-DD, caminho do CSV, `{"USD": 5.67}` |
+| `data`, `carteira`, `cambio` | AAAA-MM-DD, `"../carteira.csv"` (o caminho parte da pasta do JSON), `{"USD": 5.67}` |
 | `veredito` | O título da página: **uma frase**, até 140 letras. Está no caminho? Qual é a coisa mais importante? |
 | `resumo` | Duas ou três frases. Comece pelo que a pessoa faz bem |
-| `pessoa` | `idade`, `idade_parar`, `gasto_depois`, `retirada` (% ao ano), `aporte` (por mês). Se houver INSS ou outra renda: `outras_rendas` e `idade_outras_rendas` |
+| `pessoa` | `nome` (como a pessoa quer ser chamada; vai no topo da página), `idade`, `idade_parar`, `gasto_depois`, `retirada` (% ao ano), `aporte` (por mês). Se houver INSS ou outra renda: `outras_rendas` e `idade_outras_rendas` |
 | `meta` | A alocação que a pessoa confirmou, somando 100: `{"acoes_globais": 50, "ipca": 50}` |
 | `porque_meta` | Por que essa, pelo método da seção "Alocação-alvo" de [criterios.md](criterios.md) |
 | `descida` | Opcional: `[[idade, % em ações], …]`. O primeiro ponto é a meta de hoje |

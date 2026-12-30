@@ -21,6 +21,38 @@ Antes da primeira janela, uma linha: quantas janelas serão, e que não é para 
 
 **Agente sem essa ferramenta:** faça uma pergunta por mensagem e espere a resposta.
 
+## Janela 0: a declaração de IR
+
+Ofereça **antes** das outras, em análise completa de quem mora no Brasil. Pule se já existe `perfil/<nome>/declaracao-AAAA.txt` do último exercício entregue (leia e siga), se o exemplo é fictício ou se a pessoa ainda não investe e não declara.
+
+> "Quer usar o PDF da sua última declaração de IR? Ele adianta renda, imposto, dependentes e bens, e mostra se o PGBL compensa. **Tudo roda no seu computador:** o pdftotext, programa gratuito do pacote Poppler, lê o PDF (se faltar, eu instalo com o seu ok), e um script tira nomes, CPF, endereço, telefone e contas. Depois **eu abro o resultado para você conferir. Só com o seu ok ele vai para o Claude, na nuvem.**"
+> Sim, vou usar · Agora não · Não declaro
+
+**Sim:**
+
+1. `pdftotext -v` não existe? Siga [instalar.md](instalar.md). Não quis instalar: continue sem o PDF.
+2. Rode `python3 ferramentas/declaracao.py NOME`. Se disser que falta o PDF, ele abriu a pasta certa. Explique: baixe em gov.br, *Meu Imposto de Renda*, documentos e arquivos, cópia da declaração, em PDF (a **declaração**, não o recibo), e ponha na pasta que se abriu. Janela: Já coloquei · Não achei, seguir sem ela. **Não peça o caminho nem o nome do arquivo:** ele costuma ter o CPF.
+3. O script abre o texto limpo no editor da pessoa e mostra para você **só contagens**. Diga o que saiu. Avise que **um nome solto na descrição de um bem pode ter escapado**. Janela: "Conferiu o texto que abri? Posso ler?" Pode ler · Vou apagar mais coisas · Não use.
+4. **Pode ler:** `declaracao.py NOME --aprovado`, e só então leia `perfil/<nome>/declaracao-AAAA.txt`. **Vou apagar mais coisas:** a pessoa edita, **salva**, e você pergunta de novo. **Não use:** `declaracao.py NOME --descartar`.
+5. O script recusou o PDF: diga o motivo em uma frase e siga com as perguntas. Não tente ler o PDF de outro jeito.
+6. Lembre que ela pode apagar o PDF da pasta: ele não é mais necessário.
+
+**O que fazer com o que veio:**
+
+| Da declaração | Serve para |
+|---|---|
+| Deduções legais ou desconto simplificado | Modelo do IR |
+| Rendimentos tributáveis, INSS, dependentes, educação, saúde | Comando `imposto` |
+| Pagamentos com código 36 | PGBL já feito |
+| Bens e direitos | O que falta no CSV; custo de compra |
+| Diferença do ano num imóvel ou carro financiado, dividida por 12 | Parcela aproximada |
+| Prejuízos em renda variável | Imposto a compensar |
+
+- **Tudo se confirma.** O valor vira a **primeira opção** da pergunta, com a origem: "R$ 240 mil, da declaração de 2026". É do ano anterior: pergunte se mudou.
+- **Ela não traz** saldo devedor nem juros do financiamento, valor de mercado (mostra o custo), FGTS, gasto do mês, objetivo nem risco. Continue perguntando.
+- **Bem que não está no CSV:** mostre e pergunte se ainda existe e quanto vale **hoje**. Nunca some sozinho.
+- No perfil entra só o que ela confirmou, com "(declaração de AAAA)".
+
 ## Janela 1: para que é o dinheiro
 
 | Pergunta | Opções | Muda o quê | Se não souber |
@@ -102,4 +134,4 @@ Não pergunte "a partir de quanto você venderia": a resposta seria o ponto de p
 
 ## Depois
 
-Copie `perfil/modelo-perfil.md` para `perfil/meu-perfil.md`, se ainda não existir, e preencha **a cada janela**: se a conversa cair, nada se perde. Marque como **(hipótese)** o que a pessoa não confirmou.
+Preencha `perfil/<nome>/perfil.md` **a cada janela**, com a data em "Preenchido em": se a conversa cair, nada se perde. Marque como **(hipótese)** o que a pessoa não confirmou.

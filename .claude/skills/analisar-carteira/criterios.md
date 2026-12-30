@@ -44,7 +44,7 @@ Dívida cara **e** nenhuma reserva, com investimentos líquidos ao lado: resolva
 | 17 | **Limite do FGC** | Cada conglomerado abaixo do limite, já com os juros até o vencimento (`resumo --cdi`) | Acima do limite. A parte de cima é empréstimo sem garantia a um banco | Regra | [renda-fixa](../../../brasil/renda-fixa.md) |
 | 18 | **Crédito privado sem FGC** (CRI, CRA, debênture, LIG) | Nada, ou fatia pequena por meio de fundo | Papel avulso com peso relevante num devedor só | Consenso | [renda-fixa](../../../brasil/renda-fixa.md) |
 | 19 | **Domicílio nos EUA** | Soma abaixo do limite de isenção, ou ETF irlandês | Soma acima do limite: risco de imposto de herança | Regra | [investir-no-exterior](../../../brasil/investir-no-exterior.md) |
-| 20 | **Previdência certa** | PGBL só com as cinco condições; VGBL barato e com motivo | PGBL na declaração simplificada ou acima de 12% da renda; plano caro. **Não** vale para o plano com contrapartida | Regra (dedução); consenso (custo) | [previdência](../../../brasil/previdencia-e-aposentadoria.md) |
+| 20 | **Previdência certa** | PGBL só com as cinco condições **e** economia no comando `imposto`; VGBL barato e com motivo | PGBL na declaração simplificada ou acima de 12% da renda; plano caro. **Não** vale para o plano com contrapartida | Regra (dedução); consenso (custo) | [previdência](../../../brasil/previdencia-e-aposentadoria.md) |
 | 21 | **BDR como peça da carteira** | Não usa | Usa, com ETF equivalente na B3 | Julgamento | [etfs](../../../brasil/etfs-e-acoes-b3.md) |
 
 ## D. O caminho
