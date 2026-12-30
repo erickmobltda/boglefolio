@@ -114,4 +114,6 @@ Só quando a pessoa voltar:
 
 Grave no perfil, em "Plano escolhido" e "Histórico", **só o que foi adotado**, e o motivo do que foi recusado. Ponha `decisao` (`adoto`, `nao` ou `duvida`) e `motivo` em cada mudança do JSON e gere a página de novo, sem `--abrir`. Se uma recusa muda a carteira "depois" ou a meta, diga o efeito.
 
+**Recusou e vai manter algo que a meta não previa?** Tire o `sai` e o `entra` daquela mudança e ponha a classe do ativo na `meta`, com a parte que ele ocupa (exemplo: 50% ações, 31% IPCA+, 19% Selic pela poupança que fica). Se o dinheiro virou reserva, mude o `objetivo` dele no CSV. Sem isso, a linha do tempo manda vender todo ano o que a pessoa decidiu manter.
+
 Diga quando rever: uma vez por ano, ou se mudar emprego, família, saúde ou prazo.
