@@ -71,12 +71,10 @@ Você precisa do [Claude Code](https://code.claude.com/docs). Do resto, a skill 
 
 ## Como funciona
 
-```mermaid
-flowchart LR
-    A["Você escolhe<br>de quem é"] --> B["Responde,<br>uma pergunta<br>por vez"] --> C["Lê a página<br>com o plano"] --> D["Decide cada<br>mudança"]
-    C ~~~ E[" "]
-    style E fill:none,stroke:none
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/imagens/passos-escuro.svg">
+  <img src="docs/imagens/passos-claro.svg" alt="Quatro passos: escolha de quem é, responda às perguntas, leia a página, decida cada mudança.">
+</picture>
 
 As perguntas são sobre objetivo, orçamento, dívidas, imposto e risco. "Não sei" vale, e a [declaração de IR](#declaração-de-ir) adianta várias. Antes de montar o plano, a skill confirma com você quanto vai para ações. O que você responde fica salvo, e da próxima vez a skill só pergunta o que mudou.
 
@@ -165,16 +163,10 @@ As duas últimas **não apagam nada**: a pasta de antes vai para `_guardados/`. 
 
 **Opcional.** O PDF da última declaração adianta renda, imposto, dependentes, bens e custo de compra. Também mostra se o PGBL baixa mesmo o seu imposto.
 
-```mermaid
-flowchart LR
-    subgraph PC["No seu computador"]
-        A["PDF"] --> B["pdftotext<br>lê o texto"] --> C["Script tira os<br>dados pessoais"] --> D{"Você<br>confere"}
-    end
-    D -- "Pode ler" --> E["Claude, na nuvem,<br>lê o texto limpo"]
-    D -- "Não use" --> F["Texto apagado"]
-    D ~~~ G[" "]
-    style G fill:none,stroke:none
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/imagens/declaracao-escuro.svg">
+  <img src="docs/imagens/declaracao-claro.svg" alt="No seu computador, o pdftotext lê o PDF, o script tira os seus dados e você confere. Se não quiser usar, o texto é apagado. Se der o ok, o Claude, na nuvem, lê o texto limpo.">
+</picture>
 
 1. A skill abre a pasta `perfil/SEU-NOME/declaracao/`. Ponha ali o PDF da **declaração**, não o recibo. Você baixa em gov.br, *Meu Imposto de Renda*, na parte de cópia da declaração.
 2. O **pdftotext** lê o PDF e o script [`declaracao.py`](ferramentas/declaracao.py) limpa o texto. Nenhum dos dois usa a internet.
