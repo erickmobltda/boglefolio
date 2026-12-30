@@ -148,8 +148,8 @@ def montar(d, posicoes):
     if erros: raise c.Erro("corrija a analise antes:\n  " + "\n  ".join(erros))
 
     fim = hoje.replace(year=hoje.year + 60, day=min(hoje.day, 28))
-    eventos = [{"dia": quando(x["quando"]), "texto": x["texto"]} for x in d.get("eventos", [])]
-    eventos += [{"dia": i["vencimento"], "texto": f"Vence {i['ativo']} ({c.reais(i['valor_brl'])} hoje)."} for i in depois if i["vencimento"] and hoje < i["vencimento"] < fim]
+    eventos = [{"dia": quando(x["quando"]), "mostra": str(x["quando"]), "texto": x["texto"]} for x in d.get("eventos", [])]
+    eventos += [{"dia": i["vencimento"], "mostra": str(i["vencimento"]), "texto": f"Vence {i['ativo']} ({c.reais(i['valor_brl'])} hoje)."} for i in depois if i["vencimento"] and hoje < i["vencimento"] < fim]
     for x in eventos: x["ano"] = max(1, math.ceil((x["dia"] - hoje).days / 365.25)); x["dia"] = str(x["dia"])
     # Papel sem venda diaria so sai no vencimento: a linha do tempo nao pode mexer nele antes.
     presos = [{"classe": i["classe"], "valor": i["valor_brl"], "ano": math.ceil((i["vencimento"] - hoje).days / 365.25)} for i in depois

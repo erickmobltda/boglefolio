@@ -66,6 +66,11 @@ class Depois(unittest.TestCase):
         def muda(d): d["mudancas"][4].update(sai=[{"ativo": "WRLD11", "valor": "tudo"}], entra=[{"ativo": "WRLD11", "objetivo": "reserva", "valor": 61300}])
         self.assertEqual(next(a["acao"] for a in monta(muda)["calculo"]["ativos"] if a["ativo"] == "WRLD11"), "Vira reserva")
 
+    def test_evento_mostra_a_data_como_foi_escrita(self):
+        datas = ["2028", "2028-01", "2028-01-01"]
+        k = monta(lambda d: d.update(eventos=[{"quando": q, "texto": "x"} for q in datas]))["calculo"]
+        self.assertEqual([e["mostra"] for e in k["eventos"] if e["texto"] == "x"], datas)
+
     def test_eventos_caem_no_ano_certo(self):
         self.assertEqual([(e["dia"], e["ano"]) for e in self.k["eventos"]], [("2027-11-22", 1), ("2028-03-10", 2), ("2028-04-01", 2), ("2029-09-13", 3)])
 

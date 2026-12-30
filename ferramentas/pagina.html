@@ -213,7 +213,7 @@ const NOMES = { acoes_globais: 'Ações globais', acoes_eua: 'Ações dos EUA', 
 const PAPEIS = { fgts: 'FGTS', reserva: 'reserva', imposto: 'separado para imposto', saida: 'sai da carteira' };
 const COR = { acoes_globais: 0, acoes_eua: 0, acoes_exterior: 0, acoes_brasil: 1, ipca: 2, selic: 3, pre: 4 }, cor = c => `var(--c${COR[c] ?? 5})`;
 const esc = t => String(t ?? '').replace(/[&<>"']/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[x]);
-const txt = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>');
+const txt = t => esc(t).replace(/R\$ (?=\d)/g, 'R$\u00a0').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>');
 const inteiro = v => Math.round(v).toLocaleString('pt-BR'), reais = v => (v < -.5 ? '-' : '') + 'R$ ' + inteiro(Math.abs(v));
 const curto = v => { const a = Math.abs(v); return a >= 999500 ? (v < 0 ? '-' : '') + 'R$ ' + (a / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: a >= 1e7 ? 1 : 2 }) + ' mi' : a >= 9999.5 ? (v < 0 ? '-' : '') + 'R$ ' + inteiro(a / 1000) + ' mil' : reais(v); };
 const pct = (v, n = 0) => v.toLocaleString('pt-BR', { maximumFractionDigits: n }) + '%';
@@ -258,7 +258,7 @@ const DEC = { adoto: 'Adoto', duvida: 'Tenho dúvida', nao: 'Não adoto' };
 if (!D.mudancas.length) $('mudar').querySelector('.sub').remove();
 $('mudancas').innerHTML = D.mudancas.length ? D.mudancas.map((m, i) => {
   const a = K.artigos[m.artigo], fonte = a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noreferrer noopener">${esc(a.titulo)}</a>, wiki Bogleheads` : `${esc(a.titulo)} <small class="sub">(${esc(m.artigo)})</small>`;
-  return `<article class="mud" id="m${i + 1}"><div><h3>${i + 1}. ${esc(m.titulo)}</h3>${m.prazo ? `<div class="prazo"><b>Até ${dia(m.prazo)}</b><span>Tem prazo</span></div>` : ''}
+  return `<article class="mud" id="m${i + 1}"><div><h3>${i + 1}. ${txt(m.titulo)}</h3>${m.prazo ? `<div class="prazo"><b>Até ${dia(m.prazo)}</b><span>Tem prazo</span></div>` : ''}
   <p><b>Hoje:</b> ${txt(m.problema)}</p><p><b>Por que mudar:</b> ${txt(m.porque)}</p>
   ${m.sai?.length || m.entra?.length ? `<div class="troca"><div><h4>Sai de</h4><ul>${itens(m.sai || [])}</ul></div><div class="seta" aria-hidden="true">→</div><div><h4>Vai para</h4><ul>${itens(m.entra || [], 1)}</ul></div></div>` : ''}
   ${m.passos?.length ? `<h4>Passo a passo</h4><ol style="margin-bottom:18px">${m.passos.map(x => `<li>${txt(x)}</li>`).join('')}</ol>` : ''}
@@ -305,12 +305,12 @@ function desenhar() {
   $('queda-em').innerHTML = `<option value="0">Sem queda</option>` + Array.from({ length: anos }, (_, i) => `<option value="${i + 1}"${S.queda === i + 1 ? ' selected' : ''}>Aos ${P.idade + i + 1}, em ${ANO + i + 1}</option>`).join('');
   pontos = RET.map(r => ({ r, l: rodar(r, anos) })); alvoAtual = precisa;
   const longe = rodar(S.retorno, Math.max(anos, 95 - P.idade)), minha = longe.slice(0, anos + 1), fim = minha[anos], chega = longe.find(x => x.total >= (x.k > anos ? Contas.necessario({ ...base, gasto: S.gasto, parar: P.idade + x.k }) : precisa)), cobre = precisa ? 100 * fim.total / precisa : 100;
-  $('achado').innerHTML = `Aos ${S.parar} você teria ${curto(fim.total)}: ${pct(cobre)} da meta de ${curto(precisa)}. ` + (!chega ? 'Neste ritmo, a meta não fecha.' : chega.k === 0 ? 'A meta já está coberta hoje.' : chega.k <= anos ? `A meta fecha aos ${P.idade + chega.k}, em ${ANO + chega.k}.` : `Neste ritmo, só daria para parar aos ${P.idade + chega.k}.`)
+  $('achado').innerHTML = `Aos ${S.parar} você teria ${curto(fim.total)}: ${pct(cobre)} da meta de ${curto(precisa)}. ` + (cobre < 100 && Math.round(cobre) >= 100 ? 'Chega na meta, mas sem folga.' : !chega ? 'Neste ritmo, a meta não fecha.' : chega.k === 0 ? 'A meta já está coberta hoje.' : chega.k <= anos ? `A meta fecha aos ${P.idade + chega.k}, em ${ANO + chega.k}.` : `Neste ritmo, só daria para parar aos ${P.idade + chega.k}.`)
     + (S.queda ? ` <span class="sub" style="font-weight:400">A queda aos ${P.idade + S.queda} supõe que as ações perdem ${pct(K.queda_acoes)} e nunca se recuperam: é o pior caso.</span>` : '');
   grafico(anos, precisa);
   /* tabela */
   const linhas = minha.map((x, k) => {
-    const ev = K.eventos.filter(e => e.ano === k).map(e => `${dia(e.dia.replace(/-01-01$/, '').replace(/^(\d{4}-\d{2})-01$/, '$1'))}: ${txt(e.texto)}`), feito = [];
+    const ev = K.eventos.filter(e => e.ano === k).map(e => `${dia(e.mostra)}: ${txt(e.texto)}`), feito = [];
     if (k) {
       const era = naAcoes(minha[k - 1].meta), fica = naAcoes(x.meta);
       if (k === S.queda) feito.push(`<b>As ações caem ${pct(K.queda_acoes)}.</b> Não venda. Continue aportando.`);
