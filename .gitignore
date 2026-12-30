@@ -4,3 +4,4 @@ __pycache__/
 # Dados pessoais: so os modelos vao para o git
 perfil/*
 !perfil/modelo-*
+exemplos/**/*.html

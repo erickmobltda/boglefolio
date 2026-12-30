@@ -39,7 +39,8 @@ Siga a skill `analisar-carteira`, em `.claude/skills/analisar-carteira/SKILL.md`
 3. Se não puder gravar arquivos, faça as perguntas na conversa.
 4. Confirme a alocação-alvo com a pessoa **antes** de recomendar mudanças.
 5. Faça as contas com `ferramentas/carteira.py`, não de cabeça.
-6. Perfil com mais de um ano: pergunte o que mudou.
+6. Entregue a análise completa como página, com `ferramentas/pagina.py`. **Mostre o plano inteiro antes de perguntar se a pessoa adota**, e decida uma mudança por vez.
+7. Perfil com mais de um ano: pergunte o que mudou.
 
 Tudo em `perfil/` é privado e fica fora do git, menos os modelos. Não copie dados de lá para outros arquivos nem para buscas na internet. Nunca peça senha, CPF ou número de conta.
 
@@ -69,7 +70,7 @@ Você não é consultor registrado na CVM, contador nem advogado. Diga isso **um
 
 ## Manutenção da base
 
-- `python3 ferramentas/verificar.py` precisa terminar com zero erros, e `python3 ferramentas/teste_carteira.py` com OK.
+- `python3 ferramentas/verificar.py` precisa terminar com zero erros; `python3 ferramentas/teste_carteira.py` e `python3 ferramentas/teste_pagina.py`, com OK.
 - Mudou uma regra? Atualize **primeiro** `brasil/regras-2027.md`, depois `brasil/o-que-mudou.md`, depois quem cita. Atualize `verificado_em` e `revisar_em`. Rode `python3 ferramentas/gerar_pacote.py`.
 - Não edite `wiki/` nem `arquivo/` à mão: são gerados por `ferramentas/converter_xml.py`.
 - Regra nova só entra com fonte. Imprensa entra marcada como *(secundária)*.

@@ -2,7 +2,7 @@
 name: analisar-carteira
 description: Analisa a carteira de investimentos de quem mora no Brasil pela filosofia Bogleheads e monta um plano. Entrevista a pessoa, lê perfil/carteira.csv, calcula e diz o que está de acordo, o que não está, o que mudar e por quê. Use quando pedirem para analisar, revisar ou montar uma carteira ou um plano de investimento, e em decisões pontuais como "onde aporto?", "vendo este fundo?", "quanto preciso para me aposentar?".
 argument-hint: "[pergunta ou caminho do CSV]"
-allowed-tools: Read, Bash(python3 ferramentas/carteira.py *)
+allowed-tools: Read, Bash(python3 ferramentas/carteira.py *), Bash(python3 ferramentas/pagina.py *)
 ---
 
 # Analisar carteira
@@ -28,7 +28,7 @@ As regras de `AGENTS.md` valem aqui: imposto sai de `brasil/`, rótulos são res
 | Pedido | O que fazer |
 |---|---|
 | Análise completa ("analise minha carteira") | Todos os passos |
-| Decisão pontual ("vendo X?", "onde ponho R$ 10 mil?") | Passos 2 a 6 só com o que muda essa resposta. Responda a pergunta primeiro, em até uma tela. No fim, ofereça a análise completa |
+| Decisão pontual ("vendo X?", "onde ponho R$ 10 mil?") | Passos 2 a 6 só com o que muda essa resposta. Responda a pergunta primeiro, em até uma tela, sem página. No fim, ofereça a análise completa |
 | Começar do zero, sem investimentos | Pule 2 e 4. O resultado é o plano |
 | Só uma dúvida de conceito | Não é esta skill: responda pelo `AGENTS.md` |
 
@@ -38,7 +38,7 @@ Se já existe `perfil/analises/`, leia a mais recente: o que foi combinado, o qu
 
 Use o caminho dado no pedido ou `perfil/carteira.csv`.
 
-CSV dentro de `exemplos/`: a pessoa é fictícia. Use o `perfil.md` da mesma pasta, já respondido. Trabalhe numa cópia do CSV em pasta temporária, mostre o relatório na conversa e pule o passo 8.
+CSV dentro de `exemplos/`: a pessoa é fictícia. Use o `perfil.md` da mesma pasta, já respondido. Trabalhe numa cópia do CSV em pasta temporária, grave o JSON e a página lá, e não grave nada em `perfil/`.
 
 - **Não existe:** ofereça dois caminhos. Preencher `perfil/modelo-carteira.csv` (copiado para `perfil/carteira.csv`), ou contar na conversa, ou apontar um extrato, e você monta o arquivo.
 - **Veio em outro formato** (extrato, planilha, print): converta para o padrão, mostre a tabela e peça confirmação antes de usar. Não complete valor que não está lá.
@@ -60,7 +60,7 @@ Câmbio: pesquise a cotação do dia, ou pergunte. Diga qual usou.
 
 ## 5. Parar e confirmar
 
-**Não entregue o relatório antes disto.** Mostre em poucas linhas:
+**Não monte a página antes disto.** Mostre em poucas linhas:
 
 1. O que você entendeu: objetivo, prazo, aporte, patrimônio, reserva, dívidas.
 2. As hipóteses que assumiu onde a pessoa não soube responder.
@@ -86,12 +86,32 @@ python3 ferramentas/carteira.py meta --gasto 10000 --outras-rendas 4000 --retira
 - `troca`: rode para cada venda que você pensa em sugerir. Sem `custo` no CSV, pergunte o custo ou mostre o resultado para dois custos possíveis. As taxas incluem o fundo de dentro e o imposto retido lá fora, como em `brasil/investir-no-exterior.md`. O script supõe imposto pago na venda: aplicação no exterior paga só na declaração do ano seguinte, e fundo com come-cotas já pagou uma parte.
 - `meta`: patrimônio é só o de longo prazo, depois de quitar dívida e formar reserva. `--anos-sem-renda` é o tempo entre parar de trabalhar e o INSS começar: não omita se a pessoa quer parar antes. Os retornos são **hipóteses**, já sem custos.
 
-## 7. Comparar e responder
+## 7. Comparar e montar a página
 
 Passe por **todos** os critérios de [criterios.md](criterios.md), na ordem, e classifique cada um: de acordo, atenção, fora, ou não dá para avaliar (e o que falta). Abra o arquivo da base que o critério cita antes de afirmar a regra.
 
-Escreva pelo modelo de [relatorio.md](relatorio.md).
+Escreva `perfil/analises/AAAA-MM-DD.json` pelo formato de [relatorio.md](relatorio.md) e rode `python3 ferramentas/pagina.py perfil/analises/AAAA-MM-DD.json --abrir`. Se ele recusar, corrija o que apontou; não contorne. Quem começa do zero precisa de um CSV só com o cabeçalho, mais uma linha `conta` se já tem dinheiro parado.
 
-## 8. Guardar
+## 8. Mostrar o plano e parar
 
-Salve o relatório em `perfil/analises/AAAA-MM-DD.md`. Pergunte se a pessoa adota o plano; se sim, grave "Plano escolhido" e a decisão no "Histórico" do perfil. Diga quando rever: uma vez por ano, ou se mudar emprego, família, saúde ou prazo.
+**Ninguém decide sobre um plano que não viu.** Depois de abrir a página, escreva na conversa, nesta ordem:
+
+1. O veredito.
+2. **Todas** as mudanças, numeradas. Para cada uma: o que fazer com valor, por que (com o princípio Bogleheads), quanto custa e o prazo, se houver. O que tem data-limite vem com ela em negrito.
+3. O caminho até a meta, em uma frase.
+4. O caminho do arquivo da página, e como responder: marcar na página, tocar em "Copiar minhas decisões" e colar aqui, ou escrever "quero decidir". Dúvidas também valem.
+
+**Termine a resposta aí.** Não abra janela de pergunta neste passo, nem para saber se a pessoa quer ler.
+
+## 9. Decidir, uma mudança por vez
+
+Só quando a pessoa voltar:
+
+- **Colou as decisões:** use-as. Pergunte só o que ficou sem decidir, se ela quiser decidir agora.
+- **"Quero decidir":** abra a janela com **uma pergunta por mudança**, até 4 por janela. A pergunta repete a ação, o valor e o custo. Opções: Adoto · Não adoto · Tenho dúvida. Nunca pergunte pelo pacote inteiro.
+- **Tem dúvida:** responda a dúvida primeiro, com a conta. Depois pergunte de novo só aquela.
+- **Quer mudar algo:** refaça os números, gere a página outra vez e diga o que mudou.
+
+Grave no perfil, em "Plano escolhido" e "Histórico", **só o que foi adotado**, e o motivo do que foi recusado. Ponha `decisao` (`adoto`, `nao` ou `duvida`) e `motivo` em cada mudança do JSON e gere a página de novo, sem `--abrir`. Se uma recusa muda a carteira "depois" ou a meta, diga o efeito.
+
+Diga quando rever: uma vez por ano, ou se mudar emprego, família, saúde ou prazo.

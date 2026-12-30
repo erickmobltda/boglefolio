@@ -75,7 +75,24 @@ Pedir com suas palavras, como *"analise minha carteira"*, também funciona.
 
 ### 3. Responda e confirme
 
-Ela pergunta sobre objetivo, orçamento, imposto e risco. "Não sei" vale. Depois sugere uma alocação e espera você confirmar. Só então entrega o relatório: o que está de acordo com a filosofia, o que não está, o que mudar, quanto custa e por quê.
+Ela pergunta sobre objetivo, orçamento, imposto e risco. "Não sei" vale. Depois sugere uma alocação e espera você confirmar. Só então monta a análise.
+
+### 4. Leia a página e decida
+
+A análise abre no navegador, como uma página interativa:
+
+- **O que mudar e por quê**, com o princípio Bogleheads por trás de cada mudança, o custo e o prazo
+- **Ativo por ativo**, hoje e depois
+- **Linha do tempo**, de hoje até o objetivo: mexa no aporte, no gasto, na idade de parar e no retorno, ou veja o que acontece se a bolsa cair
+- **Rebalancear**: uma calculadora diz se está na faixa e para onde vai o próximo aporte
+
+Marque **Adoto**, **Tenho dúvida** ou **Não adoto** em cada mudança, toque em **Copiar minhas decisões** e cole na conversa. Ou escreva *"quero decidir"*. Só o que você adotar é gravado no seu perfil.
+
+A página fica em `perfil/analises/`, só no seu computador, e funciona sem internet. Para ver um exemplo com uma pessoa fictícia:
+
+```bash
+python3 ferramentas/pagina.py exemplos/bruno/analise.json --abrir
+```
 
 **Privacidade.** Carteira, perfil e análises ficam em `perfil/`, que o git ignora. O conteúdo é lido pelo modelo de IA que você usa, como tudo o que se escreve na conversa. Não escreva CPF, senha nem número de conta. A ferramenta não acessa corretora e não executa ordens.
 
@@ -97,7 +114,7 @@ Ela pergunta sobre objetivo, orçamento, imposto e risco. "Não sei" vale. Depoi
 | `.claude/skills/analisar-carteira/` | O roteiro da análise: entrevista, critérios e relatório |
 | `exemplos/` | Duas pessoas fictícias, com perfil e carteira |
 | `pacote-claude-ai/` | A base em poucos arquivos, gerada por script |
-| `ferramentas/` | Contas da carteira, conversão, geração do pacote e verificação |
+| `ferramentas/` | Contas da carteira, página da análise, conversão, geração do pacote e verificação |
 
 ## Manter em dia
 
