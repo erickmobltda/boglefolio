@@ -31,6 +31,8 @@ Diga **o que falta, para que serve e o comando exato**:
 | Fedora | `sudo dnf install python3` | `sudo dnf install poppler-utils` |
 | Arch | `sudo pacman -S python` | `sudo pacman -S poppler` |
 
+**Mac novo:** o próprio `python3 --version` pode abrir a janela da Apple e responder "No developer tools were found". Explique que é a instalação do Python do Mac, peça para a pessoa confirmar a janela e confira de novo quando terminar.
+
 **Comando com `sudo` pede a senha do computador**, e você não pode digitá-la nem pedi-la. Entregue o comando para a pessoa rodar aqui mesmo, com `!` na frente: `! sudo apt install python3`.
 
 Só o Mac foi testado de verdade. No Windows e no Linux, avise que o comando vem da documentação de cada projeto.

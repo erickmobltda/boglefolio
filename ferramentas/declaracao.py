@@ -152,6 +152,9 @@ def limpar(texto):
                 if "JURIDICA" in t:  # a empresa em que a pessoa trabalha nao muda a analise
                     m = re.search(rf"(\S.*?)\s+{CNPJ}", l)
                     if m: n = limpeza.empresas.setdefault(m[1], len(limpeza.empresas) + 1); l = l.replace(m[1], f"[empresa {n}]", 1); limpeza.conta["empresa"] += 1
+                if "PAGAMENTOS" in t:  # clinica, medico, escola: o codigo do pagamento basta. Fica so quem recebe a previdencia (36 a 38)
+                    m = re.match(rf"\s*(\d\d)\s+(\S.*?)\s+(?:{CPF}|{CNPJ})", l)
+                    if m and m[1] not in ("36", "37", "38"): l = l[:m.start(2)] + "[quem recebeu]" + l[m.end(2):]; limpeza.conta["quem recebeu"] += 1
                 if t.startswith("RESUMO") and re.search(r"\b(BANCO|AGENCIA|CONTA)\b.*\d", sem_acento(l)): limpeza.conta["conta"] += 1; continue
                 saida.append(limpeza.linha(l))
     limpo = "\n".join(saida) + "\n"

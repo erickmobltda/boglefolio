@@ -2,7 +2,7 @@
 name: analisar-carteira
 description: Analisa a carteira de investimentos de quem mora no Brasil pela filosofia Bogleheads e monta um plano. Pergunta de quem é a análise, entrevista a pessoa, lê a carteira (CSV) e, se ela quiser, a declaração de IR, calcula e diz o que está de acordo, o que não está, o que mudar e por quê. Use quando pedirem para analisar, revisar ou montar uma carteira ou um plano de investimento, e em decisões pontuais como "onde aporto?", "vendo este fundo?", "quanto preciso para me aposentar?".
 argument-hint: "[nome da pessoa, pergunta ou caminho do CSV]"
-allowed-tools: Read, Bash(python3 --version), Bash(python3 ferramentas/perfis.py *), Bash(python3 ferramentas/carteira.py *), Bash(python3 ferramentas/pagina.py *), Bash(python3 ferramentas/declaracao.py *)
+allowed-tools: Read, Bash(python3 --version), Bash(pdftotext -v), Bash(python3 ferramentas/perfis.py *), Bash(python3 ferramentas/carteira.py *), Bash(python3 ferramentas/pagina.py *), Bash(python3 ferramentas/declaracao.py *)
 ---
 
 # Analisar carteira

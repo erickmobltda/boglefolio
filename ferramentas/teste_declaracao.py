@@ -46,6 +46,7 @@ CPF: 111.222.333-44
 PAGAMENTOS EFETUADOS
 CÓD.   NOME DO BENEFICIÁRIO              CPF/CNPJ DO BENEFICIÁRIO      VALOR PAGO     PARC. NÃO DEDUTÍVEL
 10     HELENA DENTISTA IRREAL            999.888.777-66                  2.400,00                    0,00
+10     CLINICA SIGILOSA DE ONCOLOGIA     44.555.666/0001-77              1.150,00                    0,00
 36     SEGURADORA EXEMPLO PREVIDENCIA    22.333.444/0001-55             12.000,00                    0,00
 
 DECLARAÇÃO DE BENS E DIREITOS
@@ -80,7 +81,7 @@ Imposto devido                                                                  
 INFORMAÇÕES BANCÁRIAS
 Banco: 001   Agência: 4321   Conta para débito: 98765-4
 """
-PRIVADO = ("marcos", "antonio", "ficticio", "pereira", "livia", "palmeiras", "imaginarias", "jardim", "inventado", "curitiba", "apto", "jose", "falso", "vendedor", "helena", "dentista", "ana", "paula",
+PRIVADO = ("marcos", "antonio", "ficticio", "pereira", "livia", "palmeiras", "imaginarias", "jardim", "inventado", "curitiba", "apto", "jose", "falso", "vendedor", "helena", "sigilosa", "oncologia", "dentista", "ana", "paula",
            "secreta", "igreja", "exemplo.com", "abc1d23", "55443", "998877", "56789", "98765", "4321", "1234", "7788990011", "12345678901", "3333", "80000", "111.222", "555.666", "999.888", "123.123", "12.345.678", "19.909", "12.34.56")
 
 
@@ -94,7 +95,7 @@ class Limpar(unittest.TestCase):
 
     def test_o_que_serve_fica(self):
         for x in ("240.000,00", "11.419,56", "18.200,00", "12.000,00", "310.000,00 | 352.400,00", "1.200 COTAS IVVB11", "R$ 265,50", "CDB BANCO XPTO", "FINANCIADO NA CAIXA EM 360 PARCELAS",
-                  "10/05/2019", "FORD KA 2020", "DEDUÇÕES LEGAIS", "41.800,25", "[empresa 1]", "12.500,00", "2.275,08", "Nascimento: 1984", "Estado: PR", "nascido em 2021", "EMPREGADO DE EMPRESA", "BANCO DO BRASIL", "3.210,00", "2.400,00"):
+                  "10/05/2019", "FORD KA 2020", "DEDUÇÕES LEGAIS", "41.800,25", "[empresa 1]", "12.500,00", "2.275,08", "Nascimento: 1984", "Estado: PR", "nascido em 2021", "EMPREGADO DE EMPRESA", "BANCO DO BRASIL", "3.210,00", "2.400,00", "1.150,00", "SEGURADORA EXEMPLO PREVIDENCIA"):
             self.assertIn(x, self.limpo)
         self.assertEqual(self.ano, "2026")
 
