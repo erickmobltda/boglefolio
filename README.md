@@ -1,22 +1,93 @@
-# Base Bogleheads para quem mora no Brasil
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/imagens/faixa-escuro.svg">
+  <img src="docs/imagens/faixa-claro.svg" alt="Bogleheads para quem mora no Brasil. Simples, barato, por muito tempo. Regras de 2027.">
+</picture>
 
-Base de conhecimento para um agente de IA ensinar, tirar dúvidas e dar sugestões sobre a filosofia Bogleheads, com regras brasileiras válidas para 2027.
+## TL;DR
 
-Não é recomendação de investimento, nem substitui contador ou advogado.
+Um especialista na [filosofia Bogleheads](https://www.bogleheads.org/wiki/Getting_started) dentro do Claude Code. Ele tira dúvidas e **analisa a sua carteira** com os impostos e os produtos do Brasil.
 
-## Como usar
+1. Abra o [Claude Code](https://code.claude.com/docs) nesta pasta.
+2. Digite `/analisar-carteira` e responda às perguntas. Não precisa ter nada pronto.
+3. Leia a página que se abre no navegador e decida uma mudança por vez.
 
-| Onde | Como |
+- **Falta algum programa?** Ele confere e oferece instalar.
+- **Seus arquivos** ficam na pasta `perfil/`, no seu computador. Para analisar, o Claude os lê, e isso passa pela nuvem. A declaração de IR é limpa antes, e só vai com o seu ok.
+- **Ele não** acessa corretora, não compra, não vende e não pede senha.
+
+> [!IMPORTANT]
+> Isto não é recomendação de investimento, nem substitui contador ou advogado. A decisão é sua.
+
+## Vá direto ao assunto
+
+| Quero... | Leia |
 |---|---|
-| **Claude Code** | Abra nesta pasta e pergunte. O `CLAUDE.md` carrega as instruções sozinho |
-| **Projeto no claude.ai** | Cole `pacote-claude-ai/0-instrucoes-do-projeto.txt` nas instruções do projeto e envie `1-brasil.txt`, `2-nao-americanos.txt` e `3-nucleo-da-filosofia.txt`. Os `wiki-*.txt` são opcionais, para planos pagos |
-| **Outro agente** | Aponte para `AGENTS.md` |
+| Começar | [Instalar](#instalar) · [Como funciona](#como-funciona) |
+| Preparar meus dados | [A carteira](#a-carteira) · [Declaração de IR](#declaração-de-ir) |
+| Analisar mais de uma pessoa, ou recomeçar | [De quem é a análise](#de-quem-é-a-análise) |
+| Entender o resultado | [A página](#a-página) |
+| Saber o que acontece com meus dados | [Privacidade e backup](#privacidade-e-backup) |
+| Só perguntar | [Tirar dúvidas](#tirar-dúvidas) |
+| Usar sem o Claude Code | [claude.ai ou outro agente](#claudeai-ou-outro-agente) |
+| Mexer na base | [O que há aqui](#o-que-há-aqui) · [Manter em dia](#manter-em-dia) · [Licença](#licença-e-origem) |
 
-## Analisar a sua carteira (Claude Code)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/imagens/topo-escuro.webp">
+  <img src="docs/imagens/topo-claro.webp" alt="Topo da página de análise: o veredito em uma frase, um mapa com o caminho até a aposentadoria e quatro números.">
+</picture>
 
-### 1. Monte o arquivo `perfil/carteira.csv`
+<sub>A análise do Bruno, uma pessoa fictícia. Todas as imagens daqui são dele.</sub>
 
-É uma lista do que você **tem hoje**, uma linha por investimento. Não é o histórico de compras e vendas.
+## Instalar
+
+Você precisa do [Claude Code](https://code.claude.com/docs). Do resto, a skill cuida: ela confere, diz para que serve, mostra o comando e **só instala se você concordar**.
+
+| Programa | Para quê | Precisa? |
+|---|---|---|
+| Python 3.9 ou mais novo | As contas e a página | Sim |
+| pdftotext, do pacote gratuito Poppler | Ler o PDF da declaração de IR | Só se você quiser usar o PDF |
+
+<details>
+<summary>Prefiro instalar eu mesmo</summary>
+
+| Sistema | Python | pdftotext |
+|---|---|---|
+| Mac com [Homebrew](https://brew.sh) | `brew install python` | `brew install poppler` |
+| Mac sem Homebrew | `xcode-select --install` | Precisa do Homebrew |
+| Windows | `winget install 9NQ7512CXL7T -e`, depois `py install` | `winget install -e --id oschwartz10612.Poppler` |
+| Ubuntu, Debian | `sudo apt install python3` | `sudo apt install poppler-utils` |
+
+</details>
+
+**Só o Mac foi testado de verdade.** Os comandos de Windows e Linux vêm da documentação de cada projeto.
+
+## Como funciona
+
+```mermaid
+flowchart LR
+    A["Você escolhe<br>de quem é"] --> B["Responde,<br>uma pergunta<br>por vez"] --> C["Lê a página<br>com o plano"] --> D["Decide cada<br>mudança"]
+```
+
+As perguntas são sobre objetivo, orçamento, dívidas, imposto e risco. "Não sei" vale, e a [declaração de IR](#declaração-de-ir) adianta várias. Antes de montar o plano, a skill confirma com você quanto vai para ações. O que você responde fica salvo, e da próxima vez a skill só pergunta o que mudou.
+
+| Digite | O que acontece |
+|---|---|
+| `/analisar-carteira` | Pergunta de quem é e faz a análise completa |
+| `/analisar-carteira maria` | Vai direto para a Maria |
+| `/analisar-carteira tenho R$ 10 mil, onde aporto?` | Responde só à pergunta |
+| `/analisar-carteira vale a pena vender o fundo X?` | Responde com o imposto na conta |
+| `/analisar-carteira não invisto nada ainda, por onde começo?` | Monta um plano do zero |
+| `/analisar-carteira exemplos/bruno/carteira.csv` | Teste com uma pessoa fictícia |
+
+Pedir com suas palavras, como *"analise minha carteira"*, também funciona.
+
+## A carteira
+
+É a lista do que você **tem hoje**, uma linha por investimento. Não é o histórico de compras e vendas. Há três jeitos de criar:
+
+- **Conte na conversa.** A skill monta o arquivo e mostra a tabela para você conferir.
+- **Aponte um extrato** ou uma planilha da corretora. A skill converte.
+- **Preencha à mão.** Copie [`perfil/modelo-carteira.csv`](perfil/modelo-carteira.csv) para `perfil/SEU-NOME/carteira.csv` e abra no Excel ou no Google Planilhas.
 
 O menor arquivo que funciona tem quatro colunas:
 
@@ -30,11 +101,12 @@ CDB Banco X 110% do CDI;cdb;50.000,00;XP
 | Coluna | O que pôr |
 |---|---|
 | `ativo` | Nome ou código |
-| `tipo` | `tesouro_selic`, `tesouro_ipca`, `cdb`, `lci_lca`, `etf`, `acao`, `fii`, `pgbl`, `conta`... A lista completa está no modelo |
+| `tipo` | `tesouro_selic`, `tesouro_ipca`, `cdb`, `lci_lca`, `etf`, `acao`, `fii`, `pgbl`, `conta`... A lista completa está no [modelo](perfil/modelo-carteira.csv) |
 | `valor` | Quanto vale **hoje**, no total, não por cota |
 | `onde` | Banco ou corretora |
 
-As outras colunas são opcionais, e cada uma permite uma conta a mais. As que mais ajudam:
+<details>
+<summary>Colunas opcionais: cada uma permite uma conta a mais</summary>
 
 ```csv
 ativo;tipo;valor;onde;moeda;custo;cambio_compra;taxa_adm;emissor;vencimento;objetivo
@@ -51,84 +123,163 @@ VOO;etf;12.000,00;Avenue;USD;9.500,00;5,05;0,03;;;aposentadoria
 | `emissor` e `vencimento` | Limite do FGC, por banco |
 | `objetivo` | `reserva`, `aposentadoria` ou um seu, como `casa 2029`. Vazio conta como longo prazo |
 
-Três jeitos de criar o arquivo:
+</details>
 
-- **À mão:** copie `perfil/modelo-carteira.csv` para `perfil/carteira.csv` e preencha no Excel ou no Google Planilhas. O modelo explica todas as colunas.
-- **Com um extrato:** baixe a posição da sua corretora e peça ao Claude: *"converta este extrato para perfil/carteira.csv"*, com o caminho do arquivo.
-- **Sem arquivo:** rode a skill e conte o que você tem. Ela monta o arquivo.
+Exemplos completos: [Ana](exemplos/ana/carteira.csv) e [Bruno](exemplos/bruno/carteira.csv).
 
-Exemplos completos: [`exemplos/ana`](exemplos/ana/carteira.csv) e [`exemplos/bruno`](exemplos/bruno/carteira.csv).
+## De quem é a análise
 
-### 2. Chame a skill
+Cada pessoa tem uma pasta. Dá para cuidar da sua carteira e da de alguém da família sem misturar.
 
-Abra o Claude Code nesta pasta e digite um destes:
+```
+perfil/
+├── maria/
+│   ├── perfil.md       as respostas e o que foi decidido
+│   ├── carteira.csv    os investimentos
+│   └── analises/       uma página por análise
+├── joao/
+└── _guardados/         o que foi trocado ao recomeçar
+```
 
-| Comando | O que faz |
+Ao começar, você escolhe com as setas: alguém já salvo ou uma pessoa nova. Para quem já está salvo:
+
+| Opção | O que acontece |
 |---|---|
-| `/analisar-carteira` | Análise completa de `perfil/carteira.csv` |
-| `/analisar-carteira tenho R$ 10 mil, onde aporto?` | Responde só à pergunta |
-| `/analisar-carteira vale a pena vender o fundo X?` | Idem, com o imposto na conta |
-| `/analisar-carteira não invisto nada ainda, por onde começo?` | Monta um plano do zero |
-| `/analisar-carteira exemplos/bruno/carteira.csv` | Teste com uma pessoa fictícia |
+| **Continuar com o que está salvo** | Só pergunta o que falta ou mudou |
+| **Refazer as perguntas** | Mantém a carteira e recomeça a entrevista |
+| **Tudo do zero** | Recomeça tudo |
 
-Pedir com suas palavras, como *"analise minha carteira"*, também funciona.
+As duas últimas **não apagam nada**: a pasta de antes vai para `_guardados/`. Para voltar, é só mover a pasta de volta.
 
-### 3. Responda e confirme
+## Declaração de IR
 
-Ela pergunta sobre objetivo, orçamento, imposto e risco. "Não sei" vale. Depois sugere uma alocação e espera você confirmar. Só então monta a análise.
+**Opcional.** O PDF da última declaração adianta renda, imposto, dependentes, bens e custo de compra. Também mostra se o PGBL baixa mesmo o seu imposto.
 
-### 4. Leia a página e decida
+```mermaid
+flowchart LR
+    subgraph PC["No seu computador"]
+        A["PDF"] --> B["pdftotext<br>lê o texto"] --> C["Script tira os<br>dados pessoais"] --> D{"Você<br>confere"}
+    end
+    D -- "Pode ler" --> E["Claude, na nuvem,<br>lê o texto limpo"]
+    D -- "Não use" --> F["Texto apagado"]
+```
 
-A análise abre no navegador, como uma página interativa:
+1. A skill abre a pasta `perfil/SEU-NOME/declaracao/`. Ponha ali o PDF da **declaração**, não o recibo. Você baixa em gov.br, *Meu Imposto de Renda*, na parte de cópia da declaração.
+2. O **pdftotext** lê o PDF e o script [`declaracao.py`](ferramentas/declaracao.py) limpa o texto. Nenhum dos dois usa a internet.
+3. O resultado se abre no seu editor de texto. Leia. Pode apagar mais coisas e salvar.
+4. **Só depois do seu ok** o texto limpo vai para o Claude. Antes disso, ele recebe só a contagem: "tirei 3 CPFs, 4 nomes".
+5. Cada valor aparece como opção na pergunta, para você confirmar ou corrigir. Depois, pode apagar o PDF.
 
-- **O que mudar e por quê**, com o princípio Bogleheads por trás de cada mudança, o custo e o prazo
-- **Ativo por ativo**, hoje e depois
-- **Linha do tempo**, de hoje até o objetivo: mexa no aporte, no gasto, na idade de parar e no retorno, ou veja o que acontece se a bolsa cair
-- **Rebalancear**: uma calculadora diz se está na faixa e para onde vai o próximo aporte
+| Sai | Fica |
+|---|---|
+| Nome, CPF, título de eleitor, recibo | Ano de nascimento, estado, tipo de ocupação |
+| Endereço, telefone, e-mail | Valores e datas |
+| Nome e CPF de dependentes | Quantos são e o ano de nascimento |
+| Empresa onde trabalha, médicos, clínicas e escolas | Nome de bancos e de investimentos |
+| Agência, conta, matrícula, placa, RENAVAM, contratos | Tipo do bem e valor em cada ano |
 
-Marque **Adoto**, **Tenho dúvida** ou **Não adoto** em cada mudança, toque em **Copiar minhas decisões** e cole na conversa. Ou escreva *"quero decidir"*. Só o que você adotar é gravado no seu perfil.
+> [!WARNING]
+> **A limpeza pode deixar passar** um nome solto na descrição de um bem. Por isso existe a sua conferência. Se o script não reconhecer o PDF, ele para e não grava nada.
 
-A página fica em `perfil/analises/`, só no seu computador, e funciona sem internet. Para ver um exemplo com uma pessoa fictícia:
+A declaração **não** traz o saldo devedor nem os juros do financiamento, e mostra quanto os bens **custaram**, não quanto valem. Isso continua sendo perguntado.
+
+## A página
+
+Ela abre no navegador e funciona sem internet. Para ver a do Bruno:
 
 ```bash
 python3 ferramentas/pagina.py exemplos/bruno/analise.json --abrir
 ```
 
-**Privacidade.** Carteira, perfil e análises ficam em `perfil/`, que o git ignora. O conteúdo é lido pelo modelo de IA que você usa, como tudo o que se escreve na conversa. Não escreva CPF, senha nem número de conta. A ferramenta não acessa corretora e não executa ordens.
+**O que mudar e por quê.** De onde sai o dinheiro, para onde vai, quanto custa e o princípio Bogleheads por trás.
 
-## Perguntas para começar
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/imagens/mudanca-escuro.webp">
+  <img src="docs/imagens/mudanca-claro.webp" alt="Uma mudança sugerida: quitar o cartão e montar a reserva, com valores, passo a passo, teoria e os botões Adoto, Tenho dúvida e Não adoto.">
+</picture>
+
+**Linha do tempo.** Mexa no aporte, no gasto, na idade de parar e no retorno. Ou veja o que acontece se a bolsa cair pela metade.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/imagens/tempo-escuro.webp">
+  <img src="docs/imagens/tempo-claro.webp" alt="Gráfico do patrimônio dos 42 aos 60 anos em três cenários de retorno, com controles de aporte, gasto e idade.">
+</picture>
+
+**Rebalancear.** A calculadora diz se você está na faixa e para onde vai o próximo aporte.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/imagens/rebalancear-escuro.webp">
+  <img src="docs/imagens/rebalancear-claro.webp" alt="Calculadora de rebalanceamento: quanto há em cada classe, a meta e o destino do próximo aporte.">
+</picture>
+
+**Para decidir:** marque **Adoto**, **Tenho dúvida** ou **Não adoto** em cada mudança, toque em **Copiar minhas decisões** e cole na conversa. Ou escreva *"quero decidir"*. Só o que você adotar entra no seu plano.
+
+## Privacidade e backup
+
+| O quê | Onde fica | Vai para o git? | O Claude lê? |
+|---|---|---|---|
+| Carteira, respostas e análises | `perfil/<nome>/` | Não | Sim |
+| PDF da declaração e texto não aprovado | `perfil/<nome>/declaracao/` | Não | Não: uma trava proíbe |
+| Texto limpo que você aprovou | `perfil/<nome>/declaracao-AAAA.txt` | Não | Sim |
+
+- **O que o Claude lê vai para a nuvem da Anthropic**, como tudo o que se escreve na conversa. Não escreva CPF, senha nem número de conta.
+- **A trava** está em [`.claude/settings.json`](.claude/settings.json). Ela barra a leitura direta da pasta, inclusive por comandos como `cat`. Não é um cofre: não impede um programa qualquer de abrir o arquivo. Depois de aprovar o texto, apague o PDF.
+- **Na internet**, a skill pesquisa só o nome ou o código do investimento.
+
+**Backup:** copie a pasta `perfil/` inteira para um lugar seguro. O melhor momento é depois de decidir as mudanças. Para restaurar, ponha a pasta de volta.
+
+## Tirar dúvidas
+
+Não precisa de perfil nem de carteira. Abra o Claude Code nesta pasta e pergunte:
 
 - Por onde começo? Tenho R$ 1.000 por mês.
 - LCA comprada em fevereiro de 2027 paga imposto?
 - VT ou VWRA para quem mora no Brasil?
 - Quanto preciso juntar para me aposentar com R$ 10 mil por mês?
 
+Prefere ler? Comece pelo [índice dos guias em português](brasil/INDICE.md).
+
+## claude.ai ou outro agente
+
+| Onde | Como |
+|---|---|
+| **Projeto no claude.ai** | Cole [`0-instrucoes-do-projeto.txt`](pacote-claude-ai/0-instrucoes-do-projeto.txt) nas instruções do projeto e envie `1-brasil.txt`, `2-nao-americanos.txt` e `3-nucleo-da-filosofia.txt`, da mesma pasta. Os `wiki-*.txt` são opcionais, para planos pagos. A análise com página não vai junto |
+| **Outro agente** | Aponte para [`AGENTS.md`](AGENTS.md) |
+
 ## O que há aqui
 
 | Pasta | Conteúdo |
 |---|---|
-| `brasil/` | Guias em português: impostos de 2027, renda fixa, ETFs, exterior, previdência, carteiras, sucessão. **Fonte principal** |
-| `wiki/` | 341 artigos da wiki Bogleheads, em inglês, por tema |
+| [`brasil/`](brasil/INDICE.md) | Guias em português: impostos de 2027, renda fixa, ETFs, exterior, previdência, carteiras, sucessão. **Fonte principal** |
+| [`wiki/`](wiki/INDICE.md) | 341 artigos da wiki Bogleheads, em inglês, por tema |
 | `arquivo/` | Regras dos EUA, outros países, biografias e textos vencidos |
-| `perfil/` | Modelos de perfil e de carteira. Os seus ficam aqui, fora do git |
-| `.claude/skills/analisar-carteira/` | O roteiro da análise: entrevista, critérios e relatório |
-| `exemplos/` | Duas pessoas fictícias, com perfil e carteira |
+| `perfil/` | Os modelos. Os seus dados ficam aqui, fora do git |
+| [`exemplos/`](exemplos/LEIAME.md) | Duas pessoas fictícias, com perfil e carteira |
+| [`.claude/skills/analisar-carteira/`](.claude/skills/analisar-carteira/SKILL.md) | O roteiro da análise: entrevista, critérios, relatório e instalação |
+| `ferramentas/` | Contas, página, limpeza da declaração, geração do pacote e verificação |
 | `pacote-claude-ai/` | A base em poucos arquivos, gerada por script |
-| `ferramentas/` | Contas da carteira, página da análise, conversão, geração do pacote e verificação |
 
 ## Manter em dia
 
-Cada guia de `brasil/` traz `verificado_em` e `revisar_em`. Quando a data passar, peça ao agente: *"revise os arquivos vencidos nas fontes oficiais"*.
+Cada guia de `brasil/` traz a data em que foi verificado e a data de revisar. Quando ela passar, peça: *"revise os arquivos vencidos nas fontes oficiais"*.
 
-O que já tem data para mudar: teto do INSS (janeiro de 2027) e regras da declaração (março de 2027). A lista completa do que falta sair está no fim de `brasil/regras-2027.md`.
+Já têm data para mudar: o teto do INSS (janeiro de 2027) e as regras da declaração (março de 2027). A lista completa está no fim de [`regras-2027.md`](brasil/regras-2027.md).
+
+<details>
+<summary>Comandos para quem edita a base</summary>
 
 ```bash
-python3 ferramentas/gerar_pacote.py   # depois de editar brasil/ ou AGENTS.md
-python3 ferramentas/verificar.py      # tem de terminar com zero erros
-python3 ferramentas/teste_carteira.py # testes das contas
+python3 ferramentas/gerar_pacote.py     # depois de editar brasil/ ou AGENTS.md
+python3 ferramentas/verificar.py        # tem de terminar com zero erros
+python3 ferramentas/teste_carteira.py   # contas
+python3 ferramentas/teste_pagina.py     # página da análise
+python3 ferramentas/teste_perfis.py     # pastas por pessoa
+python3 ferramentas/teste_declaracao.py # limpeza da declaração
 ```
 
 Para reconverter a wiki a partir de um export novo (Special:Export), veja o topo de `ferramentas/converter_xml.py`. Ele apaga e recria `wiki/` e `arquivo/`; não edite essas pastas à mão. A pasta de cada artigo é decidida em `ferramentas/classificacao.tsv`.
+
+</details>
 
 ## Licença e origem
 

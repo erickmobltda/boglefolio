@@ -19,6 +19,10 @@ for p in sorted(x for x in R.rglob("*.md") if ".git" not in x.parts):
     rel = p.relative_to(R).as_posix(); topo = rel.split("/")[0]; t = p.read_text(encoding="utf-8")
     for m in re.finditer(r"\]\((?!https?:|#|mailto:|ftp:|//)([^)#\s]+)(?:#[^)]*)?\)", t):
         if not (p.parent / m[1]).exists(): erros["link quebrado"].append(f"{rel} -> {m[1]}")
+    if rel == "README.md":  # ancoras como o GitHub monta, e as imagens
+        titulos = {re.sub(r"[^\w\- ]", "", x.lower()).replace(" ", "-") for x in re.findall(r"^#+ (.+?)\s*$", re.sub(r"```.*?```", "", t, flags=re.S), re.M)}
+        erros["ancora quebrada"] += [m for m in re.findall(r"\]\(#([^)]+)\)", t) if m not in titulos]
+        erros["imagem quebrada"] += [m for m in re.findall(r'(?:src|srcset)="([^"]+)"', t) if not (R / m).is_file()]
     if topo not in CAMPOS or p.name == "INDICE.md": continue
     cab, _, corpo = t.partition("\n---\n")
     for c in CAMPOS[topo]:
@@ -38,6 +42,7 @@ for nome, texto in gerar_pacote.montar().items():
     if not f.exists() or f.read_text(encoding="utf-8") != texto: erros["pacote desatualizado (rode gerar_pacote.py)"].append(nome)
 
 for nome, lista in avisos.items(): print(f"AVISO {nome}: {len(lista)}", *lista[:20], sep="\n  ")
-for nome, lista in erros.items(): print(f"ERRO {nome}: {len(lista)}", *lista[:20], sep="\n  ")
+for nome, lista in erros.items():
+    if lista: print(f"ERRO {nome}: {len(lista)}", *lista[:20], sep="\n  ")
 print("arquivos .md:", sum(1 for x in R.rglob("*.md") if ".git" not in x.parts), "| erros:", sum(map(len, erros.values())))
 sys.exit(bool(erros))
