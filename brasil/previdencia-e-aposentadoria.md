@@ -3,7 +3,7 @@ titulo: "Previdência e aposentadoria no Brasil"
 resumo: "INSS em 2027, quando PGBL e VGBL valem a pena, quanto acumular e quanto sacar. Explica por que a regra dos 4% não se aplica aqui."
 verificado_em: "2026-12-29"
 revisar_em: "2027-01-31"
-fontes: ["https://www.gov.br/inss/pt-br/noticias/inss-2027-conheca-as-novas-regras-para-se-aposentar", "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11053.htm", "https://www.planalto.gov.br/ccivil_03/leis/l9532.htm", "https://periodicos.fgv.br/rbfin/article/view/89040", "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"]
+fontes: ["https://exame.com/invest/minhas-financas/pgbl-voce-tem-ate-31-de-dezembro-para-reduzir-o-ir-veja-quanto-aportar-e-quando-nao-vale/", "https://www.gov.br/inss/pt-br/noticias/inss-2027-conheca-as-novas-regras-para-se-aposentar", "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11053.htm", "https://www.planalto.gov.br/ccivil_03/leis/l9532.htm", "https://periodicos.fgv.br/rbfin/article/view/89040", "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"]
 ---
 
 # Previdência e aposentadoria no Brasil
@@ -58,6 +58,8 @@ Precisa cumprir **todos**:
 5. Você **investe a restituição**. Quem gasta, perde a vantagem.
 
 Exemplo: renda tributável de R$ 200 mil. Aporte de R$ 24 mil economiza até R$ 6.600 de imposto agora. Depois de 10 anos, paga 10% na saída. Trocar 27,5% por 10%, com adiamento, é difícil de bater.
+
+**Prazo:** só abate o que entrou no plano dentro do ano. Na prática, o último dia é o **último com expediente bancário**, e não 31/12: em 2026, foi 30/12. Várias instituições fecham antes *(secundária, Exame, 11/12/2026: Bradesco e XP Seguros em 29/12, BTG às 12h de 30/12)*. Se o dinheiro só for processado em janeiro, a dedução fica para o ano seguinte. Aporte até meados de dezembro e confirme o prazo.
 
 Aportar mais de 12% em PGBL é erro: o excedente não deduz e ainda paga imposto sobre o principal na saída. O que passar vai para VGBL ou para a carteira.
 

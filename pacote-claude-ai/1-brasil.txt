@@ -887,6 +887,8 @@ Precisa cumprir **todos**:
 
 Exemplo: renda tributável de R$ 200 mil. Aporte de R$ 24 mil economiza até R$ 6.600 de imposto agora. Depois de 10 anos, paga 10% na saída. Trocar 27,5% por 10%, com adiamento, é difícil de bater.
 
+**Prazo:** só abate o que entrou no plano dentro do ano. Na prática, o último dia é o **último com expediente bancário**, e não 31/12: em 2026, foi 30/12. Várias instituições fecham antes *(secundária, Exame, 11/12/2026: Bradesco e XP Seguros em 29/12, BTG às 12h de 30/12)*. Se o dinheiro só for processado em janeiro, a dedução fica para o ano seguinte. Aporte até meados de dezembro e confirme o prazo.
+
 Aportar mais de 12% em PGBL é erro: o excedente não deduz e ainda paga imposto sobre o principal na saída. O que passar vai para VGBL ou para a carteira.
 
 ### Tabela regressiva ou progressiva

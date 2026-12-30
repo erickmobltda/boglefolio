@@ -488,7 +488,7 @@ def principal(argv=None):
         if r["sem_previdencia_oficial"]: print("SEM INSS ou regime proprio informado: a lei so deixa abater PGBL de quem contribui.")
         elif r["falta"] < 1: print("O limite de 12% ja foi usado.")
         elif r["economia_do_que_falta"] < 1: print("Mais PGBL NAO reduz o imposto deste ano: o simplificado continua melhor, ou ja nao ha imposto.")
-        else: print(f"Aplicar os {reais(r['falta'])} que faltam poupa {reais(r['economia_do_que_falta'])}: {pct(100 * r['economia_do_que_falta'] / r['falta'])} do valor, no modelo {r['modelo_com_limite']}.")
+        else: print(f"Aplicar os {reais(r['falta'])} que faltam poupa {reais(r['economia_do_que_falta'])}: {pct(100 * r['economia_do_que_falta'] / r['falta'])} do valor, no modelo {r['modelo_com_limite']}. O prazo e o ultimo dia de expediente bancario do ano, e a seguradora fecha antes.")
     elif o.comando == "troca":
         n = r["anos_ate_compensar"]
         print(f"Imposto hoje: {reais(r['imposto_hoje'])} | sobra: {reais(r['recebe'])} | economia no primeiro ano: {reais(r['economia_no_primeiro_ano'])}")
