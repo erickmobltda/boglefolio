@@ -53,7 +53,7 @@ R$ 2.000 por mês durante 30 anos, com retorno real de 5% ao ano antes de custos
 - Juro alto é também **prêmio de risco**: fiscal, inflação, instabilidade. Não é presente.
 - Pode cair. Quem só tem Selic perde a renda quando ela cai; quem tem IPCA+ longo trava a taxa até o vencimento.
 
-**2. A renda fixa segura é em reais.** Suas despesas são em reais. A wiki recomenda títulos do próprio país, ou com proteção cambial, e indexados à **sua** inflação. O Tesouro IPCA+ é o equivalente direto dos TIPS. Veja [títulos para não americanos](../wiki/nao-americanos/bond-basics-for-non-us-investors.md).
+**2. A renda fixa segura é em reais.** Suas despesas são em reais. A wiki recomenda títulos do próprio país, ou com proteção cambial, e indexados à **sua** inflação. O Tesouro IPCA+ é o equivalente direto dos TIPS. Veja [títulos para não americanos](../wiki/nao-americanos/bond-basics-for-non-us-investors.md). O preço disso é depender de um país só: veja [o risco Brasil](renda-fixa.md).
 
 **3. Ações globais, sem proteção cambial.** A recomendação comum para ações é não pagar por hedge. Para o brasileiro há um motivo extra: em crises locais o dólar costuma subir, o que amortece a carteira. Costuma, não sempre.
 
@@ -72,6 +72,19 @@ Adaptação de [prioritizing investments](../wiki/filosofia/prioritizing-investm
 5. **PGBL até 12%** da renda tributável, só se cumprir as cinco condições: modelo completo, contribuição ao INSS com alíquota perto de 27,5%, plano barato, prazo acima de 10 anos e restituição reinvestida. Veja [previdencia-e-aposentadoria.md](previdencia-e-aposentadoria.md).
 6. **Dívida média** (financiamento, consignado): compare a taxa com o rendimento **líquido** do Tesouro. Se a dívida custa mais, amortize.
 7. **Carteira de longo prazo** em ETFs e Tesouro. Veja [carteiras-modelo.md](carteiras-modelo.md).
+
+## O primeiro investimento, passo a passo
+
+Adaptação do [guia de início para não americanos](../wiki/nao-americanos/bogleheads-investing-start-up-kit-for-non-us-investors.md).
+
+1. **Arrume a base:** itens 1 a 6 da lista acima, os que valerem para você.
+2. **Escreva o plano:** para que é o dinheiro, quando vai usar e quanto em ações. Há um modelo em [carteiras-modelo.md](carteiras-modelo.md).
+3. **Escolha os fundos:** um de ações globais e um de renda fixa bastam.
+4. **Abra a conta na corretora, transfira e compre** nas proporções do plano. Veja como comprar em [etfs-e-acoes-b3.md](etfs-e-acoes-b3.md).
+5. **Todo mês,** ponha o aporte no que está mais abaixo da meta.
+6. **Uma vez por ano,** confira as proporções, rebalanceie se precisar e releia o plano.
+
+**O que você não precisa fazer:** acompanhar notícias, olhar a carteira todo dia ou procurar o melhor fundo do ano. São os princípios 6 e 10: carteira simples pede pouco tempo, e mexer por causa da manchete costuma custar caro.
 
 ## O que não se transporta da wiki
 

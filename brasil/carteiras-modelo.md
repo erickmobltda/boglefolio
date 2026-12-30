@@ -3,7 +3,7 @@ titulo: "Carteiras-modelo para quem mora no Brasil"
 resumo: "Como decidir quanto em ações, quanto no Brasil, quais fundos usar, e como aportar e rebalancear pagando pouco imposto. Inclui modelo de plano escrito."
 verificado_em: "2026-12-29"
 revisar_em: "2027-06-30"
-fontes: ["https://www.bogleheads.org/wiki/Asset_allocation", "https://www.bogleheads.org/wiki/Simple_non-US_portfolios", "https://www.bogleheads.org/wiki/Stock_asset_allocation_for_non-US_investors", "https://www.bogleheads.org/wiki/Rebalancing", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm"]
+fontes: ["https://www.bogleheads.org/wiki/Asset_allocation", "https://www.bogleheads.org/wiki/Simple_non-US_portfolios", "https://www.bogleheads.org/wiki/Stock_asset_allocation_for_non-US_investors", "https://www.bogleheads.org/wiki/Rebalancing", "https://www.bogleheads.org/wiki/Value_tilting_-_stock", "https://www.bogleheads.org/wiki/Variations_on_Bogleheads_investing", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm"]
 ---
 
 # Carteiras-modelo para quem mora no Brasil
@@ -80,6 +80,13 @@ A **reserva de emergência fica fora** desses percentuais.
 ### Fatias opcionais
 
 FII, ouro e cripto não são necessários. Se quiser, limite a soma a 10% e veja [fii-ouro-cripto.md](fii-ouro-cripto.md).
+
+**ETF de fator** também é opcional. Ele compra só ações com uma característica em comum: empresas pequenas, ações baratas ("valor"), ações que subiram há pouco ("momentum") ou empresas de contas sólidas ("qualidade"). É apostar que esse grupo vai render mais que o mercado.
+
+- **O que a filosofia diz:** inclinar a carteira é desvio **de propósito** do método, e a wiki não recomenda a iniciantes. Há evidência histórica a favor de valor e pequenas empresas, mas essas carteiras já perderam do mercado por dez anos ou mais ([inclinar para valor](../wiki/alocacao/value-tilting-stock.md), [variações](../wiki/filosofia/variations-on-bogleheads-investing.md)).
+- **O limite de Bogle:** ele duvidava da vantagem, mas aceitava até 15% das ações: 10% em valor e 5% em pequenas empresas.
+- **Momentum e qualidade:** a wiki só descreve momentum, e não achei nela recomendação para nenhum dos dois.
+- **Padrão desta base** *(julgamento)*: nenhum. O fundo global já tem essas ações, no peso de mercado. Se quiser mesmo assim, fique nos 15%, escreva o motivo no plano e só entre se aguentaria dez anos atrás do índice. Retorno recente não é motivo.
 
 ## Onde colocar cada coisa
 
