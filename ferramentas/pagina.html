@@ -59,6 +59,8 @@ input[type=range]{width:100%;height:32px;accent-color:var(--rota);margin:4px 0 0
 .achado{font-size:clamp(19px,2vw,23px);line-height:1.35;max-width:60ch;font-weight:600}
 .graf{position:relative;background:var(--fundo);border-radius:12px;padding:14px 10px 6px}.graf svg{display:block;width:100%;height:clamp(300px,38vw,430px);touch-action:pan-y}.graf text{font:14px "Avenir Next","Segoe UI",Roboto,sans-serif;fill:var(--tinta2)}
 .dica{position:absolute;pointer-events:none;background:var(--tinta);color:var(--fundo);border-radius:8px;padding:8px 12px;font-size:14px;line-height:1.45;white-space:nowrap;display:none}
+.balao{position:fixed;z-index:9;pointer-events:none;display:none;background:var(--fundo);color:var(--tinta);border:1px solid var(--tinta2);border-radius:10px;padding:10px 14px;font-size:14px;line-height:1.6;box-shadow:0 6px 20px #0004}.balao td{padding:0 0 0 14px;border:0;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.balao td:first-child{padding:0;text-align:left}.balao table{width:auto;font-size:14px}.balao .aqui{font-weight:700}
+[data-partes]{cursor:help}
 /* rebalancear */
 .duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:34px 56px}.painel{background:var(--agua);border-radius:14px;padding:24px}
 .campo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.2fr);gap:6px 14px;align-items:center;margin-bottom:12px;font-size:15px}
@@ -102,6 +104,7 @@ pre{white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.7;marg
   <p class="achado" id="achado" aria-live="polite"></p>
   <div class="graf" style="border:1px solid var(--linha)"><svg id="grafico" role="img" tabindex="0" aria-label="Patrimônio por idade em três cenários. Os números estão na tabela abaixo."></svg><div class="dica" id="dica"></div></div>
   <h3 style="margin-top:38px">O que fazer em cada ano</h3>
+  <div class="legenda" id="legenda-anos" style="margin:0 0 14px"></div>
   <div class="rola"><table class="cel" id="anos"><thead><tr><th>Quando</th><th class="n">Patrimônio</th><th class="n">Da meta</th><th>Ações e o resto</th><th>Aportes do ano</th><th>O que fazer</th></tr></thead><tbody></tbody></table></div>
   <p style="margin-top:16px"><button id="todos"></button></p>
   <p class="p sub" id="notas"></p></section>
@@ -269,11 +272,23 @@ $('mudancas').innerHTML = D.mudancas.length ? D.mudancas.map((m, i) => {
 
 /* ---- Antes e depois ---- */
 const ORDEM = Object.keys(NOMES), juntas = o => { const r = {}; for (const c of ORDEM) if (o[c] > 0) { const g = COR[c] === undefined ? 'outros' : c; r[g] = (r[g] || 0) + o[c]; } return r; };
-const barra = (o, classe = '') => { const j = juntas(o), t = Contas.soma(j) || 1; return `<div class="barra ${classe}">${Object.entries(j).map(([c, v]) => `<i style="flex:${v / t} 1 0;background:${cor(c)}" title="${NOMES[c] || 'Outros'}: ${pct(100 * v / t, 1)}">${!classe && v / t > .07 ? pct(100 * v / t) : ''}</i>`).join('')}</div>`; };
-$('barras').innerHTML = [['Hoje', K.antes], ['Depois', K.depois], ['Meta', D.meta]].map(([n, o]) => `<b>${n}</b>${barra(o)}`).join('');
+const barra = (o, classe = '', extra = '') => { const j = juntas(o), t = Contas.soma(j) || 1; return `<div class="barra ${classe}"${extra}>${Object.entries(j).map(([c, v]) => `<i style="flex:${v / t} 1 0;background:${cor(c)}" data-c="${c}">${!classe && v / t > .07 ? pct(100 * v / t) : ''}</i>`).join('')}</div>`; };
+/* O balao: todas as partes da barra, com cor, nome, % e valor. Mouse, toque ou teclado. */
+const comBalao = (titulo, o, valores = true) => { const t = Contas.soma(o) || 1, l = ORDEM.filter(c => o[c] > 0).map(c => ({ c, p: pct(100 * o[c] / t, 1), v: valores ? curto(o[c]) : '' })); return ` tabindex="0" role="img" aria-label="${esc(`${titulo}: ${lista(l.map(x => `${NOMES[x.c]} ${x.p}`))}`)}" data-partes="${esc(JSON.stringify({ titulo, l }))}"`; };
+$('barras').innerHTML = [['Hoje', K.antes], ['Depois', K.depois], ['Meta', D.meta]].map(([n, o]) => `<b>${n}</b>${barra(o, '', comBalao(n, o, o !== D.meta))}`).join('');
 {
-  const usadas = new Set([K.antes, K.depois, D.meta].flatMap(o => Object.keys(juntas(o)))), resto = ORDEM.filter(c => COR[c] === undefined && (K.antes[c] > 0 || K.depois[c] > 0)).map(c => NOMES[c]);
-  $('legenda').innerHTML = [...usadas].map(c => `<span><i style="background:${cor(c)}"></i>${NOMES[c] || (resto.length ? lista(resto) : 'Outros')}</span>`).join('');
+  const legenda = (id, ...os) => { const usadas = new Set(os.flatMap(o => Object.keys(juntas(o)))), resto = ORDEM.filter(c => COR[c] === undefined && os.some(o => o[c] > 0)).map(c => NOMES[c]); $(id).innerHTML = [...usadas].map(c => `<span><i style="background:${cor(c)}"></i>${NOMES[c] || lista(resto)}</span>`).join(''); };
+  legenda('legenda', K.antes, K.depois, D.meta); legenda('legenda-anos', K.depois, D.meta);
+  const q = document.body.appendChild(Object.assign(document.createElement('div'), { className: 'balao' })); let alvo = null;
+  const lugar = () => { if (!alvo) return; const r = alvo.getBoundingClientRect(), h = q.offsetHeight; q.style.left = Math.max(8, Math.min(r.left, document.documentElement.clientWidth - q.offsetWidth - 8)) + 'px'; q.style.top = (r.bottom + 8 + h > innerHeight && r.top > h + 8 ? r.top - h - 8 : r.bottom + 8) + 'px'; };
+  const abrir = (el, parte) => {
+    alvo = el; q.style.display = el ? 'block' : 'none'; if (!el) return;
+    const { titulo, l } = JSON.parse(el.dataset.partes);
+    q.innerHTML = `<b>${titulo}</b><table>${l.map(x => `<tr${(COR[x.c] === undefined ? 'outros' : x.c) === parte ? ' class="aqui"' : ''}><td><i class="chave" style="background:${cor(x.c)}"></i>${NOMES[x.c]}</td><td>${x.p}</td>${x.v ? `<td>${x.v}</td>` : ''}</tr>`).join('')}</table>`; lugar();
+  };
+  document.addEventListener('pointerover', e => abrir(e.target.closest?.('[data-partes]'), e.target.dataset?.c));
+  document.addEventListener('focusin', e => { const el = e.target.closest('[data-partes]'); if (el !== alvo) abrir(el); }); document.addEventListener('focusout', () => abrir(null));
+  document.addEventListener('keydown', e => e.key === 'Escape' && abrir(null)); document.addEventListener('scroll', lugar, { capture: true, passive: true });
 }
 const linhaTabela = (id, linhas) => { const t = $(id), nomes = [...t.tHead.rows[0].cells].map(c => c.textContent); t.tBodies[0].innerHTML = linhas.map(l => `<tr>${l.map((x, i) => `<td data-l="${nomes[i]}"${t.tHead.rows[0].cells[i].className ? ' class="n"' : ''}>${x}</td>`).join('')}</tr>`).join(''); };
 linhaTabela('tabela', K.ativos.map(a => [`<span><i class="chave" style="background:${cor(a.classe)}"></i>${esc(a.ativo)}${a.papel !== 'longo prazo' ? ` <small class="sub">(${esc(PAPEIS[a.papel] || a.papel)})</small>` : ''}</span>`, reais(a.antes), reais(a.depois), `<b>${esc(a.acao)}</b>`,
@@ -320,7 +335,7 @@ function desenhar() {
     }
     const a = 100 * naAcoes(x.classes) / (x.total || 1), importa = ev.length || x.mover || k === S.queda;
     return { k, ver: tudo || k < 4 || k === anos || importa || k % 5 === 0, celulas: [`<b>${k ? data(k) : 'Hoje'}</b><br><span class="sub">${P.idade + k} anos</span>`, curto(x.total), precisa ? pct(100 * x.total / precisa) : '–',
-      `<span>${barra(x.classes, 'fina')}<small>${pct(a)} em ações</small></span>`, k ? `<span>${Object.entries(x.aportes).filter(([, v]) => v > .03 * Contas.soma(x.aportes)).map(([c, v]) => `${curto(v)} em ${NOMES[c]}${k === 1 ? produto(c) : ''}`).join('<br>') || 'Nenhum'}</span>` : '',
+      `<div${comBalao(`${k ? data(k) : 'Hoje'}, ${P.idade + k} anos`, x.classes)}>${barra(x.classes, 'fina')}<small>${pct(a)} em ações</small></div>`, k ? `<span>${Object.entries(x.aportes).filter(([, v]) => v > .03 * Contas.soma(x.aportes)).map(([c, v]) => `${curto(v)} em ${NOMES[c]}${k === 1 ? produto(c) : ''}`).join('<br>') || 'Nenhum'}</span>` : '',
       `<span>${k ? [...ev, ...feito].join('<br>') || 'Só a revisão anual.' : D.mudancas.length ? `Decidir as <a href="#mudar">${D.mudancas.length} mudanças</a>.` : 'Seguir com os aportes.'}</span>`] };
   });
   linhaTabela('anos', linhas.filter(l => l.ver).map(l => l.celulas));
