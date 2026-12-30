@@ -7,12 +7,13 @@ import copy, json, re, shutil, subprocess, unittest
 import carteira as c
 import pagina as p
 
-EXEMPLO = json.loads((p.R / "exemplos/bruno/analise.json").read_text(encoding="utf-8"))
+ARQUIVO = p.R / "exemplos/bruno/analise.json"
+EXEMPLO = json.loads(ARQUIVO.read_text(encoding="utf-8"))
 
 
 def monta(muda=lambda d: None):
     d = copy.deepcopy(EXEMPLO); muda(d)
-    posicoes, erros, _ = c.ler(p.R / d["carteira"])
+    posicoes, erros, _ = c.ler(ARQUIVO.parent / d["carteira"])
     assert not erros, erros
     return p.montar(d, c.em_reais(posicoes, d["cambio"]))
 

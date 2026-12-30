@@ -1,8 +1,8 @@
 # Perfil do investidor (modelo)
 
-Copie para `perfil/meu-perfil.md`, que o git ignora, ou rode `/analisar-carteira` e responda às perguntas. Deixe em branco o que não souber. **Não escreva** CPF, senhas nem números de conta.
+Rode `/analisar-carteira` e responda às perguntas: ele é preenchido sozinho. À mão, copie para `perfil/SEU-NOME/perfil.md`, que o git ignora. Deixe em branco o que não souber. **Não escreva** CPF, senhas nem números de conta.
 
-Os investimentos ficam em outro arquivo: `perfil/carteira.csv`, a partir de `perfil/modelo-carteira.csv`.
+Os investimentos ficam ao lado, em `carteira.csv`, a partir de `perfil/modelo-carteira.csv`.
 
 Preenchido em: ____-__-__
 

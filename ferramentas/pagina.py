@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Transforma a analise (JSON) numa pagina que abre no navegador, sem internet. So usa a biblioteca padrao.
 
-  python3 ferramentas/pagina.py perfil/analises/2026-12-29.json --abrir
+  python3 ferramentas/pagina.py perfil/maria/analises/2026-12-29.json --abrir
 
 O formato do JSON esta em .claude/skills/analisar-carteira/relatorio.md, com um exemplo em exemplos/bruno/analise.json.
 A carteira "depois" nunca e escrita a mao: sai das vendas e compras de cada mudanca.
@@ -184,8 +184,8 @@ def principal(argv=None):
     origem = Path(o.arquivo)
     try: d = json.loads(origem.read_text(encoding="utf-8"))
     except json.JSONDecodeError as e: raise c.Erro(f"{origem.name} nao e um JSON valido: linha {e.lineno}, {e.msg}") from None
-    if "carteira" not in d: raise c.Erro('falta "carteira": o caminho do CSV')
-    posicoes, erros, _ = c.ler(R / d["carteira"], o.milhar)
+    if "carteira" not in d: raise c.Erro('falta "carteira": o caminho do CSV, a partir da pasta do JSON')
+    posicoes, erros, _ = c.ler(origem.parent / d["carteira"], o.milhar)  # assim uma analise guardada nunca le a carteira nova
     if erros: raise c.Erro("corrija a carteira antes:\n  " + "\n  ".join(erros))
     pagina = montar(d, c.em_reais(posicoes, d.get("cambio") or {}))
     destino = origem.with_suffix(".html")

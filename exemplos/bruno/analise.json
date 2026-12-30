@@ -1,10 +1,10 @@
 {
   "data": "2026-12-29",
-  "carteira": "exemplos/bruno/carteira-preenchida.csv",
+  "carteira": "carteira-preenchida.csv",
   "cambio": {"USD": 5.6691},
   "veredito": "A aposentadoria está encaminhada. O perigo está no cartão, na falta de reserva e no risco para a família.",
   "resumo": "Você poupa bem e não vendeu em 2020, que é o mais difícil. Mas paga 9% ao mês no cartão com dinheiro investido ao lado, não tem reserva, e sua esposa e seus filhos dependem só da sua renda.",
-  "pessoa": {"idade": 42, "idade_parar": 60, "gasto_depois": 12000, "outras_rendas": 6000, "idade_outras_rendas": 65, "retirada": 3.5, "aporte": 4000},
+  "pessoa": {"nome": "Bruno", "idade": 42, "idade_parar": 60, "gasto_depois": 12000, "outras_rendas": 6000, "idade_outras_rendas": 65, "retirada": 3.5, "aporte": 4000},
   "meta": {"acoes_globais": 50, "ipca": 50},
   "descida": [[42, 50], [50, 50], [60, 40]],
   "porque_meta": "Você aguenta perder até 30% sem vender, o que permitiria 60% em ações. Mas a meta fecha até no cenário fraco, então não há motivo para correr o risco todo. A partir dos 50, as ações descem 1 ponto por ano até 40% *(desenho: julgamento)*.",

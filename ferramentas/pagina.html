@@ -228,8 +228,8 @@ const naAcoes = o => Object.entries(o).reduce((s, [c, v]) => s + (K.acoes.includ
 /* ---- Topo ---- */
 const base = { gasto: P.gasto_depois, outras: P.outras_rendas || 0, retirada: P.retirada, parar: P.idade_parar, idadeOutras: P.idade_outras_rendas || 0 };
 const antes = Contas.soma(K.antes), depois = Contas.soma(K.depois), alvo = Contas.necessario(base), caminho = alvo ? Math.min(1, depois / alvo) : 1;
-document.title = `Minha carteira, ${dia(D.data)}`;
-$('dia').textContent = `Análise da carteira, ${new Date(ANO, MES - 1, DIA).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}`;
+const DE = P.nome ? ` de ${P.nome}` : ''; document.title = `Carteira${DE}, ${dia(D.data)}`;
+$('dia').textContent = `Análise da carteira${DE}, ${new Date(ANO, MES - 1, DIA).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}`;
 $('veredito').textContent = D.veredito; $('resumo').innerHTML = txt(D.resumo);
 $('prazos').innerHTML = D.mudancas.map((m, i) => m.prazo ? `<div class="prazo"><b>Até ${dia(m.prazo)}</b><a href="#m${i + 1}">${esc(m.titulo)}</a></div>` : '').join('');
 {
@@ -401,7 +401,7 @@ $('ips').innerHTML = txt(Array.isArray(D.plano) ? D.plano.join('\n') : D.plano);
   const dec = D.mudancas.map((m, i) => guardado?.[i] || { d: m.decisao || '', nota: m.motivo || '' });
   const mostrar = () => {
     $('lista').tBodies[0].innerHTML = D.mudancas.map((m, i) => `<tr><td><a href="#m${i + 1}">${i + 1}. ${esc(m.titulo)}</a></td><td class="n"><b>${DEC[dec[i].d] || 'Falta decidir'}</b></td></tr>`).join('');
-    $('texto').value = `Minhas decisões sobre a análise de ${dia(D.data)}:\n` + D.mudancas.map((m, i) => `${i + 1}. ${m.titulo}: ${(DEC[dec[i].d] || 'ainda não decidi').toLowerCase()}${dec[i].nota ? `. ${dec[i].nota}` : ''}`).join('\n');
+    $('texto').value = `Minhas decisões sobre a análise${DE}, ${dia(D.data)}:\n` + D.mudancas.map((m, i) => `${i + 1}. ${m.titulo}: ${(DEC[dec[i].d] || 'ainda não decidi').toLowerCase()}${dec[i].nota ? `. ${dec[i].nota}` : ''}`).join('\n');
   };
   D.mudancas.forEach((m, i) => { if (dec[i].d) $(`d${i}-${dec[i].d}`).checked = true; $(`nota${i}`).value = dec[i].nota; });
   $('mudancas').oninput = e => { const i = +(e.target.name || e.target.id).replace(/\D+/g, ''); if (e.target.type === 'radio') dec[i].d = e.target.value; else dec[i].nota = e.target.value.trim(); try { localStorage.setItem(chave, JSON.stringify(dec)); } catch { } mostrar(); };
