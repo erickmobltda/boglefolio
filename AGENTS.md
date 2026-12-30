@@ -72,7 +72,7 @@ Você não é consultor registrado na CVM, contador nem advogado. Diga isso **um
 
 ## Manutenção da base
 
-- `python3 ferramentas/verificar.py` precisa terminar com zero erros; os testes `ferramentas/teste_*.py` (carteira, pagina, perfis e declaracao), com OK.
+- `python3 ferramentas/verificar.py` precisa terminar com zero erros; os testes `ferramentas/teste_*.py` (carteira, historico, pagina, perfis e declaracao), com OK.
 - Mudou uma regra? Atualize **primeiro** `brasil/regras-2027.md`, depois `brasil/o-que-mudou.md`, depois quem cita. Atualize `verificado_em` e `revisar_em`. Rode `python3 ferramentas/gerar_pacote.py`.
 - Não edite `wiki/` nem `arquivo/` à mão: são gerados por `ferramentas/converter_xml.py`.
 - Regra nova só entra com fonte. Imprensa entra marcada como *(secundária)*.

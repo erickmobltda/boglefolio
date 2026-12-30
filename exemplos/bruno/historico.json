@@ -1,0 +1,1051 @@
+{
+ "data": "2026-12-30",
+ "ativos": {
+  "CDB 118% do CDI": {
+   "codigo": "",
+   "aviso": "Vale a taxa contratada, se você levar até o fim",
+   "leva_ate_vencer": true,
+   "periodos": {},
+   "faltam": {}
+  },
+  "VOO": {
+   "codigo": "VOO",
+   "aviso": null,
+   "leva_ate_vencer": false,
+   "periodos": {
+    "compra": {
+     "nome": "VOO",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/VOO/history/?period1=1652659200&period2=1798588800",
+     "de": "2022-05-16",
+     "ate": "2026-12-29",
+     "anos": 4.62,
+     "total": 120.4,
+     "ao_ano": 18.6,
+     "precos": [
+      344.2831,
+      676.87
+     ],
+     "moeda": "USD",
+     "dolar": [
+      5.0666,
+      5.6797
+     ],
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1652659200&period2=1798588800",
+       "de": "2022-05-16",
+       "ate": "2026-12-29",
+       "anos": 4.62,
+       "total": 104.2,
+       "ao_ano": 16.7,
+       "precos": [
+        82.3823,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        5.0666,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=16/05/2022&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2022-05-16",
+       "ate": "2026-12-29",
+       "anos": 4.62,
+       "total": 76.7,
+       "ao_ano": 13.1,
+       "precos": [
+        1.0749,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    },
+    "1": {
+     "nome": "VOO",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/VOO/history/?period1=1766966400&period2=1798588800",
+     "de": "2025-12-29",
+     "ate": "2026-12-29",
+     "anos": 1.0,
+     "total": 10.3,
+     "ao_ano": null,
+     "precos": [
+      625.2543,
+      676.87
+     ],
+     "moeda": "USD",
+     "dolar": [
+      5.5739,
+      5.6797
+     ],
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1766966400&period2=1798588800",
+       "de": "2025-12-29",
+       "ate": "2026-12-29",
+       "anos": 1.0,
+       "total": 8.6,
+       "ao_ano": null,
+       "precos": [
+        140.8055,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        5.5739,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=29/12/2025&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2025-12-29",
+       "ate": "2026-12-29",
+       "anos": 1.0,
+       "total": 14.1,
+       "ao_ano": null,
+       "precos": [
+        1.6654,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    },
+    "3": {
+     "nome": "VOO",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/VOO/history/?period1=1703808000&period2=1798588800",
+     "de": "2023-12-29",
+     "ate": "2026-12-29",
+     "anos": 3.0,
+     "total": 88.6,
+     "ao_ano": 23.6,
+     "precos": [
+      420.9466,
+      676.87
+     ],
+     "moeda": "USD",
+     "dolar": [
+      4.8413,
+      5.6797
+     ],
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1703808000&period2=1798588800",
+       "de": "2023-12-29",
+       "ate": "2026-12-29",
+       "anos": 3.0,
+       "total": 79.5,
+       "ao_ano": 21.5,
+       "precos": [
+        98.0624,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        4.8413,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=29/12/2023&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2023-12-29",
+       "ate": "2026-12-29",
+       "anos": 3.0,
+       "total": 44.4,
+       "ao_ano": 13.0,
+       "precos": [
+        1.3155,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    },
+    "5": {
+     "nome": "VOO",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/VOO/history/?period1=1640736000&period2=1798588800",
+     "de": "2021-12-29",
+     "ate": "2026-12-29",
+     "anos": 5.0,
+     "total": 65.8,
+     "ao_ano": 10.6,
+     "precos": [
+      409.5161,
+      676.87
+     ],
+     "moeda": "USD",
+     "dolar": [
+      5.6619,
+      5.6797
+     ],
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1640736000&period2=1798588800",
+       "de": "2021-12-29",
+       "ate": "2026-12-29",
+       "anos": 5.0,
+       "total": 53.0,
+       "ao_ano": 8.9,
+       "precos": [
+        98.3564,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        5.6619,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=29/12/2021&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2021-12-29",
+       "ate": "2026-12-29",
+       "anos": 5.0,
+       "total": 83.6,
+       "ao_ano": 12.9,
+       "precos": [
+        1.0348,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    }
+   },
+   "faltam": {}
+  },
+  "Dinheiro parado na conta": {
+   "codigo": "",
+   "aviso": null,
+   "leva_ate_vencer": false,
+   "periodos": {},
+   "faltam": {}
+  },
+  "WRLD11": {
+   "codigo": "WRLD11",
+   "aviso": null,
+   "leva_ate_vencer": false,
+   "periodos": {
+    "compra": {
+     "nome": "WRLD11",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/WRLD11.SA/history/?period1=1692576000&period2=1798588800",
+     "de": "2023-08-21",
+     "ate": "2026-12-29",
+     "anos": 3.36,
+     "total": 85.9,
+     "ao_ano": 20.3,
+     "precos": [
+      83.36,
+      154.94
+     ],
+     "moeda": "BRL",
+     "dolar": null,
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1692576000&period2=1798588800",
+       "de": "2023-08-21",
+       "ate": "2026-12-29",
+       "anos": 3.36,
+       "total": 90.3,
+       "ao_ano": 21.1,
+       "precos": [
+        89.8489,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        4.9847,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=21/08/2023&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2023-08-21",
+       "ate": "2026-12-29",
+       "anos": 3.36,
+       "total": 50.5,
+       "ao_ano": 13.0,
+       "precos": [
+        1.2619,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    },
+    "1": {
+     "nome": "WRLD11",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/WRLD11.SA/history/?period1=1766966400&period2=1798588800",
+     "de": "2025-12-29",
+     "ate": "2026-12-29",
+     "anos": 1.0,
+     "total": 8.6,
+     "ao_ano": null,
+     "precos": [
+      142.7,
+      154.94
+     ],
+     "moeda": "BRL",
+     "dolar": null,
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1766966400&period2=1798588800",
+       "de": "2025-12-29",
+       "ate": "2026-12-29",
+       "anos": 1.0,
+       "total": 8.6,
+       "ao_ano": null,
+       "precos": [
+        140.8055,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        5.5739,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=29/12/2025&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2025-12-29",
+       "ate": "2026-12-29",
+       "anos": 1.0,
+       "total": 14.1,
+       "ao_ano": null,
+       "precos": [
+        1.6654,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    },
+    "3": {
+     "nome": "WRLD11",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/WRLD11.SA/history/?period1=1703721600&period2=1798588800",
+     "de": "2023-12-28",
+     "ate": "2026-12-29",
+     "anos": 3.0,
+     "total": 75.1,
+     "ao_ano": 20.5,
+     "precos": [
+      88.49,
+      154.94
+     ],
+     "moeda": "BRL",
+     "dolar": null,
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1703721600&period2=1798588800",
+       "de": "2023-12-28",
+       "ate": "2026-12-29",
+       "anos": 3.0,
+       "total": 79.1,
+       "ao_ano": 21.4,
+       "precos": [
+        98.2721,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        4.8413,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=28/12/2023&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2023-12-28",
+       "ate": "2026-12-29",
+       "anos": 3.0,
+       "total": 44.5,
+       "ao_ano": 13.0,
+       "precos": [
+        1.3149,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    },
+    "5": {
+     "nome": "WRLD11",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/WRLD11.SA/history/?period1=1640736000&period2=1798588800",
+     "de": "2021-12-29",
+     "ate": "2026-12-29",
+     "anos": 5.0,
+     "total": 45.7,
+     "ao_ano": 7.8,
+     "precos": [
+      106.33,
+      154.94
+     ],
+     "moeda": "BRL",
+     "dolar": null,
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1640736000&period2=1798588800",
+       "de": "2021-12-29",
+       "ate": "2026-12-29",
+       "anos": 5.0,
+       "total": 53.0,
+       "ao_ano": 8.9,
+       "precos": [
+        98.3564,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        5.6619,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=29/12/2021&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2021-12-29",
+       "ate": "2026-12-29",
+       "anos": 5.0,
+       "total": 83.6,
+       "ao_ano": 12.9,
+       "precos": [
+        1.0348,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    }
+   },
+   "faltam": {}
+  },
+  "IVVB11": {
+   "codigo": "IVVB11",
+   "aviso": null,
+   "leva_ate_vencer": false,
+   "periodos": {
+    "compra": {
+     "nome": "IVVB11",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/IVVB11.SA/history/?period1=1673481600&period2=1798588800",
+     "de": "2023-01-12",
+     "ate": "2026-12-29",
+     "anos": 3.96,
+     "total": 111.5,
+     "ao_ano": 20.8,
+     "precos": [
+      224.25,
+      474.2
+     ],
+     "moeda": "BRL",
+     "dolar": null,
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1673481600&period2=1798588800",
+       "de": "2023-01-12",
+       "ate": "2026-12-29",
+       "anos": 3.96,
+       "total": 96.3,
+       "ao_ano": 18.6,
+       "precos": [
+        84.4859,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        5.14,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=12/01/2023&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2023-01-12",
+       "ate": "2026-12-29",
+       "anos": 3.96,
+       "total": 62.5,
+       "ao_ano": 13.0,
+       "precos": [
+        1.169,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    },
+    "1": {
+     "nome": "IVVB11",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/IVVB11.SA/history/?period1=1766966400&period2=1798588800",
+     "de": "2025-12-29",
+     "ate": "2026-12-29",
+     "anos": 1.0,
+     "total": 9.5,
+     "ao_ano": null,
+     "precos": [
+      433.08,
+      474.2
+     ],
+     "moeda": "BRL",
+     "dolar": null,
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1766966400&period2=1798588800",
+       "de": "2025-12-29",
+       "ate": "2026-12-29",
+       "anos": 1.0,
+       "total": 8.6,
+       "ao_ano": null,
+       "precos": [
+        140.8055,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        5.5739,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=29/12/2025&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2025-12-29",
+       "ate": "2026-12-29",
+       "anos": 1.0,
+       "total": 14.1,
+       "ao_ano": null,
+       "precos": [
+        1.6654,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    },
+    "3": {
+     "nome": "IVVB11",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/IVVB11.SA/history/?period1=1703721600&period2=1798588800",
+     "de": "2023-12-28",
+     "ate": "2026-12-29",
+     "anos": 3.0,
+     "total": 84.1,
+     "ao_ano": 22.5,
+     "precos": [
+      257.61,
+      474.2
+     ],
+     "moeda": "BRL",
+     "dolar": null,
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1703721600&period2=1798588800",
+       "de": "2023-12-28",
+       "ate": "2026-12-29",
+       "anos": 3.0,
+       "total": 79.1,
+       "ao_ano": 21.4,
+       "precos": [
+        98.2721,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        4.8413,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=28/12/2023&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2023-12-28",
+       "ate": "2026-12-29",
+       "anos": 3.0,
+       "total": 44.5,
+       "ao_ano": 13.0,
+       "precos": [
+        1.3149,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    },
+    "5": {
+     "nome": "IVVB11",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/IVVB11.SA/history/?period1=1640736000&period2=1798588800",
+     "de": "2021-12-29",
+     "ate": "2026-12-29",
+     "anos": 5.0,
+     "total": 59.3,
+     "ao_ano": 9.8,
+     "precos": [
+      297.75,
+      474.2
+     ],
+     "moeda": "BRL",
+     "dolar": null,
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1640736000&period2=1798588800",
+       "de": "2021-12-29",
+       "ate": "2026-12-29",
+       "anos": 5.0,
+       "total": 53.0,
+       "ao_ano": 8.9,
+       "precos": [
+        98.3564,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        5.6619,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=29/12/2021&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2021-12-29",
+       "ate": "2026-12-29",
+       "anos": 5.0,
+       "total": 83.6,
+       "ao_ano": 12.9,
+       "precos": [
+        1.0348,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    }
+   },
+   "faltam": {}
+  },
+  "Horizonte Macro FIC (ficticio)": {
+   "codigo": "",
+   "aviso": "Sem código de bolsa nem CNPJ do fundo para pesquisar",
+   "leva_ate_vencer": false,
+   "periodos": {},
+   "faltam": {}
+  },
+  "PGBL Futuro Seguro (ficticio)": {
+   "codigo": "",
+   "aviso": "Sem código de bolsa nem CNPJ do fundo para pesquisar",
+   "leva_ate_vencer": false,
+   "periodos": {},
+   "faltam": {}
+  },
+  "COE Tecnologia Global": {
+   "codigo": "",
+   "aviso": null,
+   "leva_ate_vencer": false,
+   "periodos": {},
+   "faltam": {}
+  },
+  "LCI 92% do CDI": {
+   "codigo": "",
+   "aviso": "Vale a taxa contratada, se você levar até o fim",
+   "leva_ate_vencer": true,
+   "periodos": {},
+   "faltam": {}
+  },
+  "VWRA.L": {
+   "codigo": "VWRA.L",
+   "aviso": null,
+   "leva_ate_vencer": false,
+   "periodos": {
+    "1": {
+     "nome": "VWRA",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/VWRA.L/history/?period1=1766966400&period2=1798588800",
+     "de": "2025-12-29",
+     "ate": "2026-12-29",
+     "anos": 1.0,
+     "total": 9.5,
+     "ao_ano": null,
+     "precos": [
+      170.54,
+      183.2
+     ],
+     "moeda": "USD",
+     "dolar": [
+      5.5739,
+      5.6797
+     ],
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1766966400&period2=1798588800",
+       "de": "2025-12-29",
+       "ate": "2026-12-29",
+       "anos": 1.0,
+       "total": 8.6,
+       "ao_ano": null,
+       "precos": [
+        140.8055,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        5.5739,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=29/12/2025&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2025-12-29",
+       "ate": "2026-12-29",
+       "anos": 1.0,
+       "total": 14.1,
+       "ao_ano": null,
+       "precos": [
+        1.6654,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    },
+    "3": {
+     "nome": "VWRA",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/VWRA.L/history/?period1=1703808000&period2=1798588800",
+     "de": "2023-12-29",
+     "ate": "2026-12-29",
+     "anos": 3.0,
+     "total": 81.5,
+     "ao_ano": 22.0,
+     "precos": [
+      118.44,
+      183.2
+     ],
+     "moeda": "USD",
+     "dolar": [
+      4.8413,
+      5.6797
+     ],
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1703808000&period2=1798588800",
+       "de": "2023-12-29",
+       "ate": "2026-12-29",
+       "anos": 3.0,
+       "total": 79.5,
+       "ao_ano": 21.5,
+       "precos": [
+        98.0624,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        4.8413,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=29/12/2023&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2023-12-29",
+       "ate": "2026-12-29",
+       "anos": 3.0,
+       "total": 44.4,
+       "ao_ano": 13.0,
+       "precos": [
+        1.3155,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    },
+    "5": {
+     "nome": "VWRA",
+     "fonte": "Yahoo Finance",
+     "oficial": false,
+     "url": "https://finance.yahoo.com/quote/VWRA.L/history/?period1=1640736000&period2=1798588800",
+     "de": "2021-12-29",
+     "ate": "2026-12-29",
+     "anos": 5.0,
+     "total": 55.2,
+     "ao_ano": 9.2,
+     "precos": [
+      118.38,
+      183.2
+     ],
+     "moeda": "USD",
+     "dolar": [
+      5.6619,
+      5.6797
+     ],
+     "refs": [
+      {
+       "nome": "VT",
+       "fonte": "Yahoo Finance",
+       "oficial": false,
+       "url": "https://finance.yahoo.com/quote/VT/history/?period1=1640736000&period2=1798588800",
+       "de": "2021-12-29",
+       "ate": "2026-12-29",
+       "anos": 5.0,
+       "total": 53.0,
+       "ao_ano": 8.9,
+       "precos": [
+        98.3564,
+        150.06
+       ],
+       "moeda": "USD",
+       "dolar": [
+        5.6619,
+        5.6797
+       ]
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=29/12/2021&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2021-12-29",
+       "ate": "2026-12-29",
+       "anos": 5.0,
+       "total": 83.6,
+       "ao_ano": 12.9,
+       "precos": [
+        1.0348,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    }
+   },
+   "faltam": {}
+  },
+  "Tesouro IPCA+ 15/08/2040": {
+   "codigo": "Tesouro IPCA+ 15/08/2040",
+   "aviso": null,
+   "leva_ate_vencer": false,
+   "periodos": {
+    "1": {
+     "nome": "Tesouro IPCA+ 2040",
+     "fonte": "Tesouro Nacional",
+     "oficial": true,
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/taxas-dos-titulos-ofertados-pelo-tesouro-direto",
+     "de": "2025-12-29",
+     "ate": "2026-12-29",
+     "anos": 1.0,
+     "total": 9.6,
+     "ao_ano": null,
+     "precos": [
+      1649.39,
+      1807.57
+     ],
+     "moeda": "BRL",
+     "dolar": null,
+     "refs": [
+      {
+       "nome": "Tesouro IPCA+ 2035",
+       "fonte": "Tesouro Nacional",
+       "oficial": true,
+       "url": "https://www.tesourotransparente.gov.br/ckan/dataset/taxas-dos-titulos-ofertados-pelo-tesouro-direto",
+       "de": "2025-12-29",
+       "ate": "2026-12-29",
+       "anos": 1.0,
+       "total": 11.3,
+       "ao_ano": null,
+       "precos": [
+        2354.79,
+        2620.46
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      },
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=29/12/2025&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2025-12-29",
+       "ate": "2026-12-29",
+       "anos": 1.0,
+       "total": 14.1,
+       "ao_ano": null,
+       "precos": [
+        1.6654,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    }
+   },
+   "faltam": {
+    "3": "só há preços a partir de 03/02/2025",
+    "5": "só há preços a partir de 03/02/2025"
+   }
+  },
+  "Tesouro Selic 01/03/2031": {
+   "codigo": "Tesouro Selic 01/03/2031",
+   "aviso": null,
+   "leva_ate_vencer": false,
+   "periodos": {
+    "1": {
+     "nome": "Tesouro Selic 2031",
+     "fonte": "Tesouro Nacional",
+     "oficial": true,
+     "url": "https://www.tesourotransparente.gov.br/ckan/dataset/taxas-dos-titulos-ofertados-pelo-tesouro-direto",
+     "de": "2025-12-29",
+     "ate": "2026-12-29",
+     "anos": 1.0,
+     "total": 14.2,
+     "ao_ano": null,
+     "precos": [
+      17963.26,
+      20505.15
+     ],
+     "moeda": "BRL",
+     "dolar": null,
+     "refs": [
+      {
+       "nome": "CDI",
+       "fonte": "Banco Central",
+       "oficial": true,
+       "url": "https://www3.bcb.gov.br/CALCIDADAO/publico/corrigirPeloCDI.do?method=corrigirPeloCDI&aba=5&dataInicial=29/12/2025&dataFinal=29/12/2026&valorCorrecao=100,00&percentualCorrecao=100,00",
+       "de": "2025-12-29",
+       "ate": "2026-12-29",
+       "anos": 1.0,
+       "total": 14.1,
+       "ao_ano": null,
+       "precos": [
+        1.6654,
+        1.8995
+       ],
+       "moeda": "BRL",
+       "dolar": null
+      }
+     ]
+    }
+   },
+   "faltam": {
+    "3": "só há preços a partir de 03/02/2025",
+    "5": "só há preços a partir de 03/02/2025"
+   }
+  }
+ }
+}

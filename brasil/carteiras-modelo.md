@@ -1,9 +1,9 @@
 ---
 titulo: "Carteiras-modelo para quem mora no Brasil"
 resumo: "Como decidir quanto em ações, quanto no Brasil, quais fundos usar, e como aportar e rebalancear pagando pouco imposto. Inclui modelo de plano escrito."
-verificado_em: "2026-12-29"
+verificado_em: "2026-12-30"
 revisar_em: "2027-06-30"
-fontes: ["https://www.bogleheads.org/wiki/Asset_allocation", "https://www.bogleheads.org/wiki/Simple_non-US_portfolios", "https://www.bogleheads.org/wiki/Stock_asset_allocation_for_non-US_investors", "https://www.bogleheads.org/wiki/Rebalancing", "https://www.bogleheads.org/wiki/Value_tilting_-_stock", "https://www.bogleheads.org/wiki/Variations_on_Bogleheads_investing", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm"]
+fontes: ["https://www.bogleheads.org/wiki/Asset_allocation", "https://www.bogleheads.org/wiki/Simple_non-US_portfolios", "https://www.bogleheads.org/wiki/Stock_asset_allocation_for_non-US_investors", "https://www.bogleheads.org/wiki/Rebalancing", "https://www.bogleheads.org/wiki/Paying_a_tax_cost_to_switch_funds", "https://www.bogleheads.org/wiki/Comparing_investments", "https://www.bogleheads.org/wiki/Value_tilting_-_stock", "https://www.bogleheads.org/wiki/Variations_on_Bogleheads_investing", "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm"]
 ---
 
 # Carteiras-modelo para quem mora no Brasil
@@ -120,6 +120,29 @@ Pense na carteira como **uma só**, somando todas as contas. Veja [alocação em
 Exemplo: R$ 300 mil, meta 60/40, hoje 66/34. As ações passaram R$ 18 mil. Com aportes de R$ 3 mil por mês só em renda fixa, a carteira volta para perto da meta em menos de um ano, sem vender nada.
 
 Conta: depois de 10 meses, R$ 198 mil em ações e R$ 132 mil em renda fixa. Dá 60/40, se os preços ficarem parados.
+
+## O que vender primeiro
+
+Vale quando os aportes não bastam e uma parte **sobra**. A meta diz **de qual parte** sai o dinheiro. Dentro dela, a ordem é esta:
+
+| Ordem | Sai primeiro | Por quê | Peso |
+|---|---|---|---|
+| 1 | O que traz risco grave: ativos dos EUA acima do limite de herança, banco acima do FGC, produto-armadilha | Um prejuízo grande pesa mais que uma taxa | Consenso |
+| 2 | O que repete outro fundo da carteira | Sai sem fazer falta | Consenso |
+| 3 | O que tem **menos ganho** por real vendido. Prejuízo vem antes de lucro | Paga menos imposto para tirar o mesmo valor | Consenso |
+| 4 | O que cobra mais taxa | A taxa se repete todo ano | Consenso |
+| 5 | **Só no empate:** o que mais perdeu da referência da mesma parte | É um desempate, não uma previsão | *(julgamento)* |
+
+Diferença de até 10 pontos no ganho, ou de 0,05 ponto na taxa, conta como empate *(julgamento)*. Papel que só paga no vencimento fica fora da fila: leve até o fim e não renove.
+
+**Por que o histórico vem por último.** A wiki manda tirar das partes que **subiram mais** e pôr nas que subiram menos ([rebalancing](../wiki/alocacao/rebalancing.md)). Vender o que foi pior e comprar o que foi melhor é o contrário disso. E ela avisa que rentabilidade passada não garante a futura ([comparing investments](../wiki/fundos-e-etfs/comparing-investments.md)). Por isso:
+
+- Compare só fundos da **mesma parte**, no mesmo período, em reais e com dividendos. "Ações renderam mais que IPCA+" não muda a meta.
+- Título que você leva até o vencimento não se julga pelo histórico: vale a taxa contratada.
+- O que o **fundo** rendeu não é o que **você** ganhou, se comprou em várias datas.
+- Um fundo de índice que ficou atrás do próprio índice todo ano tem um problema de custo. Aí a taxa já o põe na frente da fila.
+
+**E o imposto?** Se a parte está grande demais para o seu plano, vale pagar, mesmo que a troca não "se pague" em taxa. A ideia está em [paying a tax cost to switch funds](../arquivo/regras-eua/paying-a-tax-cost-to-switch-funds.md), mas as contas de lá são dos EUA. Para trocar um fundo por outro igual e mais barato, faça a conta.
 
 ## Plano escrito (IPS)
 

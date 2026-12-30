@@ -103,6 +103,12 @@ Estar "fora" não quer dizer vender hoje. Percorra na ordem e pare no primeiro q
 5. **Com lucro:** rode `troca`. Se paga em até 5 anos e o prazo da pessoa é maior: venda, de uma vez ou em etapas. Ações avulsas têm isenção mensal.
 6. **Exceções,** em que se vende mesmo que `troca` diga que não compensa: quitar dívida cara, formar a reserva, e os dois casos abaixo. Mostre o custo e diga que é o preço de um seguro, não uma economia.
 
+**Qual vender primeiro.** Decidido que a classe diminui, a fila está em [carteiras-modelo](../../../brasil/carteiras-modelo.md), seção "O que vender primeiro": risco grave, repetido, menos ganho embutido, taxa maior e, só no empate, quem mais perdeu da referência. O script monta a fila em `resumo --meta ... --historico ...`. Siga a ordem dele; se fugir, diga por quê.
+
+**O histórico não escolhe classe nem meta.** Nunca escreva "rendeu mais, então aumente", nem use a rentabilidade para dizer que um fundo vai render mais. Se a pessoa pedir para vender "o que está indo pior", mostre os números, com a fonte, e explique por que a fila é outra.
+
+**Nenhum ativo fora da meta fica sem destino.** Ou entra numa mudança, ou vai em `nao_mexer` com a data em que sai ("leve até vencer, 09/2029"). Várias vendas pequenas viram uma mudança só ("limpar a renda fixa").
+
 **Acima do FGC.** Com liquidez diária: tire o excesso agora. Sem liquidez: não ponha mais nada, não renove, e peça à corretora o preço de venda antecipada do excesso. Desconto aceitável *(julgamento)*: até o que a taxa contratada ainda paga acima de 100% do CDI até o vencimento. Acima disso, esperar é uma escolha razoável, e a pessoa deve saber quanto fica descoberto.
 
 **Ativos dos EUA acima do limite de herança.** Mostre as duas saídas, com o imposto de cada uma: trocar tudo por ETF irlandês, ou vender só o que passa do limite. A segunda custa menos hoje e obriga a vigiar o limite. Compare com o imposto que a família pagaria, pela tabela de [investir-no-exterior.md](../../../brasil/investir-no-exterior.md). Quanto mais dependentes, mais pesa a primeira.

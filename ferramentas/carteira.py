@@ -24,7 +24,7 @@ ISENTO_CUSTODIA_SELIC = 10_000
 QUEDA_ACOES, QUEDA_IPCA = 50, 20  # brasil/carteiras-modelo.md e brasil/renda-fixa.md
 
 OBRIGATORIAS = ("ativo", "tipo", "valor", "onde")
-OPCIONAIS = ("moeda", "custo", "data_compra", "taxa_adm", "indexador", "taxa", "vencimento", "emissor", "liquidez", "objetivo", "classe", "domicilio", "cambio_compra")
+OPCIONAIS = ("moeda", "custo", "data_compra", "taxa_adm", "indexador", "taxa", "vencimento", "emissor", "liquidez", "objetivo", "classe", "domicilio", "cambio_compra", "codigo")
 # tipo: classe que ele ja define ("?" = a pessoa ou o agente precisa dizer; "indexador" = depende dele)
 TIPOS = {
     "tesouro_selic": "selic", "tesouro_ipca": "ipca", "tesouro_renda": "ipca", "tesouro_pre": "pre",
@@ -39,7 +39,10 @@ DE_FORA = ACOES[:3]         # contam juntas na meta quando ela so fala em acoes_
 INDEXADORES = {"selic": "selic", "cdi": "selic", "ipca": "ipca", "igpm": "ipca", "pre": "pre", "prefixado": "pre"}
 COBERTOS_FGC = {"cdb", "lci_lca", "lc", "poupanca"}
 CREDITO_PRIVADO = {"cri_cra", "debenture", "lig", "coe"}
+TESOURO_COM_CUSTODIA = {"tesouro_ipca", "tesouro_pre"}
+ARMADILHAS = {"poupanca", "capitalizacao"}  # COE tambem e, mas sair antes do fim custa caro
 COM_TAXA = {"etf", "fundo_rf", "multimercado", "fundo_acoes", "pgbl", "vgbl", "previdencia_empresa"}
+IPCA_SUPOSTO = 5.0          # brasil/renda-fixa.md, % ao ano: hipotese para trazer valores a reais de hoje
 LONGO_PRAZO = {"", "aposentadoria", "longo prazo", "longo_prazo"}
 
 
@@ -259,6 +262,60 @@ def no_vencimento(posicoes, cdi=None, ipca=None):
                for dia in {p["vencimento"] for p in posicoes})
 
 
+def custo_anual(posicoes):
+    """(total, parte da custodia do Tesouro) em reais por ano. So conta a taxa que foi informada."""
+    selic = sum(p["valor_brl"] for p in posicoes if p["tipo"] == "tesouro_selic")
+    custodia = (max(0, selic - ISENTO_CUSTODIA_SELIC) + sum(p["valor_brl"] for p in posicoes if p["tipo"] in TESOURO_COM_CUSTODIA)) * CUSTODIA_TESOURO / 100
+    return custodia + sum(p["valor_brl"] * p["taxa_adm"] / 100 for p in posicoes if p["taxa_adm"] is not None), custodia
+
+
+def preso(p):
+    """Papel de banco ou empresa que so paga no vencimento. Com liquidez diaria, pode sair hoje."""
+    return bool(p["vencimento"] and p["tipo"] in COBERTOS_FGC | CREDITO_PRIVADO and p.get("liquidez") != "diaria")
+
+
+def dos_eua(posicoes):
+    """O que os EUA podem taxar numa heranca."""
+    return [p for p in posicoes if p["domicilio"] in ("US", "EUA") or (not p["domicilio"] and p["moeda"] == "USD" and p["tipo"] in ("acao", "conta"))]
+
+
+def ordem_de_venda(posicoes, meta, cambio=None, historico=None):
+    """Em cada classe que sobra, o que sai primeiro. A regra esta em brasil/carteiras-modelo.md:
+    risco grave, repetido, menos ganho por real vendido, taxa maior e, no empate, quem mais perdeu da referencia."""
+    longo = [p for p in posicoes if p["objetivo"] in LONGO_PRAZO and p["tipo"] != "fgts"]
+    sobra = {l["classe"]: l["valor"] - l["meta"] / 100 * sum(p["valor_brl"] for p in longo) for l in distancias(soma(longo, lambda p: p["classe"]), meta)}
+    eua = sum(p["valor_brl"] for p in dos_eua(posicoes)) > LIMITE_HERANCA_EUA * (cambio or {}).get("USD", float("inf"))
+    bancos = collections.defaultdict(float)
+    for p in posicoes:
+        if p["tipo"] in COBERTOS_FGC: bancos[simples(p["emissor"] or p["onde"])] += p["valor_brl"]
+    globais = [p for p in longo if p["classe"] == "acoes_globais"]
+    fica = min(globais, key=lambda p: (p["taxa_adm"] is None, p["taxa_adm"] or 0, -p["valor_brl"]))["ativo"] if globais else None
+    linhas = []
+    for nome in dict.fromkeys(p["ativo"] for p in longo):
+        ps = [p for p in longo if p["ativo"] == nome]; p, valor = ps[0], sum(x["valor_brl"] for x in ps)
+        classe = "acoes_globais" if p["classe"] in DE_FORA and p["classe"] not in meta else p["classe"]
+        custo = valor if p["tipo"] == "conta" else None if any(x["custo_brl"] is None for x in ps) else sum(x["custo_brl"] for x in ps)
+        ganho = None if custo is None else valor - custo
+        graves = [n for n, sim in (("heranca", eua and p in dos_eua([p])), ("fgc", bancos[simples(p["emissor"] or p["onde"])] > LIMITE_FGC and p["tipo"] in COBERTOS_FGC), ("armadilha", p["tipo"] in ARMADILHAS)) if sim]
+        medida = ((historico or {}).get(nome) or {}).get("periodos", {}); periodo = next((medida[k] for k in ("compra", "5", "3", "1") if k in medida), None)
+        ref = next((x for x in (periodo or {"refs": []})["refs"] if x["nome"] != "CDI" or classe == "selic"), None)  # o CDI so julga quem e de CDI
+        contra = None if not ref else ((1 + periodo["total"] / 100) / (1 + ref["total"] / 100)) ** (1 / max(1, periodo["anos"])) - 1
+        linhas.append({"ativo": nome, "classe": classe, "valor": valor, "ganho": ganho, "ganho_pct": pct_de(ganho, valor), "taxa_adm": p["taxa_adm"], "graves": graves,
+                       "repete": fica if fica and nome != fica and p["classe"] in DE_FORA else None, "preso": preso(p),
+                       "contra_ref": None if contra is None else 100 * contra, "sobra": sobra[classe]})
+    # Diferenca de ganho menor que 10 pontos, ou de taxa menor que 0,05, e empate.
+    chave = lambda l: (l["classe"], l["preso"], not l["graves"], not l["repete"], 99 if l["ganho_pct"] is None else max(0, l["ganho_pct"] // 10), -round((l["taxa_adm"] or 0) / .05), l["contra_ref"] if l["contra_ref"] is not None else 0)
+    linhas.sort(key=chave); n = collections.Counter()
+    for l in linhas:
+        l["ordem"] = None
+        if l["sobra"] > 1 and not l["preso"]: n[l["classe"]] += 1; l["ordem"] = n[l["classe"]]
+    return linhas
+
+
+def pct_de(parte, total):
+    return None if parte is None else 100 * parte / total if total else 0
+
+
 def resumo(posicoes, meta=None, cambio=None, cdi=None, ipca=None):
     meta, cambio = meta or {}, cambio or {}
     objetivo = lambda p: p["objetivo"] or "longo prazo"
@@ -275,9 +332,8 @@ def resumo(posicoes, meta=None, cambio=None, cdi=None, ipca=None):
             g["emissor_informado"] &= bool(p["emissor"])
     for chave, g in fgc.items(): g["no_vencimento"] = no_vencimento(papeis[chave], cdi, ipca)
     com_taxa = [p for p in posicoes if p["taxa_adm"] is not None]
-    selic = sum(p["valor_brl"] for p in posicoes if p["tipo"] == "tesouro_selic")
-    custodia = (max(0, selic - ISENTO_CUSTODIA_SELIC) + sum(p["valor_brl"] for p in posicoes if p["tipo"] in ("tesouro_ipca", "tesouro_pre"))) * CUSTODIA_TESOURO / 100
-    eua = [p for p in posicoes if p["domicilio"] in ("US", "EUA") or (not p["domicilio"] and p["moeda"] == "USD" and p["tipo"] in ("acao", "conta"))]
+    custo, custodia = custo_anual(posicoes)
+    eua = dos_eua(posicoes)
     eua_brl = sum(p["valor_brl"] for p in eua)
     acoes = sum(v for c, v in classes.items() if c in ACOES)
     ganhos = [{"ativo": p["ativo"], "tipo": p["tipo"], "valor": p["valor_brl"], "ganho": p["valor_brl"] - p["custo_brl"],
@@ -293,7 +349,7 @@ def resumo(posicoes, meta=None, cambio=None, cdi=None, ipca=None):
         "ativos_longo_prazo": len({p["ativo"] for p in longo}),
         "acoes_avulsas_pct": pct(sum(p["valor_brl"] for p in longo if p["tipo"] == "acao"), total_longo),
         "satelites_pct": pct(sum(classes.get(c, 0) for c in ("fii", "ouro", "cripto")), total_longo),
-        "custo_anual": custodia + sum(p["valor_brl"] * p["taxa_adm"] / 100 for p in com_taxa), "custodia_tesouro": custodia,
+        "custo_anual": custo, "custodia_tesouro": custodia,
         "mais_caros": sorted(({"ativo": p["ativo"], "taxa_adm": p["taxa_adm"], "por_ano": p["valor_brl"] * p["taxa_adm"] / 100} for p in com_taxa), key=lambda x: -x["por_ano"])[:5],
         "sem_taxa_informada": [p["ativo"] for p in posicoes if p["tipo"] in COM_TAXA and p["taxa_adm"] is None],
         "fgc": sorted(({**g, "acima_do_limite": max(0, g["valor"] - LIMITE_FGC)} for g in fgc.values()), key=lambda g: -g["valor"]),
@@ -350,6 +406,17 @@ def meta_financeira(gasto, outras_rendas, retirada, patrimonio, aporte, anos, re
     return {"necessario": necessario, "ponte": ponte, "anos": anos, "cenarios": cenarios}
 
 
+def projetar(total, retorno, anos, aporte=0, fluxos=(), recebe=(), custo_extra=0, parado=0, adiado=0, ipca=IPCA_SUPOSTO):
+    """Patrimonio em reais de hoje, mes a mes. O mesmo retorno para tudo: supor que uma classe rende mais seria previsao.
+    fluxos: (mes inicial, mes final ou None, reais por mes); recebe: (mes, reais). custo_extra: taxas por ano acima das do plano.
+    parado e adiado (imposto que ficou para depois) nao rendem, e a inflacao os encolhe."""
+    i, saldo = (1 + retorno / 100) ** (1 / 12) - 1, total
+    for mes in range(1, round(anos * 12) + 1):
+        saldo = saldo * (1 + i) + aporte + sum(v for de, ate, v in fluxos if de <= mes and (ate is None or mes <= ate)) + sum(v for m, v in recebe if m == mes)
+        if mes % 12 == 0: saldo -= custo_extra * (1 + retorno / 100) ** (mes // 12)
+    return saldo + (parado - adiado) / (1 + ipca / 100) ** anos
+
+
 # ---- Saida ----
 
 def regras_do_ir():
@@ -387,7 +454,7 @@ def reais(v):
 
 
 def pct(v, casas=1):
-    return "–" if v is None else f"{v:.{casas}f}%".replace(".", ",")
+    return "–" if v is None else f"{round(v, casas) + 0.0:.{casas}f}%".replace(".", ",")
 
 
 def tabela(titulo, cabecalho, linhas):
@@ -404,9 +471,16 @@ def mostra_resumo(r):
     tabela("Por objetivo", ("Objetivo", "Valor"), [(o, reais(v)) for o, v in r["por_objetivo"].items()])
     tabela("Classes (so longo prazo)", ("Classe", "Valor", "Peso"), [(c, reais(x["valor"]), pct(x["pct"])) for c, x in r["classes"].items()])
     if "meta" in r:
-        tabela("Distancia da meta", ("Classe", "Hoje", "Meta", "Distancia", "Fora da faixa"),
-               [(l["classe"], pct(l["atual"]), pct(l["meta"], 0), f"{l['distancia']:+.1f}".replace(".", ","), "sim" if l["fora_da_faixa"] else "") for l in r["meta"]])
+        falta = lambda l: l["valor"] - l["meta"] / 100 * r["longo_prazo"]
+        tabela("Diagnostico: a meta e o que a pessoa tem", ("Classe", "Meta", "Hoje", "Diferenca", "Em reais", "Fora da faixa"),
+               [(l["classe"], f"{pct(l['meta'], 0)}, {reais(l['meta'] / 100 * r['longo_prazo'])}", f"{pct(l['atual'])}, {reais(l['valor'])}", f"{l['distancia']:+.1f}".replace(".", ","),
+                 f"{'sobram' if falta(l) > 0 else 'faltam'} {reais(abs(falta(l)))}", "sim" if l["fora_da_faixa"] else "") for l in r["meta"]])
         print(f"\nTotal em acoes: {pct(r['acoes_pct'])} hoje, {pct(sum(l['meta'] for l in r['meta'] if l['classe'] in ACOES), 0)} na meta")
+    if r.get("ordem"):
+        nomes = {"heranca": "risco de heranca nos EUA", "fgc": "acima do FGC", "armadilha": "produto-armadilha"}
+        tabela("O que vender primeiro, em cada classe que sobra", ("Classe", "Ordem", "Ativo", "Valor", "Ganho embutido", "Taxa", "Contra a referencia, ao ano", "Motivo"),
+               [(l["classe"], l["ordem"] or "preso ate vencer", l["ativo"], reais(l["valor"]), pct(l["ganho_pct"], 0), pct(l["taxa_adm"], 2), "–" if l["contra_ref"] is None else f"{l['contra_ref']:+.1f}".replace(".", ","),
+                 "; ".join([nomes[g] for g in l["graves"]] + ([f"repete {l['repete']}"] if l["repete"] else []))) for l in r["ordem"] if l["sobra"] > 1])
     tabela(f"Maiores posicoes ({r['ativos_longo_prazo']} ativos no longo prazo)", ("Ativo", "Valor", "Peso"), [(m["ativo"], reais(m["valor"]), pct(m["pct"])) for m in r["maiores"]])
     print(f"\nAcoes avulsas: {pct(r['acoes_avulsas_pct'])} | FII, ouro e cripto: {pct(r['satelites_pct'])} do longo prazo")
     tabela(f"Custo: {reais(r['custo_anual'])} por ano", ("Mais caros", "Taxa", "Por ano"), [(m["ativo"], pct(m["taxa_adm"], 2), reais(m["por_ano"])) for m in r["mais_caros"]] + ([("Custodia do Tesouro (secundaria)", pct(CUSTODIA_TESOURO, 2), reais(r["custodia_tesouro"]))] if r["custodia_tesouro"] else []))
@@ -440,7 +514,7 @@ def principal(argv=None):
         c.add_argument("--cambio", help="USD=5.40,EUR=6.10"); c.add_argument("--meta", help="acoes_globais=50,ipca=50", required=nome == "aporte")
         c.add_argument("--milhar", choices=".,", help="separador de milhar, se o arquivo for ambiguo")
         if nome == "aporte": c.add_argument("--valor", type=float, required=True, help="aporte mensal"); c.add_argument("--meses", type=int, default=1, help="mostra a divisao dos proximos N aportes")
-        else: c.add_argument("--gasto", type=float, help="gasto por mes, para contar os meses de reserva"); c.add_argument("--cdi", type=float, help="% ao ano, para o FGC no vencimento"); c.add_argument("--ipca", type=float, help="% ao ano, hipotese")
+        else: c.add_argument("--historico", help="arquivo de historico.py, para desempatar a ordem de venda"); c.add_argument("--gasto", type=float, help="gasto por mes, para contar os meses de reserva"); c.add_argument("--cdi", type=float, help="% ao ano, para o FGC no vencimento"); c.add_argument("--ipca", type=float, help="% ao ano, hipotese")
     c = s.add_parser("queda"); c.add_argument("--patrimonio", type=float, required=True, help="so o de longo prazo"); c.add_argument("--acoes", required=True, help="porcentagens: 40,55,60")
     c = s.add_parser("troca")
     for n in ("valor", "custo", "aliquota", "taxa-atual", "taxa-nova"): c.add_argument(f"--{n}", type=float, required=True)
@@ -460,6 +534,8 @@ def principal(argv=None):
         cambio, alvo = cambios(o.cambio), ler_meta(o.meta)
         r = resumo(em_reais(posicoes, cambio), alvo, cambio, getattr(o, "cdi", None), getattr(o, "ipca", None))
         if alvo and r["falta_classificar"]: raise Erro(f"preencha a classe antes de comparar com a meta: {', '.join(r['falta_classificar'])}")
+        if o.comando == "resumo" and alvo:
+            r["ordem"] = ordem_de_venda(posicoes, alvo, cambio, json.loads(Path(o.historico).read_text(encoding="utf-8"))["ativos"] if o.historico else None)
         if o.comando == "aporte":
             classes = {c: x["valor"] for c, x in r["classes"].items()}
             r = {"divisoes": calendario(classes, alvo, o.valor, max(1, o.meses)), "meses_ate_a_faixa": meses_ate_a_faixa(classes, alvo, o.valor)}

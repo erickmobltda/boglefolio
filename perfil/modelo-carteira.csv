@@ -25,5 +25,6 @@
 #   objetivo     reserva, aposentadoria, "casa 2029"... -> vazio conta como longo prazo
 #   classe       acoes_globais, acoes_eua, acoes_exterior, acoes_brasil, ipca, selic, pre, multimercado, fii, ouro, cripto, outro
 #   domicilio    pais do fundo: BR, IE (Irlanda), US     -> heranca e retencao nos EUA
+#   codigo       codigo de bolsa (VWRA.L) ou CNPJ do FUNDO  -> rentabilidade historica. Codigo da B3 e dos EUA no nome ja basta
 #   Nao sabe a classe ou o domicilio? Deixe vazio: a analise descobre e confirma com voce.
-ativo;tipo;valor;onde;moeda;custo;data_compra;taxa_adm;indexador;taxa;vencimento;emissor;liquidez;objetivo;classe;domicilio;cambio_compra
+ativo;tipo;valor;onde;moeda;custo;data_compra;taxa_adm;indexador;taxa;vencimento;emissor;liquidez;objetivo;classe;domicilio;cambio_compra;codigo

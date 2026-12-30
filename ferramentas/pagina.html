@@ -41,9 +41,9 @@ nav div{display:flex;gap:6px 22px;overflow-x:auto;padding:0 max(5vw,18px,calc(50
 .conta{margin:0;font-size:16px}.conta dt{font-weight:600}.conta dd{margin:0 0 10px}
 .escolha{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px;border:0;padding:0;margin-inline:0}
 .escolha legend{float:left;font-weight:600;margin-right:6px}
-.escolha label{position:relative}.escolha input[type=radio]{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
-.escolha label span,button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--tinta);border-radius:99px;font-family:inherit;font-size:15px;font-weight:600;line-height:1;background:var(--fundo);color:var(--tinta)}
-.escolha input:checked+span{background:var(--tinta);color:var(--fundo)}.escolha input:focus-visible+span{outline:3px solid var(--rota);outline-offset:2px}
+.escolha .op{position:relative}.escolha input[type=radio]{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.escolha .op span,button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--tinta);border-radius:99px;font-family:inherit;font-size:15px;font-weight:600;line-height:1;background:var(--fundo);color:var(--tinta)}
+.escolha .op input:checked+span{background:var(--tinta);color:var(--fundo)}.escolha input:focus-visible+span{outline:3px solid var(--rota);outline-offset:2px}
 button{cursor:pointer}button.forte{background:var(--rota);border-color:var(--rota);color:var(--sobre)}
 input[type=text],select,textarea{font-family:inherit;font-size:16px;line-height:1.4;color:var(--tinta);background:var(--fundo);border:1.5px solid var(--tinta2);border-radius:8px;padding:9px 12px;min-height:44px;width:100%}
 .escolha .nota{flex:1 1 260px}
@@ -61,6 +61,20 @@ input[type=range]{width:100%;height:32px;accent-color:var(--rota);margin:4px 0 0
 .dica{position:absolute;pointer-events:none;background:var(--tinta);color:var(--fundo);border-radius:8px;padding:8px 12px;font-size:14px;line-height:1.45;white-space:nowrap;display:none}
 .balao{position:fixed;z-index:9;pointer-events:none;display:none;background:var(--fundo);color:var(--tinta);border:1px solid var(--tinta2);border-radius:10px;padding:10px 14px;font-size:14px;line-height:1.6;box-shadow:0 6px 20px #0004}.balao td{padding:0 0 0 14px;border:0;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.balao td:first-child{padding:0;text-align:left}.balao table{width:auto;font-size:14px}.balao .aqui{font-weight:700}
 [data-partes]{cursor:help}
+/* por que: o balao que se abre no ponto de interrogacao */
+.ajuda{min-height:0;width:24px;height:24px;padding:0;justify-content:center;font-size:14px;border-width:1.5px;margin-left:8px;vertical-align:1px;position:relative}.ajuda::after{content:"";position:absolute;inset:-10px}
+[popover]{position:fixed;inset:auto;margin:0;width:min(360px,calc(100vw - 24px));background:var(--fundo);color:var(--tinta);border:1px solid var(--tinta2);border-radius:12px;padding:16px 18px;font-size:15px;line-height:1.5;box-shadow:0 8px 26px #0004;text-align:left;white-space:normal;font-weight:400}[popover] p:last-child{margin:0}
+/* ativo por ativo */
+.grupo td{padding-top:30px;border-bottom:2px solid var(--tinta);font-size:17px}.grupo b{margin-right:6px}td small{line-height:1.45;display:inline-block}
+#tabela summary{cursor:pointer;font-size:14px;color:var(--tinta2);padding:4px 0}
+.rende{display:block;color:var(--tinta2);font-size:14px;flex-basis:100%}
+/* simulador */
+.chaves{list-style:none;margin:0;padding:0}.chaves li{border-bottom:1px solid var(--linha);margin:0}.chaves label{display:flex;gap:12px;align-items:flex-start;padding:11px 0;cursor:pointer}.chaves small{display:block;color:var(--tinta2)}
+input[type=checkbox]{appearance:none;flex:none;width:46px;height:26px;border-radius:99px;border:2px solid var(--tinta2);background:var(--fundo);position:relative;margin:0;cursor:pointer;transition:background .15s}
+input[type=checkbox]::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--tinta2);transition:transform .15s}
+input[type=checkbox]:checked{background:var(--rota);border-color:var(--rota)}input[type=checkbox]:checked::after{transform:translateX(20px);background:var(--sobre)}input[type=checkbox]:disabled,input[type=checkbox]:disabled~span{opacity:.5;cursor:not-allowed}
+.simular{display:flex;gap:10px;align-items:center;font-size:15px;cursor:pointer;min-height:44px}
+#placar td,#placar th{padding-block:9px}#placar .mudou{font-weight:700}
 /* rebalancear */
 .duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:34px 56px}.painel{background:var(--agua);border-radius:14px;padding:24px}
 .campo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.2fr);gap:6px 14px;align-items:center;margin-bottom:12px;font-size:15px}
@@ -69,10 +83,10 @@ input[type=range]{width:100%;height:32px;accent-color:var(--rota);margin:4px 0 0
 textarea{min-height:190px;resize:vertical;font-size:15px}
 pre{white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.7;margin:0;background:var(--agua);border-radius:14px;padding:24px}
 @media(max-width:820px){.mud,.duas{grid-template-columns:minmax(0,1fr);gap:20px}.numeros{grid-template-columns:repeat(2,minmax(0,1fr))}.controles{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:620px){body{font-size:16px}.troca{grid-template-columns:minmax(0,1fr)}.seta{transform:rotate(90deg);justify-self:start}.campo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.campo .regua{grid-column:1/-1}.painel,pre{padding:18px}
+@media(max-width:620px){body{font-size:16px}.cel .grupo td{display:block}.cel .grupo td::before{content:none}.troca{grid-template-columns:minmax(0,1fr)}.seta{transform:rotate(90deg);justify-self:start}.campo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.campo .regua{grid-column:1/-1}.painel,pre{padding:18px}
  .cel thead{display:none}.cel tr{display:block;padding:12px 0;border-bottom:1px solid var(--linha)}.cel td{display:grid;grid-template-columns:7.5em minmax(0,1fr);border:0;padding:3px 0;text-align:left;white-space:normal}.cel td::before{content:attr(data-l);color:var(--tinta2)}.cel td:empty{display:none}.marco.m{display:none}.mapa{height:270px}.mapa .aqui{left:16px!important;right:auto!important;top:14px!important;text-align:left!important}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{nav,.controles,.escolha,button{display:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::after{transition:none!important}}
+@media print{nav,.controles,.escolha,button,.chaves{display:none!important}}
 </style>
 </head>
 <body>
@@ -85,16 +99,26 @@ pre{white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.7;marg
   <dl class="numeros" id="numeros"></dl>
 </header>
 <nav aria-label="Partes da página"><div>
-  <a href="#mudar">O que mudar</a><a href="#ativos">Ativo por ativo</a><a href="#tempo">Linha do tempo</a><a href="#rebalancear">Rebalancear</a><a href="#principios">Os princípios</a><a href="#plano">Seu plano</a><a href="#decidir">Decidir</a>
+  <a href="#diagnostico">Diagnóstico</a><a href="#ativos">O que vender</a><a href="#mudar">O que mudar</a><a href="#tempo">Simulador</a><a href="#rebalancear">Rebalancear</a><a href="#principios">Os princípios</a><a href="#plano">Seu plano</a><a href="#decidir">Decidir</a>
 </div></nav>
 <main>
-<section class="faixa" id="mudar"><h2>O que mudar, e por quê</h2><p class="sub">Em ordem de importância. Leia com calma e marque o que decidir em cada uma. Nada é executado: as ordens são suas.</p><div id="mudancas"></div></section>
-<section class="faixa mar" id="ativos"><h2>A carteira, antes e depois</h2><p class="sub">Só o dinheiro de longo prazo. Reserva, FGTS e dinheiro com data ficam fora destas barras.</p><div class="pilha3" id="barras"></div><div class="legenda" id="legenda"></div>
-  <div class="rola"><table class="cel" id="tabela"><thead><tr><th>Ativo</th><th class="n">Hoje</th><th class="n">Depois</th><th>O que fazer</th><th>Por quê</th></tr></thead><tbody></tbody></table></div>
+<section class="faixa" id="diagnostico"><h2>Onde você está e onde precisa chegar</h2>
+  <p class="achado" id="rumo"></p>
+  <p class="sub">Só o dinheiro de longo prazo. A filosofia dá os princípios; a porcentagem sai do método desta base, com a sua idade, prazo, renda e reação a quedas. Toque no <b>?</b> para ver o porquê.</p>
+  <div class="pilha3" id="barras"></div><div class="legenda" id="legenda"></div>
+  <div class="rola"><table class="cel" id="distancia"><thead><tr><th>Parte</th><th class="n">Alvo para você</th><th class="n">Você tem hoje</th><th class="n">Diferença</th><th class="n">Com o que marcou</th></tr></thead><tbody></tbody></table></div>
+  <p id="caminho" style="margin-top:20px"></p>
   <h3 id="porque-titulo" style="margin-top:40px"></h3><p id="porque-meta"></p><div class="rola"><table id="queda"></table></div></section>
-<section class="faixa" id="tempo"><h2>De hoje até o objetivo</h2><p class="sub">Tudo em reais de hoje. Os retornos são hipóteses acima da inflação, não previsões. Mexa nos controles para ver o que mais pesa.</p>
+<section class="faixa mar" id="ativos"><h2>O que vender, e em que ordem</h2>
+  <p>Em cada parte que sobra, a venda começa pelo número 1. A ordem é: risco grave, fundo que repete outro, menos ganho por real vendido (paga menos imposto), taxa maior. <b>Só no empate</b> sai primeiro quem rendeu menos que a referência.</p>
+  <p class="sub" id="sobre-historico"></p>
+  <div class="rola"><table class="cel" id="tabela"><thead><tr><th>Ativo</th><th class="n">Hoje</th><th class="n">Ganho embutido</th><th>Rendeu</th><th>O que fazer</th><th class="n">Depois</th><th>Por quê</th></tr></thead><tbody></tbody></table></div></section>
+<section class="faixa" id="mudar"><h2>O que mudar, e por quê</h2><p class="sub">Em ordem de importância. Leia com calma e marque o que decidir em cada uma. Nada é executado: as ordens são suas.</p><div id="mudancas"></div></section>
+<section class="faixa mar" id="tempo"><h2>Simulador: de hoje até o objetivo</h2><p class="sub">Ligue e desligue cada mudança e veja o que acontece. Tudo em reais de hoje. Os retornos são hipóteses acima da inflação, não previsões.</p>
+  <div class="duas" id="simular"><div><h3>As mudanças</h3><ul class="chaves" id="chaves"></ul><p class="p" id="trava" role="status" style="margin-top:10px"></p></div>
+    <div><h3>O que muda para você</h3><div class="rola"><table id="placar"><thead><tr><th></th><th class="n">Sem mudar nada</th><th class="n">Com o que marcou</th></tr></thead><tbody></tbody></table></div><p class="p sub" id="nota-placar" style="margin-top:12px"></p></div></div>
   <div class="controles">
-    <div><label for="aporte">Aporte por mês <output id="aporte-v"></output></label><input type="range" id="aporte"></div>
+    <div><label for="aporte">Aporte por mês, hoje <output id="aporte-v"></output></label><input type="range" id="aporte"></div>
     <div><label for="gasto">Gasto por mês depois de parar <output id="gasto-v"></output></label><input type="range" id="gasto"></div>
     <div><label for="parar">Idade de parar <output id="parar-v"></output></label><input type="range" id="parar"></div>
     <div><span class="rot" id="ret-r">Retorno por ano, acima da inflação</span><div class="seg" id="retorno" role="group" aria-labelledby="ret-r"></div></div>
@@ -108,18 +132,18 @@ pre{white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.7;marg
   <div class="rola"><table class="cel" id="anos"><thead><tr><th>Quando</th><th class="n">Patrimônio</th><th class="n">Da meta</th><th>Ações e o resto</th><th>Aportes do ano</th><th>O que fazer</th></tr></thead><tbody></tbody></table></div>
   <p style="margin-top:16px"><button id="todos"></button></p>
   <p class="p sub" id="notas"></p></section>
-<section class="faixa mar" id="rebalancear"><h2>O que rebalancear, e como</h2><div class="duas"><div>
+<section class="faixa" id="rebalancear"><h2>O que rebalancear, e como</h2><div class="duas"><div>
     <p><b>Quando:</b> uma vez por ano, ou quando uma parte se afastar <span id="pontos"></span> pontos da meta. Fora disso, não mexa.</p>
     <p><b>Como,</b> do mais barato ao mais caro. Pare no primeiro que resolver:</p>
     <ol><li>Mandar os aportes novos para o que está abaixo da meta.</li><li>Reinvestir ali os juros e o que vencer.</li><li>Trocar de fundo dentro da previdência: não paga imposto.</li><li>Vender o que está com prejuízo.</li><li>Vender ações avulsas dentro da isenção do mês.</li><li>Vender o resto e pagar o imposto.</li></ol>
     <p style="margin-top:1em"><b>Por que funciona:</b> rebalancear mantém o risco que você escolheu. Também faz comprar o que caiu e segurar o que subiu, sem precisar adivinhar o mercado.</p></div>
-  <div class="painel" style="background:var(--fundo)"><h3>Calculadora</h3><p class="p sub">Digite quanto tem hoje em cada parte do dinheiro de longo prazo. Começa com a carteira depois das mudanças. A faixa clara é onde não precisa mexer; o traço é a meta para a sua idade.</p><div id="campos"></div><div class="veredito" id="resposta" aria-live="polite"></div></div></div></section>
-<section class="faixa" id="principios"><h2>Os dez princípios Bogleheads e a sua carteira</h2><div class="rola"><table class="cel" id="dez"><thead><tr><th>Princípio</th><th>O que você já faz</th><th>O que falta</th></tr></thead><tbody></tbody></table></div>
+  <div class="painel"><h3>Calculadora</h3><p class="p sub">Digite quanto tem hoje em cada parte do dinheiro de longo prazo. Começa com a carteira depois do que você marcou. A faixa clara é onde não precisa mexer; o traço é a meta para a sua idade.</p><div id="campos"></div><div class="veredito" id="resposta" aria-live="polite"></div></div></div></section>
+<section class="faixa mar" id="principios"><h2>Os dez princípios Bogleheads e a sua carteira</h2><div class="rola"><table class="cel" id="dez"><thead><tr><th>Princípio</th><th>O que você já faz</th><th>O que falta</th></tr></thead><tbody></tbody></table></div>
   <div class="duas" style="margin-top:40px"><div id="depois"></div><div id="nao-sei"></div></div></section>
-<section class="faixa mar" id="plano"><h2>Seu plano, em uma página</h2><p class="sub">Guarde e releia quando o mercado assustar.</p><pre id="ips" style="background:var(--fundo)"></pre></section>
-<section class="faixa" id="decidir"><h2>Suas decisões</h2><p>Quando terminar, copie este texto e cole na conversa com o Claude. Ele grava no seu perfil só o que você adotar.</p><div class="duas"><div class="rola"><table id="lista"><tbody></tbody></table></div><div><textarea id="texto" readonly aria-label="Texto com as suas decisões"></textarea><p style="margin-top:12px"><button class="forte" id="copiar">Copiar minhas decisões</button> <span id="copiado" role="status"></span></p></div></div></section>
+<section class="faixa" id="plano"><h2>Seu plano, em uma página</h2><p class="sub">Guarde e releia quando o mercado assustar.</p><pre id="ips"></pre></section>
+<section class="faixa mar" id="decidir"><h2>Suas decisões</h2><p>Quando terminar, copie este texto e cole na conversa com o Claude. Ele grava no seu perfil só o que você adotar.</p><div class="duas"><div class="rola"><table id="lista"><tbody></tbody></table></div><div><textarea id="texto" readonly aria-label="Texto com as suas decisões"></textarea><p style="margin-top:12px"><button class="forte" id="copiar">Copiar minhas decisões</button> <span id="copiado" role="status"></span></p></div></div></section>
 </main>
-<footer class="faixa mar p"><p id="rodape"></p><p>Esta página está só neste computador e não usa a internet. Os links para a wiki Bogleheads abrem o site deles.</p></footer>
+<footer class="faixa p"><p id="rodape"></p><p>Esta página está só neste computador e não usa a internet. Os links, da wiki e das fontes de rentabilidade, abrem o site deles.</p></footer>
 
 <script type="application/json" id="dados">__DADOS__</script>
 <script id="contas">
@@ -184,17 +208,29 @@ const Contas = {
     for (const c in entra) entra[c] *= falta ? valor / falta : 0;
     return { valor, sai, entra };
   },
-  /* Ano a ano. O mesmo retorno para tudo; a queda atinge as ações no ano dado, sem recuperação. */
-  linha({ classes, metaEm, retorno, aporte, anos, queda = 0, quedaPct = 50, acoes = [], presos = [] }) {
-    const r = retorno / 100, i = (1 + r) ** (1 / 12) - 1, doAno = aporte * (i ? ((1 + i) ** 12 - 1) / i : 12);
+  /* Ano a ano. O mesmo retorno para tudo; a queda atinge as ações no ano dado, sem recuperação.
+     fluxos: [mês inicial, mês final ou null, reais por mês]; recebe: [mês, reais]; extra: taxas por ano acima das do plano.
+     parado (na conta) e adiado (imposto que ficou para depois) não rendem, e a inflação os encolhe. */
+  linha({ classes, metaEm, retorno, aporte, anos, queda = 0, quedaPct = 50, acoes = [], presos = [], fluxos = [], recebe = [], extra = 0, parado = 0, adiado = 0, ipca = 0 }) {
+    const r = retorno / 100, i = (1 + r) ** (1 / 12) - 1, fora = k => (parado - adiado) / (1 + ipca / 100) ** k;
+    const doAno = k => {
+      let s = 0;
+      for (let m = 12 * k - 11; m <= 12 * k; m++) {
+        let v = aporte;
+        for (const [de, ate, x] of fluxos) if (de <= m && (ate === null || m <= ate)) v += x;
+        for (const [q, x] of recebe) if (q === m) v += x;
+        s += v * (1 + i) ** (12 * k - m);
+      }
+      return s - extra * (1 + r) ** k;
+    };
     let atual = { ...classes };
-    const lista = [{ k: 0, total: this.soma(atual), classes: atual, meta: metaEm(0), aportes: {}, mover: null }];
+    const lista = [{ k: 0, total: this.soma(atual) + fora(0), classes: atual, meta: metaEm(0), aportes: {}, mover: null }];
     for (let k = 1; k <= anos; k++) {
       atual = Object.fromEntries(Object.entries(atual).map(([c, v]) => [c, v * (1 + r) * (k === queda && acoes.includes(c) ? 1 - quedaPct / 100 : 1)]));
-      const meta = metaEm(k), por = valor => { const d = valor > 0 ? this.dividir(valor, atual, meta) : {}; for (const [c, v] of Object.entries(d)) atual[c] = (atual[c] || 0) + v; return d; };
+      const meta = metaEm(k), por = valor => { if (valor < 0) { const t = this.soma(atual) || 1; for (const c in atual) atual[c] *= 1 + valor / t; } const d = valor > 0 ? this.dividir(valor, atual, meta) : {}; for (const [c, v] of Object.entries(d)) atual[c] = (atual[c] || 0) + v; return d; };
       let venceu = 0;
       for (const p of presos) if (p.ano === k) { const v = Math.min(atual[p.classe] || 0, p.valor * (1 + r) ** k); atual[p.classe] -= v; venceu += v; }
-      const reinveste = por(venceu), aportes = por(doAno);
+      const reinveste = por(venceu), aportes = por(doAno(k));
       let mover = null;
       if (this.distancias(atual, meta).some(l => l.fora)) {
         const preso = {}; for (const p of presos) if (p.ano > k) preso[p.classe] = (preso[p.classe] || 0) + p.valor * (1 + r) ** k;
@@ -203,7 +239,7 @@ const Contas = {
         for (const c in mover.entra) atual[c] = (atual[c] || 0) + mover.entra[c];
         if (mover.valor < 1) mover = null;
       }
-      lista.push({ k, total: this.soma(atual), classes: { ...atual }, meta, aportes, reinveste, mover });
+      lista.push({ k, total: this.soma(atual) + fora(k), classes: { ...atual }, meta, aportes, reinveste, mover });
     }
     return lista;
   }
@@ -219,20 +255,26 @@ const esc = t => String(t ?? '').replace(/[&<>"']/g, x => ({ '&': '&amp;', '<': 
 const txt = t => esc(t).replace(/R\$ (?=\d)/g, 'R$\u00a0').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>');
 const inteiro = v => Math.round(v).toLocaleString('pt-BR'), reais = v => (v < -.5 ? '-' : '') + 'R$ ' + inteiro(Math.abs(v));
 const curto = v => { const a = Math.abs(v); return a >= 999500 ? (v < 0 ? '-' : '') + 'R$ ' + (a / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: a >= 1e7 ? 1 : 2 }) + ' mi' : a >= 9999.5 ? (v < 0 ? '-' : '') + 'R$ ' + inteiro(a / 1000) + ' mil' : reais(v); };
-const pct = (v, n = 0) => v.toLocaleString('pt-BR', { maximumFractionDigits: n }) + '%';
+const pct = (v, n = 0) => (+v.toFixed(n) + 0).toLocaleString('pt-BR', { maximumFractionDigits: n }) + '%';
 const dia = t => { const [a, m, d] = t.split('-').map(Number); return d ? new Date(a, m - 1, d).toLocaleDateString('pt-BR') : m ? `${String(m).padStart(2, '0')}/${a}` : `${a}`; };
 const lista = v => v.length > 1 ? v.slice(0, -1).join(', ') + ' e ' + v.at(-1) : v.join('');
 const [ANO, MES, DIA] = D.data.split('-').map(Number), MESES = 'jan fev mar abr mai jun jul ago set out nov dez'.split(' ');
+const NADA = K.hoje, N = D.mudancas.length, TODAS = 2 ** N - 1, PLANO = K.estados[TODAS];
+let marcadas = TODAS, E = PLANO;  // cada mudança é um bit; E é a carteira com as que estão ligadas
+const chave = `carteira ${D.data} ${K.versao}`, lembrar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { } }, lembrado = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { } };
+const linhaTabela = (id, linhas) => { const t = $(id), nomes = [...t.tHead.rows[0].cells].map(c => c.textContent); t.tBodies[0].innerHTML = linhas.map(l => typeof l === 'string' ? l : `<tr>${l.map((x, i) => `<td data-l="${nomes[i]}"${t.tHead.rows[0].cells[i].className ? ' class="n"' : ''}>${x}</td>`).join('')}</tr>`).join(''); };
+const linkArtigo = caminho => { const a = K.artigos[caminho]; return a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noreferrer noopener">${esc(a.titulo)}</a>, wiki Bogleheads` : `${esc(a.titulo)} <small class="sub">(${esc(caminho)})</small>`; };
 const naAcoes = o => Object.entries(o).reduce((s, [c, v]) => s + (K.acoes.includes(c) ? v : 0), 0);
 
 /* ---- Topo ---- */
 const base = { gasto: P.gasto_depois, outras: P.outras_rendas || 0, retirada: P.retirada, parar: P.idade_parar, idadeOutras: P.idade_outras_rendas || 0 };
-const antes = Contas.soma(K.antes), depois = Contas.soma(K.depois), alvo = Contas.necessario(base), caminho = alvo ? Math.min(1, depois / alvo) : 1;
+const antes = Contas.soma(NADA.classes), alvo = Contas.necessario(base);
 const DE = P.nome ? ` de ${P.nome}` : ''; document.title = `Carteira${DE}, ${dia(D.data)}`;
 $('dia').textContent = `Análise da carteira${DE}, ${new Date(ANO, MES - 1, DIA).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}`;
 $('veredito').textContent = D.veredito; $('resumo').innerHTML = txt(D.resumo);
 $('prazos').innerHTML = D.mudancas.map((m, i) => m.prazo ? `<div class="prazo"><b>Até ${dia(m.prazo)}</b><a href="#m${i + 1}">${esc(m.titulo)}</a></div>` : '').join('');
-{
+function topo() {
+  const depois = Contas.soma(E.classes), caminho = alvo ? Math.min(1, depois / alvo) : 1, como = marcadas === TODAS ? 'já com as mudanças' : 'com o que você marcou';
   const X = p => 9 + 69 * p, Y = p => 62 - 16 * Math.sin(p * Math.PI * 1.7), onda = (a, b) => { let d = ''; for (let p = a; p <= b + 1e-9; p += .01) d += `${d ? 'L' : 'M'}${X(p) * 10} ${Y(p) * 3}`; return d; };
   const lado = caminho > .72 ? 'right:' + (100 - X(caminho) + 4) + '%;text-align:right' : 'left:' + (X(caminho) + 4) + '%';
   $('mapa').innerHTML = `<svg class="mar0" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
@@ -244,30 +286,54 @@ $('prazos').innerHTML = D.mudancas.map((m, i) => m.prazo ? `<div class="prazo"><
     <path fill="none" stroke="var(--rota)" stroke-width="2.5" stroke-dasharray="9 7" vector-effect="non-scaling-stroke" d="${onda(caminho, 1)}"/><path fill="none" stroke="var(--rota)" stroke-width="4" vector-effect="non-scaling-stroke" d="${onda(0, caminho)}"/></svg>`
     + [.25, .5, .75].map(p => `<div class="marco${Math.abs(p - caminho) < .14 ? ' m' : ''}" style="left:${X(p)}%;top:${Y(p)}%;${Math.abs(p - caminho) < .06 ? 'display:none' : ''}">${pct(100 * p)}</div>`).join('')
     + `<div class="barco" style="left:${X(caminho)}%;top:${Y(caminho)}%"><svg viewBox="0 0 60 56" aria-hidden="true"><path fill="var(--tinta)" d="M4 40H56L48 53H13Z"/><path fill="var(--fundo)" stroke="var(--tinta)" stroke-width="1.6" stroke-linejoin="round" d="M31 4C44 12 48 24 47 36H31ZM28 9C18 17 13 27 11 36H28Z"/><path stroke="var(--tinta)" stroke-width="2.4" d="M29.5 2V41"/></svg></div>
-    <div class="aqui" style="${lado};top:${Math.max(4, Y(caminho) - 34)}%"><b>Você está aqui, aos ${P.idade}</b><br>${curto(depois)}, já com as mudanças</div>
+    <div class="aqui" style="${lado};top:${Math.max(4, Y(caminho) - 34)}%"><b>Você está aqui, aos ${P.idade}</b><br>${curto(depois)}, ${como}</div>
     <div style="right:2.5%;top:9%;text-align:right;white-space:nowrap"><b>Aos ${P.idade_parar}</b><br>${curto(alvo)}</div>`;
+  const central = simular(E, PLANOS).at(-1).total;
+  $('numeros').innerHTML = [
+    ['Para a aposentadoria', curto(antes), Math.abs(depois - antes) < 1 ? 'não muda com o plano' : `${curto(depois)} ${marcadas === TODAS ? 'depois das mudanças' : 'com o que você marcou'}`],
+    ['Do caminho já andado', pct(100 * caminho), `a meta é ${curto(alvo)}, em reais de hoje`],
+    ['Em ações', pct(100 * naAcoes(NADA.classes) / (antes || 1)), `vai a ${pct(100 * naAcoes(E.classes) / (depois || 1))}; a meta de hoje é ${pct(K.acoes_meta)}`],
+    [`Aos ${P.idade_parar}, no cenário central`, pct(alvo ? 100 * central / alvo : 100), `da meta, rendendo ${pct(RET[1])} ao ano acima da inflação (hipótese)`]
+  ].map(([a, b, c]) => `<div><dt>${a}</dt><dd>${b}<span>${c}</span></dd></div>`).join('');
 }
-const central = K.projecao.cenarios[1];
-$('numeros').innerHTML = [
-  ['Para a aposentadoria', curto(antes), depois < antes - 1 ? `${curto(depois)} depois das mudanças` : depois > antes + 1 ? `${curto(depois)} com o que entra nas mudanças` : 'não muda com o plano'],
-  ['Do caminho já andado', pct(100 * caminho), `a meta é ${curto(alvo)}, em reais de hoje`],
-  ['Em ações', pct(100 * naAcoes(K.antes) / (antes || 1)), `vai a ${pct(100 * naAcoes(K.depois) / (depois || 1))}; a meta de hoje é ${pct(K.acoes_meta)}`],
-  [`Aos ${P.idade_parar}, no cenário central`, pct(central.cobre_pct ?? 100), `da meta, rendendo ${pct(central.retorno_real)} ao ano acima da inflação (hipótese)`]
-].map(([a, b, c]) => `<div><dt>${a}</dt><dd>${b}<span>${c}</span></dd></div>`).join('');
+
+/* ---- Simulação ---- */
+const RET = K.projecao.cenarios.map(c => c.retorno_real), PLANOS = { aporte: P.aporte, gasto: P.gasto_depois, parar: P.idade_parar, retorno: RET[1], queda: 0 }; let S = { ...PLANOS }, tudo = false;
+/* Parar antes ou depois desloca a descida das ações junto */
+const metaNoAno = (k, s) => Contas.metaNaIdade(D.meta, K.acoes, D.descida, P.idade + k + (D.descida.length > 1 ? P.idade_parar - s.parar : 0));
+const simular = (e, s, retorno = s.retorno, anos = s.parar - P.idade) => Contas.linha({ classes: e.classes, metaEm: k => metaNoAno(k, s), retorno, aporte: s.aporte, anos, queda: s.queda, quedaPct: K.queda_acoes, acoes: K.acoes, presos: e.presos,
+  fluxos: e.fluxos, recebe: e.recebe, extra: (e.taxa - PLANO.taxa) / 100 * Contas.soma(e.classes), parado: e.parado, adiado: e.adiado, ipca: K.ipca });
+
+/* ---- Rentabilidade: todo número é um link para a fonte ---- */
+const br = d => d.split('-').reverse().join('/'), mesAno = d => `${MESES[+d.slice(5, 7) - 1]}/${d.slice(0, 4)}`, dinheiro = (v, m) => `${m === 'BRL' ? 'R$' : 'US$'} ${v.toLocaleString('pt-BR', { maximumFractionDigits: 2 })}`;
+const comFonte = x => `<a href="${esc(x.url)}" target="_blank" rel="noreferrer noopener" title="${esc(`${x.fonte}, de ${br(x.de)} a ${br(x.ate)}` + (x.nome === 'CDI' ? '' : `. Preço com dividendos: de ${dinheiro(x.precos[0], x.moeda)} a ${dinheiro(x.precos[1], x.moeda)}` + (x.dolar ? `. Dólar: de ${dinheiro(x.dolar[0], 'BRL')} a ${dinheiro(x.dolar[1], 'BRL')}` : '')))}">${pct(x.total)}</a>`;
+const fontes = x => [...new Set([x, ...x.refs].map(r => r.fonte + (r.oficial ? '' : ', não oficial')))].join('; ');
+const rendeu = nome => {
+  const h = K.historico[nome], contrato = K.contratos[nome]; if (!h) return contrato ? `<span>Contratado: ${contrato}</span>` : '';
+  const x = h.periodos.compra || h.periodos[5] || h.periodos[3] || h.periodos[1]; if (!x) return h.aviso ? `<span>${contrato ? `Contratado: ${contrato}<br>` : ''}<small class="sub">${esc(h.aviso)}.</small></span>` : '';
+  const refs = x => x.refs.map(r => `${esc(r.nome)} ${comFonte(r)}`).join(', '), outros = [5, 3, 1].filter(n => h.periodos[n] && h.periodos[n] !== x);
+  return `<span><b>${comFonte(x)}</b> desde ${mesAno(x.de)}<br><small class="sub">${x.refs.length ? `No mesmo período: ${refs(x)}<br>` : ''}Fonte: ${esc(fontes(x))}${h.leva_ate_vencer ? '. Até o vencimento vale a taxa contratada' : ''}</small>${outros.length ? `<details><summary>Outros períodos</summary><small class="sub">${outros.map(n => `${n} ${n > 1 ? 'anos' : 'ano'}: <b>${comFonte(h.periodos[n])}</b>${h.periodos[n].refs.length ? ` (${refs(h.periodos[n])})` : ''}`).join('<br>')}</small></details>` : ''}</span>`;
+};
 
 /* ---- Mudancas ---- */
-const itens = (v, sinal) => v.map(x => `<li><span>${esc(x.ativo)}${sinal && PAPEIS[x.objetivo] ? ` <small class="sub">(${PAPEIS[x.objetivo]})</small>` : ''}</span><b>${reais(x.valor)}</b></li>`).join('');
+/* O período mais longo que a maioria dos ativos vendidos tem, igual nos dois lados */
+const janela = m => { const v = (m.sai || []).map(x => K.historico[x.ativo]).filter(h => h && Object.keys(h.periodos).length); return [5, 3, 1].map(n => ({ n, q: v.filter(h => h.periodos[n]).length })).sort((a, b) => b.q - a.q || b.n - a.n)[0]; };
+const detalhe = (x, j) => {
+  const h = K.historico[x.ativo], r = h?.periodos[j.n], taxa = K.taxas[x.ativo], anos = `${j.n} ${j.n > 1 ? 'anos' : 'ano'}`;
+  return [taxa != null && x.objetivo !== 'saida' && `custa ${pct(taxa, 2)} ao ano`, K.contratos[x.ativo] && `paga ${K.contratos[x.ativo]}`, r ? `rendeu ${comFonte(r)} em ${anos} (${r.fonte})` : j.q && h && Object.keys(h.periodos).length ? `sem ${anos} de histórico` : ''].filter(Boolean).join('; ');
+};
+const itens = (v, j, sinal) => v.map(x => { const d = detalhe(x, j); return `<li><span>${esc(x.ativo)}${sinal && PAPEIS[x.objetivo] ? ` <small class="sub">(${PAPEIS[x.objetivo]})</small>` : ''}</span><b>${reais(x.valor)}</b>${d ? `<span class="rende">${d}</span>` : ''}</li>`; }).join('');
 const DEC = { adoto: 'Adoto', duvida: 'Tenho dúvida', nao: 'Não adoto' };
 if (!D.mudancas.length) $('mudar').querySelector('.sub').remove();
 $('mudancas').innerHTML = D.mudancas.length ? D.mudancas.map((m, i) => {
-  const a = K.artigos[m.artigo], fonte = a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noreferrer noopener">${esc(a.titulo)}</a>, wiki Bogleheads` : `${esc(a.titulo)} <small class="sub">(${esc(m.artigo)})</small>`;
+  const j = janela(m), cdi = j.q && m.sai.map(x => K.historico[x.ativo]?.periodos[j.n]?.refs.find(r => r.nome === 'CDI')).find(Boolean);
   return `<article class="mud" id="m${i + 1}"><div><h3>${i + 1}. ${txt(m.titulo)}</h3>${m.prazo ? `<div class="prazo"><b>Até ${dia(m.prazo)}</b><span>Tem prazo</span></div>` : ''}
   <p><b>Hoje:</b> ${txt(m.problema)}</p><p><b>Por que mudar:</b> ${txt(m.porque)}</p>
-  ${m.sai?.length || m.entra?.length ? `<div class="troca"><div><h4>Sai de</h4><ul>${itens(m.sai || [])}</ul></div><div class="seta" aria-hidden="true">→</div><div><h4>Vai para</h4><ul>${itens(m.entra || [], 1)}</ul></div></div>` : ''}
+  ${m.sai?.length || m.entra?.length ? `<div class="troca"><div><h4>Sai de</h4><ul>${itens(m.sai || [], j)}</ul></div><div class="seta" aria-hidden="true">→</div><div><h4>Vai para</h4><ul>${itens(m.entra || [], j, 1)}</ul></div></div>${j.q ? `<p class="p sub">Rentabilidade em reais, com dividendos e antes do imposto.${cdi ? ` O CDI rendeu ${comFonte(cdi)} no mesmo período (Banco Central).` : ''} Serve para comparar fundos da mesma classe, e não prevê o futuro.</p>` : ''}` : ''}
   ${m.passos?.length ? `<h4>Passo a passo</h4><ol style="margin-bottom:18px">${m.passos.map(x => `<li>${txt(x)}</li>`).join('')}</ol>` : ''}
   </div>
-  <aside><div class="teoria"><p class="sub p" style="margin:0">A teoria por trás</p><h3>${esc(K.principios[m.principio])}</h3><p>${txt(m.teoria)}</p><p class="p" style="margin:0">Leia: ${fonte}</p></div><dl class="conta"><dt>Quanto custa</dt><dd>${txt(m.custo)}</dd><dt>O que rende ou evita</dt><dd>${txt(m.evita)}</dd><dt>Quando</dt><dd>${txt(m.quando)}</dd><dt>Eu mudaria de ideia se</dt><dd>${txt(m.mudaria_de_ideia)}</dd></dl></aside>
-  <fieldset class="escolha"><legend>Sua decisão:</legend>${Object.entries(DEC).map(([v, n]) => `<label><input type="radio" name="d${i}" id="d${i}-${v}" value="${v}"><span>${n}</span></label>`).join('')}<input class="nota" type="text" id="nota${i}" aria-label="Comentário sobre a mudança ${i + 1}" placeholder="Comentário, se quiser"></fieldset></article>`;
+  <aside><div class="teoria"><p class="sub p" style="margin:0">A teoria por trás</p><h3>${esc(K.principios[m.principio])}</h3><p>${txt(m.teoria)}</p><p class="p" style="margin:0">Leia: ${linkArtigo(m.artigo)}</p></div><dl class="conta"><dt>Quanto custa</dt><dd>${txt(m.custo)}</dd><dt>O que rende ou evita</dt><dd>${txt(m.evita)}</dd><dt>Quando</dt><dd>${txt(m.quando)}</dd><dt>Eu mudaria de ideia se</dt><dd>${txt(m.mudaria_de_ideia)}</dd></dl></aside>
+  <fieldset class="escolha"><legend>Sua decisão:</legend>${Object.entries(DEC).map(([v, n]) => `<label class="op"><input type="radio" name="d${i}" id="d${i}-${v}" value="${v}"><span>${n}</span></label>`).join('')}<input class="nota" type="text" id="nota${i}" aria-label="Comentário sobre a mudança ${i + 1}" placeholder="Comentário, se quiser"><label class="simular"><input type="checkbox" data-i="${i}"><span>Incluir no <a href="#tempo">simulador</a></span></label></fieldset></article>`;
 }).join('') : '<p><b>Nada a mudar.</b> A carteira está de acordo com o plano. Continue com os aportes.</p>';
 
 /* ---- Antes e depois ---- */
@@ -275,10 +341,9 @@ const ORDEM = Object.keys(NOMES), juntas = o => { const r = {}; for (const c of 
 const barra = (o, classe = '', extra = '') => { const j = juntas(o), t = Contas.soma(j) || 1; return `<div class="barra ${classe}"${extra}>${Object.entries(j).map(([c, v]) => `<i style="flex:${v / t} 1 0;background:${cor(c)}" data-c="${c}">${!classe && v / t > .07 ? pct(100 * v / t) : ''}</i>`).join('')}</div>`; };
 /* O balao: todas as partes da barra, com cor, nome, % e valor. Mouse, toque ou teclado. */
 const comBalao = (titulo, o, valores = true) => { const t = Contas.soma(o) || 1, l = ORDEM.filter(c => o[c] > 0).map(c => ({ c, p: pct(100 * o[c] / t, 1), v: valores ? curto(o[c]) : '' })); return ` tabindex="0" role="img" aria-label="${esc(`${titulo}: ${lista(l.map(x => `${NOMES[x.c]} ${x.p}`))}`)}" data-partes="${esc(JSON.stringify({ titulo, l }))}"`; };
-$('barras').innerHTML = [['Hoje', K.antes], ['Depois', K.depois], ['Meta', D.meta]].map(([n, o]) => `<b>${n}</b>${barra(o, '', comBalao(n, o, o !== D.meta))}`).join('');
+let legenda;
 {
-  const legenda = (id, ...os) => { const usadas = new Set(os.flatMap(o => Object.keys(juntas(o)))), resto = ORDEM.filter(c => COR[c] === undefined && os.some(o => o[c] > 0)).map(c => NOMES[c]); $(id).innerHTML = [...usadas].map(c => `<span><i style="background:${cor(c)}"></i>${NOMES[c] || lista(resto)}</span>`).join(''); };
-  legenda('legenda', K.antes, K.depois, D.meta); legenda('legenda-anos', K.depois, D.meta);
+  legenda = (id, ...os) => { const usadas = new Set(os.flatMap(o => Object.keys(juntas(o)))), resto = ORDEM.filter(c => COR[c] === undefined && os.some(o => o[c] > 0)).map(c => NOMES[c]); $(id).innerHTML = [...usadas].map(c => `<span><i style="background:${cor(c)}"></i>${NOMES[c] || lista(resto)}</span>`).join(''); };
   const q = document.body.appendChild(Object.assign(document.createElement('div'), { className: 'balao' })); let alvo = null;
   const lugar = () => { if (!alvo) return; const r = alvo.getBoundingClientRect(), h = q.offsetHeight; q.style.left = Math.max(8, Math.min(r.left, document.documentElement.clientWidth - q.offsetWidth - 8)) + 'px'; q.style.top = (r.bottom + 8 + h > innerHeight && r.top > h + 8 ? r.top - h - 8 : r.bottom + 8) + 'px'; };
   const abrir = (el, parte) => {
@@ -290,42 +355,75 @@ $('barras').innerHTML = [['Hoje', K.antes], ['Depois', K.depois], ['Meta', D.met
   document.addEventListener('focusin', e => { const el = e.target.closest('[data-partes]'); if (el !== alvo) abrir(el); }); document.addEventListener('focusout', () => abrir(null));
   document.addEventListener('keydown', e => e.key === 'Escape' && abrir(null)); document.addEventListener('scroll', lugar, { capture: true, passive: true });
 }
-const linhaTabela = (id, linhas) => { const t = $(id), nomes = [...t.tHead.rows[0].cells].map(c => c.textContent); t.tBodies[0].innerHTML = linhas.map(l => `<tr>${l.map((x, i) => `<td data-l="${nomes[i]}"${t.tHead.rows[0].cells[i].className ? ' class="n"' : ''}>${x}</td>`).join('')}</tr>`).join(''); };
-linhaTabela('tabela', K.ativos.map(a => [`<span><i class="chave" style="background:${cor(a.classe)}"></i>${esc(a.ativo)}${a.papel !== 'longo prazo' ? ` <small class="sub">(${esc(PAPEIS[a.papel] || a.papel)})</small>` : ''}</span>`, reais(a.antes), reais(a.depois), `<b>${esc(a.acao)}</b>`,
-  `<span>${[a.porque && txt(a.porque), ...a.mudancas.map(n => `<a href="#m${n}">${esc(D.mudancas[n - 1].titulo)}</a>`)].filter(Boolean).join('<br>')}</span>`]));
+/* Meta que não separa EUA e exterior junta tudo em globais, como carteira.py */
+const DE_FORA = ['acoes_globais', 'acoes_eua', 'acoes_exterior'], grupo = c => DE_FORA.includes(c) && !(c in D.meta) ? 'acoes_globais' : c;
+const LINHAS = Contas.distancias(NADA.classes, D.meta).filter(l => l.valor > .5 || l.meta).map(l => ({ ...l, sobra: l.valor - l.meta / 100 * antes })).sort((a, b) => b.meta - a.meta || b.valor - a.valor);
+const mexe = l => Math.abs(l.sobra) > 1 && (l.fora || !l.meta);  // dentro da faixa, o aporte resolve
+const sobraOuFalta = l => Math.abs(l.sobra) < 1 ? 'no alvo' : `${l.sobra > 0 ? 'sobram' : 'faltam'} ${curto(Math.abs(l.sobra))}${mexe(l) ? '' : ' <small class="sub">(dentro da faixa)</small>'}`;
+$('rumo').innerHTML = `Para parar aos ${P.idade_parar} e gastar ${reais(P.gasto_depois)} por mês, você precisa de ${curto(alvo)}. Hoje tem ${curto(antes)}: ${pct(alvo ? 100 * antes / alvo : 100)} do caminho.`;
+{
+  const nomes = v => lista(v.map(l => `${NOMES[l.classe]} (${curto(Math.abs(l.sobra))})`)), sobra = LINHAS.filter(l => mexe(l) && l.sobra > 0), falta = LINHAS.filter(l => mexe(l) && l.sobra < 0);
+  $('caminho').innerHTML = sobra.length && falta.length ? `<b>Para chegar lá:</b> tire de ${nomes(sobra)} e ponha em ${nomes(falta)}. Veja <a href="#ativos">o que vender primeiro</a> e <a href="#mudar">para onde vai cada valor</a>.` : 'A carteira já está no alvo.';
+  $('sobre-historico').innerHTML = K.historico_de ? `<b>Ganho embutido</b> é o lucro que pagaria imposto se você vendesse hoje. <b>Rendeu</b> é a rentabilidade do ativo em reais, com dividendos e antes do imposto, desde a sua primeira compra. Não é o seu ganho, porque você comprou em várias datas. Cada porcentagem é um link para a fonte, com os preços usados. Medido em ${br(K.historico_de)}. Passado não prevê o futuro.` : 'Esta análise não trouxe a rentabilidade histórica.';
+}
+const VENDE = new Set(PLANO.ativos.filter(a => a.depois < a.antes).map(a => a.ativo));
+const motivos = l => [l.graves.includes('heranca') && 'tem risco de imposto de herança nos EUA', l.graves.includes('fgc') && 'passa do limite do FGC', l.graves.includes('armadilha') && 'é produto que a base desaconselha',
+  l.repete && `repete o que ${l.repete} já tem`, l.ganho_pct !== null && l.ganho_pct < 0 && 'está com prejuízo, então não há imposto', l.taxa_adm >= .5 && `cobra ${pct(l.taxa_adm, 2)} ao ano`, l.contra_ref !== null && l.contra_ref < -1 && 'rendeu menos que a referência'].filter(Boolean);
+function carteira() {
+  const total = Contas.soma(E.classes) || 1;
+  $('barras').innerHTML = [['Hoje', NADA.classes], ['Depois', E.classes], ['Alvo', D.meta]].map(([n, o]) => `<b>${n}</b>${barra(o, '', comBalao(n, o, o !== D.meta))}`).join('');
+  legenda('legenda', NADA.classes, E.classes, D.meta); legenda('legenda-anos', E.classes, D.meta);
+  linhaTabela('distancia', LINHAS.map(l => { const w = D.porque_classe[l.classe], v = E.classes[l.classe] || 0; return [
+    `<span><i class="chave" style="background:${cor(l.classe)}"></i><b>${NOMES[l.classe]}</b><button class="ajuda" type="button" aria-label="Por que ${pct(l.meta)} em ${NOMES[l.classe]}" aria-expanded="false">?</button><div popover id="w-${l.classe}"><p><b>Por que ${pct(l.meta)}?</b> ${txt(w.porque)}</p><p class="p">Princípio ${w.principio}: ${esc(K.principios[w.principio])}.<br>Leia: ${linkArtigo(w.artigo)}</p></div></span>`,
+    `<span>${pct(l.meta)}<br><small class="sub">${curto(l.meta / 100 * antes)}</small></span>`, `<span>${pct(l.atual)}<br><small class="sub">${curto(l.valor)}</small></span>`, `<b>${sobraOuFalta(l)}</b>`, `<span>${pct(100 * v / total)}<br><small class="sub">${curto(v)}</small></span>`]; }));
+  /* uma linha por ativo, em grupos: primeiro o que sobra, na ordem de venda */
+  const linha = Object.fromEntries(E.ativos.map(a => [a.ativo, a])), ordem = Object.fromEntries(K.ordem.map(l => [l.ativo, l])), grupos = [...LINHAS].sort((a, b) => b.sobra - a.sobra).map(l => ({ l, v: [...K.ordem.filter(o => grupo(o.classe) === l.classe).map(o => o.ativo), ...E.ativos.filter(a => !ordem[a.ativo] && a.papel.includes('longo prazo') && grupo(a.classe) === l.classe).map(a => a.ativo)] }));
+  const vistos = new Set(grupos.flatMap(g => g.v)); grupos.push({ v: E.ativos.filter(a => !vistos.has(a.ativo)).map(a => a.ativo) });
+  linhaTabela('tabela', grupos.filter(g => g.v.length).flatMap(g => [`<tr class="grupo"><td colspan="7">${g.l ? `<b>${NOMES[g.l.classe]}</b> ${sobraOuFalta(g.l)}` : '<b>Fora do longo prazo</b> reserva, FGTS e dinheiro com data'}</td></tr>`, ...g.v.map(nome => {
+    const a = linha[nome], o = ordem[nome], sai = VENDE.has(nome), taxa = K.taxas[nome], m = o?.ordem && sai ? motivos(o) : [], quais = m.length ? m[0][0].toUpperCase() + lista(m).slice(1) + '.' : '';
+    return [`<span>${o?.ordem && sai ? `<b>${o.ordem}.</b> ` : ''}${esc(nome)}${a.papel !== 'longo prazo' ? ` <small class="sub">(${esc(a.papel.split(' e ').map(x => PAPEIS[x] || x).join(' e '))})</small>` : ''}${taxa != null ? `<br><small class="sub">custa ${pct(taxa, 2)} ao ano</small>` : ''}</span>`, reais(a.antes),
+      !o ? '' : o.ganho === null ? '<small class="sub">falta o custo</small>' : `<span>${reais(o.ganho)}<br><small class="sub">${pct(o.ganho_pct)} do valor</small></span>`, rendeu(nome), `<b>${esc(a.acao)}</b>`, reais(a.depois),
+      `<span>${[quais, a.porque && txt(a.porque), ...a.mudancas.map(n => `<a href="#m${n}">${esc(marcadas >> n - 1 & 1 ? D.mudancas[n - 1].titulo : D.mudancas[n - 1].se_nao.texto)}</a>`), ...a.desligadas.map(n => `Você desligou a <a href="#m${n}">mudança ${n}</a>.`)].filter(Boolean).join('<br>')}</span>`];
+  })]));
+}
+/* O balão do "?": abre com o mouse em cima, com toque ou com o teclado. Esc fecha. */
+{
+  let espera; const par = el => { const b = el.closest?.('.ajuda'), q = b ? b.nextElementSibling : el.closest?.('#distancia [popover]'); return q && { b: b || q.previousElementSibling, q }; };
+  const abrir = ({ b, q }) => { clearTimeout(espera); if (q.matches(':popover-open')) return; q.showPopover(); const r = b.getBoundingClientRect(), acima = r.bottom + 8 + q.offsetHeight > innerHeight && r.top > q.offsetHeight + 8; q.style.left = Math.max(12, Math.min(r.left - 20, document.documentElement.clientWidth - q.offsetWidth - 12)) + 'px'; q.style.top = (acima ? r.top - q.offsetHeight - 8 : r.bottom + 8) + 'px'; };
+  const t = $('distancia'); t.addEventListener('click', e => { const x = e.target.closest('.ajuda') && par(e.target); if (x) abrir(x); });
+  t.addEventListener('pointerover', e => { const x = e.pointerType === 'mouse' && par(e.target); if (x) abrir(x); });
+  t.addEventListener('pointerout', e => { const x = e.pointerType === 'mouse' && par(e.target); if (x) espera = setTimeout(() => { if (!x.q.contains(document.activeElement)) x.q.matches(':popover-open') && x.q.hidePopover(); }, 250); });
+  t.addEventListener('toggle', e => e.target.previousElementSibling.setAttribute('aria-expanded', e.newState === 'open'), true);
+  addEventListener('scroll', () => t.querySelector(':popover-open')?.hidePopover(), { passive: true });
+}
 $('porque-titulo').textContent = `Por que ${pct(K.acoes_meta)} em ações`; $('porque-meta').innerHTML = txt(D.porque_meta);
 $('queda').innerHTML = `<thead><tr><th>Em ações</th><th class="n">Se elas caírem ${K.queda_acoes}%</th><th class="n">Com o IPCA+<br>caindo ${K.queda_ipca}% junto</th></tr></thead><tbody>${K.queda.map(l => { const b = l.acoes === K.acoes_meta ? 'b' : 'span'; return `<tr><td><${b}>${pct(l.acoes)}${b === 'b' ? ' (meta)' : ''}</${b}></td><td class="n"><${b}>−${curto(l.so_acoes)}</${b}></td><td class="n"><${b}>−${curto(l.com_ipca)}</${b}></td></tr>`; }).join('')}</tbody>`;
 
 /* ---- Linha do tempo ---- */
-const plano = { aporte: P.aporte, gasto: P.gasto_depois, parar: P.idade_parar, retorno: 4, queda: 0 }; let S = { ...plano }, tudo = false;
-const RET = K.projecao.cenarios.map(c => c.retorno_real); plano.retorno = S.retorno = RET[1];
 const regua = (id, min, max, passo) => { Object.assign($(id), { min, max, step: passo }); $(id).oninput = e => { S[id] = +e.target.value; if (id === 'parar') S.queda = Math.min(S.queda, S.parar - P.idade); desenhar(); }; };
 const teto = v => Math.max(10000, Math.ceil(v * 2.5 / 1000) * 1000);
 regua('aporte', 0, teto(P.aporte), 100); regua('gasto', 1000, teto(P.gasto_depois), 500); regua('parar', P.idade + 1, Math.max(75, P.idade_parar + 5), 1);
 $('retorno').innerHTML = RET.map(r => `<button data-r="${r}">${pct(r)}</button>`).join(''); $('retorno').onclick = e => { const r = e.target.dataset.r; if (r) { S.retorno = +r; desenhar(); } };
 $('queda-em').onchange = e => { S.queda = +e.target.value; desenhar(); }; $('queda-p').textContent = pct(K.queda_acoes);
-$('voltar').onclick = () => { S = { ...plano }; desenhar(); }; $('todos').onclick = () => { tudo = !tudo; desenhar(); };
-/* Parar antes ou depois desloca a descida das ações junto */
-const metaNoAno = k => Contas.metaNaIdade(D.meta, K.acoes, D.descida, P.idade + k + (D.descida.length > 1 ? P.idade_parar - S.parar : 0));
-const rodar = (retorno, anos) => Contas.linha({ classes: K.depois, metaEm: metaNoAno, retorno, aporte: S.aporte, anos, queda: S.queda, quedaPct: K.queda_acoes, acoes: K.acoes, presos: K.presos });
+$('voltar').onclick = () => { S = { ...PLANOS }; marcar(TODAS); }; $('todos').onclick = () => { tudo = !tudo; desenhar(); };
 const produto = c => D.comprar[c] ? ` <small class="sub">(${esc(D.comprar[c])})</small>` : '';
 const partes = o => { const v = Object.entries(o).filter(([, x]) => x >= 1); return lista(v.map(([c, x]) => v.length > 1 ? `${NOMES[c]} (${curto(x)})` : NOMES[c])); };
 const data = k => `${MESES[MES - 1]}/${ANO + k}`;
-let pontos = [], alvoAtual = 0, escala = null;
+let pontos = [], parada = null, alvoAtual = 0, escala = null;
 function desenhar() {
   const anos = S.parar - P.idade, precisa = Contas.necessario({ ...base, gasto: S.gasto, parar: S.parar });
   for (const id of ['aporte', 'gasto', 'parar']) $(id).value = S[id];
   $('aporte-v').textContent = reais(S.aporte); $('gasto-v').textContent = reais(S.gasto); $('parar-v').textContent = `${S.parar} anos`;
   for (const b of $('retorno').children) b.setAttribute('aria-pressed', +b.dataset.r === S.retorno);
   $('queda-em').innerHTML = `<option value="0">Sem queda</option>` + Array.from({ length: anos }, (_, i) => `<option value="${i + 1}"${S.queda === i + 1 ? ' selected' : ''}>Aos ${P.idade + i + 1}, em ${ANO + i + 1}</option>`).join('');
-  pontos = RET.map(r => ({ r, l: rodar(r, anos) })); alvoAtual = precisa;
-  const longe = rodar(S.retorno, Math.max(anos, 95 - P.idade)), minha = longe.slice(0, anos + 1), fim = minha[anos], chega = longe.find(x => x.total >= (x.k > anos ? Contas.necessario({ ...base, gasto: S.gasto, parar: P.idade + x.k }) : precisa)), cobre = precisa ? 100 * fim.total / precisa : 100;
+  pontos = RET.map(r => ({ r, l: simular(E, S, r) })); parada = marcadas ? simular(NADA, S) : null; alvoAtual = precisa;
+  const longe = simular(E, S, S.retorno, Math.max(anos, 95 - P.idade)), minha = longe.slice(0, anos + 1), fim = minha[anos], chega = longe.find(x => x.total >= (x.k > anos ? Contas.necessario({ ...base, gasto: S.gasto, parar: P.idade + x.k }) : precisa)), cobre = precisa ? 100 * fim.total / precisa : 100;
   $('achado').innerHTML = `Aos ${S.parar} você teria ${curto(fim.total)}: ${pct(cobre)} da meta de ${curto(precisa)}. ` + (cobre < 100 && Math.round(cobre) >= 100 ? 'Chega na meta, mas sem folga.' : !chega ? 'Neste ritmo, a meta não fecha.' : chega.k === 0 ? 'A meta já está coberta hoje.' : chega.k <= anos ? `A meta fecha aos ${P.idade + chega.k}, em ${ANO + chega.k}.` : `Neste ritmo, só daria para parar aos ${P.idade + chega.k}.`)
     + (S.queda ? ` <span class="sub" style="font-weight:400">A queda aos ${P.idade + S.queda} supõe que as ações perdem ${pct(K.queda_acoes)} e nunca se recuperam: é o pior caso.</span>` : '');
-  grafico(anos, precisa);
+  grafico(anos, precisa); placar(fim, precisa);
   /* tabela */
   const linhas = minha.map((x, k) => {
-    const ev = K.eventos.filter(e => e.ano === k).map(e => `${dia(e.mostra)}: ${txt(e.texto)}`), feito = [];
+    const ev = E.eventos.filter(e => e.ano === k).map(e => `${dia(e.mostra)}: ${txt(e.texto)}`), feito = [];
     if (k) {
       const era = naAcoes(minha[k - 1].meta), fica = naAcoes(x.meta);
       if (k === S.queda) feito.push(`<b>As ações caem ${pct(K.queda_acoes)}.</b> Não venda. Continue aportando.`);
@@ -333,17 +431,26 @@ function desenhar() {
       if (Contas.soma(x.reinveste) > 1) feito.push(`O que venceu vai para ${partes(x.reinveste)}.`);
       if (x.mover) feito.push(`Rebalancear: passe ${curto(x.mover.valor)} de ${lista(Object.keys(x.mover.sai).map(c => NOMES[c]))} para ${partes(x.mover.entra)}.`);
     }
-    const a = 100 * naAcoes(x.classes) / (x.total || 1), importa = ev.length || x.mover || k === S.queda;
+    const a = 100 * naAcoes(x.classes) / (Contas.soma(x.classes) || 1), importa = ev.length || x.mover || k === S.queda;
     return { k, ver: tudo || k < 4 || k === anos || importa || k % 5 === 0, celulas: [`<b>${k ? data(k) : 'Hoje'}</b><br><span class="sub">${P.idade + k} anos</span>`, curto(x.total), precisa ? pct(100 * x.total / precisa) : '–',
       `<div${comBalao(`${k ? data(k) : 'Hoje'}, ${P.idade + k} anos`, x.classes)}>${barra(x.classes, 'fina')}<small>${pct(a)} em ações</small></div>`, k ? `<span>${Object.entries(x.aportes).filter(([, v]) => v > .03 * Contas.soma(x.aportes)).map(([c, v]) => `${curto(v)} em ${NOMES[c]}${k === 1 ? produto(c) : ''}`).join('<br>') || 'Nenhum'}</span>` : '',
-      `<span>${k ? [...ev, ...feito].join('<br>') || 'Só a revisão anual.' : D.mudancas.length ? `Decidir as <a href="#mudar">${D.mudancas.length} mudanças</a>.` : 'Seguir com os aportes.'}</span>`] };
+      `<span>${k ? [...ev, ...feito].join('<br>') || 'Só a revisão anual.' : D.mudancas.length ? `Decidir ${N > 1 ? `as <a href="#mudar">${N} mudanças</a>` : 'a <a href="#mudar">mudança</a>'}.` : 'Seguir com os aportes.'}</span>`] };
   });
   linhaTabela('anos', linhas.filter(l => l.ver).map(l => l.celulas));
   $('todos').textContent = tudo ? 'Mostrar só os anos principais' : `Mostrar todos os ${anos} anos`; $('todos').hidden = !tudo && linhas.every(l => l.ver);
 }
+/* O placar mostra o que a projeção sozinha esconde: vender paga imposto e baixa a linha, mas tira riscos. */
+function placar(fim, precisa) {
+  const nada = simular(NADA, S).at(-1), de = v => precisa ? ` <small class="sub">(${pct(100 * v / precisa)} da meta)</small>` : '', meses = v => P.gasto_hoje ? ` <small class="sub">(${pct(v / P.gasto_hoje, 1).replace('%', '')} meses)</small>` : '', acoes = e => 100 * e.acoes / (Contas.soma(e.classes) || 1), us = v => 'US$ ' + inteiro(v);
+  const linhas = [[`Aos ${S.parar}, você teria`, nada.total, fim.total, v => curto(v) + de(v)], ['Em ações', acoes(NADA), acoes(E), v => pct(v)], [`Se a bolsa cair ${pct(K.queda_acoes)}, perde`, NADA.acoes * K.queda_acoes / 100, E.acoes * K.queda_acoes / 100, curto],
+    ['Reserva de emergência', NADA.outros.reserva || 0, E.outros.reserva || 0, v => curto(v) + meses(v)], (NADA.outros.fgts || E.outros.fgts) && ['FGTS', NADA.outros.fgts || 0, E.outros.fgts || 0, curto],
+    NADA.eua_usd > 0 && [`Ativos nos EUA <small class="sub">(herança: isento até ${us(K.limite_eua)})</small>`, NADA.eua_usd, E.eua_usd, us], (PLANO.imposto > 0 || E.imposto > 0) && ['Imposto a pagar pelas mudanças', NADA.imposto, E.imposto, curto], ['Taxas dos fundos por ano', NADA.custo_anual, E.custo_anual, reais]].filter(Boolean);
+  $('placar').tBodies[0].innerHTML = linhas.map(([n, a, b, f]) => `<tr><td>${n}</td><td class="n">${f(a)}</td><td class="n${Math.abs(a - b) > Math.max(1e-9, Math.abs(a) / 200) ? ' mudou' : ''}">${f(b)}</td></tr>`).join('');
+  $('nota-placar').innerHTML = `A linha "Aos ${S.parar}" usa o mesmo retorno para todas as partes, porque supor que uma renderá mais seria previsão. Só entra o que dá para calcular: imposto, taxas, parcelas, dinheiro que chega e dinheiro parado.` + ((E.outros.reserva || 0) > (NADA.outros.reserva || 0) ? ' O dinheiro que vai para a reserva sai dessa linha, mas continua seu.' : '') + (NADA.outros.fgts ? ' O FGTS fica fora dela: usá-lo para quitar uma dívida faz a linha subir, mas gasta dinheiro que ela não conta.' : '') + (E.imposto ? ` Vender paga ${curto(E.imposto)} de imposto e pode baixar essa linha. É o preço de tirar os riscos das outras.` : '');
+}
 function grafico(anos, precisa) {
-  const g = $('grafico'), L = g.clientWidth, H = g.clientHeight, e = 66, d = L < 560 ? 62 : 118, t = 22, b = 34; if (!L) return;
-  const topo = Math.max(1000, precisa * 1.12, ...pontos.flatMap(p => p.l.map(x => x.total))) * 1.04, bruto = topo / 4, ordem = 10 ** Math.floor(Math.log10(bruto)), passo = [1, 2, 2.5, 5, 10].map(x => x * ordem).find(x => x >= bruto);
+  const g = $('grafico'), L = g.clientWidth, H = g.clientHeight, e = 66, d = L < 560 ? 62 : 160, t = 22, b = 34; if (!L) return;
+  const topo = Math.max(1000, precisa * 1.12, ...pontos.flatMap(p => p.l.map(x => x.total)), ...(parada || []).map(x => x.total)) * 1.04, bruto = topo / 4, ordem = 10 ** Math.floor(Math.log10(bruto)), passo = [1, 2, 2.5, 5, 10].map(x => x * ordem).find(x => x >= bruto);
   const X = k => e + (L - e - d) * k / anos, Y = v => H - b - (H - b - t) * v / topo; escala = { X, Y, anos, L };
   let s = precisa ? `<rect x="${e}" y="${t}" width="${L - e - d}" height="${Math.max(0, Y(precisa) - t)}" fill="var(--terra)" opacity=".5"/>` : '';
   for (let v = 0; v <= topo; v += passo) s += `<line x1="${e}" x2="${L - d}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--linha)"/><text x="${e - 8}" y="${Y(v) + 5}" text-anchor="end">${v ? curto(v).replace('R$ ', '') : '0'}</text>`;
@@ -354,6 +461,7 @@ function grafico(anos, precisa) {
     s += `<path fill="none" stroke="${meu ? 'var(--rota)' : 'var(--tinta2)'}" stroke-width="${meu ? 3 : 1.5}" stroke-linejoin="round" opacity="${meu ? 1 : .7}" d="${p.l.map((x, k) => `${k ? 'L' : 'M'}${X(k).toFixed(1)} ${Y(x.total).toFixed(1)}`).join('')}"/><circle cx="${X(anos)}" cy="${Y(u.total)}" r="${meu ? 5 : 3.5}" fill="${meu ? 'var(--rota)' : 'var(--tinta2)'}" stroke="var(--fundo)" stroke-width="2"/>`;
     ys.push({ y: Y(u.total), t: L < 560 ? curto(u.total).replace('R$ ', '') : `${pct(p.r)}: ${curto(u.total)}`, meu });
   }
+  if (parada) { const u = parada.at(-1); s += `<path fill="none" stroke="var(--tinta)" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round" d="${parada.map((x, k) => `${k ? 'L' : 'M'}${X(k).toFixed(1)} ${Y(x.total).toFixed(1)}`).join('')}"/>`; ys.push({ y: Y(u.total), t: L < 560 ? curto(u.total).replace('R$ ', '') : `Sem mudar: ${curto(u.total)}` }); }
   ys.sort((a, b) => a.y - b.y).forEach((o, i) => { if (i) o.y = Math.max(o.y, ys[i - 1].y + 18); s += `<text x="${X(anos) + 10}" y="${o.y + 5}"${o.meu ? ' style="fill:var(--tinta);font-weight:700"' : ''}>${o.t}</text>`; });
   g.setAttribute('viewBox', `0 0 ${L} ${H}`); g.innerHTML = s + `<line id="mira" y1="${t}" y2="${H - b}" stroke="var(--tinta)" visibility="hidden"/>`;
 }
@@ -361,32 +469,34 @@ let foco = null;
 const dica = k => {
   const m = $('mira'), q = $('dica'); if (k === null || !escala) { m?.setAttribute('visibility', 'hidden'); q.style.display = 'none'; return; }
   const x = escala.X(k); m.setAttribute('x1', x); m.setAttribute('x2', x); m.setAttribute('visibility', 'visible');
-  q.innerHTML = `<b>${P.idade + k} anos, ${ANO + k}</b><br>` + pontos.map(p => `${p.r === S.retorno ? '<b>' : ''}${pct(p.r)} ao ano: ${curto(p.l[k].total)}${alvoAtual ? ` (${pct(100 * p.l[k].total / alvoAtual)})` : ''}${p.r === S.retorno ? '</b>' : ''}`).join('<br>'); q.style.display = 'block';
+  q.innerHTML = `<b>${P.idade + k} anos, ${ANO + k}</b><br>` + pontos.map(p => `${p.r === S.retorno ? '<b>' : ''}${pct(p.r)} ao ano: ${curto(p.l[k].total)}${alvoAtual ? ` (${pct(100 * p.l[k].total / alvoAtual)})` : ''}${p.r === S.retorno ? '</b>' : ''}`).join('<br>') + (parada ? `<br>Sem mudar nada, ${pct(S.retorno)}: ${curto(parada[k].total)}` : ''); q.style.display = 'block';
   q.style.left = Math.min(Math.max(6, x + 18 + q.offsetWidth > escala.L ? x - q.offsetWidth - 4 : x + 22), escala.L - q.offsetWidth) + 'px'; q.style.top = '34px';
 };
 $('grafico').onpointermove = e => { const r = e.currentTarget.getBoundingClientRect(), { X, anos } = escala; dica(foco = Math.min(anos, Math.max(0, Math.round((e.clientX - r.left - X(0)) / (X(anos) - X(0)) * anos)))); };
 $('grafico').onpointerleave = $('grafico').onblur = () => dica(foco = null);
 $('grafico').onkeydown = e => { const p = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (p) { e.preventDefault(); dica(foco = Math.min(escala.anos, Math.max(0, (foco ?? -1) + p))); } };
 new ResizeObserver(() => { grafico(S.parar - P.idade, alvoAtual); }).observe($('grafico'));
-$('notas').innerHTML = `A conta supõe o mesmo retorno para todas as partes, aportes corrigidos pela inflação e patrimônio antes do imposto dos resgates. Retirada de ${pct(P.retirada, 1)} ao ano.` + (P.outras_rendas ? ` Conta com ${reais(P.outras_rendas)} por mês de outras rendas a partir dos ${P.idade_outras_rendas}; até lá, a carteira paga tudo.` : ' Não conta com INSS nem outras rendas.') + (D.descida.length > 1 ? ' Se você mudar a idade de parar, a descida das ações muda junto.' : '');
+$('notas').innerHTML = `A conta supõe o mesmo retorno para todas as partes, aportes corrigidos pela inflação e patrimônio antes do imposto dos resgates. A linha pontilhada é a vida sem mudar nada, no retorno escolhido: dinheiro parado perde ${pct(K.ipca)} ao ano para a inflação (hipótese), e o imposto que ficou para depois já está descontado. Retirada de ${pct(P.retirada, 1)} ao ano.` + (P.outras_rendas ? ` Conta com ${reais(P.outras_rendas)} por mês de outras rendas a partir dos ${P.idade_outras_rendas}; até lá, a carteira paga tudo.` : ' Não conta com INSS nem outras rendas.') + (D.descida.length > 1 ? ' Se você mudar a idade de parar, a descida das ações muda junto.' : '');
 
 /* ---- Rebalancear ---- */
+let calculadora;
 {
   const agora = new Date(), passou = Math.max(0, (agora - new Date(ANO, MES - 1, DIA)) / 31557600000), meta = Contas.metaNaIdade(D.meta, K.acoes, D.descida, P.idade + Math.floor(passou));
-  const classes = ORDEM.filter(c => meta[c] > 0 || K.depois[c] > 0), numero = t => { t = t.replace(/[^\d.,]/g, ''); if (/,\d{1,2}$/.test(t)) t = t.replace(/\./g, '').replace(',', '.'); else if (/^\d+\.\d{1,2}$/.test(t)) return +t; else t = t.replace(/[.,]/g, ''); return +t || 0; };
+  const classes = ORDEM.filter(c => meta[c] > 0 || PLANO.classes[c] > 0 || NADA.classes[c] > 0), numero = t => { t = t.replace(/[^\d.,]/g, ''); if (/,\d{1,2}$/.test(t)) t = t.replace(/\./g, '').replace(',', '.'); else if (/^\d+\.\d{1,2}$/.test(t)) return +t; else t = t.replace(/[.,]/g, ''); return +t || 0; };
   $('pontos').textContent = K.faixa;
-  $('campos').innerHTML = classes.map(c => `<div class="campo"><label for="v-${c}">${NOMES[c]}<br><small class="sub" id="p-${c}"></small></label><input type="text" inputmode="decimal" id="v-${c}" value="${inteiro(K.depois[c] || 0)}"><div class="regua" id="r-${c}"></div></div>`).join('') + `<div class="campo"><label for="v-aporte">Aporte do mês</label><input type="text" inputmode="decimal" id="v-aporte" value="${inteiro(P.aporte)}"><span></span></div>`;
+  $('campos').innerHTML = classes.map(c => `<div class="campo"><label for="v-${c}">${NOMES[c]}<br><small class="sub" id="p-${c}"></small></label><input type="text" inputmode="decimal" id="v-${c}" value="0"><div class="regua" id="r-${c}"></div></div>`).join('') + `<div class="campo"><label for="v-aporte">Aporte do mês</label><input type="text" inputmode="decimal" id="v-aporte" value="${inteiro(P.aporte)}"><span></span></div>`;
   const responder = () => {
     const atual = Object.fromEntries(classes.map(c => [c, numero($(`v-${c}`).value)])), aporte = numero($('v-aporte').value), ds = Contas.distancias(atual, meta), max = Math.max(60, ...ds.map(l => Math.max(l.atual, l.meta + 5))), w = v => 100 * Math.max(0, v) / max;
     for (const l of ds) { const f = Contas.faixa(l.meta, K.faixa); $(`p-${l.classe}`).textContent = `${pct(l.atual, 1)}, meta ${pct(l.meta)}${l.fora ? ': fora da faixa' : ''}`; $(`r-${l.classe}`).innerHTML = `<u style="left:${w(l.meta - f)}%;width:${w(l.meta + f) - w(l.meta - f)}%"></u><i style="width:${w(l.atual)}%;background:${cor(l.classe)}"></i><s style="left:${w(l.meta)}%"></s>`; }
-    const fora = ds.filter(l => l.fora), div = Object.entries(Contas.dividir(aporte, atual, meta)).map(([c, v]) => `<b>${reais(v)}</b> em ${NOMES[c]}${produto(c)}`), meses = fora.length ? Contas.mesesAteAFaixa(atual, meta, aporte, 12) : 0, preso = {}; for (const p of K.presos) if (p.ano > passou) preso[p.classe] = (preso[p.classe] || 0) + p.valor;
+    const fora = ds.filter(l => l.fora), div = Object.entries(Contas.dividir(aporte, atual, meta)).map(([c, v]) => `<b>${reais(v)}</b> em ${NOMES[c]}${produto(c)}`), meses = fora.length ? Contas.mesesAteAFaixa(atual, meta, aporte, 12) : 0, preso = {}; for (const p of E.presos) if (p.ano > passou) preso[p.classe] = (preso[p.classe] || 0) + p.valor;
     const m = Contas.mover(atual, meta, preso);
     const para = aporte > 0 ? `<p>Aporte deste mês: ${lista(div)}.</p>` : '';
     $('resposta').innerHTML = !Contas.soma(atual) ? '<p>Digite os valores acima.</p>' : !fora.length ? `<h4>Está na faixa. Não venda nada.</h4>${para}` : meses !== null ? `<h4>Fora da faixa, mas o aporte resolve em ${meses} ${meses === 1 ? 'mês' : 'meses'}. Não venda nada.</h4>${para}`
       : m.valor < 1 ? `<h4>Fora da faixa, mas o que sobra ainda não venceu.</h4><p>Espere o vencimento, não renove e ponha em ${lista(Object.keys(D.meta).filter(c => ds.some(l => l.classe === c && l.distancia < 0)).map(c => NOMES[c] + produto(c)))}.</p>${para}`
-      : `<h4>Fora da faixa, e só o aporte não resolve em 12 meses.</h4><p>Passe <b>${reais(m.valor)}</b>: tire ${lista(Object.entries(m.sai).map(([c, v]) => `${reais(v)} de ${NOMES[c]}`))} e ponha ${lista(Object.entries(m.entra).map(([c, v]) => `${reais(v)} em ${NOMES[c]}${produto(c)}`))}. Siga a ordem da lista, da mais barata para a mais cara.</p>${K.presos.length ? '<p class="p sub">A conta já deixa de fora o que ainda não venceu.</p>' : ''}${para}`;
+      : `<h4>Fora da faixa, e só o aporte não resolve em 12 meses.</h4><p>Passe <b>${reais(m.valor)}</b>: tire ${lista(Object.entries(m.sai).map(([c, v]) => `${reais(v)} de ${NOMES[c]}`))} e ponha ${lista(Object.entries(m.entra).map(([c, v]) => `${reais(v)} em ${NOMES[c]}${produto(c)}`))}. Siga a ordem da lista, da mais barata para a mais cara.</p>${E.presos.length ? '<p class="p sub">A conta já deixa de fora o que ainda não venceu.</p>' : ''}${para}`;
   };
-  $('campos').oninput = responder; $('campos').addEventListener('focusout', e => { if (e.target.value) e.target.value = inteiro(numero(e.target.value)); }); responder();
+  let digitou = false; $('campos').oninput = () => { digitou = true; responder(); }; $('campos').addEventListener('focusout', e => { if (e.target.value) e.target.value = inteiro(numero(e.target.value)); });
+  calculadora = () => { if (!digitou) for (const c of classes) $(`v-${c}`).value = inteiro(E.classes[c] || 0); responder(); };
 }
 
 /* ---- Principios, plano, duvidas ---- */
@@ -395,20 +505,32 @@ const bloco = (id, titulo, v) => { if (v?.length) $(id).innerHTML = `<h3>${titul
 bloco('depois', 'Depois, sem pressa', D.depois); bloco('nao-sei', 'O que eu não sei', D.nao_sei);
 $('ips').innerHTML = txt(Array.isArray(D.plano) ? D.plano.join('\n') : D.plano); $('rodape').innerHTML = txt(D.rodape);
 
+/* ---- Ligar e desligar mudanças ---- */
+$('chaves').innerHTML = D.mudancas.map((m, i) => `<li><label><input type="checkbox" data-i="${i}"><span><b>${i + 1}. ${esc(m.titulo)}</b><small id="s${i}"></small></span></label></li>`).join('');
+const ligada = i => !!(marcadas >> i & 1), desligar = (v, i) => { v &= ~(1 << i); K.depende.forEach((d, j) => { if (d.includes(i)) v &= ~(1 << j); }); return v; };
+function marcar(v) {
+  if (!K.estados[v]) { $('trava').textContent = 'Esta combinação não fecha: faltaria dinheiro para uma das mudanças.'; v = marcadas; } else $('trava').textContent = '';
+  marcadas = v; E = K.estados[v]; lembrar(chave + ' ligadas', v);
+  for (const c of document.querySelectorAll('input[data-i]')) { const i = +c.dataset.i; c.checked = ligada(i); c.disabled = !ligada(i) && K.depende[i].some(j => !ligada(j)); }
+  D.mudancas.forEach((m, i) => { const precisa = K.depende[i].filter(j => !ligada(j)); $(`s${i}`).textContent = precisa.length ? `Precisa da mudança ${lista(precisa.map(j => String(j + 1)))}` : !ligada(i) ? m.se_nao?.texto || 'Desligada: fica como hoje' : !m.sai?.length && !m.entra?.length && !m.efeito && !m.se_nao ? 'Protege, mas não muda a projeção' : ''; });
+  topo(); carteira(); desenhar(); calculadora();
+}
+document.addEventListener('change', e => { const i = e.target.dataset?.i; if (i !== undefined) marcar(e.target.checked ? marcadas | 1 << i : desligar(marcadas, +i)); });
+
 /* ---- Decisoes: ficam lembradas neste navegador ---- */
 {
-  const chave = `carteira ${D.data} ${K.versao}`; let guardado = null; try { guardado = JSON.parse(localStorage.getItem(chave)); } catch { }
+  const guardado = lembrado(chave);
   const dec = D.mudancas.map((m, i) => guardado?.[i] || { d: m.decisao || '', nota: m.motivo || '' });
   const mostrar = () => {
     $('lista').tBodies[0].innerHTML = D.mudancas.map((m, i) => `<tr><td><a href="#m${i + 1}">${i + 1}. ${esc(m.titulo)}</a></td><td class="n"><b>${DEC[dec[i].d] || 'Falta decidir'}</b></td></tr>`).join('');
     $('texto').value = `Minhas decisões sobre a análise${DE}, ${dia(D.data)}:\n` + D.mudancas.map((m, i) => `${i + 1}. ${m.titulo}: ${(DEC[dec[i].d] || 'ainda não decidi').toLowerCase()}${dec[i].nota ? `. ${dec[i].nota}` : ''}`).join('\n');
   };
   D.mudancas.forEach((m, i) => { if (dec[i].d) $(`d${i}-${dec[i].d}`).checked = true; $(`nota${i}`).value = dec[i].nota; });
-  $('mudancas').oninput = e => { const i = +(e.target.name || e.target.id).replace(/\D+/g, ''); if (e.target.type === 'radio') dec[i].d = e.target.value; else dec[i].nota = e.target.value.trim(); try { localStorage.setItem(chave, JSON.stringify(dec)); } catch { } mostrar(); };
+  $('mudancas').oninput = e => { const i = +(e.target.name || e.target.id).replace(/\D+/g, ''); if (e.target.type === 'checkbox') return; if (e.target.type === 'radio') { dec[i].d = e.target.value; if (dec[i].d === 'nao') marcar(desligar(marcadas, i)); else if (dec[i].d === 'adoto' && !K.depende[i].some(j => !ligada(j))) marcar(marcadas | 1 << i); } else dec[i].nota = e.target.value.trim(); lembrar(chave, dec); mostrar(); };
   $('copiar').onclick = async () => { const t = $('texto'); t.select(); let ok = document.execCommand('copy'); if (!ok) try { await navigator.clipboard.writeText(t.value); ok = true; } catch { } $('copiado').textContent = ok ? 'Copiado. Cole na conversa.' : 'Não consegui copiar. Selecione o texto acima.'; };
-  if (D.mudancas.length) mostrar(); else { $('decidir').remove(); document.querySelector('nav a[href="#decidir"]').remove(); }
+  if (D.mudancas.length) mostrar(); else { $('decidir').remove(); document.querySelector('nav a[href="#decidir"]').remove(); $('simular').remove(); }
+  marcar(lembrado(chave + ' ligadas') ?? dec.reduce((v, x, i) => x.d === 'nao' ? desligar(v, i) : v, TODAS));
 }
-desenhar();
 }
 </script>
 </body>

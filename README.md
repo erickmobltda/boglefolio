@@ -5,7 +5,7 @@
 
 ## TL;DR
 
-Um especialista na [filosofia Bogleheads](https://www.bogleheads.org/wiki/Getting_started) dentro do Claude Code. Ele tira dúvidas e **analisa a sua carteira** com os impostos e os produtos do Brasil.
+Um especialista na [filosofia Bogleheads](https://www.bogleheads.org/wiki/Getting_started) dentro do Claude Code. Ele tira dúvidas e **analisa a sua carteira** com os impostos e os produtos do Brasil: quanto ter em cada parte, quanto falta, o que vender primeiro e para onde levar o dinheiro.
 
 1. [Baixe](#instalar) este projeto e abra o [Claude Code](https://code.claude.com/docs) na pasta dele.
 2. Digite `/analisar-carteira` e responda às perguntas. Não precisa ter nada pronto.
@@ -25,7 +25,7 @@ Um especialista na [filosofia Bogleheads](https://www.bogleheads.org/wiki/Gettin
 | Começar | [Instalar](#instalar) · [Como funciona](#como-funciona) |
 | Preparar meus dados | [A carteira](#a-carteira) · [Declaração de IR](#declaração-de-ir) |
 | Analisar mais de uma pessoa, ou recomeçar | [De quem é a análise](#de-quem-é-a-análise) |
-| Entender o resultado | [A página](#a-página) |
+| Entender o resultado | [A página](#a-página) · [De onde vem a rentabilidade](#de-onde-vem-a-rentabilidade) |
 | Saber o que acontece com meus dados | [Privacidade e backup](#privacidade-e-backup) |
 | Só perguntar | [Tirar dúvidas](#tirar-dúvidas) |
 | Usar sem o Claude Code | [claude.ai ou outro agente](#claudeai-ou-outro-agente) |
@@ -130,6 +130,8 @@ VOO;etf;12.000,00;Avenue;USD;9.500,00;5,05;0,03;;;aposentadoria
 | `taxa_adm` | Quanto os fundos custam por ano |
 | `emissor` e `vencimento` | Limite do FGC, por banco |
 | `objetivo` | `reserva`, `aposentadoria` ou um seu, como `casa 2029`. Vazio conta como longo prazo |
+| `data_compra` | Rentabilidade desde a primeira compra |
+| `codigo` | Código da bolsa, como `VWRA.L`, ou CNPJ **do fundo**. A skill preenche |
 
 </details>
 
@@ -195,18 +197,32 @@ Ela abre no navegador e funciona sem internet. Para ver a do Bruno:
 python3 ferramentas/pagina.py exemplos/bruno/analise.json --abrir
 ```
 
+**Diagnóstico.** Quanto a filosofia pede em cada parte para o seu caso, quanto você tem e quanto falta. O **?** abre o porquê.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/imagens/diagnostico-escuro.webp">
+  <img src="docs/imagens/diagnostico-claro.webp" alt="Barras Hoje, Depois e Alvo, e uma tabela com quanto sobra ou falta em ações globais, IPCA+, Selic, multimercado e outros.">
+</picture>
+
+**O que vender, e em que ordem.** Primeiro o risco grave, depois o que repete outro fundo, o que paga menos imposto e o que cobra mais. A rentabilidade só desempata, e **cada porcentagem é um link para a fonte**.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/imagens/vender-escuro.webp">
+  <img src="docs/imagens/vender-claro.webp" alt="Tabela de ativos em ordem de venda, com ganho embutido, rentabilidade desde a compra, referências no mesmo período, o que fazer e por quê.">
+</picture>
+
 **O que mudar e por quê.** De onde sai o dinheiro, para onde vai, quanto custa e o princípio Bogleheads por trás.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/imagens/mudanca-escuro.webp">
-  <img src="docs/imagens/mudanca-claro.webp" alt="Uma mudança sugerida: quitar o cartão e montar a reserva, com valores, passo a passo, teoria e os botões Adoto, Tenho dúvida e Não adoto.">
+  <img src="docs/imagens/mudanca-claro.webp" alt="Uma mudança sugerida: trocar o VOO por um fundo irlandês, com taxa e rentabilidade dos dois lados, passo a passo, teoria e os botões Adoto, Tenho dúvida e Não adoto.">
 </picture>
 
-**Linha do tempo.** Mexa no aporte, no gasto, na idade de parar e no retorno. Ou veja o que acontece se a bolsa cair pela metade.
+**Simulador.** Ligue e desligue cada mudança e compare com não mudar nada: patrimônio, risco, reserva, imposto e taxas. Mexa também no aporte, no gasto, na idade de parar e no retorno, ou veja o que acontece se a bolsa cair pela metade.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/imagens/tempo-escuro.webp">
-  <img src="docs/imagens/tempo-claro.webp" alt="Gráfico do patrimônio dos 42 aos 60 anos em três cenários de retorno, com controles de aporte, gasto e idade.">
+  <img src="docs/imagens/tempo-claro.webp" alt="Simulador com uma chave por mudança, uma tabela que compara não mudar nada com o que foi marcado, e o gráfico do patrimônio dos 42 aos 60 anos.">
 </picture>
 
 **Rebalancear.** A calculadora diz se você está na faixa e para onde vai o próximo aporte.
@@ -218,6 +234,19 @@ python3 ferramentas/pagina.py exemplos/bruno/analise.json --abrir
 
 **Para decidir:** marque **Adoto**, **Tenho dúvida** ou **Não adoto** em cada mudança, toque em **Copiar minhas decisões** e cole na conversa. Ou escreva *"quero decidir"*. Só o que você adotar entra no seu plano.
 
+### De onde vem a rentabilidade
+
+| Ativo | Fonte | Oficial? |
+|---|---|---|
+| CDI e dólar | Banco Central | Sim |
+| Títulos do Tesouro | Tesouro Nacional | Sim |
+| Fundos com CNPJ | CVM | Sim |
+| ETFs, ações e FIIs | Yahoo Finance, com dividendos | **Não**, e a página avisa |
+
+- O script recusa preço parado, com buraco ou velho. Aí a página diz "sem histórico confiável", em vez de inventar.
+- **Ela não escolhe a sua carteira.** Serve para comparar fundos da mesma parte. Passado não prevê o futuro.
+- Sem internet, a análise sai sem essa coluna.
+
 ## Privacidade e backup
 
 | O quê | Onde fica | Vai para o git? | O Claude lê? |
@@ -228,7 +257,7 @@ python3 ferramentas/pagina.py exemplos/bruno/analise.json --abrir
 
 - **O que o Claude lê vai para a nuvem da Anthropic**, como tudo o que se escreve na conversa. Não escreva CPF, senha nem número de conta.
 - **A trava** está em [`.claude/settings.json`](.claude/settings.json). Ela barra a leitura direta da pasta, inclusive por comandos como `cat`. Não é um cofre: não impede um programa qualquer de abrir o arquivo. Depois de aprovar o texto, apague o PDF.
-- **Na internet**, a skill pesquisa só o nome ou o código do investimento.
+- **Na internet**, a skill pesquisa só o nome, o código do investimento ou o CNPJ do fundo. Valores e o seu nome não vão.
 
 **Backup:** copie a pasta `perfil/` inteira para um lugar seguro. O melhor momento é depois de decidir as mudanças. Para restaurar, ponha a pasta de volta.
 
@@ -260,7 +289,7 @@ Prefere ler? Comece pelo [índice dos guias em português](brasil/INDICE.md).
 | `perfil/` | Os modelos. Os seus dados ficam aqui, fora do git |
 | [`exemplos/`](exemplos/LEIAME.md) | Duas pessoas fictícias, com perfil e carteira |
 | [`.claude/skills/analisar-carteira/`](.claude/skills/analisar-carteira/SKILL.md) | O roteiro da análise: entrevista, critérios, relatório e instalação |
-| `ferramentas/` | Contas, página, limpeza da declaração, geração do pacote e verificação |
+| `ferramentas/` | Contas, rentabilidade, página, limpeza da declaração, geração do pacote e verificação |
 | `pacote-claude-ai/` | A base em poucos arquivos, gerada por script |
 
 ## Manter em dia
@@ -276,6 +305,7 @@ Já têm data para mudar: o teto do INSS (janeiro de 2027) e as regras da declar
 python3 ferramentas/gerar_pacote.py     # depois de editar brasil/ ou AGENTS.md
 python3 ferramentas/verificar.py        # tem de terminar com zero erros
 python3 ferramentas/teste_carteira.py   # contas
+python3 ferramentas/teste_historico.py  # rentabilidade, sem usar a internet
 python3 ferramentas/teste_pagina.py     # página da análise
 python3 ferramentas/teste_perfis.py     # pastas por pessoa
 python3 ferramentas/teste_declaracao.py # limpeza da declaração

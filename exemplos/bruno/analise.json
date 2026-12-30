@@ -2,12 +2,49 @@
   "data": "2026-12-29",
   "carteira": "carteira-preenchida.csv",
   "cambio": {"USD": 5.6691},
+  "historico": "historico.json",
   "veredito": "A aposentadoria está encaminhada. O perigo está no cartão, na falta de reserva e no risco para a família.",
   "resumo": "Você poupa bem e não vendeu em 2020, que é o mais difícil. Mas paga 9% ao mês no cartão com dinheiro investido ao lado, não tem reserva, e sua esposa e seus filhos dependem só da sua renda.",
-  "pessoa": {"nome": "Bruno", "idade": 42, "idade_parar": 60, "gasto_depois": 12000, "outras_rendas": 6000, "idade_outras_rendas": 65, "retirada": 3.5, "aporte": 4000},
+  "pessoa": {
+    "nome": "Bruno",
+    "idade": 42,
+    "idade_parar": 60,
+    "gasto_hoje": 14000, "gasto_depois": 12000,
+    "outras_rendas": 6000,
+    "idade_outras_rendas": 65,
+    "retirada": 3.5,
+    "aporte": 4000
+  },
   "meta": {"acoes_globais": 50, "ipca": 50},
   "descida": [[42, 50], [50, 50], [60, 40]],
   "porque_meta": "Você aguenta perder até 30% sem vender, o que permitiria 60% em ações. Mas a meta fecha até no cenário fraco, então não há motivo para correr o risco todo. A partir dos 50, as ações descem 1 ponto por ano até 40% *(desenho: julgamento)*.",
+  "porque_classe": {
+    "acoes_globais": {
+      "porque": "É a parte que cresce. No mundo inteiro, porque ninguém sabe qual país vai render mais. Metade do dinheiro, porque a sua meta já fecha sem correr mais risco.",
+      "principio": 5,
+      "artigo": "wiki/nao-americanos/stock-asset-allocation-for-non-us-investors.md"
+    },
+    "ipca": {
+      "porque": "É a parte que segura a carteira numa queda e protege da inflação do Brasil, que é a sua. O Tesouro é o devedor mais seguro em reais.",
+      "principio": 3,
+      "artigo": "wiki/nao-americanos/bond-basics-for-non-us-investors.md"
+    },
+    "selic": {
+      "porque": "Serve para a reserva e para gastos em até 3 anos, e não para daqui a 18. Se o juro cair, a renda cai junto; o IPCA+ trava a taxa até o vencimento.",
+      "principio": 3,
+      "artigo": "brasil/renda-fixa.md"
+    },
+    "multimercado": {
+      "porque": "É fundo ativo: cobra 2% ao ano para tentar adivinhar o mercado, e a maioria perde do índice depois dos custos.",
+      "principio": 7,
+      "artigo": "wiki/fundos-e-etfs/cost-matters-hypothesis.md"
+    },
+    "outro": {
+      "porque": "São o COE, que mistura aposta com custo escondido, e o dinheiro parado na conta. Nenhum dos dois tem papel no plano.",
+      "principio": 6,
+      "artigo": "brasil/armadilhas.md"
+    }
+  },
   "comprar": {"acoes_globais": "MUND11", "ipca": "Tesouro IPCA+ 2040"},
   "mudancas": [
     {
@@ -18,17 +55,14 @@
       "teoria": "Antes da carteira vem a base: gastar menos do que ganha, quitar dívida cara e ter uma reserva. Quitar uma dívida é um rendimento garantido, igual ao juro que você deixa de pagar.",
       "artigo": "wiki/filosofia/prioritizing-investments.md",
       "sai": [{"ativo": "Horizonte Macro FIC (ficticio)", "valor": "tudo"}, {"ativo": "IVVB11", "valor": "tudo"}],
-      "entra": [
-        {"ativo": "Cartão quitado", "objetivo": "saida", "valor": 22000},
-        {"ativo": "Tesouro Selic", "classe": "selic", "objetivo": "reserva", "valor": 84000},
-        {"ativo": "Imposto das vendas", "objetivo": "saida", "valor": 3840},
-        {"ativo": "Tesouro IPCA+ 2040", "classe": "ipca", "valor": 23260}
-      ],
+      "entra": [{"ativo": "Cartão quitado", "objetivo": "saida", "valor": 22000}, {"ativo": "Tesouro Selic", "classe": "selic", "objetivo": "reserva", "valor": 84000, "taxa_adm": 0.2, "codigo": "Tesouro Selic 01/03/2031"}, {"ativo": "Imposto das vendas", "objetivo": "saida", "valor": 3840}, {"ativo": "Tesouro IPCA+ 2040", "classe": "ipca", "valor": 23260, "taxa_adm": 0.2, "codigo": "Tesouro IPCA+ 15/08/2040"}],
       "passos": ["Peça o resgate do fundo e veja em quantos dias o dinheiro cai.", "Venda o IVVB11 no mesmo dia: ele paga o cartão primeiro.", "Ligue para o banco, peça o valor de quitação e pague tudo de uma vez.", "Ponha 6 meses de gasto (R$ 84 mil) no Tesouro Selic."],
       "custo": "Até R$ 3.840 de imposto: 15% sobre o ganho dos dois. O fundo já pagou uma parte no come-cotas.",
       "evita": "Perto de R$ 2 mil de juros no primeiro mês, e R$ 1.484 por ano da taxa de 2% do fundo.",
       "quando": "Esta semana.",
-      "mudaria_de_ideia": "Nada, com esses juros."
+      "mudaria_de_ideia": "Nada, com esses juros.",
+      "imposto": 3840,
+      "se_nao": {"texto": "Continua pagando perto de R$ 3.072 por mês no cartão, por um ano", "efeito": {"aporte": [{"por_mes": -3072, "de": "2027-01", "ate": "2027-12"}]}}
     },
     {
       "titulo": "Contratar seguro de vida temporário",
@@ -51,15 +85,13 @@
       "teoria": "Ninguém sabe qual país vai render mais. Ter o mercado inteiro garante a sua parte no que der certo, sem precisar adivinhar. Para quem não mora nos EUA, a wiki sugere fundos com domicílio na Irlanda.",
       "artigo": "wiki/nao-americanos/nonresident-alien-investors-and-ireland-domiciled-etfs.md",
       "sai": [{"ativo": "VOO", "valor": "tudo"}, {"ativo": "Dinheiro parado na conta", "valor": "tudo"}],
-      "entra": [
-        {"ativo": "VWRA", "classe": "acoes_globais", "valor": 548680},
-        {"ativo": "Tesouro Selic", "classe": "selic", "objetivo": "imposto", "valor": 38072}
-      ],
+      "entra": [{"ativo": "VWRA", "classe": "acoes_globais", "valor": 548680, "domicilio": "IE", "taxa_adm": 0.14, "codigo": "VWRA.L"}, {"ativo": "Tesouro Selic", "classe": "selic", "objetivo": "imposto", "valor": 38072, "taxa_adm": 0.2, "codigo": "Tesouro Selic 01/03/2031"}],
       "passos": ["Confira se a sua corretora de fora negocia na bolsa de Londres. Se não, transfira o dinheiro para uma que negocie, sem passar pelo Brasil.", "Venda o VOO em janeiro e compre o VWRA na mesma semana.", "Separe o imposto no Tesouro Selic até a declaração de 2028."],
       "custo": "R$ 38.072 de imposto: 15% sobre R$ 253.810 de ganho em reais (Lei 14.754, arts. 2º e 3º). É o preço de um seguro, não uma economia.",
       "evita": "Perto de R$ 67 mil de imposto de herança hoje, e mais conforme crescer. A tabela americana é ordem de grandeza.",
       "quando": "Em janeiro de 2027. Vendendo agora, o imposto venceria um ano antes.",
-      "mudaria_de_ideia": "Você preferir vender só o que passa de US$ 60 mil. Paga menos hoje, e vigia o limite para sempre."
+      "mudaria_de_ideia": "Você preferir vender só o que passa de US$ 60 mil. Paga menos hoje, e vigia o limite para sempre.",
+      "imposto": 38072
     },
     {
       "titulo": "Levar o PGBL para um plano barato e parar de aportar nele",
@@ -69,7 +101,7 @@
       "teoria": "O custo é a única parte do retorno que se controla. A taxa sai todo ano, renda o fundo ou não, e se acumula como juros contra você.",
       "artigo": "wiki/fundos-e-etfs/expense-ratios.md",
       "sai": [{"ativo": "PGBL Futuro Seguro (ficticio)", "valor": "tudo"}],
-      "entra": [{"ativo": "PGBL de IPCA+ até 0,5% ao ano", "classe": "ipca", "valor": 93700}],
+      "entra": [{"ativo": "PGBL de IPCA+ até 0,5% ao ano", "classe": "ipca", "valor": 93700, "taxa_adm": 0.5}],
       "passos": ["Escolha um PGBL de IPCA+ sem taxa de carregamento e com até 0,5% ao ano.", "Peça a portabilidade na seguradora nova. O tempo já contado continua valendo."],
       "custo": "Zero: portabilidade não paga imposto.",
       "evita": "Perto de R$ 1.200 por ano em taxa.",
@@ -90,7 +122,7 @@
       "mudaria_de_ideia": "Um preço de venda antecipada com desconto pequeno. Aí venda o excesso já."
     }
   ],
-  "eventos": [{"quando": "2028-04", "texto": "Declarar a venda do VOO e pagar o imposto com o dinheiro separado"}],
+  "eventos": [{"quando": "2028-04", "texto": "Declarar a venda do VOO e pagar o imposto com o dinheiro separado", "mudanca": 3}],
   "depois": ["Não comprar outro COE quando este vencer."],
   "de_acordo": [
     {"ponto": "Você investe R$ 4 mil por mês", "porque": "É o que mais pesa no resultado final.", "principio": 4},
