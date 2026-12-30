@@ -7,7 +7,7 @@
 
 Um especialista na [filosofia Bogleheads](https://www.bogleheads.org/wiki/Getting_started) dentro do Claude Code. Ele tira dúvidas e **analisa a sua carteira** com os impostos e os produtos do Brasil.
 
-1. Abra o [Claude Code](https://code.claude.com/docs) nesta pasta.
+1. [Baixe](#instalar) este projeto e abra o [Claude Code](https://code.claude.com/docs) na pasta dele.
 2. Digite `/analisar-carteira` e responda às perguntas. Não precisa ter nada pronto.
 3. Leia a página que se abre no navegador e decida uma mudança por vez.
 
@@ -39,6 +39,14 @@ Um especialista na [filosofia Bogleheads](https://www.bogleheads.org/wiki/Gettin
 <sub>A análise do Bruno, uma pessoa fictícia. Todas as imagens daqui são dele.</sub>
 
 ## Instalar
+
+```bash
+git clone https://github.com/erickmobltda/boglefolio.git
+cd boglefolio
+claude
+```
+
+Sem git? Use o botão verde **Code** e **Download ZIP**, no alto da página do GitHub.
 
 Você precisa do [Claude Code](https://code.claude.com/docs). Do resto, a skill cuida: ela confere, diz para que serve, mostra o comando e **só instala se você concordar**.
 
@@ -282,6 +290,8 @@ Para reconverter a wiki a partir de um export novo (Special:Export), veja o topo
 </details>
 
 ## Licença e origem
+
+Projeto independente, sem ligação com o site bogleheads.org nem com o Bogle Center.
 
 Os artigos de `wiki/` e `arquivo/` vêm de https://www.bogleheads.org/wiki/, exportados em 29/12/2026, sob **CC BY-SA 4.0** (https://creativecommons.org/licenses/by-sa/4.0/), autoria dos colaboradores da wiki. O endereço original está no cabeçalho de cada um.
 
