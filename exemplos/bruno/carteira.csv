@@ -1,0 +1,11 @@
+# Pessoa ficticia
+ativo;tipo;valor;onde;moeda;custo;data_compra;taxa_adm;indexador;taxa;vencimento;emissor;liquidez;objetivo;classe;domicilio;cambio_compra
+CDB 118% do CDI;cdb;400.000,00;XP;;300.000,00;10/03/2025;;cdi;118;10/03/2028;Banco Meridiano (ficticio);vencimento;;;;
+VOO;etf;100.000,00;Avenue;USD;62.000,00;16/05/2022;;;;;;;;;;5,05
+Dinheiro parado na conta;conta;3.500,00;Avenue;USD;;;;;;;;;;;;
+WRLD11;etf;61.300,00;XP;;47.000,00;21/08/2023;;;;;;;;;;
+IVVB11;etf;58.900,00;XP;;39.500,00;12/01/2023;;;;;;;;;;
+Horizonte Macro FIC (ficticio);multimercado;74.200,00;XP;;68.000,00;05/02/2024;2;;;;;;;;;
+PGBL Futuro Seguro (ficticio);pgbl;93.700,00;Banco Meridiano (ficticio);;80.000,00;03/06/2021;1,8;;;;;;aposentadoria;selic;;
+COE Tecnologia Global;coe;30.000,00;XP;;30.000,00;13/09/2024;;;;13/09/2029;Banco Atlas (ficticio);vencimento;;;;
+LCI 92% do CDI;lci_lca;45.800,00;XP;;40.000,00;21/11/2025;;cdi;92;22/11/2027;Banco Meridiano (ficticio);vencimento;;;;

@@ -1,0 +1,488 @@
+WIKI: COMPORTAMENTO (fora os artigos do nucleo)
+Artigos da wiki Bogleheads, CC BY-SA 4.0, colaboradores da wiki. Notas de rodape retiradas para compactar.
+
+================================================================================
+arquivo: wiki/comportamento/bear-market.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Bear_market
+================================================================================
+
+# Bear market
+
+*For a full discussion, see [wikipedia:Market trend](https://en.wikipedia.org/wiki/Market_trend).*
+
+A **bear market** is a market condition in which the prices of securities are falling, and widespread pessimism causes the negative sentiment to be self-sustaining. As investors anticipate losses in a bear market and selling continues, pessimism only grows. Although figures can vary, for many, a downturn of 20% or more in broad market indexes over at least a two-month period, is considered an entry into a bear market.
+
+## Bear markets in US stocks
+
+The following table documents historical bear markets in the United States, as measured by declines in the S&P 500 index.
+
+**Historic S&P 500 index bear markets**
+
+| Start date | Index level | End date | Index level | Duration (months) | Loss |
+|---|---|---|---|---|---|
+| 6 March 1937 | 18.68 | 29 April 1942 | 7.47 | 62 | -60.0% |
+| 29 May 1946 | 19.25 | 14 June 1949 | 13.55 | 37 | -29.6% |
+| 2 August 1956 | 49.64 | 22 October 1957 | 38.98 | 15 | -21.5% |
+| 12 December 1961 | 72.64 | 27 June 1962 | 52.3 | 6 | -28.0% |
+| 9 February 1996 | 94.06 | 7 October 1960 | 73.2 | 8 | -22.2% |
+| 29 November 1968 | 108.37 | 26 May 1970 | 69.29 | 18 | -36.1% |
+| 11 January 1973 | 120.24 | 3 October 1974 | 62.28 | 21 | -48.2% |
+| 28 November 1980 | 140.52 | 12 August 1982 | 102.42 | 20 | -27.1% |
+| 25 August 1987 | 336.77 | 4 December 1987 | 223.92 | 3 | -33.5% |
+| 16 April 1990 | 368.95 | 11 November 1990 | 295.46 | 3 | -19.9% |
+| 24 March 2000 | 1527.96 | 9 November 2002 | 776.76 | 31 | -49.1% |
+| 9 October 2007 | 1565.15 | 9 March 2009 | 676.53 | 17 | -56.8% |
+| 19 February 2020 | 3386.15 | 23 March 2020 | 2237.40 | 1 | -33.9% |
+| 3 January 2022 | 3577.03 | 12 October 2022 | 4796.56 | 9 | -25.4% |
+
+## External links
+
+- [List of stock market crashes and bear markets](https://en.wikipedia.org/wiki/List_of_stock_market_crashes_and_bear_markets) - Wikipedia
+- [Wall Street: Trading methods](http://www.businesshistory.com/trading_methods.php) - Business history
+
+
+================================================================================
+arquivo: wiki/comportamento/capitulation.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Capitulation
+================================================================================
+
+# Capitulation
+
+*For a full discussion, see [wikipedia:Market trend](https://en.wikipedia.org/wiki/Market_trend).*
+
+**Capitulation** is associated with "giving up" any previous gains in stock price as investors sell equities in an effort to get out of the market and into less risky investments. The sole motivation for trading is to get out of the market and seek shelter in "safe" investments such as bonds or your mattress. True capitulation involves extremely high volume and sharp declines. The usual signal is panic selling that occurs over a brief time span.
+
+## Market capitulation
+
+*Market capitulation* is a term that refers to the final phase of the market cycle. It is when a large amount of investors get scared out of equities and go to cash. This forces the price to bottom, the P/E ratios to look favorable, and, with the majority of potential sellers on the sidelines, a new bull market (or major bear market rally) can begin.
+
+From an investor perspective, it indicates a point in time when investors have decided to give up on trying to recapture lost gains as a result of falling stock prices. Suppose a stock drops by 10%. There are two options: wait it out and hope the stock begins to appreciate, or, realize the loss by selling the stock. If the majority of investors decide to wait it out, the stock price will likely remain relatively stable. However, if the majority of investors decide to capitulate and give up on the stock, its price will decline sharply. When this happens across the entire market, it is known as *market capitulation*.
+
+## Significance of capitulation
+
+The significance of capitulation lies in its implications. Economics, specifically supply and demand, means that large sell volumes drive prices down, while large buy volumes drive prices up.
+
+After capitulation selling, everyone who wants to get out of a stock, for any reason (including forced selling due to margin calls), has sold. The price should then, theoretically, reverse or bounce off the lows. In other words, some investors believe that true capitulation is the sign of a bottom.
+
+Many market professionals consider capitulation to be a sign of a bottom in prices and consequently a good time to buy stocks, potentially at bargain prices.
+
+## External links
+
+- [Capitulation: What It Is in Finance and Investing, With Examples](https://www.investopedia.com/terms/c/capitulation.asp) - Investopedia
+
+
+================================================================================
+arquivo: wiki/comportamento/how-much-do-you-lose-by-missing-the-best-days-of-the-stock-market.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/How_much_do_you_lose_by_missing_the_best_days_of_the_stock_market%3F
+================================================================================
+
+# How much do you lose by missing the best days of the stock market?
+
+**"How much do you lose by missing the best days of the stock market?**" shows how missing the best days of the stock market can significantly decrease your investment.
+
+**Example**: Assume that on 1990-01-01, you invest a lump sum into the stock market. (1990-01-01 was New Year's Day, and the stock market was closed, so assume that you invest on the next market day.) In the next 15 years, you stay invested, except that you miss some best days of the stock market. How much do you lose, as a percentage, if you define 100% to be what you would have, if you were to miss zero best days?
+
+See the table below. See the row with "15" in the column "Years":
+
+- If you miss 0 best days, you lose 0%.
+- If you miss the 1 best day, you lose 5%.
+- If you miss the 2 best days, you lose 10%.
+- If you miss the 3 best days, you lose 15%.
+- If you miss the 4 best days, you lose 19%.
+- If you miss the 5 best days, you lose 23%.
+
+**How much do you lose by missing the best days of the stock market?**
+
+| End / 1990-01-01 | Years | Miss 0 | Miss 1 | Miss 2 | Miss 3 | Miss 4 | Miss 5 |
+|---|---|---|---|---|---|---|---|
+| 1994-12-30 | 5 | 0% | 4% | 7% | 9% | 12% | 14% |
+| 1999-12-31 | 10 | 0% | 5% | 9% | 13% | 16% | 19% |
+| 2004-12-31 | 15 | 0% | 5% | 10% | 15% | 19% | 23% |
+| 2009-12-31 | 20 | 0% | 10% | 19% | 24% | 29% | 34% |
+| 2014-12-31 | 25 | 0% | 10% | 19% | 24% | 29% | 34% |
+| 2019-12-31 | 30 | 0% | 10% | 19% | 24% | 29% | 34% |
+
+## Problem
+
+Stated more precisely:
+
+- Assume that you invest a lump sum into the stock market, from some start date to some end date.
+- Assume that you stay invested, except that you miss some number of best days.
+- Assume that you reinvest dividends. Use the following stock index: Standard & Poor's 500 Total Return. This was used by other organizations who did work similar to ours. You can download this index at, for example, [Yahoo Finance](https://finance.yahoo.com/quote/%5ESP500TR/history?p=%5ESP500TR), which has data from 1988-01-05.
+- Temporarily imagine that you miss zero best days. The final value of your investment---consider it as "100%."
+- What percent of your investment do you lose by missing the best days?
+
+The above problem is somewhat not realistic, in that it assumes that you miss only the best days:
+
+- If you invest into the stock market over many years, and miss a few days, there is a low probability that these days are the best days. Consider the following example. Assume that you invest for 5 years into the stock market. Assume that you (randomly) miss 2 days. What is the probability that these 2 days are the 2 best days? A year might have around 260 market days. So the number of 2-combinations is around $`{5 \times 260 \choose 2} = {1300 \choose 2} = 1300 \times 1299 / 2 = 844,350`$. So the probability that the 2 missed days are the 2 best days is around $`1/844,350`$, which is around zero.
+
+- On 2019-02-08, the financial blog The Irrelevant Investor had an article called [Miss the Worst Days, Miss the Best Days](https://theirrelevantinvestor.com/2019/02/08/miss-the-worst-days-miss-the-best-days/), by Michael Batnick. He considered the S&P 500 Total Return from 1990 to 2019. He wrote, "The best days often follow the worst days, and the worst days occur in periods of above average volatility (red dotted line). These volatility spikes happen in lousy markets, so, if you can avoid the very best days, you will probably also avoid the very worst days, thereby avoiding lousy markets."
+
+Although the above problem is somewhat not realistic, considering it may be beneficial:
+
+- Other organizations considered a similar problem. Later, we discuss their results.
+- Other organizations and we have a common result: missing the best days of the stock market can significantly decrease your investment, as we had mentioned in the introduction.
+- This common result is similar to results by Professor H. Nejat Seyhun, at the University of Michigan, whose work was commissioned by the financial company Towneley Capital Management. They did two studies, whose results are similar to each other:
+  - 'Between 1926 and 1993, more than 99% of the total dollar returns were "earned" during only 5.9% of the months. For the 31-year period from 1963 to 1993, a scant 1.2% of the trading days accounted for 95% of the market gains.' This statement is from the conclusion (on paper-page 9, or PDF-page 11) of [Stock market extremes and portfolio performance](https://www.towneley.com/wp-content/uploads/2016/01/Research.-TCM-Mkt-Timing-Study-1993.pdf).
+  - 'Between 1926 and 2004, more than 99% of the total dollar returns were "earned" during only 5.1% of the months. For the 42-year period from 1963 to 2004, a scant 0.85% of the trading days accounted for 96% of the market gains.' This statement is from the conclusion (on PDF-page 12) of [Stock market extremes and portfolio performance 1926--2004](http://www.towneley.com/wp-content/uploads/2016/01/Research.-TCM-Mkt-Timing-Study-2004.pdf).
+
+- This common result is similar to the following research, which we could paraphrase as: missing the best stocks can significantly decrease your investment.
+  - "\[T\]he best-performing 4% of listed companies explain the net gain for the entire US stock market since 1926, as other stocks collectively matched Treasury bills." This statement is from the abstract of the paper [Do stocks outperform Treasury bills?](https://www.sciencedirect.com/science/article/abs/pii/S0304405X18301521), by Hendrik Bessembinder, Journal of Financial Economics, volume 129, issue 3, pages 440-457, 2018-09-01.
+- This common result agrees with some advice and research about buying and holding investments, which we state or paraphrase below:
+  - Stay the course.
+  - Set it and forget it.
+  - Don't do something! Just stand there!
+  - Time in the market beats timing the market.
+  - Don't look for the needle. Buy the haystack. (This advice says to buy the total stock market, but we could interpret it as saying to be invested in all market days.)
+  - "Of 66,465 households with accounts at a large discount broker during 1991 to 1996, those that trade most earn an annual return of 11.4 percent, while the market returns 17.9 percent." This statement is from the abstract of the paper [Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors](https://www.jstor.org/stable/222522), by Brad M. Barber and Terrance Odean, The Journal of Finance, volume 55, number 2, pages 773--806, 2000-04-01.
+
+## Similar work by others
+
+Below, we discuss similar work by other organizations, who solved the following problem: How does \$10,000 grow if you miss the best days of the stock market? Other organizations calculated dollar amounts, which we express as percent losses.
+
+### Miss the best days from 1991 to 2015, a range of 25 years
+
+The financial company [Foresters Financial](https://www.foresters.com/-/media/foresters/documents/pdfs/us/tools-and-guides-foresters-financial/chart-missing-best-days-hypothetical.pdf?la=en) calculated the following dollar amounts, which we express as percent losses.
+
+**How does \$10,000 grow if you miss the best days of the stock market?**
+
+| Start | End | Years | Miss 0 | Miss 1 | Miss 5 | Miss 15 | Miss 25 |
+|---|---|---|---|---|---|---|---|
+| 1991-01-01 | 2015-12-31 | 25 | \$103,951 | \$93,163 | \$68,691\* | \$40,591 | \$26,137 |
+| | | % loss | 0% | 10% | 34% | 61% | 75% |
+
+Note (\*): Possibly Foresters Financial had a typo, switching two digits---\$68,691 should be \$68,961.
+
+### Miss the best days from 1995 to 2014, a range of 20 years
+
+The financial company [J. P. Morgan](https://investmentscientist.files.wordpress.com/2022/02/screen-shot-2022-02-28-at-3.31.48-pm.png) calculated the following dollar amounts, which we express as percent losses.
+
+**How does \$10,000 grow if you miss the best days of the stock market?**
+
+| Start | End | Years | Miss 0 | Miss 10 | Miss 20 | Miss 30 | Miss 40 | Miss 50 | Miss 60 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1995-01-03 | 2014-12-31 | 20 | \$65,453\* | \$32,665\* | \$20,354\* | \$13,446\* | \$9,140\* | \$6,392\* | \$4,570\* |
+| | | % loss | 0% | 50% | 69% | 79% | 86% | 90% | 93% |
+
+Note (\*): Possibly these values should be \$65,475; \$32,676; \$20,361; \$13,451; \$9,143; \$6,394; \$4,571. Possibly J. P. Morgan used assumptions which were different from ours. Or possibly they made a mistake. Or possibly we made a mistake.
+
+### Miss the best days from 1999 to 2018, a range of 20 years
+
+On 2019-04-11, the financial web site The Motley Fool had an article called [What Happens When You Miss the Best Days in the Stock Market?](https://www.fool.com/investing/2019/04/11/what-happens-when-you-miss-the-best-days-in-the-st.aspx), by Michael Aloi. He had results from the financial company J. P. Morgan, who calculated the following dollar amounts, which we express as percent losses.
+
+**How does \$10,000 grow if you miss the best days of the stock market?**
+
+| Start | End | Years | Miss 0 | Miss 10 | Miss 20 | Miss 30 | Miss 40 | Miss 50 | Miss 60 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1999-01-04 | 2018-12-31 | 20 | \$29,845 | \$14,895 | \$9,359 | \$6,213 | \$4,241 | \$2,985 | \$2,144 |
+| | | % loss | 0% | 50% | 69% | 79% | 86% | 90% | 93% |
+
+### Miss the best days from 2000 to 2019, a range of 20 years
+
+On 2020-12-31, the financial web site The Motley Fool had an articled called [Missing Just a Few of the Best Stock Market Days Could Cost You Big](https://www.fool.com/investing/2020/12/31/missing-just-a-few-of-the-best-stock-market-days-c/), by Diane Mtetwa. She had results from the financial company J. P. Morgan, who calculated the following dollar amounts, which we express as percent losses.
+
+**How does \$10,000 grow if you miss the best days of the stock market?**
+
+| Start | End | Years | Miss 0 | Miss 10 | Miss 20 | Miss 30 | Miss 40 | Miss 50 | Miss 60 |
+|---|---|---|---|---|---|---|---|---|---|
+| 2000-01-03 | 2019-12-31 | 20 | \$32,421 | \$16,180 | \$10,176\* | \$6,749 | \$4,607 | \$3,246 | \$2,331 |
+| | | % loss | 0% | 50% | 69% | 79% | 86% | 90% | 93% |
+
+Note (\*): Possibly The Motley Fool or J. P. Morgan had a typo, switching two digits---\$10,176 should be \$10,167.
+
+### Miss the best days from 2002 to 2021, a range of 20 years
+
+On 2022-03-25, the financial company J. P. Morgan had an article called [Is market timing worth it during periods of intense volatility?](https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/is-market-timing-worth-it-during-periods-of-intense-volatility/), by Jack Manley. The company calculated the following dollar amounts, which we express as percent losses.
+
+**How does \$10,000 grow if you miss the best days of the stock market?**
+
+| Start | End | Years | Miss 0 | Miss 10 | Miss 20 | Miss 30 | Miss 40 | Miss 50 | Miss 60 |
+|---|---|---|---|---|---|---|---|---|---|
+| 2002-01-01 | 2021-12-31 | 20 | \$61,685 | \$28,260 | \$16,804 | \$10,904 | \$7,372 | \$5,162 | \$3,698 |
+| | | % loss | 0% | 54% | 73% | 82% | 88% | 92% | 94% |
+
+### Miss the best days from 2004 to 2019, a range of 15 years
+
+On 2020-04-03, the financial web site PortfolioWise had an article called [The Best Days and the Worst Days](https://portfoliowise.com/the-best-days-and-the-worst-days/), by Carlton Neel. He had results from the financial company Putnam Investments, who calculated the following dollar amounts, which we express as percent losses.
+
+**How does \$10,000 grow if you miss the best days of the stock market?**
+
+| Start | End | Years | Miss 0 | Miss 10 | Miss 20 | Miss 30 | Miss 40 |
+|---|---|---|---|---|---|---|---|
+| 2004-12-31 | 2019-12-31 | 15 | \$36,418\* | \$18,358\* | \$11,908\* | \$8,150\* | \$5,847\* |
+| | | % loss | 0% | 50% | 67% | 78% | 84% |
+
+Note (\*): Possibly these values should be \$36,369; \$18,333; \$11,892; \$8,139; \$5,839; Possibly Putnam Investments used assumptions which were different from ours. Or possibly they made a mistake. Or possibly we made a mistake.
+
+### Miss the best days from 2005 to 2020, a range of 15 years
+
+On 2022-01-24, the financial publisher Banyan Hill had an articled called [10 days to never miss in the stock market](https://banyanhill.com/10-days-never-miss-stock-market/), by Charles Mizrahi. The company calculated the following dollar amounts, which we express as percent losses.
+
+**How does \$10,000 grow if you miss the best days of the stock market?**
+
+| Start | End | Years | Miss 0 | Miss 10 | Miss 20 | Miss 30 | Miss 40 |
+|---|---|---|---|---|---|---|---|
+| 2005-12-31 | 2020-12-31 | 15 | \$41,100 | \$18,829 | \$11,400 | \$7,526 | \$5,205 |
+| | | % loss | 0% | 54% | 72% | 82% | 87% |
+
+### Miss the best days from 2006 to 2021, a range of 15 years
+
+On an unspecified date, the financial company Putnam Investments had an article called [Staying invested even when markets are volatile can serve investors well](https://www.putnam.com/individual/infographics/time-not-timing/), by unspecified authors. The company calculated the following dollar amounts, which we express as percent losses.
+
+**How does \$10,000 grow if you miss the best days of the stock market?**
+
+| Start | End | Years | Miss 0 | Miss 10 | Miss 20 | Miss 30 | Miss 40 |
+|---|---|---|---|---|---|---|---|
+| 2006-12-31 | 2021-12-31 | 15 | \$45,682 | \$20,929 | \$12,671 | \$8,365 | \$5,786 |
+| | | % loss | 0% | 54% | 72% | 82% | 87% |
+
+## A formula for how much you lose if you miss some days of the stock market
+
+This section may be skipped.
+
+This section generalizes previous sections. The main result is a formula for how much you lose if you miss some days of the stock market. Use the following assumptions:
+
+- You invest into the stock market on a set of market days.
+  - The set is not empty.
+  - The market days do not need to be consecutive.
+- You miss a subset of market days.
+  - The subset can be empty.
+  - The subset is not all market days.
+  - The missed market days do not need to be consecutive.
+  - The missed market days can be the best, the worst, in between, or any combination of these possibilities.
+- We use other assumptions or definitions which might not be conventional.
+
+This section is related to previous sections as follows:
+
+- Previous sections have dollar amounts. If we ignore any mistakes in the dollar amounts, then the dollar amounts are the products of three things: the initial investment, the "total return," and the "relative return."
+- Previous sections have percent losses. These are "relative losses" and can be calculated as one minus a "relative return."
+
+**Assumption about the (daily) return**: The (daily) return of a market day is its close, divided by the close of the previous market day.
+
+**Assumption about the (total) return**: The (total) return of a set of market days is the product of the (daily) returns.
+
+**Theorem about the (total) return if the market days are consecutive**: Assume that the market days are consecutive. Then the (total) return is the close of the last market day, divided by the close of the market day before the first market day.
+
+**Proof**: The (total) return is the product of the (daily) returns, each of which is a fraction. There are two cases. If there is one market day, then the statement is true. If there is more than one market day, then for the second fraction and later fractions, the denominator equals the numerator of the previous fraction. This situation results in cancelation. We are left with the denominator of the first fraction and the numerator of the last fraction. The statement is true.
+
+**Definition of the "relative return"**: The "relative return" is the (total) return of the non-missed market days, divided by the (total) return of all market days.
+
+**Theorem about when the "relative return" is 100%**: If you miss zero days, the "relative" return is 100%.
+
+**Example about when the "relative return" is more than 100%**: This situation might seem paradoxical. But it can happen when the stock market is decreasing. Assume that you invest for two consecutive market days, whose (daily) returns are 90% and 80%, respectively. Assume that you miss the first market day. The "relative return" is $`0.80 / (0.90 \times 0.80) = 1/0.90 > 1 = 100%
+`$.
+
+**Theorem about a formula for the "relative return"**: The "relative return" is one divided by the (total) return of the missed market days.
+
+**Proof**: A "relative return" is a fraction. The numerator is a product of the (daily) returns of non-missed market days. The denominator is a product of the (daily) returns of all market days. All terms in the numerator cancel with identical terms in the denominator. The new numerator is one. The new denominator is the product of the (daily) returns of the missed market days.
+
+**Definition of the "relative loss"**: The "relative loss" is one minus the "relative return."
+
+**Theorem about a formula for the "relative loss"**: The "relative loss" is one minus the fraction of one divided by the (total) return of the missed market days.
+
+## Algorithms to calculate how much you lose if you miss the best days of the stock market
+
+This section may be skipped.
+
+We describe algorithms to calculate how much you lose if you miss the best days of the stock market. Also, we calculate the time complexity of the algorithms. There may exist better algorithms. Use the following notation and assumptions:
+
+- Let $`D`$ be the number of market days in an input file.
+- Let $`D > 0`$.
+- Let $`B`$ be the number of best market days to miss.
+- Let $`0 < B < D`$.
+- Possibly often, $`B`$ is much less than $`D`$.
+- View $`B`$ as a constant. Doing so simplifies the calculation of the time complexity.
+
+We describe two algorithms:
+
+- The two algorithms have similar steps at the start and end.
+- Algorithm 1 considers one end date.
+  - Input: market days, start date, end date, and number of best market days to miss.
+  - Output: A number: How much you lose if you miss the best market days from the start date to the end date.
+  - Time complexity: $`O(D \log D)`$.
+- Algorithm 2 generalizes Algorithm 1. Algorithm 2 considers various end dates.
+  - Input: Same as Algorithm 1, except that we do not use an end date.
+  - Output: A list of numbers, indexed starting with 1, such that the value at index $`d`$ is how much you lose if you miss the best market days, in the first $`d`$ market days.
+  - Time complexity: $`O(D \log D)`$. However, we can decrease this to $`O(D)`$, if we assume that the input file has sorted the market days from early to recent. If the input file has the market days in reverse, then, we can reverse them in $`O(D)`$ time. Consequently, the time complexity does not change.
+
+**Algorithm 1: How much do you lose by missing the best days of the stock market?**
+
+| Time-complexity big-O | Step |
+|---|---|
+| $`D \log D`$ | \|Sort the market days by date, from early to recent. |
+| $`D`$ | \|Calculate the (daily) return of each market day. |
+| $`D`$ | \|Ignore market days which are before the start date or after the end date. |
+| $`D \log D`$ | \|Sort the market days by (daily) return, from low to high. |
+| $`B`$ | \|Calculate the (total) return of the best market days, which is the product of their (daily) returns. |
+| 1 | \|Calculate the "relative return," which is the following fraction: one divided by the above product. |
+| 1 | \|Calculate the "relative loss," which is one minus the above fraction. |
+
+**Algorithm 2: How much do you lose by missing the best days of the stock market?**
+
+| Time-complexity big-O | Step |
+|---|---|
+| $`D \log D`$ | \|Sort the market days by date, from early to recent. |
+| $`D`$ | \|Calculate the (daily) return of each market day. |
+| $`D`$ | \|Ignore market days which are before the start date or after the end date. |
+| $`B`$ | \|Create a list called relative_losses such that:; The indexes (indices) start from 1.; The value at index $`d`$ is a number: how much you lose if you miss the best market days, in the first $`d`$ market days.; The first $`B`$ values are "not a number," or some other special value. |
+| $`B \log B`$ | \|Create a list called best_so_far_sorted.; This list should have the $`B`$ best market days that we have seen so far.; This list should be sorted by (daily) return, from low to high.; Add the first $`B`$ market days to the list.; Sort the market days by (daily) return. |
+| $`D - B`$ | \|For each market day $`d`$ from $`B + 1`$ to later: |
+| 1 | \|         Get the worst best day so far, which is the first element of the list best_so_far_sorted. |
+| 1 | \|         If the (daily) return of the worst best day is less than the (daily) return of the market day: |
+| 1 | \|                 Make the market day be the first element of the list best_so_far_sorted. |
+| $`B \log B`$ | \|                 Sort the list best_so_far_sorted. |
+| $`B`$ | \|         Calculate the (total) return of the best market days, which is the product of the (daily) returns of the market days in the list best_so_far_sorted. |
+| 1 | \|         Calculate the "relative return," which is the following fraction: one divided by the above product. |
+| 1 | \|         Calculate the "relative loss," which is one minus the above fraction. |
+| 1 | \|         In the list relative_losses, assign the "relative loss" to index $`d`$. |
+
+
+================================================================================
+arquivo: wiki/comportamento/taylor-larimore-s-market-timing-quotes.md | uso no Brasil: direto | fonte: https://www.bogleheads.org/wiki/Taylor_Larimore%27s_market_timing_quotes
+================================================================================
+
+# Taylor Larimore's market timing quotes
+
+This article is the definitive list of **Taylor Larimore's market timing quotes**. The quotes have been collected from the following forum posts, merged, and edited to delete duplicates:
+
+- [Market Timing Quotes](https://www.bogleheads.org/forum/viewtopic.php?t=52517),
+- [What Experts Say About Market-Timing vs. Stay-The-Course](https://www.bogleheads.org/forum/viewtopic.php?t=156499), and
+- [Taylor's remarkable list of gems](https://www.bogleheads.org/forum/viewtopic.php?t=194149).
+
+## Market timing quotes
+
+There are currently 120 quotes in total.
+
+1.  "It's extremely rare to hear of anyone winning at it (market timing) over a period of years. Indeed, I've never heard of such a genius." (Jack Brennan, former Vanguard CEO)
+2.  "I never have the faintest idea what the stock market is going to do in the next six months, or the next year, or the next two." (Warren Buffett)
+3.  "Forget about timing the market, it doesn't work. You'll lose money. Invest for the long haul and then sit back and wait — the market always goes up in the long-run." (Paul Farrell, CBS *Marketwatch*)
+4.  "There will always be someone predicting disaster and someone predicting great fortune. At one time or another, each will be closer to correct than the other. But it won't matter to you if you understand this and have invested responsibly. You have a long-term plan; stick with it." (Peter Lynch)
+5.  "The market timer's Hall of Fame is an empty room." (Jane Bryant Quinn, author, columnist)
+6.  "Market Timing is a poor substitute for a long-term investment plan." (Jonathan Clements, *Wall Street Journal*)
+7.  "Market timing is an ineffective strategy for mutual fund investors." (CDA/Wiesenberger)
+8.  "The only way to make money with a (market timing) newsletter is by selling one." (Malcolm Forbes)
+9.  "Nobody, but nobody, has consistently guessed the direction of the bond or stock market over any meaningful length of time." (John Markese, President, American Association of Individual Investors (AAII) *Journal*)
+10. "I've learned that market timing can ruin you." (Elaine Garzarelli, Wall Street's best known strategist until fired by Lehman Brothers)\
+    \
+11. "Among the 160 or so newsletters the *Hulbert Financial Digest* monitors, the market timing recommendations of only 10 have beaten the stock market over the last decade on a risk-adjusted basis." (Mark Hulbert, January 18, 2001)
+12. "As you can probably sense, we're not keen on market-timing. It just doesn't work." (Morningstar's *Course 106*)
+13. "Over a 12.5 year period, 224 of 237 market timing newsletters went out of business." (indexfundsadvisors.com)
+14. "I'm a strong advocate of buying and holding." (Charles Schwab)
+15. "Buy and hold is a very dull strategy. It lacks pizzazz and doesn't inspire much admiration at cocktail parties. It has only one little advantage: It works, very profitably and very consistently." (Frank Armstrong, author)
+16. "For most investors the odds favor a buy-and-hold strategy." (Carol Gould, *New York Times*)
+17. "There is absolutely no evidence that anyone can time the market." (Bill Bernstein, author and advisor)
+18. "Some people in the popular press talk about 'getting into' a bull market and 'getting out of' a bear market, but it is all marketing hype." (Rick Ferri, author and advisor)
+19. "Only liars manage to always be 'out' during bad times and 'in' during good times." (Bernard Baruch)
+20. "It must be apparent to intelligent investors that if anyone possessed the ability to do so \[forecast the immediate trend of stock prices\] consistently and accurately he would become a billionaire so quickly he would not find it necessary to sell his stock market guesses to the general public." (David L. Babson, famed investor)\
+    \
+21. "There is an overwhelming body of evidence to support the view that believing in the ability of market timers is the equivalent of believing astrologers can predict the future." (Larry Swedroe, author and advisor)
+22. "Don't trade in and out of funds. Stay invested. Not only does buy-and-hold investing offer better returns, but it's also less work." (Eric Tyson, author of *[Mutual Funds for Dummies](https://www.bogleheads.org/wiki/Special:BookSources/978-1119881766)*)
+23. "Investors should look with a jaundiced eye at any market timing system being peddled by its guru-creator" (W. Scott Simon, author)
+24. "Don't waste money subscribing to investment letters or expensive services. Besides their cost, there is the problem that they are liable to tempt you into buying, and scare you into selling." (Andrew Tobias, author of *[The Only Investment Guide You'll Ever Need](https://www.bogleheads.org/wiki/Special:BookSources/978-0358623465)*)
+25. "If you buy — and then hold — a total-stock-market index fund, it is mathematically certain that you will outperform the vast majority of all other investors in the long run." (Jason Zweig, *Money*)
+26. "The facts suggest that successful market timing is extraordinarily difficult to achieve." (Burton Malkiel, author of *[A Random Walk Down Wall Street](https://www.bogleheads.org/wiki/Special:BookSources/978-1324051138)*)
+27. "If we haven't said it enough, we'll say it again: Market timing is dangerous." (*[Barron's Guide to Making Investment Decisions](https://www.bogleheads.org/wiki/Special:BookSources/978-0130929099)*)
+28. "Timing the market is for losers. Time IN the market will get you to the winner's circle, and you'll sleep better at night." (Michael LeBoeuf, author of *[The Millionaire in You](https://www.bogleheads.org/wiki/Special:BookSources/978-0609610060)*)
+29. "The stock market will fluctuate, but you can't pinpoint when it will tumble or shoot up. If you have allocated your assets properly and have sufficient emergency money, you shouldn't need to worry." (*AAII Guide to Mutual Funds*)
+30. "42% of millionaires of this country make less than one transaction per year in their investments." (Bill Schultheis, *[The Coffeehouse Investor](https://www.bogleheads.org/wiki/Special:BookSources/978-1591845843)*)\
+    \
+31. "I've said, 'Stay-the-course' a thousand times, and I meant it every time." (John Bogle, *[Common Sense on Mutual Funds](https://www.bogleheads.org/wiki/Special:BookSources/978-0470138137)*)
+32. "If you become upset when one of your asset classes does poorly, even when the rest of your portfolio is doing well, then you should not be managing your own money." (Bill Bernstein, *[The Four Pillars of Investing](https://www.bogleheads.org/wiki/Special:BookSources/978-0071747059)*)
+33. "What it really takes to improve your returns and diminish your risks is a willingness to stop focusing exclusively on the movement of the markets." (Baer and Ginsler, *[The Great Mutual Fund Trap](https://www.bogleheads.org/wiki/Special:BookSources/978-0767910729)*)
+34. "Staying on course may be just as difficult in bull markets as in bear markets." (Good and Hermansen, *[Index Your Way to Investment Success](https://www.bogleheads.org/wiki/Special:BookSources/978-0132540209)*)
+35. "Endless tinkering is unlikely to improve performance, and chasing last period's stellar achiever is a losing strategy." (Frank Armstrong, *[The Informed Investor](https://www.bogleheads.org/wiki/Special:BookSources/978-0814472507)*)
+36. "Your very refusal to be active, and your renunciation of any pretended ability to predict the future, can become your most powerful weapon." (Graham and Zweig, *[The Intelligent Investor](https://www.bogleheads.org/wiki/Special:BookSources/978-0061745171)*)
+37. "In a study of 66,400 Merrill Lynch investors, Professors Odean and Barber discovered that buy-and-hold investors actually beat the more active investors by a fairly sizeable margin, 18.5% to 11.4% over a six-year period." (Paul Farrell, *[The Lazy Person's Guide to Investing](https://www.bogleheads.org/wiki/Special:BookSources/978-0446693875)*)
+38. "Simple buy-and-hold index investing is one of the best, most efficient ways to grow your money to the ultimate goal of financial freedom." (Michael LeBoeuf, author of *[The Millionaire in You](https://www.bogleheads.org/wiki/Special:BookSources/978-0609610060)*)
+39. "Write down your strategy (investment plan) — and stay-the-course." (Rick Ferri, *[Protecting Your Wealth in Good Times and Bad](https://www.bogleheads.org/wiki/Special:BookSources/978-0071408172)*)
+40. "Your best strategy is to ignore the conventional wisdom and herd behavior, which is usually wrong, and simply stay-the-course with your savings and investment program." (Burton Malkiel, *[The Random Walk Guide to Investing](https://www.bogleheads.org/wiki/Special:BookSources/978-0393326390)*)\
+    \
+41. "If you're determined to succeed at investing, make it your first priority to become a buy-and-hold investor." (Jack Brennan, former Vanguard CEO and author of *[Straight Talk on Investing](https://www.bogleheads.org/wiki/Special:BookSources/978-0471475460)*)
+42. "It's a staple of personal finance advice: Buy-and-hold, because trading the stock market is a sucker's bet." (Larry Swedroe, *[The Successful Investor Today](https://www.bogleheads.org/wiki/Special:BookSources/978-0312309800)*)
+43. "Trading is based on the rather arrogant belief that the trader knows more than the buyers and sellers with whom he is trading." (Ron Ross, *[The Unbeatable Market](https://www.bogleheads.org/wiki/Special:BookSources/978-0972223003)*)
+44. "Setting a goal, developing an appropriate asset allocation, and selecting a handful of funds are not hugely complex tasks. The hard part comes next: Battling your emotions so that you can stick with your plan through this and thin." (Andrew Clarke, *[Wealth of Experience](https://www.bogleheads.org/wiki/Special:BookSources/978-0471733911)*)
+45. "It turns out that I should have just bought them (securities), and thereafter I should have just sat on them like a fat, stupid peasant. A peasant however, who is rich beyond his limited dreams of avarice." (Fred Schwed Jr., *[Where are the Customers' Yachts?](https://www.bogleheads.org/wiki/Special:BookSources/978-0471770893)*)
+46. "Trust in time and forget market timing. Allow time to work its compounding magic for you: Let market timing inflict its miseries on someone else." (Tweddell and Pierce, *[Winning With Index Mutual Funds](https://www.bogleheads.org/wiki/Special:BookSources/978-0814403587)*)
+47. "Take my word on it. Buy-and-hold is still your best long-run strategy." (Jonathan Clements, *[You've Lost It. Now What?](https://www.bogleheads.org/wiki/Special:BookSources/978-1591840169)*)
+48. "If I have noticed anything over these 60 years on Wall Street, it is that people do not succeed in forecasting what's going to happen to the stock market." (Benjamin Graham)
+49. "Stay the course. It is the most important single piece of investment wisdom I can give to you." (John Bogle)
+50. "If you are not going to stick to your chosen investment method through thick and thin, there is almost no chance of your succeeding as an investor." (Chandan Sengupta, *[The Only Proven Road to Investment Success](https://www.bogleheads.org/wiki/Special:BookSources/978-0471443070)*)\
+    \
+51. "Buying-and-holding a broad-based market index fund is still the only game in town." (Burton Malkiel, *[A Random Walk Down Wall Street](https://www.bogleheads.org/wiki/Special:BookSources/978-1324051138)*)
+52. "Market timing recommendations have an impressive track record of being harmful to an investor's financial health." (Peter Bernstein, author, researcher) 
+53. "Buy-and-hold will still be justified by low costs, diversification, and mean reversion." (Dr. David Blitzer, named 1998 nation's top economist)
+54. "There are two kinds of investors, be they large or small: Those who don't know where the market is headed, and those who don't know that they don't know." (Bill Bernstein, author and advisor) 
+55. "I started the Boglehead Contest in January 2001. Of 99 Diehard guesses that year, only 11 even guessed the direction of the stock market. Boglehead forecasts were worse in 2008. Only 2 out of 284 Bogleheads guessed how low the S&P 500 Index would plunge. Of 11 professional forecasters, every one thought the S&P would gain; it declined 38%." (Taylor Larimore)
+56. "For the 12 years ending 1997, while the S&P rose 734% on a total return basis, the average return for 186 tactical asset-allocation mutual funds was a mere 384%." (Buckingham Financial Services) 
+57. "Any investment method that relies on predicting the future is doomed to fail." (Chandan and Sengupta, financial authors) 
+58. "A successful investor has a good knowledge base, a well-defined investment plan, and nerves of steel to stick with it." (Andrew Clarke, financial author) 
+59. "Most investors are unable to profitably time the market and are left with equity fund returns lower than inflation." (2003 Dalber Study) 
+60. "The buy and hold (S&P 500) equity investor would have earned a return of 8.35% for the 20 years ending 12/08, while the market-timer would have earned just 1.87%." (Dalbar research)\
+    \
+61. "Market-timing is bunk." (Pat Dorsey, Morningstar Director of Fund Analysis)
+62. "The performance of 185 tactical asset allocation mutual funds was compared with buy-and-hold strategies and equity mutual funds over the years 1985-97. Over this period the S&P 500 Index increased 734%, average equity funds increased 598%, and tactical asset allocation funds increased 384%." (David Dreman, author of *[Contrarian Investment Strategies](https://www.bogleheads.org/wiki/Special:BookSources/978-0743297967)*) 
+63. "Market timing is a wicked idea. Don't try it — ever." (Charles Ellis author of *[Winning The Loser's Game](https://www.bogleheads.org/wiki/Special:BookSources/978-1264258468)*) 
+64. "Do nothing. I think all of this market timing is statistically unfounded. I don't trust it. You may avoid a downturn, but you may also miss the rise. Choose the risk tolerance you're OK with and hold tight." (Professor Eugene Fama) 
+65. "Forget market timing in any form." (Paul Farrell, CBS *Marketwatch*) 
+66. "The best practice for investors is to design a long-term globally diversified asset allocation based on present and future financial needs. Then follow that plan religiously, through all markets good and bad." (Rick Ferri, advisor and co-author of seven books including *[The Bogleheads' Guide to Retirement Planning](https://www.bogleheads.org/wiki/Special:BookSources/978-0470455579)*) 
+67. "Benjamin Graham spent much of his career trying to devise a good formula for when to get into — and out of — the stock market. All formulas, he concluded, failed." (*Forbes*, December 27, 1999) 
+68. "Buy and hold. Diversify. Put your money in index funds. Pay attention to the one thing you can control — costs." (*Fortune Investor's Guide 2003*) 
+69. "Don't sell out of fear or buy out of greed. Just keep making investments, and let the market take its course over the long-term." (Norman Fosback, author, researcher)
+70. "The only function of economic forecasting is to make astrology look respectful." (John Kenneth Galbraith, economist) \
+    \
+71. "From June 1980 through December 1992, 94.5% of 237 market timing investment newsletters had gone of business." (Graham/Campbell Study) 
+72. "Those of us that live by looking in a crystal ball learn to eat a lot of broken glass." (Peter Grandich, Wall Street whiz kid)
+73. "The best advice: Buy and hold." (John Haslem, author and researcher) 
+74. "From 1981 through 2006 the average top performing newsletter had a loss of -27.9% the following year." (*Hulbert Financial Digest*)
+75. "Once anomalies are discovered, the act of exploiting them will cause them to disappear." (Indexuniverse.com)
+76. "After receiving the Nobel Prize, Daniel Kahneman was asked by a CNBC anchorman what investment tips he had for viewers. His answer: 'Buy and hold.'" 
+77. "No one is smart enough to time the market's ups and downs." (Arthur Levitt, former SEC chairman) 
+78. "It never was my thinking that made the big money for me. It always was my sitting." (Jesse Livermore, author and famed investor) 
+79. "Nobody can predict interest rates, the future direction of the economy or the stock market." (Peter Lynch) 
+80. "Trying to anticipate any market's ups and downs can be a costly, and futile, exercise." (William McNabb, Vanguard Chairman)\
+    \
+81. "At the peak of the bull market in March of 2000 only 0.7% of all recommendations on stocks issued by Wall Street brokerages and investment banks were to 'Sell.'" (Chuck Hill, Director of Research at FirstCall/Thomson Financial, *Miami Herald*, January 26, 2003) 
+82. "If you can't handle the short term, if the uncertainty is stressful and the headlines are unbearable, then the markets are too hot for you: Get out of the kitchen." (Moshe Milevsky, author and researcher) 
+83. "We've yet to find anyone who can accurately and consistently predict the market's short-term moves." (*Motley Fool*)
+84. "An October 2009 study found that of more than 5,000 strategies that employ technical analysis, none produced returns in the 49 countries beyond what you'd expect by chance." (New Zealand Massey University)
+85. "Forget trying to time the market and do something productive instead." (Gerald Perritt, financial author) 
+86. "We have found that the fund managers who tend to perform the best over time are the ones who spend the least amount of time debating which way the market is heading." (Don Phillips, Morningstar's Managing Director)
+87. "Countless studies have proved that no one is able to time the market effectively." (Mary Roland, journalist and author of *[Best Practices for Financial Advisors](https://www.bogleheads.org/wiki/Special:BookSources/978-1576600061)*) 
+88. "In the long run it doesn't matter much whether your timing is great or lousy. What matters is that you stay invested." (Louis Rukeyser, television host) 
+89. "Investors desperately want to believe they can time the markets, but the statistics tell a different story." (Liz Ann Sonders, Schwab Chief Investment Strategist)
+90. "Predicting which way the markets will head next is really a fool's errand." (Gus Sauter, Vanguard Chief Investment Officer)\
+    \
+91. "For the 10 years that ended 12-31-2000, only one newsletter out of the 112 that *Timers Digest* follows managed to beat the S&P 500 Benchmark." (Jim Schmidt, editor)
+92. "What do I really think is going to happen? — I have absolutely no idea." (John Schoen, senior producer, msnbc.com) 
+93. "I have learned the hard way that market timing and trying to pick a fund that will out-perform the market are both losing strategies." (Larry Schultheis, author and advisor) 
+94. "The forecasting skill of economists is about as good as guessing." (William Sheridan, financial author)
+95. "People want to know what lies ahead. I cannot tell them because I do not know." (George Soros, global financier) 
+96. "Buying and holding a few broad market index funds is perhaps the most important move ordinary investors can make to supercharge their portfolios." (Stein and DeMuth, authors and advisors) 
+97. "Humans can't consistently pick the right stocks or call markets." (Ben Stein, economist and author) 
+98. "It's my belief that it's a waste of time to try to time any market decline, or try to pinpoint a market bottom." (James Stewart, *Smart Money* columnist) 
+99. "People should stop chasing performance and just put together a sensible portfolio regardless of the ups and downs of the market." (David Swensen, Yale Investments) 
+100. "Few if any investors manage to be consistently successful in timing markets." (*[Wall Street Journal Lifetime Guide to Money](https://www.bogleheads.org/wiki/Special:BookSources/978-0786861323)*) \
+     \
+101. "If you're considering doing your own market timing, the best advice is this: Don't." (John Waggoner, *USA Today* financial columnist)
+102. "I do not know of anybody who has done market timing successfully. I don't even know anybody who knows anybody who has done it successfully and consistently." (John Bogle)
+103. "In 2005 we interviewed more than 500 financial advisors. 83% of the advisors we polled felt that if investors had stuck to their original asset allocation plan prior to 2000, they could have cut their losses by more than half over the following few years." (Alliance Bernstein Research)
+104. "You have to keep reminding yourself. We don't know what's going to happen with anything, ever." (Peter Bernstein, author of 10 finance books)
+105. "No one can predict what the stock market will do or which mutual fund will outperform in the future. This is why we diversify — so that whatever happens we will not have all our money in losing investments." (*[The Bogleheads' Guide to Investing](https://www.bogleheads.org/wiki/Special:BookSources/978-1119847670)*)
+106. “The only value of stock forecasters is to make fortune-tellers look good." (Warren Buffett)
+107. "Dalbar Research has found that both stock and bond investors tend to overreact to events, moving money in and out of mutual funds with breathtakingly bad timing." (*Consumer Reports*)
+108. "Mutual fund investors who hold on to their investments have been more successful than those who try to time the market." (Dalbar Research, 2015)
+109. "No one can time the market on a consistent basis." (Dick Davis, publisher of *Dick Davis Digest*)
+110. "Let's say it clearly: No one knows where the market is going — experts or novices, soothsayers or astrologers. That's the simple truth." (*Fortune*)\
+     \
+111. “When investors think short-term and try to time the market, they haven’t done very well. They have been leaving a lot of money on the table.” (Louis S. Harvey, President of Dalbar Research)
+112. "The odds that you will achieve long-term success by actively trading or timing the market round to zero." (Morgan Housel, *Wall Street Journal* and *Motley Fool* columnist)
+113. "I don’t think more than perhaps one in 100 investors will be successful using timing." (Paul Merriman, author of *[Investing for a Lifetime](https://www.bogleheads.org/wiki/Special:BookSources/978-1556234859)*)
+114. "I can't point to any mutual fund anywhere in the world that's produced a superior long-term record using market timing as its main investment criteria." (Don Phillips, Managing Director of Morningstar)
+115. "Market-timers are circus clowns minus the funny suits. Even when they dodge the bear market, they inevitably miss the ensuing bull. Their track record is terrible." (John Rekenthaler, Vice-President of Research for Morningstar)
+116. "There are no geniuses on Wall Street, only geniuses for a while." (Richard Russell, editor of *Dow Theory Letters*)
+117. "The evidence is overwhelming that a thousand timers who try to buy when stocks are low, and sell when they are high, is a damnably awful record." (Paul Samuelson, Nobel Laureate)
+118. "Winning with stocks requires only patience, not foresight." (Jeremy Siegel, author of *[Stocks for the Long Run](https://www.bogleheads.org/wiki/Special:BookSources/978-1264269808)*)
+119. “The important turning points in markets are never identified with precision in advance by ‘experts’ and policymakers. This lack of foresight is not surprising, because markets and the course of the economy are not modelable scientific phenomena but rather are examples of mass human behavior, which are never predictable with anything like precision. But what is surprising is that even the most sophisticated investors, traders and commentators continue to rely on predictions issued by those who have no record of success at such forecasts." (Paul Singer, hedge fund billionaire, *Forbes*)
+120. "Only two newsletters have managed to keep ahead of the market averages over the past decade (and none have done so over the past 15 years)." (Eric Tyson, author of *[Mutual Funds for Dummies](https://www.bogleheads.org/wiki/Special:BookSources/978-1119881766)*)
+
+## See also
+
+- Taylor Larimore
+- Taylor Larimore's Investment Gems

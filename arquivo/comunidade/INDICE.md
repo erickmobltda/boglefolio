@@ -1,0 +1,54 @@
+# arquivo/comunidade: 50 artigos, ~118582 tokens
+
+Conteúdo arquivado: não aplicar a residente no Brasil.
+
+- [A Thanksgiving to Remember](a-thanksgiving-to-remember.md) | nao | ~3850
+- [Bogleheads YouTube channel](bogleheads-youtube-channel.md) | nao | ~839
+- [Bogleheads® 10 videos](bogleheads-10-videos.md) | nao | ~1593
+- [Bogleheads® 11 videos](bogleheads-11-videos.md) | nao | ~1184
+- [Bogleheads® 12 videos](bogleheads-12-videos.md) | nao | ~1185
+- [Bogleheads® 13 videos](bogleheads-13-videos.md) | nao | ~924
+- [Bogleheads® 14 videos](bogleheads-14-videos.md) | nao | ~998
+- [Bogleheads® 15 videos](bogleheads-15-videos.md) | nao | ~1016
+- [Bogleheads® 16 videos](bogleheads-16-videos.md) | nao | ~786
+- [Bogleheads® 17 videos](bogleheads-17-videos.md) | nao | ~623
+- [Bogleheads® 7 videos](bogleheads-7-videos.md) | nao | ~762
+- [Bogleheads® 9 videos](bogleheads-9-videos.md) | nao | ~1504
+- [Bogleheads® blog](bogleheads-blog.md) | nao | ~159
+- [Bogleheads® Conference history](bogleheads-conference-history.md) | nao | ~3767
+- [Bogleheads® Conferences](bogleheads-conferences.md) | nao | ~13917
+- [Bogleheads® contests](bogleheads-contests.md) | nao | ~2551
+- [Bogleheads® financial literacy project](bogleheads-financial-literacy-project.md) | nao | ~5729
+- [Bogleheads® local chapters](bogleheads-local-chapters.md) | nao | ~772
+- [Bogleheads® wiki history](bogleheads-wiki-history.md) | nao | ~1548
+- [Bogleheads®:General disclaimer](bogleheads-general-disclaimer.md) | nao | ~760
+- [ChatGPT in the Bogleheads forum](chatgpt-in-the-bogleheads-forum.md) | nao | ~3441
+- [Check register](check-register.md) | nao | ~374
+- [Cowles Commission](cowles-commission.md) | nao | ~707
+- [FAQ on The Bogleheads® Facebook page](faq-on-the-bogleheads-facebook-page.md) | nao | ~1470
+- [Gummy-stuff](gummy-stuff.md) | nao | ~270
+- [Household budget](household-budget.md) | nao | ~218
+- [How to use Morningstar growth charts](how-to-use-morningstar-growth-charts.md) | nao | ~636
+- [Index to important posts on Morningstar](index-to-important-posts-on-morningstar.md) | nao | ~7497
+- [List of historical anniversaries](list-of-historical-anniversaries.md) | nao | ~7085
+- [List of John C. Bogle academic papers and articles](list-of-john-c-bogle-academic-papers-and-articles.md) | nao | ~1340
+- [List of John C. Bogle forum posts](list-of-john-c-bogle-forum-posts.md) | nao | ~1255
+- [List of John C. Bogle op-eds](list-of-john-c-bogle-op-eds.md) | nao | ~1181
+- [List of John C. Bogle speeches](list-of-john-c-bogle-speeches.md) | nao | ~10523
+- [Madsinger monthly reports](madsinger-monthly-reports.md) | nao | ~4078
+- [Main Page](main-page.md) | nao | ~1447
+- [News and blogs](news-and-blogs.md) | nao | ~553
+- [Outline of academics](outline-of-academics.md) | nao | ~1302
+- [Posting FAQ for the Bogleheads® forum](posting-faq-for-the-bogleheads-forum.md) | nao | ~1900
+- [Posting images in the Bogleheads forum](posting-images-in-the-bogleheads-forum.md) | nao | ~2611
+- [Social Security tax impact calculator](social-security-tax-impact-calculator.md) | nao | ~4782
+- [SSRN blog](ssrn-blog.md) | nao | ~132
+- [Taiwan Bogleheads 2013 conference](taiwan-bogleheads-2013-conference.md) | nao | ~724
+- [Taiwan Bogleheads 2015 conference](taiwan-bogleheads-2015-conference.md) | nao | ~1781
+- [The Finance Buff](the-finance-buff.md) | nao | ~504
+- [The White Coat Investor](the-white-coat-investor.md) | nao | ~935
+- [Ticker symbol lookup](ticker-symbol-lookup.md) | nao | ~685
+- [Vanguard accounting data spreadsheets](vanguard-accounting-data-spreadsheets.md) | nao | ~1128
+- [Vanguard SEC listings](vanguard-sec-listings.md) | nao | ~12553
+- [Vanguard statistical data spreadsheets](vanguard-statistical-data-spreadsheets.md) | nao | ~2582
+- [Video: Start with a Sound Financial Lifestyle](video-start-with-a-sound-financial-lifestyle.md) | nao | ~421

@@ -1,0 +1,124 @@
+{
+  "data": "2026-12-29",
+  "carteira": "carteira-preenchida.csv",
+  "cambio": {"USD": 5.6691},
+  "veredito": "A aposentadoria está encaminhada. O perigo está no cartão, na falta de reserva e no risco para a família.",
+  "resumo": "Você poupa bem e não vendeu em 2020, que é o mais difícil. Mas paga 9% ao mês no cartão com dinheiro investido ao lado, não tem reserva, e sua esposa e seus filhos dependem só da sua renda.",
+  "pessoa": {"nome": "Bruno", "idade": 42, "idade_parar": 60, "gasto_depois": 12000, "outras_rendas": 6000, "idade_outras_rendas": 65, "retirada": 3.5, "aporte": 4000},
+  "meta": {"acoes_globais": 50, "ipca": 50},
+  "descida": [[42, 50], [50, 50], [60, 40]],
+  "porque_meta": "Você aguenta perder até 30% sem vender, o que permitiria 60% em ações. Mas a meta fecha até no cenário fraco, então não há motivo para correr o risco todo. A partir dos 50, as ações descem 1 ponto por ano até 40% *(desenho: julgamento)*.",
+  "comprar": {"acoes_globais": "MUND11", "ipca": "Tesouro IPCA+ 2040"},
+  "mudancas": [
+    {
+      "titulo": "Quitar o cartão e montar a reserva",
+      "problema": "R$ 22 mil no cartão a 9% ao mês, e nenhum dinheiro de emergência.",
+      "porque": "O cartão custa perto de R$ 2 mil só no primeiro mês. Nenhum investimento rende isso. Sem reserva, o próximo imprevisto vira cartão de novo.",
+      "principio": 1,
+      "teoria": "Antes da carteira vem a base: gastar menos do que ganha, quitar dívida cara e ter uma reserva. Quitar uma dívida é um rendimento garantido, igual ao juro que você deixa de pagar.",
+      "artigo": "wiki/filosofia/prioritizing-investments.md",
+      "sai": [{"ativo": "Horizonte Macro FIC (ficticio)", "valor": "tudo"}, {"ativo": "IVVB11", "valor": "tudo"}],
+      "entra": [
+        {"ativo": "Cartão quitado", "objetivo": "saida", "valor": 22000},
+        {"ativo": "Tesouro Selic", "classe": "selic", "objetivo": "reserva", "valor": 84000},
+        {"ativo": "Imposto das vendas", "objetivo": "saida", "valor": 3840},
+        {"ativo": "Tesouro IPCA+ 2040", "classe": "ipca", "valor": 23260}
+      ],
+      "passos": ["Peça o resgate do fundo e veja em quantos dias o dinheiro cai.", "Venda o IVVB11 no mesmo dia: ele paga o cartão primeiro.", "Ligue para o banco, peça o valor de quitação e pague tudo de uma vez.", "Ponha 6 meses de gasto (R$ 84 mil) no Tesouro Selic."],
+      "custo": "Até R$ 3.840 de imposto: 15% sobre o ganho dos dois. O fundo já pagou uma parte no come-cotas.",
+      "evita": "Perto de R$ 2 mil de juros no primeiro mês, e R$ 1.484 por ano da taxa de 2% do fundo.",
+      "quando": "Esta semana.",
+      "mudaria_de_ideia": "Nada, com esses juros."
+    },
+    {
+      "titulo": "Contratar seguro de vida temporário",
+      "problema": "Dois filhos, de 6 e 9 anos, e uma esposa que não trabalha fora. Sem seguro, e sem saber quem são os beneficiários do PGBL.",
+      "porque": "Se você faltar, a família perde a única renda e fica com R$ 310 mil de financiamento.",
+      "principio": 3,
+      "teoria": "Risco que a família não consegue bancar se transfere para uma seguradora. O seguro é só para os anos em que alguém depende de você; depois, o patrimônio faz esse papel.",
+      "artigo": "wiki/filosofia/life-insurance.md",
+      "passos": ["Peça três cotações de seguro temporário de 15 anos, sem parte resgatável.", "Pergunte se o financiamento da casa já tem seguro de vida embutido.", "Atualize os beneficiários do PGBL."],
+      "custo": "Não sei: depende da idade e da saúde.",
+      "evita": "A família ter de vender a casa ou a carteira na pior hora.",
+      "quando": "Cotar em janeiro.",
+      "mudaria_de_ideia": "Sua esposa voltar a trabalhar com renda que sustente a casa."
+    },
+    {
+      "titulo": "Trocar o VOO por um fundo irlandês do mundo inteiro",
+      "problema": "US$ 103,5 mil em ativos dos EUA, só em empresas americanas.",
+      "porque": "Acima de US$ 60 mil, os EUA cobram imposto de herança. Hoje seriam perto de US$ 12 mil (R$ 67 mil). E um país só é uma aposta que o VWRA não faz.",
+      "principio": 5,
+      "teoria": "Ninguém sabe qual país vai render mais. Ter o mercado inteiro garante a sua parte no que der certo, sem precisar adivinhar. Para quem não mora nos EUA, a wiki sugere fundos com domicílio na Irlanda.",
+      "artigo": "wiki/nao-americanos/nonresident-alien-investors-and-ireland-domiciled-etfs.md",
+      "sai": [{"ativo": "VOO", "valor": "tudo"}, {"ativo": "Dinheiro parado na conta", "valor": "tudo"}],
+      "entra": [
+        {"ativo": "VWRA", "classe": "acoes_globais", "valor": 548680},
+        {"ativo": "Tesouro Selic", "classe": "selic", "objetivo": "imposto", "valor": 38072}
+      ],
+      "passos": ["Confira se a sua corretora de fora negocia na bolsa de Londres. Se não, transfira o dinheiro para uma que negocie, sem passar pelo Brasil.", "Venda o VOO em janeiro e compre o VWRA na mesma semana.", "Separe o imposto no Tesouro Selic até a declaração de 2028."],
+      "custo": "R$ 38.072 de imposto: 15% sobre R$ 253.810 de ganho em reais (Lei 14.754, arts. 2º e 3º). É o preço de um seguro, não uma economia.",
+      "evita": "Perto de R$ 67 mil de imposto de herança hoje, e mais conforme crescer. A tabela americana é ordem de grandeza.",
+      "quando": "Em janeiro de 2027. Vendendo agora, o imposto venceria um ano antes.",
+      "mudaria_de_ideia": "Você preferir vender só o que passa de US$ 60 mil. Paga menos hoje, e vigia o limite para sempre."
+    },
+    {
+      "titulo": "Levar o PGBL para um plano barato e parar de aportar nele",
+      "problema": "O plano cobra 1,8% ao ano, e você declara no modelo simplificado, que não deduz PGBL.",
+      "porque": "Sem a dedução, cada aporte novo no PGBL paga imposto sobre tudo na saída, até sobre o que você pôs.",
+      "principio": 8,
+      "teoria": "O custo é a única parte do retorno que se controla. A taxa sai todo ano, renda o fundo ou não, e se acumula como juros contra você.",
+      "artigo": "wiki/fundos-e-etfs/expense-ratios.md",
+      "sai": [{"ativo": "PGBL Futuro Seguro (ficticio)", "valor": "tudo"}],
+      "entra": [{"ativo": "PGBL de IPCA+ até 0,5% ao ano", "classe": "ipca", "valor": 93700}],
+      "passos": ["Escolha um PGBL de IPCA+ sem taxa de carregamento e com até 0,5% ao ano.", "Peça a portabilidade na seguradora nova. O tempo já contado continua valendo."],
+      "custo": "Zero: portabilidade não paga imposto.",
+      "evita": "Perto de R$ 1.200 por ano em taxa.",
+      "quando": "Em janeiro.",
+      "mudaria_de_ideia": "Você passar para a declaração completa. Aí o PGBL barato volta a valer."
+    },
+    {
+      "titulo": "Não pôr mais nada no Banco Meridiano",
+      "problema": "R$ 445,8 mil em CDB e LCI do mesmo banco. O FGC cobre R$ 250 mil, com os juros.",
+      "porque": "O que passa do limite é um empréstimo sem garantia a um banco só.",
+      "principio": 3,
+      "teoria": "Risco só vale quando é bem pago e quando você pode perdê-lo. A parte segura da carteira existe para ser segura; o risco fica nas ações, onde é diversificado.",
+      "artigo": "wiki/alocacao/investment-risk-management.md",
+      "passos": ["Pergunte à corretora o preço para vender o CDB antes do vencimento.", "Se o desconto for grande, espere. Não renove em 2027 nem em 2028.", "O que vencer vai para o Tesouro IPCA+."],
+      "custo": "Zero, se esperar vencer.",
+      "evita": "Ficar com perto de R$ 196 mil descobertos se o banco quebrar.",
+      "quando": "Agora a consulta. A troca, quando vencerem.",
+      "mudaria_de_ideia": "Um preço de venda antecipada com desconto pequeno. Aí venda o excesso já."
+    }
+  ],
+  "eventos": [{"quando": "2028-04", "texto": "Declarar a venda do VOO e pagar o imposto com o dinheiro separado"}],
+  "depois": ["Não comprar outro COE quando este vencer."],
+  "de_acordo": [
+    {"ponto": "Você investe R$ 4 mil por mês", "porque": "É o que mais pesa no resultado final.", "principio": 4},
+    {"ponto": "Metade do longo prazo já está em ações", "porque": "É a proporção certa para o seu prazo.", "principio": 3},
+    {"ponto": "Não vendeu em 2020", "porque": "Manter o rumo numa queda vale mais do que escolher o melhor fundo.", "principio": 10},
+    {"ponto": "WRLD11", "porque": "Um fundo só, com o mundo inteiro.", "principio": 7}
+  ],
+  "nao_mexer": [
+    {"ativo": "WRLD11", "porque": "Já faz o papel certo. Vender só para pagar menos taxa custaria mais imposto do que economiza"},
+    {"ativo": "CDB 118% do CDI", "porque": "Rende bem e só libera o dinheiro no fim. Quando vencer, vai para o Tesouro IPCA+"},
+    {"ativo": "LCI 92% do CDI", "porque": "Isenta, e falta menos de um ano"},
+    {"ativo": "COE Tecnologia Global", "porque": "Sair antes do vencimento custa caro"}
+  ],
+  "nao_sei": [
+    "**Quanto a TR soma ao financiamento.** Se passar do que o Tesouro rende líquido, amortizar a casa vem antes de investir.",
+    "**Em quantos dias o fundo paga o resgate.** Alguns levam 30.",
+    "**O valor exato do imposto do fundo.** O come-cotas já levou uma parte."
+  ],
+  "plano": [
+    "Meta: ter R$ 2,4 milhões em reais de hoje em 2044, para gastar R$ 12 mil por mês.",
+    "Reserva: 6 meses de despesas em Tesouro Selic.",
+    "Alocação: 50% ações globais, 50% IPCA+. Depois dos 50 anos, 1 ponto a menos em ações por ano.",
+    "Fundos: VWRA e WRLD11 (ficam), MUND11 (aportes), Tesouro IPCA+ 2040 e PGBL de IPCA+.",
+    "Aporte: R$ 4 mil, no dia do salário.",
+    "Rebalanceio: em janeiro, ou se algo se afastar 5 pontos.",
+    "Não faço: comprar por notícia, trocar de fundo por rentabilidade recente, parcelar o cartão.",
+    "Se a bolsa cair 40%: não vendo. Continuo aportando e releio esta página.",
+    "Só mudo o plano se: mudar de emprego, família, saúde ou prazo. Mercado não é motivo."
+  ],
+  "rodape": "Pessoa fictícia. Dólar a R$ 5,67. Regras verificadas em 29/12/2026 (brasil/regras-2027.md). Isto não é consultoria registrada na CVM."
+}

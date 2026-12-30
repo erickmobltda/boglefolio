@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Minha carteira e o plano</title>
+<style>
+:root{color-scheme:light dark;--agua:#d5eaf3;--raso:#bcdceb;--fundo:#fff;--terra:#f1deaa;--costa:#a98b3f;--tinta:#0f2430;--tinta2:#43596a;--linha:#c4d5de;--rota:#ad0f6b;--sobre:#fff;
+ --c0:#1f6fb5;--c1:#b8741a;--c2:#159c86;--c3:#8a5bc4;--c4:#d1495b;--c5:#7f929d}
+@media(prefers-color-scheme:dark){:root{--agua:#0d1b24;--raso:#16303e;--fundo:#13232e;--terra:#4d4226;--costa:#c9a94f;--tinta:#e9f2f6;--tinta2:#a9bdc8;--linha:#2d4553;--rota:#ff7cc0;--sobre:#1b0a13;
+ --c0:#4a9be0;--c1:#c98a2e;--c2:#1fa892;--c3:#a07ad6;--c4:#dd6474;--c5:#7b8f9b}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:17px/1.55 "Avenir Next",Avenir,"Segoe UI Variable Text","Segoe UI",Roboto,"Helvetica Neue",sans-serif;overflow-x:clip}
+.faixa{padding:clamp(32px,5vw,68px) max(5vw,18px,calc(50% - 590px))}
+.mar{background:var(--agua)}
+h1{font-size:clamp(30px,4.4vw,50px);line-height:1.08;margin-block:.2em .4em;font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(26px,3.2vw,36px);line-height:1.12;margin:0 0 .35em;letter-spacing:-.01em}
+h3{font-size:22px;line-height:1.2;margin:0 0 .5em}h4{font-size:16px;margin:0 0 4px}
+p{margin:0 0 1em;max-width:70ch}.sub{color:var(--tinta2)}small,.p{font-size:14px}
+a{color:inherit;text-decoration-color:var(--rota);text-underline-offset:3px;text-decoration-thickness:2px}
+ul,ol{margin:0;padding-left:1.2em}li{margin-bottom:.4em}
+:focus-visible{outline:3px solid var(--rota);outline-offset:2px}
+nav{position:sticky;top:0;z-index:5;background:var(--fundo);border-bottom:1px solid var(--linha)}
+nav div{display:flex;gap:6px 22px;overflow-x:auto;padding:0 max(5vw,18px,calc(50% - 590px))}nav a{flex:none;padding:12px 0;text-decoration:none;font-size:15px;font-weight:600}nav a:hover{text-decoration:underline}
+.prazo{display:flex;gap:12px;align-items:baseline;border:2px solid var(--rota);background:var(--fundo);border-radius:8px;padding:10px 14px;margin-bottom:10px;max-width:760px}.prazo b{flex:none}
+/* a rota */
+.mapa{position:relative;height:clamp(230px,30vw,340px);margin-top:26px;border-radius:14px;overflow:hidden;background:var(--raso)}
+.mapa svg.mar0{position:absolute;inset:0;width:100%;height:100%}
+.mapa>div{position:absolute;font-size:14px;line-height:1.25}
+.barco{width:58px;transform:translate(-50%,-92%)}
+.aqui{white-space:nowrap}.marco{transform:translate(-50%,10px);color:var(--tinta2)}
+.numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:26px 0 0}.numeros dt{font-size:14px;color:var(--tinta2)}.numeros dd{margin:0;font-size:clamp(22px,2.6vw,32px);font-weight:700;line-height:1.15}.numeros span{display:block;font-size:14px;font-weight:400;color:var(--tinta2);margin-top:3px;line-height:1.35}
+/* mudancas */
+.mud{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:0 38px;border-top:2px solid var(--tinta);padding:26px 0 34px}
+.mud h3{font-size:clamp(22px,2.4vw,28px)}.teoria{background:var(--agua);border-radius:12px;padding:20px 22px;margin-bottom:22px}.teoria p{margin-bottom:.7em}
+.troca{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:start;margin:18px 0;padding:16px 0;border-block:1px solid var(--linha)}
+.troca ul{list-style:none;padding:0}.troca li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;margin-bottom:5px;font-size:15px}.troca li b{font-variant-numeric:tabular-nums;margin-left:auto}
+.seta{font-size:28px;color:var(--rota);line-height:1;align-self:center}
+.conta{margin:0;font-size:16px}.conta dt{font-weight:600}.conta dd{margin:0 0 10px}
+.escolha{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px;border:0;padding:0;margin-inline:0}
+.escolha legend{float:left;font-weight:600;margin-right:6px}
+.escolha label{position:relative}.escolha input[type=radio]{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.escolha label span,button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--tinta);border-radius:99px;font-family:inherit;font-size:15px;font-weight:600;line-height:1;background:var(--fundo);color:var(--tinta)}
+.escolha input:checked+span{background:var(--tinta);color:var(--fundo)}.escolha input:focus-visible+span{outline:3px solid var(--rota);outline-offset:2px}
+button{cursor:pointer}button.forte{background:var(--rota);border-color:var(--rota);color:var(--sobre)}
+input[type=text],select,textarea{font-family:inherit;font-size:16px;line-height:1.4;color:var(--tinta);background:var(--fundo);border:1.5px solid var(--tinta2);border-radius:8px;padding:9px 12px;min-height:44px;width:100%}
+.escolha .nota{flex:1 1 260px}
+/* tabelas e barras */
+.rola{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th{text-align:left;font-size:14px;color:var(--tinta2);font-weight:600;border-bottom:2px solid var(--tinta)}th,td{padding:10px 14px 10px 0;vertical-align:top}td{border-bottom:1px solid var(--linha)}th.n,td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-right:24px}
+.pilha3{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px 14px;align-items:center;margin:20px 0 12px}
+.barra{display:flex;gap:2px;height:30px}.barra i{display:grid;place-items:center;font-size:13px;font-weight:600;line-height:1;color:#fff;font-style:normal}.barra i:last-child{border-radius:0 4px 4px 0}.fina{height:12px;min-width:90px}
+.legenda{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-bottom:26px}.legenda i,.chave{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+/* linha do tempo */
+.controles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 30px;margin:22px 0}.controles label,.rot{display:block;font-size:15px;font-weight:600}.controles output{float:right;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:32px;accent-color:var(--rota);margin:4px 0 0}
+.seg{display:flex;gap:6px;margin-top:6px}.seg button{flex:1;padding:0 6px;justify-content:center}.seg button[aria-pressed=true]{background:var(--tinta);color:var(--fundo)}
+.achado{font-size:clamp(19px,2vw,23px);line-height:1.35;max-width:60ch;font-weight:600}
+.graf{position:relative;background:var(--fundo);border-radius:12px;padding:14px 10px 6px}.graf svg{display:block;width:100%;height:clamp(300px,38vw,430px);touch-action:pan-y}.graf text{font:14px "Avenir Next","Segoe UI",Roboto,sans-serif;fill:var(--tinta2)}
+.dica{position:absolute;pointer-events:none;background:var(--tinta);color:var(--fundo);border-radius:8px;padding:8px 12px;font-size:14px;line-height:1.45;white-space:nowrap;display:none}
+.balao{position:fixed;z-index:9;pointer-events:none;display:none;background:var(--fundo);color:var(--tinta);border:1px solid var(--tinta2);border-radius:10px;padding:10px 14px;font-size:14px;line-height:1.6;box-shadow:0 6px 20px #0004}.balao td{padding:0 0 0 14px;border:0;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.balao td:first-child{padding:0;text-align:left}.balao table{width:auto;font-size:14px}.balao .aqui{font-weight:700}
+[data-partes]{cursor:help}
+/* rebalancear */
+.duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:34px 56px}.painel{background:var(--agua);border-radius:14px;padding:24px}
+.campo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.2fr);gap:6px 14px;align-items:center;margin-bottom:12px;font-size:15px}
+.regua{position:relative;height:26px;background:var(--fundo);border-radius:4px}.regua i{position:absolute;inset:8px auto 8px 0;border-radius:0 4px 4px 0}.regua u{position:absolute;inset-block:0;background:var(--terra);opacity:.85}.regua s{position:absolute;inset-block:-3px;width:3px;background:var(--tinta)}
+.veredito{border-top:2px solid var(--tinta);margin-top:18px;padding-top:16px}
+textarea{min-height:190px;resize:vertical;font-size:15px}
+pre{white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.7;margin:0;background:var(--agua);border-radius:14px;padding:24px}
+@media(max-width:820px){.mud,.duas{grid-template-columns:minmax(0,1fr);gap:20px}.numeros{grid-template-columns:repeat(2,minmax(0,1fr))}.controles{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){body{font-size:16px}.troca{grid-template-columns:minmax(0,1fr)}.seta{transform:rotate(90deg);justify-self:start}.campo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.campo .regua{grid-column:1/-1}.painel,pre{padding:18px}
+ .cel thead{display:none}.cel tr{display:block;padding:12px 0;border-bottom:1px solid var(--linha)}.cel td{display:grid;grid-template-columns:7.5em minmax(0,1fr);border:0;padding:3px 0;text-align:left;white-space:normal}.cel td::before{content:attr(data-l);color:var(--tinta2)}.cel td:empty{display:none}.marco.m{display:none}.mapa{height:270px}.mapa .aqui{left:16px!important;right:auto!important;top:14px!important;text-align:left!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,.controles,.escolha,button{display:none!important}}
+</style>
+</head>
+<body>
+<header class="faixa mar">
+  <p class="sub" id="dia"></p>
+  <h1 id="veredito"></h1>
+  <p id="resumo"></p>
+  <div id="prazos"></div>
+  <div class="mapa" id="mapa"></div>
+  <dl class="numeros" id="numeros"></dl>
+</header>
+<nav aria-label="Partes da página"><div>
+  <a href="#mudar">O que mudar</a><a href="#ativos">Ativo por ativo</a><a href="#tempo">Linha do tempo</a><a href="#rebalancear">Rebalancear</a><a href="#principios">Os princípios</a><a href="#plano">Seu plano</a><a href="#decidir">Decidir</a>
+</div></nav>
+<main>
+<section class="faixa" id="mudar"><h2>O que mudar, e por quê</h2><p class="sub">Em ordem de importância. Leia com calma e marque o que decidir em cada uma. Nada é executado: as ordens são suas.</p><div id="mudancas"></div></section>
+<section class="faixa mar" id="ativos"><h2>A carteira, antes e depois</h2><p class="sub">Só o dinheiro de longo prazo. Reserva, FGTS e dinheiro com data ficam fora destas barras.</p><div class="pilha3" id="barras"></div><div class="legenda" id="legenda"></div>
+  <div class="rola"><table class="cel" id="tabela"><thead><tr><th>Ativo</th><th class="n">Hoje</th><th class="n">Depois</th><th>O que fazer</th><th>Por quê</th></tr></thead><tbody></tbody></table></div>
+  <h3 id="porque-titulo" style="margin-top:40px"></h3><p id="porque-meta"></p><div class="rola"><table id="queda"></table></div></section>
+<section class="faixa" id="tempo"><h2>De hoje até o objetivo</h2><p class="sub">Tudo em reais de hoje. Os retornos são hipóteses acima da inflação, não previsões. Mexa nos controles para ver o que mais pesa.</p>
+  <div class="controles">
+    <div><label for="aporte">Aporte por mês <output id="aporte-v"></output></label><input type="range" id="aporte"></div>
+    <div><label for="gasto">Gasto por mês depois de parar <output id="gasto-v"></output></label><input type="range" id="gasto"></div>
+    <div><label for="parar">Idade de parar <output id="parar-v"></output></label><input type="range" id="parar"></div>
+    <div><span class="rot" id="ret-r">Retorno por ano, acima da inflação</span><div class="seg" id="retorno" role="group" aria-labelledby="ret-r"></div></div>
+    <div><label for="queda-em">E se a bolsa cair <span id="queda-p"></span>?</label><select id="queda-em" style="margin-top:6px"></select></div>
+    <div><span class="rot">&nbsp;</span><button id="voltar" style="margin-top:6px">Voltar aos números do plano</button></div>
+  </div>
+  <p class="achado" id="achado" aria-live="polite"></p>
+  <div class="graf" style="border:1px solid var(--linha)"><svg id="grafico" role="img" tabindex="0" aria-label="Patrimônio por idade em três cenários. Os números estão na tabela abaixo."></svg><div class="dica" id="dica"></div></div>
+  <h3 style="margin-top:38px">O que fazer em cada ano</h3>
+  <div class="legenda" id="legenda-anos" style="margin:0 0 14px"></div>
+  <div class="rola"><table class="cel" id="anos"><thead><tr><th>Quando</th><th class="n">Patrimônio</th><th class="n">Da meta</th><th>Ações e o resto</th><th>Aportes do ano</th><th>O que fazer</th></tr></thead><tbody></tbody></table></div>
+  <p style="margin-top:16px"><button id="todos"></button></p>
+  <p class="p sub" id="notas"></p></section>
+<section class="faixa mar" id="rebalancear"><h2>O que rebalancear, e como</h2><div class="duas"><div>
+    <p><b>Quando:</b> uma vez por ano, ou quando uma parte se afastar <span id="pontos"></span> pontos da meta. Fora disso, não mexa.</p>
+    <p><b>Como,</b> do mais barato ao mais caro. Pare no primeiro que resolver:</p>
+    <ol><li>Mandar os aportes novos para o que está abaixo da meta.</li><li>Reinvestir ali os juros e o que vencer.</li><li>Trocar de fundo dentro da previdência: não paga imposto.</li><li>Vender o que está com prejuízo.</li><li>Vender ações avulsas dentro da isenção do mês.</li><li>Vender o resto e pagar o imposto.</li></ol>
+    <p style="margin-top:1em"><b>Por que funciona:</b> rebalancear mantém o risco que você escolheu. Também faz comprar o que caiu e segurar o que subiu, sem precisar adivinhar o mercado.</p></div>
+  <div class="painel" style="background:var(--fundo)"><h3>Calculadora</h3><p class="p sub">Digite quanto tem hoje em cada parte do dinheiro de longo prazo. Começa com a carteira depois das mudanças. A faixa clara é onde não precisa mexer; o traço é a meta para a sua idade.</p><div id="campos"></div><div class="veredito" id="resposta" aria-live="polite"></div></div></div></section>
+<section class="faixa" id="principios"><h2>Os dez princípios Bogleheads e a sua carteira</h2><div class="rola"><table class="cel" id="dez"><thead><tr><th>Princípio</th><th>O que você já faz</th><th>O que falta</th></tr></thead><tbody></tbody></table></div>
+  <div class="duas" style="margin-top:40px"><div id="depois"></div><div id="nao-sei"></div></div></section>
+<section class="faixa mar" id="plano"><h2>Seu plano, em uma página</h2><p class="sub">Guarde e releia quando o mercado assustar.</p><pre id="ips" style="background:var(--fundo)"></pre></section>
+<section class="faixa" id="decidir"><h2>Suas decisões</h2><p>Quando terminar, copie este texto e cole na conversa com o Claude. Ele grava no seu perfil só o que você adotar.</p><div class="duas"><div class="rola"><table id="lista"><tbody></tbody></table></div><div><textarea id="texto" readonly aria-label="Texto com as suas decisões"></textarea><p style="margin-top:12px"><button class="forte" id="copiar">Copiar minhas decisões</button> <span id="copiado" role="status"></span></p></div></div></section>
+</main>
+<footer class="faixa mar p"><p id="rodape"></p><p>Esta página está só neste computador e não usa a internet. Os links para a wiki Bogleheads abrem o site deles.</p></footer>
+
+<script type="application/json" id="dados">__DADOS__</script>
+<script id="contas">
+/* As mesmas contas de ferramentas/carteira.py. teste_pagina.py compara os dois. */
+const Contas = {
+  faixa: (peso, pontos = 5) => peso ? Math.min(pontos, peso / 4) : pontos,
+  soma: o => Object.values(o).reduce((a, b) => a + b, 0),
+  distancias(atual, meta) {
+    const total = this.soma(atual);
+    return Object.keys({ ...meta, ...atual }).map(c => {
+      const v = atual[c] || 0, m = meta[c] || 0, pct = total ? 100 * v / total : 0;
+      return { classe: c, valor: v, atual: pct, meta: m, distancia: pct - m, fora: Math.abs(pct - m) >= this.faixa(m) };
+    });
+  },
+  dividir(aporte, atual, meta) {
+    const total = this.soma(atual) + aporte, faltas = Object.keys(meta).filter(c => meta[c] > 0)
+      .map(c => ({ c, falta: meta[c] / 100 * total - (atual[c] || 0), largura: this.faixa(meta[c]) })).sort((a, b) => b.falta / b.largura - a.falta / a.largura);
+    let nivel = 0, somaFaltas = 0, somaLarguras = 0;
+    for (const [n, f] of faltas.entries()) {
+      somaFaltas += f.falta; somaLarguras += f.largura;
+      const novo = (somaFaltas - aporte) / somaLarguras;
+      if (n && novo >= f.falta / f.largura) break;
+      nivel = novo;
+    }
+    return Object.fromEntries(faltas.map(f => [f.c, f.falta - nivel * f.largura]).filter(([, v]) => v > 0.005));
+  },
+  mesesAteAFaixa(classes, meta, mensal, limite = 600) {
+    const atual = { ...classes };
+    for (let mes = 0; mes <= limite; mes++) {
+      if (!this.distancias(atual, meta).some(l => l.fora)) return mes;
+      if (mensal <= 0) return null;
+      for (const [c, v] of Object.entries(this.dividir(mensal, atual, meta))) atual[c] = (atual[c] || 0) + v;
+    }
+    return null;
+  },
+  necessario({ gasto, outras = 0, retirada, parar, idadeOutras = 0 }) {
+    return Math.max(0, gasto - outras) * 12 / (retirada / 100) + Math.min(gasto, outras) * 12 * Math.max(0, idadeOutras - parar);
+  },
+  /* % em ações para uma idade, em linha reta entre os pontos da descida */
+  acoesNaIdade(descida, idade) {
+    if (idade <= descida[0][0]) return descida[0][1];
+    for (let i = 1; i < descida.length; i++) if (idade <= descida[i][0]) {
+      const [a, x] = descida[i - 1], [b, y] = descida[i]; return x + (y - x) * (idade - a) / (b - a);
+    }
+    return descida[descida.length - 1][1];
+  },
+  metaNaIdade(meta, acoes, descida, idade) {
+    const hoje = acoes.reduce((s, c) => s + (meta[c] || 0), 0), novo = this.acoesNaIdade(descida, idade);
+    if (Math.abs(novo - hoje) < 1e-9) return { ...meta };
+    return Object.fromEntries(Object.entries(meta).map(([c, v]) => [c, acoes.includes(c) ? v * novo / hoje : v * (100 - novo) / (100 - hoje)]));
+  },
+  /* Quanto tirar do que está acima da meta e pôr no que está abaixo. Se algo passou da faixa, só ele sai. "preso" é o que ainda não venceu. */
+  mover(atual, meta, preso = {}) {
+    const total = this.soma(atual), sai = {}, entra = {}, ds = this.distancias(atual, meta), sobra = ds.some(l => l.fora && l.distancia > 0);
+    for (const l of ds) {
+      const d = l.valor - l.meta / 100 * total;
+      if (d > 0 && !l.fora && sobra) continue;
+      if (d > 0) { const v = Math.min(d, l.valor - (preso[l.classe] || 0)); if (v > 1) sai[l.classe] = v; } else if (d < -1) entra[l.classe] = -d;
+    }
+    const livre = this.soma(sai), falta = this.soma(entra), valor = Math.min(livre, falta);
+    for (const c in sai) sai[c] *= livre ? valor / livre : 0;
+    for (const c in entra) entra[c] *= falta ? valor / falta : 0;
+    return { valor, sai, entra };
+  },
+  /* Ano a ano. O mesmo retorno para tudo; a queda atinge as ações no ano dado, sem recuperação. */
+  linha({ classes, metaEm, retorno, aporte, anos, queda = 0, quedaPct = 50, acoes = [], presos = [] }) {
+    const r = retorno / 100, i = (1 + r) ** (1 / 12) - 1, doAno = aporte * (i ? ((1 + i) ** 12 - 1) / i : 12);
+    let atual = { ...classes };
+    const lista = [{ k: 0, total: this.soma(atual), classes: atual, meta: metaEm(0), aportes: {}, mover: null }];
+    for (let k = 1; k <= anos; k++) {
+      atual = Object.fromEntries(Object.entries(atual).map(([c, v]) => [c, v * (1 + r) * (k === queda && acoes.includes(c) ? 1 - quedaPct / 100 : 1)]));
+      const meta = metaEm(k), por = valor => { const d = valor > 0 ? this.dividir(valor, atual, meta) : {}; for (const [c, v] of Object.entries(d)) atual[c] = (atual[c] || 0) + v; return d; };
+      let venceu = 0;
+      for (const p of presos) if (p.ano === k) { const v = Math.min(atual[p.classe] || 0, p.valor * (1 + r) ** k); atual[p.classe] -= v; venceu += v; }
+      const reinveste = por(venceu), aportes = por(doAno);
+      let mover = null;
+      if (this.distancias(atual, meta).some(l => l.fora)) {
+        const preso = {}; for (const p of presos) if (p.ano > k) preso[p.classe] = (preso[p.classe] || 0) + p.valor * (1 + r) ** k;
+        mover = this.mover(atual, meta, preso);
+        for (const c in mover.sai) atual[c] -= mover.sai[c];
+        for (const c in mover.entra) atual[c] = (atual[c] || 0) + mover.entra[c];
+        if (mover.valor < 1) mover = null;
+      }
+      lista.push({ k, total: this.soma(atual), classes: { ...atual }, meta, aportes, reinveste, mover });
+    }
+    return lista;
+  }
+};
+</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('dados').textContent), K = D.calculo, P = D.pessoa, $ = id => document.getElementById(id);
+const NOMES = { acoes_globais: 'Ações globais', acoes_eua: 'Ações dos EUA', acoes_exterior: 'Ações de fora dos EUA', acoes_brasil: 'Ações do Brasil', ipca: 'IPCA+', selic: 'Selic e CDI', pre: 'Prefixado', multimercado: 'Multimercado', fii: 'FII', ouro: 'Ouro', cripto: 'Cripto', outro: 'Outros' };
+const PAPEIS = { fgts: 'FGTS', reserva: 'reserva', imposto: 'separado para imposto', saida: 'sai da carteira' };
+const COR = { acoes_globais: 0, acoes_eua: 0, acoes_exterior: 0, acoes_brasil: 1, ipca: 2, selic: 3, pre: 4 }, cor = c => `var(--c${COR[c] ?? 5})`;
+const esc = t => String(t ?? '').replace(/[&<>"']/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[x]);
+const txt = t => esc(t).replace(/R\$ (?=\d)/g, 'R$\u00a0').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>');
+const inteiro = v => Math.round(v).toLocaleString('pt-BR'), reais = v => (v < -.5 ? '-' : '') + 'R$ ' + inteiro(Math.abs(v));
+const curto = v => { const a = Math.abs(v); return a >= 999500 ? (v < 0 ? '-' : '') + 'R$ ' + (a / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: a >= 1e7 ? 1 : 2 }) + ' mi' : a >= 9999.5 ? (v < 0 ? '-' : '') + 'R$ ' + inteiro(a / 1000) + ' mil' : reais(v); };
+const pct = (v, n = 0) => v.toLocaleString('pt-BR', { maximumFractionDigits: n }) + '%';
+const dia = t => { const [a, m, d] = t.split('-').map(Number); return d ? new Date(a, m - 1, d).toLocaleDateString('pt-BR') : m ? `${String(m).padStart(2, '0')}/${a}` : `${a}`; };
+const lista = v => v.length > 1 ? v.slice(0, -1).join(', ') + ' e ' + v.at(-1) : v.join('');
+const [ANO, MES, DIA] = D.data.split('-').map(Number), MESES = 'jan fev mar abr mai jun jul ago set out nov dez'.split(' ');
+const naAcoes = o => Object.entries(o).reduce((s, [c, v]) => s + (K.acoes.includes(c) ? v : 0), 0);
+
+/* ---- Topo ---- */
+const base = { gasto: P.gasto_depois, outras: P.outras_rendas || 0, retirada: P.retirada, parar: P.idade_parar, idadeOutras: P.idade_outras_rendas || 0 };
+const antes = Contas.soma(K.antes), depois = Contas.soma(K.depois), alvo = Contas.necessario(base), caminho = alvo ? Math.min(1, depois / alvo) : 1;
+const DE = P.nome ? ` de ${P.nome}` : ''; document.title = `Carteira${DE}, ${dia(D.data)}`;
+$('dia').textContent = `Análise da carteira${DE}, ${new Date(ANO, MES - 1, DIA).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}`;
+$('veredito').textContent = D.veredito; $('resumo').innerHTML = txt(D.resumo);
+$('prazos').innerHTML = D.mudancas.map((m, i) => m.prazo ? `<div class="prazo"><b>Até ${dia(m.prazo)}</b><a href="#m${i + 1}">${esc(m.titulo)}</a></div>` : '').join('');
+{
+  const X = p => 9 + 69 * p, Y = p => 62 - 16 * Math.sin(p * Math.PI * 1.7), onda = (a, b) => { let d = ''; for (let p = a; p <= b + 1e-9; p += .01) d += `${d ? 'L' : 'M'}${X(p) * 10} ${Y(p) * 3}`; return d; };
+  const lado = caminho > .72 ? 'right:' + (100 - X(caminho) + 4) + '%;text-align:right' : 'left:' + (X(caminho) + 4) + '%';
+  $('mapa').innerHTML = `<svg class="mar0" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="var(--agua)" d="M0 0H700C640 70 690 130 640 190S600 270 640 300H0Z" opacity=".55"/><path fill="var(--agua)" d="M0 0H560C500 60 540 140 480 190S420 260 450 300H0Z" opacity=".6"/>
+    <path fill="none" stroke="var(--fundo)" stroke-width="1.5" vector-effect="non-scaling-stroke" opacity=".8" d="M700 0C640 70 690 130 640 190S600 270 640 300M560 0C500 60 540 140 480 190S420 260 450 300"/>
+    <path fill="var(--terra)" stroke="var(--costa)" stroke-width="2" vector-effect="non-scaling-stroke" d="M1002 -2H846C800 30 838 62 800 96S778 150 806 176 768 222 812 252 830 290 822 302H1002Z"/>
+    <path fill="none" stroke="var(--costa)" opacity=".45" vector-effect="non-scaling-stroke" d="M1000 40C940 48 900 90 912 130S880 210 926 240 960 280 950 300M1000 110C966 120 960 170 974 200S1000 230 1000 230"/>
+    <path fill="var(--terra)" stroke="var(--costa)" stroke-width="2" vector-effect="non-scaling-stroke" d="M-2 120C30 126 52 150 46 186S60 236 30 262 10 290 -2 296Z"/>
+    <path fill="none" stroke="var(--rota)" stroke-width="2.5" stroke-dasharray="9 7" vector-effect="non-scaling-stroke" d="${onda(caminho, 1)}"/><path fill="none" stroke="var(--rota)" stroke-width="4" vector-effect="non-scaling-stroke" d="${onda(0, caminho)}"/></svg>`
+    + [.25, .5, .75].map(p => `<div class="marco${Math.abs(p - caminho) < .14 ? ' m' : ''}" style="left:${X(p)}%;top:${Y(p)}%;${Math.abs(p - caminho) < .06 ? 'display:none' : ''}">${pct(100 * p)}</div>`).join('')
+    + `<div class="barco" style="left:${X(caminho)}%;top:${Y(caminho)}%"><svg viewBox="0 0 60 56" aria-hidden="true"><path fill="var(--tinta)" d="M4 40H56L48 53H13Z"/><path fill="var(--fundo)" stroke="var(--tinta)" stroke-width="1.6" stroke-linejoin="round" d="M31 4C44 12 48 24 47 36H31ZM28 9C18 17 13 27 11 36H28Z"/><path stroke="var(--tinta)" stroke-width="2.4" d="M29.5 2V41"/></svg></div>
+    <div class="aqui" style="${lado};top:${Math.max(4, Y(caminho) - 34)}%"><b>Você está aqui, aos ${P.idade}</b><br>${curto(depois)}, já com as mudanças</div>
+    <div style="right:2.5%;top:9%;text-align:right;white-space:nowrap"><b>Aos ${P.idade_parar}</b><br>${curto(alvo)}</div>`;
+}
+const central = K.projecao.cenarios[1];
+$('numeros').innerHTML = [
+  ['Para a aposentadoria', curto(antes), depois < antes - 1 ? `${curto(depois)} depois das mudanças` : depois > antes + 1 ? `${curto(depois)} com o que entra nas mudanças` : 'não muda com o plano'],
+  ['Do caminho já andado', pct(100 * caminho), `a meta é ${curto(alvo)}, em reais de hoje`],
+  ['Em ações', pct(100 * naAcoes(K.antes) / (antes || 1)), `vai a ${pct(100 * naAcoes(K.depois) / (depois || 1))}; a meta de hoje é ${pct(K.acoes_meta)}`],
+  [`Aos ${P.idade_parar}, no cenário central`, pct(central.cobre_pct ?? 100), `da meta, rendendo ${pct(central.retorno_real)} ao ano acima da inflação (hipótese)`]
+].map(([a, b, c]) => `<div><dt>${a}</dt><dd>${b}<span>${c}</span></dd></div>`).join('');
+
+/* ---- Mudancas ---- */
+const itens = (v, sinal) => v.map(x => `<li><span>${esc(x.ativo)}${sinal && PAPEIS[x.objetivo] ? ` <small class="sub">(${PAPEIS[x.objetivo]})</small>` : ''}</span><b>${reais(x.valor)}</b></li>`).join('');
+const DEC = { adoto: 'Adoto', duvida: 'Tenho dúvida', nao: 'Não adoto' };
+if (!D.mudancas.length) $('mudar').querySelector('.sub').remove();
+$('mudancas').innerHTML = D.mudancas.length ? D.mudancas.map((m, i) => {
+  const a = K.artigos[m.artigo], fonte = a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noreferrer noopener">${esc(a.titulo)}</a>, wiki Bogleheads` : `${esc(a.titulo)} <small class="sub">(${esc(m.artigo)})</small>`;
+  return `<article class="mud" id="m${i + 1}"><div><h3>${i + 1}. ${txt(m.titulo)}</h3>${m.prazo ? `<div class="prazo"><b>Até ${dia(m.prazo)}</b><span>Tem prazo</span></div>` : ''}
+  <p><b>Hoje:</b> ${txt(m.problema)}</p><p><b>Por que mudar:</b> ${txt(m.porque)}</p>
+  ${m.sai?.length || m.entra?.length ? `<div class="troca"><div><h4>Sai de</h4><ul>${itens(m.sai || [])}</ul></div><div class="seta" aria-hidden="true">→</div><div><h4>Vai para</h4><ul>${itens(m.entra || [], 1)}</ul></div></div>` : ''}
+  ${m.passos?.length ? `<h4>Passo a passo</h4><ol style="margin-bottom:18px">${m.passos.map(x => `<li>${txt(x)}</li>`).join('')}</ol>` : ''}
+  </div>
+  <aside><div class="teoria"><p class="sub p" style="margin:0">A teoria por trás</p><h3>${esc(K.principios[m.principio])}</h3><p>${txt(m.teoria)}</p><p class="p" style="margin:0">Leia: ${fonte}</p></div><dl class="conta"><dt>Quanto custa</dt><dd>${txt(m.custo)}</dd><dt>O que rende ou evita</dt><dd>${txt(m.evita)}</dd><dt>Quando</dt><dd>${txt(m.quando)}</dd><dt>Eu mudaria de ideia se</dt><dd>${txt(m.mudaria_de_ideia)}</dd></dl></aside>
+  <fieldset class="escolha"><legend>Sua decisão:</legend>${Object.entries(DEC).map(([v, n]) => `<label><input type="radio" name="d${i}" id="d${i}-${v}" value="${v}"><span>${n}</span></label>`).join('')}<input class="nota" type="text" id="nota${i}" aria-label="Comentário sobre a mudança ${i + 1}" placeholder="Comentário, se quiser"></fieldset></article>`;
+}).join('') : '<p><b>Nada a mudar.</b> A carteira está de acordo com o plano. Continue com os aportes.</p>';
+
+/* ---- Antes e depois ---- */
+const ORDEM = Object.keys(NOMES), juntas = o => { const r = {}; for (const c of ORDEM) if (o[c] > 0) { const g = COR[c] === undefined ? 'outros' : c; r[g] = (r[g] || 0) + o[c]; } return r; };
+const barra = (o, classe = '', extra = '') => { const j = juntas(o), t = Contas.soma(j) || 1; return `<div class="barra ${classe}"${extra}>${Object.entries(j).map(([c, v]) => `<i style="flex:${v / t} 1 0;background:${cor(c)}" data-c="${c}">${!classe && v / t > .07 ? pct(100 * v / t) : ''}</i>`).join('')}</div>`; };
+/* O balao: todas as partes da barra, com cor, nome, % e valor. Mouse, toque ou teclado. */
+const comBalao = (titulo, o, valores = true) => { const t = Contas.soma(o) || 1, l = ORDEM.filter(c => o[c] > 0).map(c => ({ c, p: pct(100 * o[c] / t, 1), v: valores ? curto(o[c]) : '' })); return ` tabindex="0" role="img" aria-label="${esc(`${titulo}: ${lista(l.map(x => `${NOMES[x.c]} ${x.p}`))}`)}" data-partes="${esc(JSON.stringify({ titulo, l }))}"`; };
+$('barras').innerHTML = [['Hoje', K.antes], ['Depois', K.depois], ['Meta', D.meta]].map(([n, o]) => `<b>${n}</b>${barra(o, '', comBalao(n, o, o !== D.meta))}`).join('');
+{
+  const legenda = (id, ...os) => { const usadas = new Set(os.flatMap(o => Object.keys(juntas(o)))), resto = ORDEM.filter(c => COR[c] === undefined && os.some(o => o[c] > 0)).map(c => NOMES[c]); $(id).innerHTML = [...usadas].map(c => `<span><i style="background:${cor(c)}"></i>${NOMES[c] || lista(resto)}</span>`).join(''); };
+  legenda('legenda', K.antes, K.depois, D.meta); legenda('legenda-anos', K.depois, D.meta);
+  const q = document.body.appendChild(Object.assign(document.createElement('div'), { className: 'balao' })); let alvo = null;
+  const lugar = () => { if (!alvo) return; const r = alvo.getBoundingClientRect(), h = q.offsetHeight; q.style.left = Math.max(8, Math.min(r.left, document.documentElement.clientWidth - q.offsetWidth - 8)) + 'px'; q.style.top = (r.bottom + 8 + h > innerHeight && r.top > h + 8 ? r.top - h - 8 : r.bottom + 8) + 'px'; };
+  const abrir = (el, parte) => {
+    alvo = el; q.style.display = el ? 'block' : 'none'; if (!el) return;
+    const { titulo, l } = JSON.parse(el.dataset.partes);
+    q.innerHTML = `<b>${titulo}</b><table>${l.map(x => `<tr${(COR[x.c] === undefined ? 'outros' : x.c) === parte ? ' class="aqui"' : ''}><td><i class="chave" style="background:${cor(x.c)}"></i>${NOMES[x.c]}</td><td>${x.p}</td>${x.v ? `<td>${x.v}</td>` : ''}</tr>`).join('')}</table>`; lugar();
+  };
+  document.addEventListener('pointerover', e => abrir(e.target.closest?.('[data-partes]'), e.target.dataset?.c));
+  document.addEventListener('focusin', e => { const el = e.target.closest('[data-partes]'); if (el !== alvo) abrir(el); }); document.addEventListener('focusout', () => abrir(null));
+  document.addEventListener('keydown', e => e.key === 'Escape' && abrir(null)); document.addEventListener('scroll', lugar, { capture: true, passive: true });
+}
+const linhaTabela = (id, linhas) => { const t = $(id), nomes = [...t.tHead.rows[0].cells].map(c => c.textContent); t.tBodies[0].innerHTML = linhas.map(l => `<tr>${l.map((x, i) => `<td data-l="${nomes[i]}"${t.tHead.rows[0].cells[i].className ? ' class="n"' : ''}>${x}</td>`).join('')}</tr>`).join(''); };
+linhaTabela('tabela', K.ativos.map(a => [`<span><i class="chave" style="background:${cor(a.classe)}"></i>${esc(a.ativo)}${a.papel !== 'longo prazo' ? ` <small class="sub">(${esc(PAPEIS[a.papel] || a.papel)})</small>` : ''}</span>`, reais(a.antes), reais(a.depois), `<b>${esc(a.acao)}</b>`,
+  `<span>${[a.porque && txt(a.porque), ...a.mudancas.map(n => `<a href="#m${n}">${esc(D.mudancas[n - 1].titulo)}</a>`)].filter(Boolean).join('<br>')}</span>`]));
+$('porque-titulo').textContent = `Por que ${pct(K.acoes_meta)} em ações`; $('porque-meta').innerHTML = txt(D.porque_meta);
+$('queda').innerHTML = `<thead><tr><th>Em ações</th><th class="n">Se elas caírem ${K.queda_acoes}%</th><th class="n">Com o IPCA+<br>caindo ${K.queda_ipca}% junto</th></tr></thead><tbody>${K.queda.map(l => { const b = l.acoes === K.acoes_meta ? 'b' : 'span'; return `<tr><td><${b}>${pct(l.acoes)}${b === 'b' ? ' (meta)' : ''}</${b}></td><td class="n"><${b}>−${curto(l.so_acoes)}</${b}></td><td class="n"><${b}>−${curto(l.com_ipca)}</${b}></td></tr>`; }).join('')}</tbody>`;
+
+/* ---- Linha do tempo ---- */
+const plano = { aporte: P.aporte, gasto: P.gasto_depois, parar: P.idade_parar, retorno: 4, queda: 0 }; let S = { ...plano }, tudo = false;
+const RET = K.projecao.cenarios.map(c => c.retorno_real); plano.retorno = S.retorno = RET[1];
+const regua = (id, min, max, passo) => { Object.assign($(id), { min, max, step: passo }); $(id).oninput = e => { S[id] = +e.target.value; if (id === 'parar') S.queda = Math.min(S.queda, S.parar - P.idade); desenhar(); }; };
+const teto = v => Math.max(10000, Math.ceil(v * 2.5 / 1000) * 1000);
+regua('aporte', 0, teto(P.aporte), 100); regua('gasto', 1000, teto(P.gasto_depois), 500); regua('parar', P.idade + 1, Math.max(75, P.idade_parar + 5), 1);
+$('retorno').innerHTML = RET.map(r => `<button data-r="${r}">${pct(r)}</button>`).join(''); $('retorno').onclick = e => { const r = e.target.dataset.r; if (r) { S.retorno = +r; desenhar(); } };
+$('queda-em').onchange = e => { S.queda = +e.target.value; desenhar(); }; $('queda-p').textContent = pct(K.queda_acoes);
+$('voltar').onclick = () => { S = { ...plano }; desenhar(); }; $('todos').onclick = () => { tudo = !tudo; desenhar(); };
+/* Parar antes ou depois desloca a descida das ações junto */
+const metaNoAno = k => Contas.metaNaIdade(D.meta, K.acoes, D.descida, P.idade + k + (D.descida.length > 1 ? P.idade_parar - S.parar : 0));
+const rodar = (retorno, anos) => Contas.linha({ classes: K.depois, metaEm: metaNoAno, retorno, aporte: S.aporte, anos, queda: S.queda, quedaPct: K.queda_acoes, acoes: K.acoes, presos: K.presos });
+const produto = c => D.comprar[c] ? ` <small class="sub">(${esc(D.comprar[c])})</small>` : '';
+const partes = o => { const v = Object.entries(o).filter(([, x]) => x >= 1); return lista(v.map(([c, x]) => v.length > 1 ? `${NOMES[c]} (${curto(x)})` : NOMES[c])); };
+const data = k => `${MESES[MES - 1]}/${ANO + k}`;
+let pontos = [], alvoAtual = 0, escala = null;
+function desenhar() {
+  const anos = S.parar - P.idade, precisa = Contas.necessario({ ...base, gasto: S.gasto, parar: S.parar });
+  for (const id of ['aporte', 'gasto', 'parar']) $(id).value = S[id];
+  $('aporte-v').textContent = reais(S.aporte); $('gasto-v').textContent = reais(S.gasto); $('parar-v').textContent = `${S.parar} anos`;
+  for (const b of $('retorno').children) b.setAttribute('aria-pressed', +b.dataset.r === S.retorno);
+  $('queda-em').innerHTML = `<option value="0">Sem queda</option>` + Array.from({ length: anos }, (_, i) => `<option value="${i + 1}"${S.queda === i + 1 ? ' selected' : ''}>Aos ${P.idade + i + 1}, em ${ANO + i + 1}</option>`).join('');
+  pontos = RET.map(r => ({ r, l: rodar(r, anos) })); alvoAtual = precisa;
+  const longe = rodar(S.retorno, Math.max(anos, 95 - P.idade)), minha = longe.slice(0, anos + 1), fim = minha[anos], chega = longe.find(x => x.total >= (x.k > anos ? Contas.necessario({ ...base, gasto: S.gasto, parar: P.idade + x.k }) : precisa)), cobre = precisa ? 100 * fim.total / precisa : 100;
+  $('achado').innerHTML = `Aos ${S.parar} você teria ${curto(fim.total)}: ${pct(cobre)} da meta de ${curto(precisa)}. ` + (cobre < 100 && Math.round(cobre) >= 100 ? 'Chega na meta, mas sem folga.' : !chega ? 'Neste ritmo, a meta não fecha.' : chega.k === 0 ? 'A meta já está coberta hoje.' : chega.k <= anos ? `A meta fecha aos ${P.idade + chega.k}, em ${ANO + chega.k}.` : `Neste ritmo, só daria para parar aos ${P.idade + chega.k}.`)
+    + (S.queda ? ` <span class="sub" style="font-weight:400">A queda aos ${P.idade + S.queda} supõe que as ações perdem ${pct(K.queda_acoes)} e nunca se recuperam: é o pior caso.</span>` : '');
+  grafico(anos, precisa);
+  /* tabela */
+  const linhas = minha.map((x, k) => {
+    const ev = K.eventos.filter(e => e.ano === k).map(e => `${dia(e.mostra)}: ${txt(e.texto)}`), feito = [];
+    if (k) {
+      const era = naAcoes(minha[k - 1].meta), fica = naAcoes(x.meta);
+      if (k === S.queda) feito.push(`<b>As ações caem ${pct(K.queda_acoes)}.</b> Não venda. Continue aportando.`);
+      if (Math.abs(era - fica) > .4) feito.push(`A meta em ações passa de ${pct(era)} para ${pct(fica)}. Ajuste pelo aporte.`);
+      if (Contas.soma(x.reinveste) > 1) feito.push(`O que venceu vai para ${partes(x.reinveste)}.`);
+      if (x.mover) feito.push(`Rebalancear: passe ${curto(x.mover.valor)} de ${lista(Object.keys(x.mover.sai).map(c => NOMES[c]))} para ${partes(x.mover.entra)}.`);
+    }
+    const a = 100 * naAcoes(x.classes) / (x.total || 1), importa = ev.length || x.mover || k === S.queda;
+    return { k, ver: tudo || k < 4 || k === anos || importa || k % 5 === 0, celulas: [`<b>${k ? data(k) : 'Hoje'}</b><br><span class="sub">${P.idade + k} anos</span>`, curto(x.total), precisa ? pct(100 * x.total / precisa) : '–',
+      `<div${comBalao(`${k ? data(k) : 'Hoje'}, ${P.idade + k} anos`, x.classes)}>${barra(x.classes, 'fina')}<small>${pct(a)} em ações</small></div>`, k ? `<span>${Object.entries(x.aportes).filter(([, v]) => v > .03 * Contas.soma(x.aportes)).map(([c, v]) => `${curto(v)} em ${NOMES[c]}${k === 1 ? produto(c) : ''}`).join('<br>') || 'Nenhum'}</span>` : '',
+      `<span>${k ? [...ev, ...feito].join('<br>') || 'Só a revisão anual.' : D.mudancas.length ? `Decidir as <a href="#mudar">${D.mudancas.length} mudanças</a>.` : 'Seguir com os aportes.'}</span>`] };
+  });
+  linhaTabela('anos', linhas.filter(l => l.ver).map(l => l.celulas));
+  $('todos').textContent = tudo ? 'Mostrar só os anos principais' : `Mostrar todos os ${anos} anos`; $('todos').hidden = !tudo && linhas.every(l => l.ver);
+}
+function grafico(anos, precisa) {
+  const g = $('grafico'), L = g.clientWidth, H = g.clientHeight, e = 66, d = L < 560 ? 62 : 118, t = 22, b = 34; if (!L) return;
+  const topo = Math.max(1000, precisa * 1.12, ...pontos.flatMap(p => p.l.map(x => x.total))) * 1.04, bruto = topo / 4, ordem = 10 ** Math.floor(Math.log10(bruto)), passo = [1, 2, 2.5, 5, 10].map(x => x * ordem).find(x => x >= bruto);
+  const X = k => e + (L - e - d) * k / anos, Y = v => H - b - (H - b - t) * v / topo; escala = { X, Y, anos, L };
+  let s = precisa ? `<rect x="${e}" y="${t}" width="${L - e - d}" height="${Math.max(0, Y(precisa) - t)}" fill="var(--terra)" opacity=".5"/>` : '';
+  for (let v = 0; v <= topo; v += passo) s += `<line x1="${e}" x2="${L - d}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--linha)"/><text x="${e - 8}" y="${Y(v) + 5}" text-anchor="end">${v ? curto(v).replace('R$ ', '') : '0'}</text>`;
+  const salto = Math.ceil(anos / (L < 560 ? 4 : 8)); for (let k = 0; k <= anos; k += salto) if (k === 0 || X(anos) - X(k) > 58) s += `<text x="${X(k)}" y="${H - 10}" text-anchor="middle">${P.idade + k}</text>`; s += `<text x="${X(anos)}" y="${H - 10}" text-anchor="middle">${P.idade + anos} anos</text>`;
+  if (precisa) s += `<line x1="${e}" x2="${L - d}" y1="${Y(precisa)}" y2="${Y(precisa)}" stroke="var(--tinta2)" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${e + 8}" y="${Y(precisa) - 8}" style="fill:var(--tinta);font-weight:600">Meta: ${curto(precisa)}</text>`;
+  const ys = []; for (const p of [...pontos].sort((a, b) => (a.r === S.retorno) - (b.r === S.retorno))) {
+    const meu = p.r === S.retorno, u = p.l.at(-1);
+    s += `<path fill="none" stroke="${meu ? 'var(--rota)' : 'var(--tinta2)'}" stroke-width="${meu ? 3 : 1.5}" stroke-linejoin="round" opacity="${meu ? 1 : .7}" d="${p.l.map((x, k) => `${k ? 'L' : 'M'}${X(k).toFixed(1)} ${Y(x.total).toFixed(1)}`).join('')}"/><circle cx="${X(anos)}" cy="${Y(u.total)}" r="${meu ? 5 : 3.5}" fill="${meu ? 'var(--rota)' : 'var(--tinta2)'}" stroke="var(--fundo)" stroke-width="2"/>`;
+    ys.push({ y: Y(u.total), t: L < 560 ? curto(u.total).replace('R$ ', '') : `${pct(p.r)}: ${curto(u.total)}`, meu });
+  }
+  ys.sort((a, b) => a.y - b.y).forEach((o, i) => { if (i) o.y = Math.max(o.y, ys[i - 1].y + 18); s += `<text x="${X(anos) + 10}" y="${o.y + 5}"${o.meu ? ' style="fill:var(--tinta);font-weight:700"' : ''}>${o.t}</text>`; });
+  g.setAttribute('viewBox', `0 0 ${L} ${H}`); g.innerHTML = s + `<line id="mira" y1="${t}" y2="${H - b}" stroke="var(--tinta)" visibility="hidden"/>`;
+}
+let foco = null;
+const dica = k => {
+  const m = $('mira'), q = $('dica'); if (k === null || !escala) { m?.setAttribute('visibility', 'hidden'); q.style.display = 'none'; return; }
+  const x = escala.X(k); m.setAttribute('x1', x); m.setAttribute('x2', x); m.setAttribute('visibility', 'visible');
+  q.innerHTML = `<b>${P.idade + k} anos, ${ANO + k}</b><br>` + pontos.map(p => `${p.r === S.retorno ? '<b>' : ''}${pct(p.r)} ao ano: ${curto(p.l[k].total)}${alvoAtual ? ` (${pct(100 * p.l[k].total / alvoAtual)})` : ''}${p.r === S.retorno ? '</b>' : ''}`).join('<br>'); q.style.display = 'block';
+  q.style.left = Math.min(Math.max(6, x + 18 + q.offsetWidth > escala.L ? x - q.offsetWidth - 4 : x + 22), escala.L - q.offsetWidth) + 'px'; q.style.top = '34px';
+};
+$('grafico').onpointermove = e => { const r = e.currentTarget.getBoundingClientRect(), { X, anos } = escala; dica(foco = Math.min(anos, Math.max(0, Math.round((e.clientX - r.left - X(0)) / (X(anos) - X(0)) * anos)))); };
+$('grafico').onpointerleave = $('grafico').onblur = () => dica(foco = null);
+$('grafico').onkeydown = e => { const p = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (p) { e.preventDefault(); dica(foco = Math.min(escala.anos, Math.max(0, (foco ?? -1) + p))); } };
+new ResizeObserver(() => { grafico(S.parar - P.idade, alvoAtual); }).observe($('grafico'));
+$('notas').innerHTML = `A conta supõe o mesmo retorno para todas as partes, aportes corrigidos pela inflação e patrimônio antes do imposto dos resgates. Retirada de ${pct(P.retirada, 1)} ao ano.` + (P.outras_rendas ? ` Conta com ${reais(P.outras_rendas)} por mês de outras rendas a partir dos ${P.idade_outras_rendas}; até lá, a carteira paga tudo.` : ' Não conta com INSS nem outras rendas.') + (D.descida.length > 1 ? ' Se você mudar a idade de parar, a descida das ações muda junto.' : '');
+
+/* ---- Rebalancear ---- */
+{
+  const agora = new Date(), passou = Math.max(0, (agora - new Date(ANO, MES - 1, DIA)) / 31557600000), meta = Contas.metaNaIdade(D.meta, K.acoes, D.descida, P.idade + Math.floor(passou));
+  const classes = ORDEM.filter(c => meta[c] > 0 || K.depois[c] > 0), numero = t => { t = t.replace(/[^\d.,]/g, ''); if (/,\d{1,2}$/.test(t)) t = t.replace(/\./g, '').replace(',', '.'); else if (/^\d+\.\d{1,2}$/.test(t)) return +t; else t = t.replace(/[.,]/g, ''); return +t || 0; };
+  $('pontos').textContent = K.faixa;
+  $('campos').innerHTML = classes.map(c => `<div class="campo"><label for="v-${c}">${NOMES[c]}<br><small class="sub" id="p-${c}"></small></label><input type="text" inputmode="decimal" id="v-${c}" value="${inteiro(K.depois[c] || 0)}"><div class="regua" id="r-${c}"></div></div>`).join('') + `<div class="campo"><label for="v-aporte">Aporte do mês</label><input type="text" inputmode="decimal" id="v-aporte" value="${inteiro(P.aporte)}"><span></span></div>`;
+  const responder = () => {
+    const atual = Object.fromEntries(classes.map(c => [c, numero($(`v-${c}`).value)])), aporte = numero($('v-aporte').value), ds = Contas.distancias(atual, meta), max = Math.max(60, ...ds.map(l => Math.max(l.atual, l.meta + 5))), w = v => 100 * Math.max(0, v) / max;
+    for (const l of ds) { const f = Contas.faixa(l.meta, K.faixa); $(`p-${l.classe}`).textContent = `${pct(l.atual, 1)}, meta ${pct(l.meta)}${l.fora ? ': fora da faixa' : ''}`; $(`r-${l.classe}`).innerHTML = `<u style="left:${w(l.meta - f)}%;width:${w(l.meta + f) - w(l.meta - f)}%"></u><i style="width:${w(l.atual)}%;background:${cor(l.classe)}"></i><s style="left:${w(l.meta)}%"></s>`; }
+    const fora = ds.filter(l => l.fora), div = Object.entries(Contas.dividir(aporte, atual, meta)).map(([c, v]) => `<b>${reais(v)}</b> em ${NOMES[c]}${produto(c)}`), meses = fora.length ? Contas.mesesAteAFaixa(atual, meta, aporte, 12) : 0, preso = {}; for (const p of K.presos) if (p.ano > passou) preso[p.classe] = (preso[p.classe] || 0) + p.valor;
+    const m = Contas.mover(atual, meta, preso);
+    const para = aporte > 0 ? `<p>Aporte deste mês: ${lista(div)}.</p>` : '';
+    $('resposta').innerHTML = !Contas.soma(atual) ? '<p>Digite os valores acima.</p>' : !fora.length ? `<h4>Está na faixa. Não venda nada.</h4>${para}` : meses !== null ? `<h4>Fora da faixa, mas o aporte resolve em ${meses} ${meses === 1 ? 'mês' : 'meses'}. Não venda nada.</h4>${para}`
+      : m.valor < 1 ? `<h4>Fora da faixa, mas o que sobra ainda não venceu.</h4><p>Espere o vencimento, não renove e ponha em ${lista(Object.keys(D.meta).filter(c => ds.some(l => l.classe === c && l.distancia < 0)).map(c => NOMES[c] + produto(c)))}.</p>${para}`
+      : `<h4>Fora da faixa, e só o aporte não resolve em 12 meses.</h4><p>Passe <b>${reais(m.valor)}</b>: tire ${lista(Object.entries(m.sai).map(([c, v]) => `${reais(v)} de ${NOMES[c]}`))} e ponha ${lista(Object.entries(m.entra).map(([c, v]) => `${reais(v)} em ${NOMES[c]}${produto(c)}`))}. Siga a ordem da lista, da mais barata para a mais cara.</p>${K.presos.length ? '<p class="p sub">A conta já deixa de fora o que ainda não venceu.</p>' : ''}${para}`;
+  };
+  $('campos').oninput = responder; $('campos').addEventListener('focusout', e => { if (e.target.value) e.target.value = inteiro(numero(e.target.value)); }); responder();
+}
+
+/* ---- Principios, plano, duvidas ---- */
+linhaTabela('dez', Object.entries(K.principios).map(([n, nome]) => [`<b>${n}. ${esc(nome)}</b>`, `<span>${(D.de_acordo || []).filter(x => x.principio === +n).map(x => `<b>${txt(x.ponto)}.</b> ${txt(x.porque)}`).join('<br>')}</span>`, `<span>${D.mudancas.map((m, i) => m.principio === +n ? `<a href="#m${i + 1}">${i + 1}. ${esc(m.titulo)}</a>` : '').filter(Boolean).join('<br>')}</span>`]).filter(l => l[1] !== '<span></span>' || l[2] !== '<span></span>'));
+const bloco = (id, titulo, v) => { if (v?.length) $(id).innerHTML = `<h3>${titulo}</h3><ul>${v.map(x => `<li>${txt(x)}</li>`).join('')}</ul>`; };
+bloco('depois', 'Depois, sem pressa', D.depois); bloco('nao-sei', 'O que eu não sei', D.nao_sei);
+$('ips').innerHTML = txt(Array.isArray(D.plano) ? D.plano.join('\n') : D.plano); $('rodape').innerHTML = txt(D.rodape);
+
+/* ---- Decisoes: ficam lembradas neste navegador ---- */
+{
+  const chave = `carteira ${D.data} ${K.versao}`; let guardado = null; try { guardado = JSON.parse(localStorage.getItem(chave)); } catch { }
+  const dec = D.mudancas.map((m, i) => guardado?.[i] || { d: m.decisao || '', nota: m.motivo || '' });
+  const mostrar = () => {
+    $('lista').tBodies[0].innerHTML = D.mudancas.map((m, i) => `<tr><td><a href="#m${i + 1}">${i + 1}. ${esc(m.titulo)}</a></td><td class="n"><b>${DEC[dec[i].d] || 'Falta decidir'}</b></td></tr>`).join('');
+    $('texto').value = `Minhas decisões sobre a análise${DE}, ${dia(D.data)}:\n` + D.mudancas.map((m, i) => `${i + 1}. ${m.titulo}: ${(DEC[dec[i].d] || 'ainda não decidi').toLowerCase()}${dec[i].nota ? `. ${dec[i].nota}` : ''}`).join('\n');
+  };
+  D.mudancas.forEach((m, i) => { if (dec[i].d) $(`d${i}-${dec[i].d}`).checked = true; $(`nota${i}`).value = dec[i].nota; });
+  $('mudancas').oninput = e => { const i = +(e.target.name || e.target.id).replace(/\D+/g, ''); if (e.target.type === 'radio') dec[i].d = e.target.value; else dec[i].nota = e.target.value.trim(); try { localStorage.setItem(chave, JSON.stringify(dec)); } catch { } mostrar(); };
+  $('copiar').onclick = async () => { const t = $('texto'); t.select(); let ok = document.execCommand('copy'); if (!ok) try { await navigator.clipboard.writeText(t.value); ok = true; } catch { } $('copiado').textContent = ok ? 'Copiado. Cole na conversa.' : 'Não consegui copiar. Selecione o texto acima.'; };
+  if (D.mudancas.length) mostrar(); else { $('decidir').remove(); document.querySelector('nav a[href="#decidir"]').remove(); }
+}
+desenhar();
+}
+</script>
+</body>
+</html>

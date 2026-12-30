@@ -1,0 +1,42 @@
+# wiki/filosofia: 38 artigos, ~118714 tokens
+
+artigo | uso no Brasil | tokens | sobre o que é
+
+- [Asking portfolio questions](asking-portfolio-questions.md) | conceito | ~2143 | There are many knowledgeable and helpful people who are part of this online community
+- [Bogleheads investing philosophy - video online course](bogleheads-investing-philosophy-video-online-course.md) | conceito | ~2311 | Bogleheads investing philosophy - video online course contains the ten investing principles presented as the Bogleheads University track at the 2022 Bogleheads Conference
+- [Bogleheads® debates](bogleheads-debates.md) | direto | ~2148 | Bogleheads® generally agree on a number of principles of investing - many of which are captured in the Bogleheads® investment philosophy
+- [Bogleheads® investing start-up kit](bogleheads-investing-start-up-kit.md) | conceito | ~3581 | Welcome to the Bogleheads® investing start-up kit
+- [Bogleheads® investment philosophy](bogleheads-investment-philosophy.md) | conceito | ~8015 | The Bogleheads follow a few simple investment principles that have historically produced risk-adjusted returns that are better than the returns of average investors
+- [Bogleheads® personal finance planning start-up kit](bogleheads-personal-finance-planning-start-up-kit.md) | conceito | ~1297 | Welcome to the Bogleheads® personal finance planning start-up kit
+- [Debt](debt.md) | direto | ~188 | Debt is the amount owed to a person or organization for funds borrowed
+- [Emergency fund](emergency-fund.md) | conceito | ~3453 | An emergency fund is a reserve of liquid assets to cover unanticipated needs for cash such as medical bills, car or home repair, or job loss
+- [Financial planning](financial-planning.md) | conceito | ~3959 | Financial planning is the long-term process of managing your finances so you can achieve your goals and dreams, while at the same time negotiating the financial...
+- [Getting started](getting-started.md) | conceito | ~1625 | Welcome to the Bogleheads' Getting started page
+- [Grok's tips](grok-s-tips.md) | direto | ~760 | Grok's tips is a popular series of postings by Boglehead forum member grok87
+- [Household budgeting](household-budgeting.md) | direto | ~2646 | A household budget helps people understand their cash flow; that is, how much they earn and how much they spend
+- [Human capital](human-capital.md) | direto | ~883 | Economists use the term human capital to describe the present value of future labor income
+- [Importance of saving early](importance-of-saving-early.md) | direto | ~1079 | Saving early is important, as the power of *compound interest* will help you to reach your savings goal, even with low expected returns
+- [Importance of saving rate](importance-of-saving-rate.md) | direto | ~1609 | Importance of saving rate compares a saving rate with Return on Investment (ROI), to understand its impact on your financial goals
+- [Insurance](insurance.md) | conceito | ~8333 | Insurance is a form of risk management via a contractual arrangement (an *insurance policy*) under which one party, the insured, pays another, the insurer, to take on...
+- [Insurance theory](insurance-theory.md) | direto | ~4932 | This article describes some of the theoretical background behind both property-casualty insurance (auto insurance, homeowner's insurance, etc.), health insurance,...
+- [Investing FAQ for the Bogleheads® forum](investing-faq-for-the-bogleheads-forum.md) | conceito | ~8311 | Investing FAQ for the Bogleheads® forum provides short answers, and links to longer answers, for questions which often come up in the Bogleheads forum, to avoid...
+- [Investment policy statement](investment-policy-statement.md) | direto | ~3536 | An Investment policy statement (IPS) is a statement that defines your general investment goals and objectives
+- [Life insurance](life-insurance.md) | conceito | ~6642 | Life insurance is a contract between the insured, the owner (who may also be the insured), and a life insurance company
+- [Life-cycle finance](life-cycle-finance.md) | direto | ~4620 | Life-cycle finance begins by assuming that households prefer relatively smooth consumption from year-to-year and have a strong dislike for abrupt shifts in...
+- [Life-cycle finance further reading](life-cycle-finance-further-reading.md) | direto | ~3199 | Life-cycle finance further reading offers further information on Life-cycle finance, the premise that households prefer relatively smooth consumption from year-to-year
+- [Living below your means](living-below-your-means.md) | direto | ~1047 | Living below your means is a way to be mindful of how you spend your money
+- [Managing a windfall](managing-a-windfall.md) | conceito | ~11118 | A windfall is a significant amount of money that you receive unexpectedly
+- [Net worth](net-worth.md) | direto | ~1240 | Your Net worth is simply the amount by which your assets exceed your liabilities
+- [Outline for starting out life stage](outline-for-starting-out-life-stage.md) | conceito | ~776 | The starting out life stage mission is to help new investors to learn, plan, and talk about investing and personal finance, whether they are early in their careers or...
+- [Outline of financial planning](outline-of-financial-planning.md) | direto | ~1339 | Financial planning is the long-term process of managing your finances to achieve your goals
+- [Outline of investing](outline-of-investing.md) | direto | ~892 | Investing is putting money into assets that you expect to grow in value or generate income over time. (For financial planning and personal finance, see: Outline of...
+- [Owning vs renting](owning-vs-renting.md) | conceito | ~5016 | There is no definitive answer for owning vs. renting a home
+- [Paying down loans versus investing](paying-down-loans-versus-investing.md) | conceito | ~4582 | Paying down loans versus investing is an investment choice you may have if you have money available but you also have an outstanding loan
+- [Prioritizing investments](prioritizing-investments.md) | conceito | ~4687 | You may have a choice about *where* to invest your money; for example, a taxable account, a 401(k), or an IRA. Knowing which accounts to invest in first will maximize...
+- [The Bogleheads®](the-bogleheads.md) | direto | ~3659 | `(Figure, image not included: Bogleheads 17 Conference (2018)) `
+- [The Bogleheads® view](the-bogleheads-view.md) | direto | ~3901 | The Bogleheads® view was a biweekly column appearing in Forbes magazine online from November 27, 2009 until December 31, 2010
+- [The twelve pillars of wisdom](the-twelve-pillars-of-wisdom.md) | direto | ~385 | John Bogle first laid out The twelve pillars of wisdom in his book *Bogle on Mutual Funds: New Perspectives for the Intelligent Investor*. He revisited them at length...
+- [Vanguard's investment philosophy](vanguard-s-investment-philosophy.md) | direto | ~768 | Vanguard's investment philosophy is based on four simple principles:
+- [Variations on Bogleheads® investing](variations-on-bogleheads-investing.md) | direto | ~1744 | Bogleheads follow a set of principles that maximize the chances of a good retirement
+- [Video:Bogleheads® investment philosophy](video-bogleheads-investment-philosophy.md) | conceito | ~1706 | You need to save money to invest
+- [What the experts say about investing](what-the-experts-say-about-investing.md) | direto | ~584 | On January 25, 2015, Taylor Larimore posted a compendium of investing advice, *What Experts Say About Various Investing Topics*, in the Bogleheads forum

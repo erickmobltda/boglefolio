@@ -1,0 +1,178 @@
+# arquivo/regras-eua: 174 artigos, ~644303 tokens
+
+Conteúdo arquivado: não aplicar a residente no Brasil.
+
+- [401(k)](401-k.md) | nao | ~90
+- [403(b)](403-b.md) | nao | ~90
+- [403b plans for K-12 public school district employees](403b-plans-for-k-12-public-school-district-employees.md) | nao | ~1875
+- [457(b)](457-b.md) | nao | ~2610
+- [529 plan](529-plan.md) | nao | ~11209
+- [529 plan account transfers](529-plan-account-transfers.md) | nao | ~4371
+- [529 plan recapture tax on rollovers](529-plan-recapture-tax-on-rollovers.md) | nao | ~289
+- [529 plans by state](529-plans-by-state.md) | nao | ~467
+- [529-ABLE plan](529-able-plan.md) | nao | ~5294
+- [ACA net investment income tax](aca-net-investment-income-tax.md) | nao | ~1478
+- [Accidental death and dismemberment insurance](accidental-death-and-dismemberment-insurance.md) | nao | ~500
+- [After-tax 401(k)](after-tax-401-k.md) | nao | ~1589
+- [Asset protection](asset-protection.md) | nao | ~8644
+- [Asset titling in the United States](asset-titling-in-the-united-states.md) | nao | ~6037
+- [ATRA phaseout taxes](atra-phaseout-taxes.md) | nao | ~1314
+- [Backdoor American Opportunity Tax Credit (AOTC)](backdoor-american-opportunity-tax-credit-aotc.md) | nao | ~2768
+- [Backdoor Roth](backdoor-roth.md) | nao | ~7405
+- [Capital gains distribution](capital-gains-distribution.md) | nao | ~763
+- [Charitable gift annuity](charitable-gift-annuity.md) | nao | ~4354
+- [Charitable lead trust](charitable-lead-trust.md) | nao | ~283
+- [Charitable pooled income fund](charitable-pooled-income-fund.md) | nao | ~537
+- [Charitable remainder trust](charitable-remainder-trust.md) | nao | ~1628
+- [Charity selection links](charity-selection-links.md) | nao | ~1268
+- [Checklist of important retirement dates](checklist-of-important-retirement-dates.md) | nao | ~3453
+- [Collective Investment Trusts](collective-investment-trusts.md) | nao | ~1990
+- [Cost basis methods](cost-basis-methods.md) | nao | ~2723
+- [Coverdell Education Savings Accounts](coverdell-education-savings-accounts.md) | nao | ~2540
+- [Credit insurance](credit-insurance.md) | nao | ~190
+- [Deferred compensation](deferred-compensation.md) | nao | ~304
+- [Defined benefit pension plan](defined-benefit-pension-plan.md) | nao | ~395
+- [Delaying reinvestment of dividends](delaying-reinvestment-of-dividends.md) | nao | ~1029
+- [Dental insurance](dental-insurance.md) | nao | ~194
+- [Disability insurance](disability-insurance.md) | nao | ~4491
+- [Donating appreciated securities](donating-appreciated-securities.md) | nao | ~1067
+- [Donor advised fund](donor-advised-fund.md) | nao | ~4977
+- [Early withdrawal](early-withdrawal.md) | nao | ~4141
+- [Earthquake insurance](earthquake-insurance.md) | nao | ~185
+- [EE savings bonds](ee-savings-bonds.md) | nao | ~2496
+- [Employee Retirement Income Security Act](employee-retirement-income-security-act.md) | nao | ~547
+- [Employee stock purchase plan](employee-stock-purchase-plan.md) | nao | ~3272
+- [Employer matching contributions](employer-matching-contributions.md) | nao | ~2300
+- [Employer retirement plans overview](employer-retirement-plans-overview.md) | nao | ~9370
+- [Estate and inheritance tax](estate-and-inheritance-tax.md) | nao | ~8638
+- [Estate planning](estate-planning.md) | nao | ~15907
+- [Estimated tax](estimated-tax.md) | nao | ~2823
+- [Expected Family Contribution](expected-family-contribution.md) | nao | ~2212
+- [Facing end of life](facing-end-of-life.md) | nao | ~5824
+- [Family strategic planning](family-strategic-planning.md) | nao | ~5280
+- [Federal tax credits for individuals](federal-tax-credits-for-individuals.md) | nao | ~1663
+- [Fiduciary transfers](fiduciary-transfers.md) | nao | ~2238
+- [Flexible spending arrangement](flexible-spending-arrangement.md) | nao | ~2453
+- [Flood insurance](flood-insurance.md) | nao | ~178
+- [Foreign tax credit](foreign-tax-credit.md) | nao | ~2586
+- [G Fund](g-fund.md) | nao | ~1391
+- [Generation-skipping transfer tax](generation-skipping-transfer-tax.md) | nao | ~386
+- [Gift tax](gift-tax.md) | nao | ~4922
+- [Health savings account](health-savings-account.md) | nao | ~17813
+- [High deductible health plan](high-deductible-health-plan.md) | nao | ~3317
+- [Highly compensated employee](highly-compensated-employee.md) | nao | ~883
+- [Homeowner's insurance](homeowner-s-insurance.md) | nao | ~2399
+- [How to campaign for a better 401(k) plan](how-to-campaign-for-a-better-401-k-plan.md) | nao | ~2924
+- [How to campaign for a better 403(b) plan](how-to-campaign-for-a-better-403-b-plan.md) | nao | ~2403
+- [HSA veterans benefits](hsa-veterans-benefits.md) | nao | ~1794
+- [I Fund](i-fund.md) | nao | ~1343
+- [I savings bonds](i-savings-bonds.md) | nao | ~6284
+- [Income in respect of a decedent](income-in-respect-of-a-decedent.md) | nao | ~771
+- [Income-Related Monthly Adjustment Amount (IRMAA)](income-related-monthly-adjustment-amount-irmaa.md) | nao | ~5019
+- [Individual Retirement Annuity](individual-retirement-annuity.md) | nao | ~2294
+- [Individual Retirement Arrangement](individual-retirement-arrangement.md) | nao | ~7342
+- [Inheriting a Roth IRA](inheriting-a-roth-ira.md) | nao | ~6115
+- [Inheriting an IRA](inheriting-an-ira.md) | nao | ~7596
+- [IRA recharacterization](ira-recharacterization.md) | nao | ~1627
+- [IRA rollovers and transfers](ira-rollovers-and-transfers.md) | nao | ~2726
+- [IRS tax statistics](irs-tax-statistics.md) | nao | ~417
+- [Keogh plan](keogh-plan.md) | nao | ~623
+- [Kiddie tax](kiddie-tax.md) | nao | ~2285
+- [Landlords' insurance](landlords-insurance.md) | nao | ~316
+- [Letter of instruction](letter-of-instruction.md) | nao | ~3079
+- [Liability insurance](liability-insurance.md) | nao | ~169
+- [List of estate planning terms](list-of-estate-planning-terms.md) | nao | ~1451
+- [List of state departments of revenue](list-of-state-departments-of-revenue.md) | nao | ~444
+- [Long-term care insurance](long-term-care-insurance.md) | nao | ~4702
+- [Marginal tax rate](marginal-tax-rate.md) | nao | ~6705
+- [Master limited partnership](master-limited-partnership.md) | nao | ~1477
+- [Medical spending in retirement](medical-spending-in-retirement.md) | nao | ~8944
+- [Medicare](medicare.md) | nao | ~7929
+- [Mega-backdoor Roth](mega-backdoor-roth.md) | nao | ~8012
+- [Military finances](military-finances.md) | nao | ~4986
+- [Net unrealized appreciation](net-unrealized-appreciation.md) | nao | ~1394
+- [Non-deductible traditional IRA](non-deductible-traditional-ira.md) | nao | ~9073
+- [Non-qualified dividends](non-qualified-dividends.md) | nao | ~776
+- [Non-qualified retirement plan](non-qualified-retirement-plan.md) | nao | ~411
+- [Outline of state 529 plans](outline-of-state-529-plans.md) | nao | ~184
+- [Outline of tax law changes](outline-of-tax-law-changes.md) | nao | ~766
+- [Passive foreign investment company](passive-foreign-investment-company.md) | nao | ~5116
+- [Paying a tax cost to switch funds](paying-a-tax-cost-to-switch-funds.md) | nao | ~1885
+- [Payroll - cafeteria plan deductions](payroll-cafeteria-plan-deductions.md) | nao | ~3288
+- [Payroll - FICA tax deductions](payroll-fica-tax-deductions.md) | nao | ~2759
+- [Payroll deductions](payroll-deductions.md) | nao | ~1144
+- [Placing cash needs in a tax-advantaged account](placing-cash-needs-in-a-tax-advantaged-account.md) | nao | ~1714
+- [Planning for disabled adult children](planning-for-disabled-adult-children.md) | nao | ~21450
+- [Power of Attorney](power-of-attorney.md) | nao | ~2411
+- [Private mortgage insurance](private-mortgage-insurance.md) | nao | ~212
+- [Probate](probate.md) | nao | ~5628
+- [Professional insurance](professional-insurance.md) | nao | ~390
+- [Progressive tax](progressive-tax.md) | nao | ~1704
+- [Qualified charitable distributions](qualified-charitable-distributions.md) | nao | ~3529
+- [Qualified dividend](qualified-dividend.md) | nao | ~1750
+- [Qualified retirement plan](qualified-retirement-plan.md) | nao | ~361
+- [Reinvesting dividends in a taxable account](reinvesting-dividends-in-a-taxable-account.md) | nao | ~1552
+- [Renters' insurance](renters-insurance.md) | nao | ~252
+- [Required Minimum Distribution](required-minimum-distribution.md) | nao | ~13657
+- [Retirement account at a former employer](retirement-account-at-a-former-employer.md) | nao | ~7771
+- [Retirement plan analysis (math)](retirement-plan-analysis-math.md) | nao | ~4232
+- [Return of capital distribution](return-of-capital-distribution.md) | nao | ~966
+- [Rollover IRA](rollover-ira.md) | nao | ~947
+- [Roth conversion](roth-conversion.md) | nao | ~9852
+- [Roth IRA](roth-ira.md) | nao | ~7608
+- [Roth IRA as an emergency fund](roth-ira-as-an-emergency-fund.md) | nao | ~4570
+- [Rule of 55](rule-of-55.md) | nao | ~1860
+- [Salary Reduction Simplified Employee Pension Plan](salary-reduction-simplified-employee-pension-plan.md) | nao | ~486
+- [Saver's credit](saver-s-credit.md) | nao | ~1539
+- [Saver's match](saver-s-match.md) | nao | ~1226
+- [Self directed brokerage account](self-directed-brokerage-account.md) | nao | ~756
+- [SEP](sep.md) | nao | ~2233
+- [Setting up a 401(k) plan](setting-up-a-401-k-plan.md) | nao | ~8309
+- [SIMPLE IRA](simple-ira.md) | nao | ~2126
+- [Social Security](social-security.md) | nao | ~9137
+- [Social Security - computing a Primary Insurance Amount](social-security-computing-a-primary-insurance-amount.md) | nao | ~2036
+- [Social Security as an investment](social-security-as-an-investment.md) | nao | ~3981
+- [Social Security payment deductions](social-security-payment-deductions.md) | nao | ~3434
+- [Social Security: member contributions](social-security-member-contributions.md) | nao | ~1082
+- [Solo 401(k) plan](solo-401-k-plan.md) | nao | ~5082
+- [Specific identification of shares](specific-identification-of-shares.md) | nao | ~2584
+- [Split-interest gifts](split-interest-gifts.md) | nao | ~664
+- [State income taxes](state-income-taxes.md) | nao | ~20688
+- [Step-up in basis](step-up-in-basis.md) | nao | ~1613
+- [Stretch IRA](stretch-ira.md) | nao | ~5492
+- [Substantially equal periodic payments](substantially-equal-periodic-payments.md) | nao | ~2081
+- [Tax analysis (math)](tax-analysis-math.md) | nao | ~4088
+- [Tax basics](tax-basics.md) | nao | ~5372
+- [Tax estimation tools](tax-estimation-tools.md) | nao | ~2727
+- [Tax gain harvesting](tax-gain-harvesting.md) | nao | ~2072
+- [Tax loss harvesting](tax-loss-harvesting.md) | nao | ~6085
+- [Tax news sources](tax-news-sources.md) | nao | ~379
+- [Tax-efficient fund placement](tax-efficient-fund-placement.md) | nao | ~9698
+- [Tax-managed fund comparison](tax-managed-fund-comparison.md) | nao | ~2205
+- [Taxable account](taxable-account.md) | nao | ~7175
+- [Taxable equivalent yield](taxable-equivalent-yield.md) | nao | ~2021
+- [Taxable equivalent yield (math)](taxable-equivalent-yield-math.md) | nao | ~2738
+- [Taxation as a US person living abroad](taxation-as-a-us-person-living-abroad.md) | nao | ~10666
+- [Taxation of Social Security benefits](taxation-of-social-security-benefits.md) | nao | ~3988
+- [Thrift Savings Plan](thrift-savings-plan.md) | nao | ~3914
+- [Timing of transactions to reduce taxes](timing-of-transactions-to-reduce-taxes.md) | nao | ~2024
+- [Title insurance](title-insurance.md) | nao | ~286
+- [Traditional IRA](traditional-ira.md) | nao | ~4079
+- [Traditional versus Roth](traditional-versus-roth.md) | nao | ~18490
+- [Traditional versus Roth examples](traditional-versus-roth-examples.md) | nao | ~3021
+- [Trusts](trusts.md) | nao | ~15122
+- [TSP and 401(k) contrasts](tsp-and-401-k-contrasts.md) | nao | ~1077
+- [TSP estate planning](tsp-estate-planning.md) | nao | ~2152
+- [TSP Lifecycle funds](tsp-lifecycle-funds.md) | nao | ~1763
+- [TSP Modernization Act of 2017](tsp-modernization-act-of-2017.md) | nao | ~701
+- [TSP transfers and rollovers](tsp-transfers-and-rollovers.md) | nao | ~1589
+- [TSP withdrawals](tsp-withdrawals.md) | nao | ~2338
+- [Umbrella insurance](umbrella-insurance.md) | nao | ~631
+- [US tax pitfalls for a non-US person moving to the US](us-tax-pitfalls-for-a-non-us-person-moving-to-the-us.md) | nao | ~14954
+- [US tax pitfalls for a US person living abroad](us-tax-pitfalls-for-a-us-person-living-abroad.md) | nao | ~19432
+- [Vanguard Charitable Endowment Program](vanguard-charitable-endowment-program.md) | nao | ~1395
+- [Vanguard Coverdell Education Savings Account](vanguard-coverdell-education-savings-account.md) | nao | ~489
+- [WA Cares Fund](wa-cares-fund.md) | nao | ~832
+- [Wash sale](wash-sale.md) | nao | ~4399
+- [Wealth transfer insurance](wealth-transfer-insurance.md) | nao | ~1111
+- [Workers' compensation insurance](workers-compensation-insurance.md) | nao | ~312

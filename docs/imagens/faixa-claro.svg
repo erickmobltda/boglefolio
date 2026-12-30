@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t">
+<title id="t">Bogleheads para quem mora no Brasil</title>
+<clipPath id="c"><rect width="1200" height="320" rx="18"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="320" fill="#bcdceb"/>
+<path fill="#d5eaf3" opacity=".6" d="M0 0H1010C950 75 995 138 950 200S905 285 950 320H0Z"/>
+<path fill="#d5eaf3" d="M0 0H890C830 64 870 150 805 205S740 285 775 320H0Z"/>
+<path fill="none" stroke="#ffffff" stroke-width="1.5" opacity=".8" d="M1010 0C950 75 995 138 950 200S905 285 950 320M890 0C830 64 870 150 805 205S740 285 775 320"/>
+<path fill="#f1deaa" stroke="#a98b3f" stroke-width="2.5" d="M1204 -4H1098C1052 32 1088 66 1050 102S1030 158 1058 186 1020 236 1062 268 1082 310 1072 324H1204Z"/>
+<path fill="none" stroke="#a98b3f" opacity=".5" stroke-width="1.5" d="M1200 62C1150 72 1122 104 1132 140S1104 216 1144 250 1172 300 1164 320M1200 138C1174 146 1168 186 1180 212S1200 240 1200 240"/>
+<path fill="none" stroke="#ad0f6b" stroke-width="5" stroke-linecap="round" d="M64 262C240 232 400 290 560 262C640 248 690 224 750 206"/>
+<path fill="none" stroke="#ad0f6b" stroke-width="3.5" stroke-dasharray="11 9" d="M750 206C830 182 930 170 1040 168"/>
+<circle cx="64" cy="262" r="7" fill="#ffffff" stroke="#ad0f6b" stroke-width="4"/>
+<g transform="translate(714 146) scale(1.25)"><path fill="#0f2430" d="M4 40H56L48 53H13Z"/><path fill="#ffffff" stroke="#0f2430" stroke-width="1.6" stroke-linejoin="round" d="M31 4C44 12 48 24 47 36H31ZM28 9C18 17 13 27 11 36H28Z"/><path stroke="#0f2430" stroke-width="2.4" d="M29.5 2V41"/></g>
+<path stroke="#0f2430" stroke-width="3" d="M1064 168V118"/><path fill="#ad0f6b" d="M1065 118H1104L1094 131 1104 144H1065Z"/>
+<g font-family="'Avenir Next',Avenir,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" fill="#0f2430">
+<text x="60" y="92" font-size="58" font-weight="700" letter-spacing="-1">Bogleheads para</text>
+<text x="60" y="156" font-size="58" font-weight="700" letter-spacing="-1">quem mora no Brasil</text>
+<text x="62" y="204" font-size="24" fill="#3b5162">Simples, barato, por muito tempo. Regras de 2027.</text>
+</g></g></svg>

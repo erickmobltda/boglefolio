@@ -1,0 +1,71 @@
+# wiki/fundos-e-etfs: 67 artigos, ~128477 tokens
+
+artigo | uso no Brasil | tokens | sobre o que é
+
+- [Acquired fund fees and expenses](acquired-fund-fees-and-expenses.md) | direto | ~654 | The SEC directs mutual fund companies to report the expense ratios of investment companies that are part of a fund's portfolio as "Acquired fund fees and expenses...
+- [Alternative indices](alternative-indices.md) | direto | ~1525 | Alternative indices use weighting schemes that differ from benchmark market capitalization weighted indexes
+- [Authorized participants](authorized-participants.md) | direto | ~379 | Authorized participants (APs) are institutional firms who, in cooperation with the issuer of an exchange-traded fund (ETF), help provide liquidity for an ETF through...
+- [Average net assets](average-net-assets.md) | direto | ~1279 | Average net assets represent the total value of all the securities in a fund, less any liabilities, averaged over a period
+- [Bid/ask spread](bid-ask-spread.md) | direto | ~505 | In a liquid market, such as those for stocks and bonds, there are many buyers and sellers willing to pay and accept different prices
+- [Block trade](block-trade.md) | direto | ~121 | A block trade is an order or trade submitted for sale or purchase of a large quantity of securities such as stocks or bonds
+- [Broker](broker.md) | conceito | ~2503 | A broker (also known as a stockbroker) is a regulated professional individual, usually associated with a brokerage firm or broker-dealer, who buys and sells...
+- [Closed-end funds](closed-end-funds.md) | conceito | ~4010 | Closed-end funds are registered investment companies
+- [Comparing investments](comparing-investments.md) | direto | ~7579 | Comparing investments shows you how to compare the *past performance* of two investments
+- [Cost matters hypothesis](cost-matters-hypothesis.md) | direto | ~379 | John Bogle coined the term cost matters hypothesis
+- [Cross trade](cross-trade.md) | direto | ~504 | Cross trades are permitted in very selective situations, such as when both the buyer and the seller are clients of the same asset manager
+- [Dividend weighted indices](dividend-weighted-indices.md) | conceito | ~918 | `(Figure, image not included: Dividend Weighted Index Strategy Box) `
+- [Effect of expenses on a portfolio](effect-of-expenses-on-a-portfolio.md) | direto | ~272 | This spreadsheet shows the effect of expenses on your portfolio value over time
+- [Equal weighted indices](equal-weighted-indices.md) | conceito | ~1274 | `(Figure, image not included: Equal Weight Index Index Strategy Box) `
+- [ETFs for Bogleheads](etfs-for-bogleheads.md) | conceito | ~4765 | Exchange-traded funds (ETFs) have become increasingly popular due to their low barrier to entry
+- [ETFs vs mutual funds](etfs-vs-mutual-funds.md) | conceito | ~3518 | Exchange-traded funds (ETFs) and mutual funds are two different investment products that you can use to hold a diversified portfolio of stocks, bonds or other assets
+- [Exchange-traded fund](exchange-traded-fund.md) | conceito | ~5746 | An exchange-traded fund, or ETF, is a registered investment company
+- [Expense ratios](expense-ratios.md) | conceito | ~2165 | The annual expense ratio is a fund's recurring management fees as a percentage of its assets
+- [Fair value pricing](fair-value-pricing.md) | conceito | ~1129 | Fair value pricing is how mutual fund providers comply with the SEC's view that the Investment Company Act of 1940 requires funds to use fair value procedures when...
+- [Financial planner](financial-planner.md) | conceito | ~1953 | A financial planner, or personal financial planner, is someone whose job is to create financial plans for their clients
+- [Free-float methodology](free-float-methodology.md) | direto | ~313 | Free-float methodology is a method of calculating the market capitalization of an index's underlying companies
+- [FTSE Group](ftse-group.md) | direto | ~190 | FTSE Group (FTSE stands for Financial Times Stock Exchange) is a British provider of stock market indices and associated data services, wholly owned by the London...
+- [Fund of funds](fund-of-funds.md) | conceito | ~1266 | A fund of funds is a mutual fund which holds other mutual funds, rather than individual stocks or bonds
+- [Fundamental indices](fundamental-indices.md) | conceito | ~1231 | `(Figure, image not included: Fundamental Index Strategy Box) `
+- [Global fund](global-fund.md) | direto | ~233 | `(Figure, image not included: Global stock market capitalization, as of 2015) `
+- [How much do you lose to annual fees after many years?](how-much-do-you-lose-to-annual-fees-after-many-years.md) | direto | ~3290 | "How much do you lose to annual fees after many years?" shows how high expense ratios can significantly reduce the amount of money you have in your portfolio
+- [Index fund](index-fund.md) | conceito | ~5517 | An index fund pools investors' money, and uses it to invest in securities, aiming to replicate an index of a particular financial market
+- [Indexing](indexing.md) | direto | ~2382 | Indexing is an investing strategy that aims to match the performance of a market index
+- [Indexing: theory and history](indexing-theory-and-history.md) | direto | ~766 | Indexing: theory and history summarizes some of the background of indexing
+- [Interactive Brokers](interactive-brokers.md) | direto | ~2331 | Interactive Brokers (IBKR) is an online discount brokerage firm founded in 1993
+- [Investment adviser](investment-adviser.md) | conceito | ~3519 | Investment Advisers (IA) are people or firms who are paid to give advice on investing in securities such as stocks, bonds, mutual funds, or exchange-traded funds (ETFs)
+- [Investment management company](investment-management-company.md) | direto | ~348 | The SEC describes an Investment management company in the following way:
+- [Leveraged and inverse ETFs](leveraged-and-inverse-etfs.md) | direto | ~4665 | Leveraged and inverse ETFs (Exchange-traded funds) are ETF structures intended to provide returns that are positive or negative multiples of an equivalent ETF benchmark
+- [Management fees and fund distributions](management-fees-and-fund-distributions.md) | conceito | ~1472 | This article describes the overall process for calculating fund management fees and distributions to shareholders
+- [Market capitalization](market-capitalization.md) | direto | ~523 | Market capitalization, also referred to as "market cap", is the total value of all outstanding shares of a publicly traded company multiplied by the stock price
+- [MSCI](msci.md) | direto | ~214 | MSCI Inc. (formerly Morgan Stanley Capital International and then MSCI Barra), is a US-based provider of stock market indexes and fixed income indexes
+- [MSCI EAFE index](msci-eafe-index.md) | direto | ~443 | The MSCI EAFE (Europe, Australasia and Far East) index is a capitalization weighted index of 21 national stock markets outside the North American stock markets
+- [Mutual fund](mutual-fund.md) | conceito | ~9044 | Mutual funds are registered investment companies that pool investors' capital to invest in securities
+- [Mutual fund history](mutual-fund-history.md) | direto | ~4828 | This article traces the history of mutual funds
+- [Mutual fund share split](mutual-fund-share-split.md) | direto | ~1696 | A mutual fund share split is when a mutual fund company issues additional shares to its existing shareholders
+- [Mutual fund structure](mutual-fund-structure.md) | conceito | ~1785 | The Investment Company Act of 1940 governs Mutual fund structure
+- [Mutual fund turnover ratio](mutual-fund-turnover-ratio.md) | direto | ~499 | The mutual fund turnover ratio is a measure of how often fund managers buy and sell assets within a mutual fund
+- [Mutual funds and fees](mutual-funds-and-fees.md) | conceito | ~3575 | Mutual funds and fees describe fees and sales charges imposed on an individual mutual fund investor
+- [Mutual funds for Bogleheads](mutual-funds-for-bogleheads.md) | conceito | ~618 | This article provides a comparison of core mutual funds for use in Boglehead-style investing
+- [Mutual funds: additional costs](mutual-funds-additional-costs.md) | conceito | ~2828 | The cost of owning mutual funds is not just their respective expense ratios
+- [Net asset value](net-asset-value.md) | direto | ~1870 | Net asset value (NAV) represents the market value of the *component* assets held in one share of a mutual fund, exchange-traded fund (ETF), closed-end fund, or unit...
+- [Order](order.md) | conceito | ~4191 | An order is an instruction to buy or sell an exchange-traded fund (ETF) or stock on a trading venue such as a stock market, or bond market
+- [Outline of ETFs and mutual funds](outline-of-etfs-and-mutual-funds.md) | direto | ~1200 | Mutual funds are one type of registered investment company
+- [Outline of indexing](outline-of-indexing.md) | direto | ~579 | Indexing is an investment strategy that aims to match the performance of a market index
+- [Passive management](passive-management.md) | direto | ~429 | Passive management (also called passive investing) is an investing strategy that tracks a market-weighted index or portfolio
+- [Prospectus](prospectus.md) | direto | ~456 | Mutual funds must provide a copy of the fund’s prospectus to shareholders after they purchase shares, but investors can – *and should* – request and read the fund’s...
+- [Purchase fee](purchase-fee.md) | conceito | ~1120 | A few Vanguard funds (and some non-Vanguard funds) which trade assets with high trading costs charge purchase fees
+- [Redemption fee](redemption-fee.md) | conceito | ~1153 | Some Vanguard funds (and non-Vanguard funds as well) charge redemption fees to discourage short-term trading or to compensate long-term holders for the expenses...
+- [Robo-adviser](robo-adviser.md) | conceito | ~5023 | A Robo-adviser is an online application that provides automated investment advice
+- [S&P 500 index](s-and-p-500-index.md) | direto | ~338 | The S&P 500 index is a float-adjusted market cap weighted index of 500 U.S. stocks (actually, 504 stocks as of 2025)
+- [S&P Global Broad Market Index](s-and-p-global-broad-market-index.md) | direto | ~202 | The S&P Global Broad Market Index is a float-adjusted market cap weighted index, launched on December 31, 1992
+- [Securities lending](securities-lending.md) | direto | ~1557 | Securities lending is a transfer of securities (such as stocks or bonds) to a borrower, who gives the lender collateral (which can be shares, bonds or cash)
+- [Social responsibility indices](social-responsibility-indices.md) | conceito | ~1355 | `(Figure, image not included: Social Responsibility Index strategy box) `
+- [SPIVA scorecards](spiva-scorecards.md) | direto | ~1053 | S&P Indices Versus Active (SPIVA®) are semiannual reports published by S&P Dow Jones Indices that compare the performance of active equity and fixed income mutual...
+- [SRI](sri.md) | direto | ~151 | SRI is an abbreviation for "Socially Responsible Investing." Socially responsible investing is an approach to investing that takes corporate responsibility and...
+- [Survivorship bias](survivorship-bias.md) | direto | ~3970 | Survivorship bias, also known as "survivor bias", is the tendency for mutual funds or hedge funds that have produced poor performance or low asset accumulations to be...
+- [Swing pricing](swing-pricing.md) | direto | ~658 | Swing pricing is the process of adjusting an open-end mutual fund’s net asset value (“NAV”) per share to pass on to purchasing or redeeming shareholders certain of...
+- [Synthetic ETF](synthetic-etf.md) | direto | ~1156 | A synthetic ETF is a fund that mimics the behavior of an exchange-traded fund (ETF) by using derivatives such as swaps
+- [Telltale chart](telltale-chart.md) | direto | ~1902 | The Telltale chart is a term popularized by John Bogle for a chart which compares the performance of one security to another
+- [Tracking error](tracking-error.md) | direto | ~821 | Tracking error is the difference between the behavior of an asset's price and its benchmark price
+- [Unit investment trusts](unit-investment-trusts.md) | conceito | ~2852 | A unit investment trust, commonly referred to as a "UIT," is one of three basic types of U.S. investment companies
+- [Why did my fund unexpectedly drop in value](why-did-my-fund-unexpectedly-drop-in-value.md) | conceito | ~1687 | Why did my fund unexpectedly drop in value? Posts asking why
