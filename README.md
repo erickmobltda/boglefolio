@@ -74,6 +74,8 @@ Você precisa do [Claude Code](https://code.claude.com/docs). Do resto, a skill 
 ```mermaid
 flowchart LR
     A["Você escolhe<br>de quem é"] --> B["Responde,<br>uma pergunta<br>por vez"] --> C["Lê a página<br>com o plano"] --> D["Decide cada<br>mudança"]
+    C ~~~ E[" "]
+    style E fill:none,stroke:none
 ```
 
 As perguntas são sobre objetivo, orçamento, dívidas, imposto e risco. "Não sei" vale, e a [declaração de IR](#declaração-de-ir) adianta várias. Antes de montar o plano, a skill confirma com você quanto vai para ações. O que você responde fica salvo, e da próxima vez a skill só pergunta o que mudou.
@@ -170,6 +172,8 @@ flowchart LR
     end
     D -- "Pode ler" --> E["Claude, na nuvem,<br>lê o texto limpo"]
     D -- "Não use" --> F["Texto apagado"]
+    D ~~~ G[" "]
+    style G fill:none,stroke:none
 ```
 
 1. A skill abre a pasta `perfil/SEU-NOME/declaracao/`. Ponha ali o PDF da **declaração**, não o recibo. Você baixa em gov.br, *Meu Imposto de Renda*, na parte de cópia da declaração.
