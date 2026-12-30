@@ -242,5 +242,57 @@ class Base(unittest.TestCase):
         self.assertEqual((c.LIMITE_FGC, c.LIMITE_HERANCA_EUA, c.FAIXA, c.CUSTODIA_TESOURO, c.ISENTO_CUSTODIA_SELIC, c.QUEDA_ACOES, c.QUEDA_IPCA), (250_000, 60_000, 5, .2, 10_000, 50, 20))
 
 
+class OrdemDeVenda(unittest.TestCase):
+    """A regra de brasil/carteiras-modelo.md, "O que vender primeiro"."""
+    META, CAMBIO = {"acoes_globais": 50, "ipca": 50}, {"USD": 5}
+
+    def ordem(self, texto, historico=None, meta=None):
+        posicoes, erros, _ = ler(CAB + texto); assert not erros, erros
+        return c.ordem_de_venda(c.em_reais(posicoes, self.CAMBIO), meta or self.META, self.CAMBIO, historico)
+
+    def nomes(self, *a, **k): return [l["ativo"] for l in self.ordem(*a, **k) if l["ordem"]]
+
+    def test_repetido_sai_antes_do_fundo_que_fica(self):
+        t = "MUNDO;etf;500000;X;;400000;0,2;;;;acoes_globais;IE\nEUA;etf;100000;X;;90000;0,1;;;;acoes_eua;IE\nMUNDO CARO;etf;100000;X;;90000;0,9;;;;acoes_globais;IE"
+        r = self.ordem(t); self.assertEqual([l["ativo"] for l in r], ["MUNDO CARO", "EUA", "MUNDO"]); self.assertEqual([l["repete"] for l in r], ["MUNDO", "MUNDO", None])
+
+    def test_heranca_vem_antes_do_repetido(self):
+        t = "VT;etf;100000;X;USD;90000;0,06;;;;acoes_globais;US;5\nMUNDO;etf;300000;X;;300000;0,02;;;;acoes_globais;IE\nEUROPA;etf;100000;X;;100000;0,5;;;;acoes_exterior;IE"
+        self.assertEqual(self.nomes(t), ["VT", "EUROPA", "MUNDO"])
+        self.assertEqual(self.ordem(t.replace("100000;X;USD;90000", "50000;X;USD;45000"))[0]["graves"], [], "US$ 50 mil: abaixo do limite")
+
+    def test_prejuizo_antes_de_lucro_e_sem_custo_por_ultimo(self):
+        self.assertEqual(self.nomes("LUCRO;fundo_rf;100;X;;50;1;;;;selic\nSEM CUSTO;fundo_rf;100;X;;;1;;;;selic\nPREJUIZO;fundo_rf;100;X;;120;0,1;;;;selic"), ["PREJUIZO", "LUCRO", "SEM CUSTO"])
+
+    def test_taxa_e_no_empate_o_historico(self):
+        t = "BARATO;fundo_rf;100;X;;96;0,2;;;;selic\nCARO;fundo_rf;100;X;;92;1;;;;selic\nCARO E RUIM;fundo_rf;100;X;;95;1;;;;selic"
+        rende = lambda v: {"periodos": {"3": {"total": v, "anos": 3, "refs": [{"nome": "CDI", "total": 40}]}}}
+        h = {"BARATO": rende(-20), "CARO": rende(35), "CARO E RUIM": rende(10)}
+        self.assertEqual(self.nomes(t, h), ["CARO E RUIM", "CARO", "BARATO"], "o pior historico do BARATO nao passa na frente da taxa")
+
+    def test_cdb_com_liquidez_diaria_pode_sair(self):
+        posicoes, _, _ = ler("ativo;tipo;valor;onde;custo;indexador;taxa;vencimento;liquidez;classe\nA;cdb;100;X;90;cdi;102;2030-01-01;diaria;selic\nB;cdb;100;X;90;cdi;102;2030-01-01;vencimento;selic")
+        self.assertEqual({l["ativo"]: l["ordem"] for l in c.ordem_de_venda(c.em_reais(posicoes, {}), self.META)}, {"A": 1, "B": None})
+
+    def test_cdi_so_julga_quem_e_de_cdi(self):
+        h = {n: {"periodos": {"5": {"total": 50, "anos": 5, "refs": r}}} for n, r in {"MUNDO": [{"nome": "CDI", "total": 90}], "EUA": [{"nome": "VT", "total": 50}, {"nome": "CDI", "total": 90}], "DI": [{"nome": "CDI", "total": 90}]}.items()}
+        r = {l["ativo"]: l["contra_ref"] for l in self.ordem("MUNDO;etf;500;X;;400;0,2;;;;acoes_globais;IE\nEUA;etf;100;X;;90;0,1;;;;acoes_eua;IE\nDI;fundo_rf;100;X;;90;0,3;;;;selic", h)}
+        self.assertIsNone(r["MUNDO"]); self.assertAlmostEqual(r["EUA"], 0); self.assertLess(r["DI"], -4)
+
+    def test_so_ha_ordem_no_que_sobra_e_pode_ser_vendido(self):
+        r = {l["ativo"]: l for l in self.ordem("MUNDO;etf;100;X;;90;0,2;;;;acoes_globais;IE\nCDB;cdb;800;X;;700;;cdi;B;;;;;110;2030-01-01\nDI;fundo_rf;100;X;;90;0,3;;;;selic")}
+        self.assertEqual({k: v["ordem"] for k, v in r.items()}, {"MUNDO": None, "CDB": None, "DI": 1}); self.assertTrue(r["CDB"]["preso"]); self.assertAlmostEqual(r["DI"]["sobra"], 900)
+
+
+class Projecao(unittest.TestCase):
+    def test_igual_a_meta_financeira(self):
+        for r in (0, 2, 6): self.assertAlmostEqual(c.projetar(300000, r, 16, 4000), c.meta_financeira(10000, 0, 3, 300000, 4000, 16, (r,))["cenarios"][0]["patrimonio_final"], delta=.01)
+
+    def test_cada_parte_na_conta(self):
+        p = lambda **k: c.projetar(1000, 0, 2, 0, **k) - 1000
+        self.assertAlmostEqual(p(fluxos=[(1, 3, 10), (24, None, 5)]), 35); self.assertAlmostEqual(p(recebe=[(5, 100), (25, 999)]), 100); self.assertAlmostEqual(p(custo_extra=7), -14)
+        self.assertAlmostEqual(p(parado=110.25), 100); self.assertAlmostEqual(p(adiado=110.25), -100)
+
+
 if __name__ == "__main__":
     unittest.main()
