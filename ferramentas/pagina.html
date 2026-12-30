@@ -114,7 +114,7 @@ pre{white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.7;marg
   <p class="sub" id="sobre-historico"></p>
   <div class="rola"><table class="cel" id="tabela"><thead><tr><th>Ativo</th><th class="n">Hoje</th><th class="n">Ganho embutido</th><th>Rendeu</th><th>O que fazer</th><th class="n">Depois</th><th>Por quê</th></tr></thead><tbody></tbody></table></div></section>
 <section class="faixa" id="mudar"><h2>O que mudar, e por quê</h2><p class="sub">Em ordem de importância. Leia com calma e marque o que decidir em cada uma. Nada é executado: as ordens são suas.</p><div id="mudancas"></div></section>
-<section class="faixa mar" id="tempo"><h2>Simulador: de hoje até o objetivo</h2><p class="sub">Ligue e desligue cada mudança e veja o que acontece. Tudo em reais de hoje. Os retornos são hipóteses acima da inflação, não previsões.</p>
+<section class="faixa mar" id="tempo"><h2>Simulador: de hoje até o objetivo</h2><p class="sub"><span id="ligue">Ligue e desligue cada mudança e veja o que acontece. </span>Tudo em reais de hoje. Os retornos são hipóteses acima da inflação, não previsões.</p>
   <div class="duas" id="simular"><div><h3>As mudanças</h3><ul class="chaves" id="chaves"></ul><p class="p" id="trava" role="status" style="margin-top:10px"></p></div>
     <div><h3>O que muda para você</h3><div class="rola"><table id="placar"><thead><tr><th></th><th class="n">Sem mudar nada</th><th class="n">Com o que marcou</th></tr></thead><tbody></tbody></table></div><p class="p sub" id="nota-placar" style="margin-top:12px"></p></div></div>
   <div class="controles">
@@ -528,7 +528,7 @@ document.addEventListener('change', e => { const i = e.target.dataset?.i; if (i 
   D.mudancas.forEach((m, i) => { if (dec[i].d) $(`d${i}-${dec[i].d}`).checked = true; $(`nota${i}`).value = dec[i].nota; });
   $('mudancas').oninput = e => { const i = +(e.target.name || e.target.id).replace(/\D+/g, ''); if (e.target.type === 'checkbox') return; if (e.target.type === 'radio') { dec[i].d = e.target.value; if (dec[i].d === 'nao') marcar(desligar(marcadas, i)); else if (dec[i].d === 'adoto' && !K.depende[i].some(j => !ligada(j))) marcar(marcadas | 1 << i); } else dec[i].nota = e.target.value.trim(); lembrar(chave, dec); mostrar(); };
   $('copiar').onclick = async () => { const t = $('texto'); t.select(); let ok = document.execCommand('copy'); if (!ok) try { await navigator.clipboard.writeText(t.value); ok = true; } catch { } $('copiado').textContent = ok ? 'Copiado. Cole na conversa.' : 'Não consegui copiar. Selecione o texto acima.'; };
-  if (D.mudancas.length) mostrar(); else { $('decidir').remove(); document.querySelector('nav a[href="#decidir"]').remove(); $('simular').remove(); }
+  if (D.mudancas.length) mostrar(); else { $('decidir').remove(); document.querySelector('nav a[href="#decidir"]').remove(); $('simular').style.display = 'none'; $('ligue').remove(); }
   marcar(lembrado(chave + ' ligadas') ?? dec.reduce((v, x, i) => x.d === 'nao' ? desligar(v, i) : v, TODAS));
 }
 }
